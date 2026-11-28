@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T21:11:03.889003+00:00",
+ "updated": "2026-11-28T21:21:03.185073+00:00",
  "hour_now": 16,
  "have_us": true,
  "have_ca": true,
@@ -20,7 +20,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-11-28 15:04 EST"
+    "updated": "2026-11-28 16:05 EST"
    },
    "usual": {
     "south": [
@@ -66,7 +66,7 @@
      18,
      17,
      12,
-     7,
+     6,
      5,
      8,
      9,
@@ -235,11 +235,11 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 43,
+    "wait": 42,
     "fast_wait": null,
     "lanes": "4",
     "status": "delay",
-    "updated": "At 3:57 pm EST",
+    "updated": "At 4:07 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -265,7 +265,7 @@
      3,
      4,
      14,
-     9,
+     12,
      7,
      8,
      1,
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 3:57 pm EST",
+    "updated": "At 4:07 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -366,7 +366,7 @@
      2,
      6,
      4,
-     4,
+     3,
      5,
      3,
      2,
@@ -415,7 +415,7 @@
      5,
      5,
      6,
-     3,
+     4,
      0,
      0,
      0,
@@ -816,7 +816,7 @@
      7,
      8,
      8,
-     3,
+     4,
      0,
      0,
      0,
@@ -910,11 +910,11 @@
    "ports": "Houlton, ME ↔ Woodstock, NB",
    "region": "atl",
    "south": {
-    "wait": 0,
+    "wait": 10,
     "fast_wait": null,
     "lanes": "1",
-    "status": "no delay",
-    "updated": "At 3:00 pm EST",
+    "status": "delay",
+    "updated": "At 4:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -940,7 +940,7 @@
      0,
      0,
      0,
-     0,
+     1,
      0,
      0,
      0,
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "16:05:52",
+    "updated": "16:15:53",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1090,7 +1090,7 @@
      13,
      7,
      6,
-     6,
+     7,
      0,
      0,
      0,
@@ -1203,11 +1203,11 @@
    "ports": "Sweetgrass, MT ↔ Coutts, AB",
    "region": "pra",
    "south": {
-    "wait": 0,
+    "wait": 20,
     "fast_wait": null,
     "lanes": "1",
-    "status": "no delay",
-    "updated": "At 1:00 pm MST",
+    "status": "delay",
+    "updated": "At 2:00 pm MST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1233,7 +1233,7 @@
      7,
      4,
      3,
-     2,
+     3,
      0,
      0,
      16,
