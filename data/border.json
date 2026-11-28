@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T19:11:02.324122+00:00",
+ "updated": "2026-11-28T19:21:09.197978+00:00",
  "hour_now": 14,
  "have_us": true,
  "have_ca": true,
@@ -11,16 +11,16 @@
    "region": "on-mi",
    "south": {
     "wait": 0,
-    "fast_wait": 5,
-    "lanes": "3",
+    "fast_wait": null,
+    "lanes": "4",
     "status": "no delay",
-    "updated": "At 1:00 pm EST",
+    "updated": "At 2:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-11-28 13:14 EST"
+    "updated": "2026-11-28 14:09 EST"
    },
    "usual": {
     "south": [
@@ -64,7 +64,7 @@
      7,
      11,
      18,
-     23,
+     21,
      20,
      8,
      5,
@@ -239,7 +239,7 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 1:57 pm EST",
+    "updated": "At 2:07 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -289,7 +289,7 @@
      7,
      5,
      8,
-     23,
+     22,
      11,
      8,
      7,
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 1:57 pm EST",
+    "updated": "At 2:07 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -395,7 +395,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-11-28 05:15 EST"
+    "updated": "2026-11-28 14:09 EST"
    },
    "usual": {
     "south": [
@@ -413,7 +413,7 @@
      5,
      5,
      5,
-     3,
+     4,
      0,
      0,
      0,
@@ -695,7 +695,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-11-28 12:15 EST"
+    "updated": "2026-11-28 13:15 EST"
    },
    "usual": {
     "south": [
@@ -788,7 +788,7 @@
      0,
      0,
      8,
-     5,
+     7,
      0,
      0,
      0,
@@ -814,7 +814,7 @@
      7,
      8,
      7,
-     3,
+     5,
      0,
      0,
      0,
@@ -845,7 +845,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-11-28 13:49 EST"
+    "updated": "2026-11-28 14:08 EST"
    },
    "usual": {
     "south": [
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "14:05:46",
+    "updated": "14:15:46",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1088,7 +1088,7 @@
      25,
      23,
      13,
-     10,
+     9,
      2,
      5,
      0,
@@ -1282,7 +1282,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 10:00 am PST",
+    "updated": "At 11:00 am PST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1332,7 +1332,7 @@
      7,
      7,
      9,
-     9,
+     8,
      6,
      14,
      18,
@@ -1462,8 +1462,8 @@
    },
    {
     "name": "Detroit Windsor Tunnel",
-    "wait": 0,
-    "status": "no delay"
+    "wait": null,
+    "status": "Lanes Closed"
    },
    {
     "name": "Jackman",
@@ -1498,7 +1498,7 @@
     "status": "No Delay"
    },
    {
-    "name": "Lacolle: Route 221",
+    "name": "Lacolle: Route 223",
     "wait": 0,
     "status": "No Delay"
    },
