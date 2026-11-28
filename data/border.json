@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:31:04.793313+00:00",
+ "updated": "2026-11-28T22:41:05.588110+00:00",
  "hour_now": 17,
  "have_us": true,
  "have_ca": true,
@@ -67,7 +67,7 @@
      17,
      12,
      5,
-     4,
+     3,
      8,
      9,
      3,
@@ -87,9 +87,9 @@
    "south": {
     "wait": 0,
     "fast_wait": 0,
-    "lanes": "2",
+    "lanes": "1",
     "status": "no delay",
-    "updated": "At 4:00 pm EST",
+    "updated": "At 5:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -164,7 +164,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 5:00 pm EST",
+    "updated": "At 7:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -239,7 +239,7 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 5:17 pm EST",
+    "updated": "At 5:27 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "delay",
-    "updated": "At 5:17 pm EST",
+    "updated": "At 5:27 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -341,7 +341,7 @@
      0,
      0,
      2,
-     5,
+     6,
      0,
      0,
      1,
@@ -416,7 +416,7 @@
      5,
      6,
      5,
-     4,
+     5,
      0,
      0,
      0,
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "17:30:58",
+    "updated": "17:40:58",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1060,11 +1060,11 @@
    "ports": "Pembina, ND ↔ Emerson, MB",
    "region": "pra",
    "south": {
-    "wait": 10,
+    "wait": 25,
     "fast_wait": null,
     "lanes": "1",
     "status": "delay",
-    "updated": "At 3:00 pm CST",
+    "updated": "At 4:00 pm CST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1091,7 +1091,7 @@
      7,
      6,
      8,
-     3,
+     4,
      0,
      0,
      0,
