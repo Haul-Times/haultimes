@@ -5134,18 +5134,20 @@
    "source": "HaulTimes",
    "dest": "https://haultimes.com/s/promo-20261128/?utm_source=facebook&utm_medium=organic_social&utm_campaign=freight_market",
    "caption": "Hauled a load this week? Share the rate, anonymously. The more carriers report, the clearer the picture of what each lane really pays, for everyone.\n\n#OwnerOperator #Freight #DryVan #TruckingLife",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-11-28T15:41:20.776027+00:00",
    "published": "2026-11-28T15:41:20.776027+00:00",
    "score": 65,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122113948671544428",
+   "posted_at": "2026-11-28T15:51:23.373902+00:00",
    "next_attempt_at": null,
    "preview": {},
    "house": "promo",
-   "reason": "HaulTimes update: promo"
+   "reason": "HaulTimes update: promo",
+   "last_attempt_at": "2026-11-28T15:51:23.373902+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122113948671544428"
   }
  },
  "paused": null,
@@ -5602,6 +5604,10 @@
   {
    "at": "2026-11-28T15:03:14.635030+00:00",
    "msg": "credentials OK: connected to HaulTimes"
+  },
+  {
+   "at": "2026-11-28T15:51:23.373902+00:00",
+   "msg": "posted promo-20261128"
   }
  ],
  "decided": {
@@ -6414,7 +6420,7 @@
   "53b13d9f7a": "skipped|importance 45 is below this platform's threshold (65)",
   "d1a67a8c8e": "skipped|importance 45 is below this platform's threshold (65)",
   "6a40c4c585": "skipped|importance 50 is below this platform's threshold (65)",
-  "promo-20261128": "queued|HaulTimes update"
+  "promo-20261128": "posted|HaulTimes update"
  },
  "decisions": [
   {
@@ -13143,6 +13149,13 @@
    "title": "Freight Market reminder",
    "action": "queued",
    "reason": "HaulTimes update: promo"
+  },
+  {
+   "at": "2026-11-28T15:51:23.373902+00:00",
+   "story_id": "promo-20261128",
+   "title": "Freight Market reminder",
+   "action": "posted",
+   "reason": "HaulTimes update: promo; waited 10 min in queue"
   }
  ],
  "visibility": {
