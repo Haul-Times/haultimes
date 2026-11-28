@@ -6430,7 +6430,9 @@
   "6a40c4c585": "skipped|importance 50 is below this platform's threshold (65)",
   "promo-20261128": "posted|HaulTimes update",
   "7e13932782": "skipped|minor item (news) or low-quality source",
-  "3164b38c54": "skipped|minor item (crime) or low-quality source"
+  "3164b38c54": "skipped|minor item (crime) or low-quality source",
+  "ad3a592bfc": "skipped|importance 57 is below this platform's threshold (65)",
+  "3073c36d3a": "skipped|importance 50 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -13180,6 +13182,20 @@
    "title": "Deal with the case of Truck Drivers Our truck drivers are frequenlry harrassed, arrested and slaughtered like chickens in the DRC!",
    "action": "skipped",
    "reason": "minor item (crime) or low-quality source"
+  },
+  {
+   "at": "2026-11-28T20:01:26.022480+00:00",
+   "story_id": "ad3a592bfc",
+   "title": "Watch CBS Saturday Morning: Train cargo theft crackdown",
+   "action": "skipped",
+   "reason": "importance 57 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-11-28T20:01:26.022480+00:00",
+   "story_id": "3073c36d3a",
+   "title": "XPO: 3 Key Takeaways for Long-Term Investors",
+   "action": "skipped",
+   "reason": "importance 50 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
