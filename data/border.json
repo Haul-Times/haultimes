@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T16:31:02.735797+00:00",
+ "updated": "2026-11-28T16:41:07.824039+00:00",
  "hour_now": 11,
  "have_us": true,
  "have_ca": true,
@@ -61,7 +61,7 @@
      0,
      0,
      2,
-     8,
+     7,
      17,
      29,
      28,
@@ -87,9 +87,9 @@
    "south": {
     "wait": 0,
     "fast_wait": null,
-    "lanes": "2",
+    "lanes": "3",
     "status": "no delay",
-    "updated": "At 10:00 am EST",
+    "updated": "At 11:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -235,11 +235,11 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 22,
+    "wait": 14,
     "fast_wait": null,
     "lanes": "4",
     "status": "delay",
-    "updated": "At 11:17 am EST",
+    "updated": "At 11:27 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -286,7 +286,7 @@
      7,
      7,
      10,
-     6,
+     7,
      7,
      10,
      27,
@@ -310,11 +310,11 @@
    "ports": "Lewiston, NY ↔ Queenston, ON",
    "region": "on-ny",
    "south": {
-    "wait": 11,
+    "wait": 0,
     "fast_wait": null,
     "lanes": "2",
-    "status": "delay",
-    "updated": "At 11:17 am EST",
+    "status": "no delay",
+    "updated": "At 11:27 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -410,7 +410,7 @@
      5,
      5,
      5,
-     4,
+     5,
      0,
      0,
      0,
@@ -811,7 +811,7 @@
      0,
      0,
      5,
-     5,
+     6,
      0,
      0,
      0,
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "11:25:35",
+    "updated": "11:35:35",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1060,11 +1060,11 @@
    "ports": "Pembina, ND ↔ Emerson, MB",
    "region": "pra",
    "south": {
-    "wait": 30,
+    "wait": 20,
     "fast_wait": null,
     "lanes": "1",
     "status": "delay",
-    "updated": "At 9:00 am CST",
+    "updated": "At 10:00 am CST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1085,7 +1085,7 @@
      0,
      9,
      16,
-     26,
+     25,
      27,
      18,
      11,
@@ -1280,9 +1280,9 @@
    "south": {
     "wait": 0,
     "fast_wait": null,
-    "lanes": "1",
+    "lanes": "2",
     "status": "no delay",
-    "updated": "At 7:00 am PST",
+    "updated": "At 8:00 am PST",
     "hours": "24 hrs/day"
    },
    "north": {
