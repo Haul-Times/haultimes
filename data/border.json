@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:41:05.588110+00:00",
+ "updated": "2026-11-28T22:51:07.784540+00:00",
  "hour_now": 17,
  "have_us": true,
  "have_ca": true,
@@ -239,13 +239,13 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 5:27 pm EST",
+    "updated": "At 5:37 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 8,
-    "status": "8 minutes",
-    "updated": "2026-11-28 17:20 EST"
+    "wait": 2,
+    "status": "2 minutes",
+    "updated": "2026-11-28 17:40 EST"
    },
    "usual": {
     "south": [
@@ -266,7 +266,7 @@
      4,
      14,
      14,
-     5,
+     4,
      8,
      1,
      3,
@@ -310,17 +310,17 @@
    "ports": "Lewiston, NY ↔ Queenston, ON",
    "region": "on-ny",
    "south": {
-    "wait": 25,
+    "wait": 13,
     "fast_wait": null,
     "lanes": "2",
     "status": "delay",
-    "updated": "At 5:27 pm EST",
+    "updated": "At 5:37 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 0,
-    "status": "No Delay",
-    "updated": "2026-11-28 17:20 EST"
+    "wait": 9,
+    "status": "9 minutes",
+    "updated": "2026-11-28 17:40 EST"
    },
    "usual": {
     "south": [
@@ -341,7 +341,7 @@
      0,
      0,
      2,
-     6,
+     7,
      0,
      0,
      1,
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "17:40:58",
+    "updated": "17:50:58",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1091,7 +1091,7 @@
      7,
      6,
      8,
-     4,
+     6,
      0,
      0,
      0,
@@ -1286,9 +1286,9 @@
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 10,
-    "status": "10 minutes",
-    "updated": "2026-11-28 15:20 PDT"
+    "wait": 5,
+    "status": "5 minutes",
+    "updated": "2026-11-28 15:40 PDT"
    },
    "usual": {
     "south": [
@@ -1363,7 +1363,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-11-28 15:20 PDT"
+    "updated": "2026-11-28 15:40 PDT"
    },
    "usual": {
     "south": [
