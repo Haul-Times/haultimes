@@ -1429,6 +1429,59 @@
   "sum_pending": false
  },
  {
+  "id": "2a3ae8a82a",
+  "slug": "trees-for-troops-fedex-freight-delivers-christmas-cheer-to-military-fa-2a3ae8a82a",
+  "title": "Trees for Troops: FedEx Freight delivers Christmas cheer to military families",
+  "orig_title": "Trees for Troops: FedEx Freight delivers Christmas cheer to military families",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "US",
+  "importance": 30,
+  "source": "NewsBreak: Local News & Alerts",
+  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSVFGWkJfY2V1S2g4LXFob1hSS05hSk53bnAyNmUxRXg3blF1NndXaHZMdkl2SGRHV2NXbm8xd1JNYTlvRVgwY3E4RGhWdlJNM1h0U2R3ZmtjRVZWNnhYQ0IyVkRleEFXNFJRb2hsSzRQRnZNZnBmMHVJMmNBVnA1WlFDUEtiV2RrZ1JFdy1iU2JxV2dOUGdyOGRJdmNudFpfSlpMQjM4eU9NcTB2U1FzSFgtV3dQSzc4MmI5NjY1OWlQSksyeEprSEEyNWtoNlJqeTdsOGI0a1Y?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSVFGWkJfY2V1S2g4LXFob1hSS05hSk53bnAyNmUxRXg3blF1NndXaHZMdkl2SGRHV2NXbm8xd1JNYTlvRVgwY3E4RGhWdlJNM1h0U2R3ZmtjRVZWNnhYQ0IyVkRleEFXNFJRb2hsSzRQRnZNZnBmMHVJMmNBVnA1WlFDUEtiV2RrZ1JFdy1iU2JxV2dOUGdyOGRJdmNudFpfSlpMQjM4eU9NcTB2U1FzSFgtV3dQSzc4MmI5NjY1OWlQSksyeEprSEEyNWtoNlJqeTdsOGI0a1Y",
+  "snippet": "Trees for Troops: FedEx Freight delivers Christmas cheer to military families NewsBreak: Local News & Alerts",
+  "published": "2026-11-27T22:39:13+00:00",
+  "date_known": true,
+  "first_seen": "2026-11-28T23:31:06.647928+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "Claude judged it off-topic"
+  ],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": false,
+  "sum_tries": 1,
+  "pub_url": "https://www.newsbreak.com/thetrucker-com-315850146/5033438912053-trees-for-troops-fedex-freight-delivers-christmas-cheer-to-military-families",
+  "source_note": "ok · 339 words",
+  "sum_done": true,
+  "sum_status": "irrelevant",
+  "source_fp": "12fdc0aeb8697b2a",
+  "source_scope": "full_article",
+  "sum_at": "2026-11-28T23:31:06.647928+00:00",
+  "sum_version": 1,
+  "sum_model": "claude-haiku-5-5",
+  "sum_evidence": [
+   {
+    "sentence": "1",
+    "quote": "will transport more than 18,000 farm-grown Christmas trees"
+   },
+   {
+    "sentence": "2",
+    "quote": "Tree donations will be collected and delivered from Nov. 30 through Dec. 11."
+   }
+  ],
+  "sum_problems": [],
+  "ai_category": "other",
+  "ai_importance": 8,
+  "ai_relevant": false
+ },
+ {
   "id": "97c2c9a1f8",
   "slug": "families-of-hwy-69-crash-fatalities-call-for-immediate-safety-enhancem-97c2c9a1f8",
   "title": "Families of Hwy. 69 crash fatalities call for immediate safety enhancements",
@@ -14308,35 +14361,6 @@
   "sum_status": "no source text (publisher refused (403))"
  },
  {
-  "id": "5fbd3f6094",
-  "slug": "kodiak-ai-names-lorie-boyd-chief-people-officer-5fbd3f6094",
-  "title": "Kodiak AI Names Lorie Boyd Chief People Officer",
-  "orig_title": "Kodiak AI Names Lorie Boyd Chief People Officer",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "Wisevoter",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObVhWV1dOY0VfMHNZRG9GR0taNjVjeGhMTktXTlpOeTVnVTdjRGJmWEg1UTZ5Qm1NcjVIczMwcUZJVkFxdFJxejFFZmdhcDhGUVVjak9GNFl2WklJSldpN2tGLVRWeUgxVVJQU29DR2JSWVdsd2dOSE5RVzBlWmNhcTl0VEl6SmhZUzAwZkxRMHN4NEk?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObVhWV1dOY0VfMHNZRG9GR0taNjVjeGhMTktXTlpOeTVnVTdjRGJmWEg1UTZ5Qm1NcjVIczMwcUZJVkFxdFJxejFFZmdhcDhGUVVjak9GNFl2WklJSldpN2tGLVRWeUgxVVJQU29DR2JSWVdsd2dOSE5RVzBlWmNhcTl0VEl6SmhZUzAwZkxRMHN4NEk",
-  "snippet": "Kodiak AI Names Lorie Boyd Chief People Officer Wisevoter",
-  "published": "2026-11-24T01:04:14+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-24T23:21:14.382257+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
- },
- {
   "id": "4628c90d65",
   "slug": "epicor-adds-amazon-shipping-to-quick-ship-4628c90d65",
   "title": "Epicor Adds Amazon Shipping to Quick Ship",
@@ -14360,35 +14384,6 @@
   "status": "rejected",
   "reasons": [
    "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
- },
- {
-  "id": "300ed09bd3",
-  "slug": "janus-electric-joins-australian-trucking-association-300ed09bd3",
-  "title": "Janus Electric Joins Australian Trucking Association",
-  "orig_title": "Janus Electric Joins Australian Trucking Association",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "Wisevoter",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWHc1UGhOczI4SlYzTHpRTGNxLTE5NUZ6RDNTRlN6Q0pxSThoRTZTS20wd3JNOTluc3FvRnNlY3cxdVFNRTAyYmh2bU5IQjlwZlJ0aVBXOS1BMDg2MDRoTTlVQXlEeVAwX2JvT0NyZDdURnZ4Ukg1WDVyMFo2TzJNTC10ZkxadDhEYUo5RTl6YXhqY2t3RVJjQ3BR?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWHc1UGhOczI4SlYzTHpRTGNxLTE5NUZ6RDNTRlN6Q0pxSThoRTZTS20wd3JNOTluc3FvRnNlY3cxdVFNRTAyYmh2bU5IQjlwZlJ0aVBXOS1BMDg2MDRoTTlVQXlEeVAwX2JvT0NyZDdURnZ4Ukg1WDVyMFo2TzJNTC10ZkxadDhEYUo5RTl6YXhqY2t3RVJjQ3BR",
-  "snippet": "Janus Electric Joins Australian Trucking Association Wisevoter",
-  "published": "2026-11-24T00:13:18+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-24T23:31:03.999022+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "story about another country"
   ],
   "labels": [],
   "kind": "rejected",
