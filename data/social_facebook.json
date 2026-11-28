@@ -6429,7 +6429,8 @@
   "d1a67a8c8e": "skipped|importance 45 is below this platform's threshold (65)",
   "6a40c4c585": "skipped|importance 50 is below this platform's threshold (65)",
   "promo-20261128": "posted|HaulTimes update",
-  "7e13932782": "skipped|minor item (news) or low-quality source"
+  "7e13932782": "skipped|minor item (news) or low-quality source",
+  "3164b38c54": "skipped|minor item (crime) or low-quality source"
  },
  "decisions": [
   {
@@ -13172,6 +13173,13 @@
    "title": "Cargo Theft Alert: Inside the $22.5 Million Train Heist Playbook — What The Truck?!?",
    "action": "skipped",
    "reason": "minor item (news) or low-quality source"
+  },
+  {
+   "at": "2026-11-28T18:31:28.621516+00:00",
+   "story_id": "3164b38c54",
+   "title": "Deal with the case of Truck Drivers Our truck drivers are frequenlry harrassed, arrested and slaughtered like chickens in the DRC!",
+   "action": "skipped",
+   "reason": "minor item (crime) or low-quality source"
   }
  ],
  "visibility": {
