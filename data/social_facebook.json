@@ -5147,7 +5147,15 @@
    "house": "promo",
    "reason": "HaulTimes update: promo",
    "last_attempt_at": "2026-11-28T15:51:23.373902+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122113948671544428"
+   "post_url": "https://www.facebook.com/1476615495528085_122113948671544428",
+   "fb_check": {
+    "is_published": true,
+    "is_hidden": false,
+    "privacy": "EVERYONE",
+    "permalink": "https://www.facebook.com/122100287007544428/posts/122113948671544428",
+    "created": "2026-11-28T15:51:23+0000",
+    "at": "2026-11-28T16:01:16.349742+00:00"
+   }
   }
  },
  "paused": null,
@@ -13159,13 +13167,13 @@
   }
  ],
  "visibility": {
-  "post": "1476615495528085_122113547637544428",
+  "post": "1476615495528085_122113948671544428",
   "is_published": true,
   "is_hidden": false,
   "privacy": "EVERYONE",
-  "permalink": "https://www.facebook.com/122100287007544428/posts/122113547637544428",
-  "created": "2026-11-27T21:01:25+0000",
-  "at": "2026-11-27T21:11:21.920951+00:00"
+  "permalink": "https://www.facebook.com/122100287007544428/posts/122113948671544428",
+  "created": "2026-11-28T15:51:23+0000",
+  "at": "2026-11-28T16:01:16.349742+00:00"
  },
  "promo_i": 3
 }
