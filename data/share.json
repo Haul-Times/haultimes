@@ -240,5 +240,22 @@
   },
   "target": "/border-wait-times/",
   "created": "2026-11-26T02:21:25.067747+00:00"
+ },
+ "promo-20261128": {
+  "title": "HaulTimes Freight Market: Hauled a load this week?",
+  "desc": "Hauled a load this week? Share the rate, anonymously. The more carriers report, the clearer the picture of what each lane really pays, for everyone.",
+  "card": {
+   "type": "promo",
+   "kicker": "Freight Market",
+   "headline": "Hauled a load this week?",
+   "sub": "Share the rate anonymously. Every report makes each lane clearer.",
+   "chips": [
+    "No name",
+    "No email",
+    "US & Canada"
+   ]
+  },
+  "target": "/freight-market/#rep",
+  "created": "2026-11-28T15:41:20.776027+00:00"
  }
 }
