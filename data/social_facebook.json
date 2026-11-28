@@ -6428,7 +6428,8 @@
   "53b13d9f7a": "skipped|importance 45 is below this platform's threshold (65)",
   "d1a67a8c8e": "skipped|importance 45 is below this platform's threshold (65)",
   "6a40c4c585": "skipped|importance 50 is below this platform's threshold (65)",
-  "promo-20261128": "posted|HaulTimes update"
+  "promo-20261128": "posted|HaulTimes update",
+  "7e13932782": "skipped|minor item (news) or low-quality source"
  },
  "decisions": [
   {
@@ -13164,6 +13165,13 @@
    "title": "Freight Market reminder",
    "action": "posted",
    "reason": "HaulTimes update: promo; waited 10 min in queue"
+  },
+  {
+   "at": "2026-11-28T18:21:27.945363+00:00",
+   "story_id": "7e13932782",
+   "title": "Cargo Theft Alert: Inside the $22.5 Million Train Heist Playbook — What The Truck?!?",
+   "action": "skipped",
+   "reason": "minor item (news) or low-quality source"
   }
  ],
  "visibility": {
