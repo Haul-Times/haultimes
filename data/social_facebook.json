@@ -6432,7 +6432,8 @@
   "7e13932782": "skipped|minor item (news) or low-quality source",
   "3164b38c54": "skipped|minor item (crime) or low-quality source",
   "ad3a592bfc": "skipped|importance 57 is below this platform's threshold (65)",
-  "3073c36d3a": "skipped|importance 50 is below this platform's threshold (65)"
+  "3073c36d3a": "skipped|importance 50 is below this platform's threshold (65)",
+  "6db8d7d902": "skipped|importance 45 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -13196,6 +13197,13 @@
    "title": "XPO: 3 Key Takeaways for Long-Term Investors",
    "action": "skipped",
    "reason": "importance 50 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-11-28T22:31:25.503528+00:00",
+   "story_id": "6db8d7d902",
+   "title": "Gov. Reynolds extends hours-of-service suspension for fuel deliveries in Iowa through Dec. 12",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
