@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T20:51:06.178174+00:00",
- "hour_now": 15,
+ "updated": "2026-11-29T21:01:03.941046+00:00",
+ "hour_now": 16,
  "have_us": true,
  "have_ca": true,
  "crossings": [
@@ -115,7 +115,7 @@
      11,
      16,
      8,
-     6,
+     5,
      5,
      0,
      0,
@@ -235,11 +235,11 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 71,
+    "wait": 83,
     "fast_wait": null,
     "lanes": "4",
     "status": "delay",
-    "updated": "At 3:37 pm EST",
+    "updated": "At 3:47 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -265,7 +265,7 @@
      21,
      18,
      19,
-     0,
+     6,
      0,
      0,
      0,
@@ -310,11 +310,11 @@
    "ports": "Lewiston, NY ↔ Queenston, ON",
    "region": "on-ny",
    "south": {
-    "wait": 59,
+    "wait": 66,
     "fast_wait": null,
     "lanes": "2",
     "status": "delay",
-    "updated": "At 3:37 pm EST",
+    "updated": "At 3:47 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -340,7 +340,7 @@
      7,
      8,
      14,
-     0,
+     5,
      0,
      0,
      0,
@@ -415,7 +415,7 @@
      6,
      4,
      3,
-     0,
+     1,
      0,
      0,
      0,
@@ -464,7 +464,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 2:00 pm EST",
+    "updated": "At 4:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -620,7 +620,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-11-29 14:15 CDT"
+    "updated": "2026-11-29 15:47 CDT"
    },
    "usual": {
     "south": [
@@ -695,7 +695,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-11-29 15:15 EST"
+    "updated": "2026-11-29 15:40 EST"
    },
    "usual": {
     "south": [
@@ -816,7 +816,7 @@
      4,
      3,
      6,
-     12,
+     13,
      15,
      13,
      3,
@@ -940,7 +940,7 @@
      0,
      2,
      6,
-     0,
+     2,
      0,
      0,
      0,
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "15:42:45",
+    "updated": "15:52:46",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1090,7 +1090,7 @@
      16,
      25,
      28,
-     40,
+     38,
      39,
      25,
      23,
@@ -1233,7 +1233,7 @@
      35,
      32,
      20,
-     0,
+     6,
      0,
      6,
      16,
@@ -1334,7 +1334,7 @@
      5,
      5,
      8,
-     19,
+     18,
      7,
      7,
      13,
@@ -1409,7 +1409,7 @@
      0,
      0,
      0,
-     null,
+     0,
      null,
      null,
      null,
@@ -1498,7 +1498,7 @@
     "status": "No Delay"
    },
    {
-    "name": "Lacolle: Route 221",
+    "name": "Lacolle: Route 223",
     "wait": 0,
     "status": "No Delay"
    },
