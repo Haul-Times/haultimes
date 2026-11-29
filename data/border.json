@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T20:11:05.169604+00:00",
+ "updated": "2026-11-29T20:21:04.049822+00:00",
  "hour_now": 15,
  "have_us": true,
  "have_ca": true,
@@ -114,7 +114,7 @@
      3,
      11,
      16,
-     8,
+     10,
      6,
      5,
      0,
@@ -235,11 +235,11 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 70,
+    "wait": 61,
     "fast_wait": null,
     "lanes": "4",
     "status": "delay",
-    "updated": "At 2:57 pm EST",
+    "updated": "At 3:07 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -264,7 +264,7 @@
      14,
      21,
      18,
-     7,
+     10,
      0,
      0,
      0,
@@ -310,11 +310,11 @@
    "ports": "Lewiston, NY ↔ Queenston, ON",
    "region": "on-ny",
    "south": {
-    "wait": 47,
+    "wait": 41,
     "fast_wait": null,
     "lanes": "2",
     "status": "delay",
-    "updated": "At 2:57 pm EST",
+    "updated": "At 3:07 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -339,7 +339,7 @@
      2,
      7,
      8,
-     5,
+     7,
      0,
      0,
      0,
@@ -414,7 +414,7 @@
      5,
      6,
      4,
-     1,
+     2,
      0,
      0,
      0,
@@ -714,7 +714,7 @@
      0,
      0,
      5,
-     4,
+     5,
      6,
      7,
      3,
@@ -835,11 +835,11 @@
    "ports": "Derby Line, VT ↔ Stanstead, QC",
    "region": "qc",
    "south": {
-    "wait": null,
+    "wait": 0,
     "fast_wait": null,
-    "lanes": "",
-    "status": "Lanes Closed",
-    "updated": "15:02:44",
+    "lanes": "1",
+    "status": "no delay",
+    "updated": "At 3:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -910,11 +910,11 @@
    "ports": "Houlton, ME ↔ Woodstock, NB",
    "region": "atl",
    "south": {
-    "wait": 15,
+    "wait": 25,
     "fast_wait": null,
     "lanes": "1",
     "status": "delay",
-    "updated": "At 2:00 pm EST",
+    "updated": "At 3:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -939,7 +939,7 @@
      0,
      0,
      2,
-     2,
+     3,
      0,
      0,
      0,
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "15:02:44",
+    "updated": "15:12:44",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1089,7 +1089,7 @@
      17,
      16,
      25,
-     28,
+     30,
      40,
      39,
      25,
@@ -1232,7 +1232,7 @@
      14,
      35,
      32,
-     7,
+     10,
      0,
      0,
      6,
