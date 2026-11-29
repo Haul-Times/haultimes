@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T01:11:02.979874+00:00",
+ "updated": "2026-11-29T01:21:05.658251+00:00",
  "hour_now": 20,
  "have_us": true,
  "have_ca": true,
@@ -44,7 +44,7 @@
      10,
      2,
      6,
-     2,
+     3,
      0,
      0,
      0
@@ -239,7 +239,7 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 7:57 pm EST",
+    "updated": "At 8:07 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -295,7 +295,7 @@
      7,
      6,
      10,
-     9,
+     8,
      8,
      7,
      6
@@ -310,11 +310,11 @@
    "ports": "Lewiston, NY ↔ Queenston, ON",
    "region": "on-ny",
    "south": {
-    "wait": 13,
+    "wait": 12,
     "fast_wait": null,
     "lanes": "2",
     "status": "delay",
-    "updated": "At 7:57 pm EST",
+    "updated": "At 8:07 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -344,7 +344,7 @@
      7,
      8,
      3,
-     2,
+     3,
      1,
      0,
      0
@@ -419,7 +419,7 @@
      5,
      5,
      5,
-     2,
+     3,
      0,
      0,
      0
@@ -539,7 +539,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Lanes Closed",
-    "updated": "20:01:03",
+    "updated": "20:11:04",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -614,7 +614,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 7:00 pm CST",
+    "updated": "At 9:00 pm CST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -689,7 +689,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 7:00 pm EST",
+    "updated": "At 8:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -760,11 +760,11 @@
    "ports": "Highgate Springs, VT ↔ Saint-Armand, QC",
    "region": "qc",
    "south": {
-    "wait": null,
+    "wait": 0,
     "fast_wait": null,
-    "lanes": "",
-    "status": "Lanes Closed",
-    "updated": "20:01:03",
+    "lanes": "1",
+    "status": "no delay",
+    "updated": "At 8:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -944,7 +944,7 @@
      1,
      1,
      8,
-     3,
+     5,
      0,
      0,
      0
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "20:01:03",
+    "updated": "20:11:04",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1094,7 +1094,7 @@
      6,
      8,
      2,
-     1,
+     2,
      0,
      0,
      0
@@ -1203,11 +1203,11 @@
    "ports": "Sweetgrass, MT ↔ Coutts, AB",
    "region": "pra",
    "south": {
-    "wait": 0,
+    "wait": 20,
     "fast_wait": null,
     "lanes": "1",
-    "status": "no delay",
-    "updated": "At 5:00 pm MST",
+    "status": "delay",
+    "updated": "At 6:00 pm MST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1237,7 +1237,7 @@
      1,
      0,
      10,
-     5,
+     6,
      0,
      0,
      0
