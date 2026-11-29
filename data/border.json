@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T00:11:14.313951+00:00",
+ "updated": "2026-11-29T00:21:05.968899+00:00",
  "hour_now": 19,
  "have_us": true,
  "have_ca": true,
@@ -43,7 +43,7 @@
      9,
      10,
      2,
-     2,
+     3,
      0,
      0,
      0,
@@ -235,11 +235,11 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 17,
+    "wait": 12,
     "fast_wait": null,
     "lanes": "4",
     "status": "delay",
-    "updated": "At 7:07 pm EST",
+    "updated": "At 7:17 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -268,7 +268,7 @@
      14,
      4,
      6,
-     3,
+     4,
      3,
      3,
      0,
@@ -294,7 +294,7 @@
      7,
      7,
      6,
-     13,
+     12,
      11,
      8,
      7,
@@ -310,11 +310,11 @@
    "ports": "Lewiston, NY ↔ Queenston, ON",
    "region": "on-ny",
    "south": {
-    "wait": 0,
+    "wait": 10,
     "fast_wait": null,
     "lanes": "2",
-    "status": "no delay",
-    "updated": "At 7:07 pm EST",
+    "status": "delay",
+    "updated": "At 7:17 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -343,7 +343,7 @@
      2,
      7,
      8,
-     1,
+     2,
      1,
      1,
      0,
@@ -418,7 +418,7 @@
      5,
      5,
      5,
-     3,
+     4,
      0,
      0,
      0,
@@ -539,7 +539,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Lanes Closed",
-    "updated": "19:11:02",
+    "updated": "19:21:03",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -943,7 +943,7 @@
      3,
      1,
      1,
-     3,
+     5,
      0,
      0,
      0,
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "19:11:02",
+    "updated": "19:21:03",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1236,7 +1236,7 @@
      6,
      1,
      0,
-     14,
+     13,
      6,
      0,
      0,
@@ -1519,8 +1519,8 @@
    },
    {
     "name": "Windsor and Detroit Tunnel",
-    "wait": 5,
-    "status": "5 minutes"
+    "wait": 0,
+    "status": "No Delay"
    },
    {
     "name": "Gordie Howe International Bridge",
