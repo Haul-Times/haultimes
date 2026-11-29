@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T21:51:05.715975+00:00",
- "hour_now": 16,
+ "updated": "2026-11-29T22:01:02.628999+00:00",
+ "hour_now": 17,
  "have_us": true,
  "have_ca": true,
  "crossings": [
@@ -116,7 +116,7 @@
      16,
      8,
      9,
-     5,
+     6,
      0,
      0,
      0,
@@ -235,11 +235,11 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 62,
+    "wait": 56,
     "fast_wait": null,
     "lanes": "4",
     "status": "delay",
-    "updated": "At 4:37 pm EST",
+    "updated": "At 4:47 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -266,7 +266,7 @@
      18,
      19,
      25,
-     0,
+     4,
      0,
      0,
      4,
@@ -310,11 +310,11 @@
    "ports": "Lewiston, NY ↔ Queenston, ON",
    "region": "on-ny",
    "south": {
-    "wait": 66,
+    "wait": 68,
     "fast_wait": null,
     "lanes": "2",
     "status": "delay",
-    "updated": "At 4:37 pm EST",
+    "updated": "At 4:47 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -341,7 +341,7 @@
      8,
      14,
      21,
-     0,
+     5,
      0,
      0,
      0,
@@ -416,7 +416,7 @@
      4,
      3,
      5,
-     0,
+     1,
      0,
      0,
      0,
@@ -685,11 +685,11 @@
    "ports": "Champlain, NY ↔ Lacolle, QC",
    "region": "qc",
    "south": {
-    "wait": 10,
+    "wait": 0,
     "fast_wait": 0,
     "lanes": "2",
-    "status": "delay",
-    "updated": "At 4:00 pm EST",
+    "status": "no delay",
+    "updated": "At 5:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "16:42:50",
+    "updated": "16:52:50",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1091,7 +1091,7 @@
      25,
      28,
      31,
-     39,
+     37,
      25,
      23,
      17,
@@ -1234,7 +1234,7 @@
      32,
      20,
      23,
-     0,
+     5,
      6,
      16,
      8,
@@ -1410,7 +1410,7 @@
      0,
      0,
      0,
-     null,
+     0,
      null,
      null,
      null,
