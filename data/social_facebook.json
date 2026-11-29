@@ -6520,7 +6520,8 @@
   "fd61ddd25f": "skipped|minor item (announcement) or low-quality source",
   "fcc55b6c74": "skipped|importance 50 is below this platform's threshold (65)",
   "5b376cf570": "skipped|minor item (news) or low-quality source",
-  "border-sweetgrass-south-2026112913": "posted|unusual border delay; waited 19 min in queue"
+  "border-sweetgrass-south-2026112913": "posted|unusual border delay; waited 19 min in queue",
+  "aa5155f7a4": "skipped|importance 50 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -13340,6 +13341,13 @@
    "title": "Long truck wait at the Sweetgrass–Coutts (Sweetgrass, MT - Coutts, AB): about 1 hr 30 min ",
    "action": "posted",
    "reason": "unusual border delay; waited 19 min in queue"
+  },
+  {
+   "at": "2026-11-29T21:41:37.266686+00:00",
+   "story_id": "aa5155f7a4",
+   "title": "El Paso police find 268 commercial vehicle violations during Transmountain truck patrols",
+   "action": "skipped",
+   "reason": "importance 50 is below this platform's threshold (65)"
   }
  ],
  "visibility": {

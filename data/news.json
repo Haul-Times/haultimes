@@ -1,5 +1,65 @@
 [
  {
+  "id": "aa5155f7a4",
+  "slug": "el-paso-police-find-268-commercial-vehicle-violations-during-transmoun-aa5155f7a4",
+  "title": "El Paso police find 268 commercial vehicle violations during Transmountain truck patrols",
+  "orig_title": "El Paso police find 268 commercial vehicle violations during Transmountain truck patrols",
+  "summary": "",
+  "why": "",
+  "category": "regs",
+  "region": "US",
+  "importance": 50,
+  "source": "CDLLife",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbTB0U0NNRTkyR1NlUHRxU0hhWmpsSUdlaC1oWkdGN2x0WkQtRW1JS044M3hEZjZybTc3TDZCOXFRQTRKY2VZcDNNcVMyS1RlVXpWUEhDbm1CanhLbVlfbzJMN09NM0lrNkE4Y05hb1JITFdWZXVXdVhSTEpWUzNpbXhCc0NRV201Vkh6YXh6ZlJDLVFkYU9jWlRMdFBfWTRvSHpWMlM4OThhWlJOS2tWWGxja3E?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbTB0U0NNRTkyR1NlUHRxU0hhWmpsSUdlaC1oWkdGN2x0WkQtRW1JS044M3hEZjZybTc3TDZCOXFRQTRKY2VZcDNNcVMyS1RlVXpWUEhDbm1CanhLbVlfbzJMN09NM0lrNkE4Y05hb1JITFdWZXVXdVhSTEpWUzNpbXhCc0NRV201Vkh6YXh6ZlJDLVFkYU9jWlRMdFBfWTRvSHpWMlM4OThhWlJOS2tWWGxja3E",
+  "snippet": "El Paso police find 268 commercial vehicle violations during Transmountain truck patrols CDLLife",
+  "published": "2026-11-29T20:15:51+00:00",
+  "date_known": true,
+  "first_seen": "2026-11-29T21:41:04.270248+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "ok",
+  "reasons": [],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": false,
+  "sum_tries": 1,
+  "pub_url": "https://cdllife.com/2026/el-paso-police-find-268-commercial-vehicle-violations-during-transmountain-truck-patrols/",
+  "source_note": "ok · 176 words",
+  "sum_done": true,
+  "sum_status": "withheld",
+  "source_fp": "3a20258203785b94",
+  "source_scope": "full_article",
+  "sum_at": "2026-11-29T21:41:04.270248+00:00",
+  "sum_version": 1,
+  "sum_model": "claude-haiku-5-5",
+  "sum_evidence": [
+   {
+    "sentence": "1",
+    "quote": "fatal eight-vehicle crash that took place on October 19, 2026"
+   },
+   {
+    "sentence": "2",
+    "quote": "ongoing enforcement efforts to ensure commercial vehicles meet safety standards"
+   },
+   {
+    "sentence": "3",
+    "quote": "considering re-routing westbound semi trucks off Transmountain Road"
+   },
+   {
+    "sentence": "4",
+    "quote": "73 involving commercial vehicles and 13 fatal crashes"
+   }
+  ],
+  "sum_problems": [
+   "name \"CVE Unit's\" is not in the source"
+  ],
+  "ai_category": "regs",
+  "ai_importance": 55
+ },
+ {
   "id": "352ad5d912",
   "slug": "the-wall-that-heals-will-stop-in-watkins-352ad5d912",
   "title": "‘The Wall That Heals’ will stop in Watkins",
