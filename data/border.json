@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28T23:51:11.792601+00:00",
- "hour_now": 18,
+ "updated": "2026-11-29T00:01:10.729971+00:00",
+ "hour_now": 19,
  "have_us": true,
  "have_ca": true,
  "crossings": [
@@ -10,11 +10,11 @@
    "ports": "Detroit, MI ↔ Windsor, ON",
    "region": "on-mi",
    "south": {
-    "wait": 0,
+    "wait": 15,
     "fast_wait": null,
     "lanes": "3",
-    "status": "no delay",
-    "updated": "At 6:00 pm EST",
+    "status": "delay",
+    "updated": "At 7:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -43,7 +43,7 @@
      9,
      10,
      2,
-     0,
+     1,
      0,
      0,
      0,
@@ -69,7 +69,7 @@
      5,
      3,
      5,
-     9,
+     8,
      3,
      0,
      0,
@@ -95,7 +95,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-11-28 16:27 EST"
+    "updated": "2026-11-28 18:52 EST"
    },
    "usual": {
     "south": [
@@ -164,7 +164,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 7:00 pm EST",
+    "updated": "At 8:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -235,11 +235,11 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 0,
+    "wait": 11,
     "fast_wait": null,
     "lanes": "4",
-    "status": "no delay",
-    "updated": "At 6:47 pm EST",
+    "status": "delay",
+    "updated": "At 6:57 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -268,7 +268,7 @@
      14,
      4,
      6,
-     1,
+     2,
      3,
      3,
      0,
@@ -294,7 +294,7 @@
      7,
      7,
      6,
-     15,
+     14,
      11,
      8,
      7,
@@ -310,11 +310,11 @@
    "ports": "Lewiston, NY ↔ Queenston, ON",
    "region": "on-ny",
    "south": {
-    "wait": 19,
+    "wait": 14,
     "fast_wait": null,
     "lanes": "2",
     "status": "delay",
-    "updated": "At 6:47 pm EST",
+    "updated": "At 6:57 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -343,7 +343,7 @@
      2,
      7,
      8,
-     0,
+     1,
      1,
      1,
      0,
@@ -369,7 +369,7 @@
      3,
      4,
      5,
-     2,
+     3,
      5,
      13,
      5,
@@ -418,7 +418,7 @@
      5,
      5,
      5,
-     0,
+     2,
      0,
      0,
      0,
@@ -464,7 +464,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 6:00 pm EST",
+    "updated": "At 8:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -539,7 +539,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Lanes Closed",
-    "updated": "18:51:02",
+    "updated": "19:01:02",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -689,7 +689,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 6:00 pm EST",
+    "updated": "At 7:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -943,7 +943,7 @@
      3,
      1,
      1,
-     0,
+     2,
      0,
      0,
      0,
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "18:51:01",
+    "updated": "19:01:02",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1093,7 +1093,7 @@
      8,
      6,
      8,
-     0,
+     1,
      0,
      0,
      0,
@@ -1236,7 +1236,7 @@
      6,
      1,
      0,
-     16,
+     15,
      6,
      0,
      0,
@@ -1519,8 +1519,8 @@
    },
    {
     "name": "Windsor and Detroit Tunnel",
-    "wait": 0,
-    "status": "No Delay"
+    "wait": 5,
+    "status": "5 minutes"
    },
    {
     "name": "Gordie Howe International Bridge",
