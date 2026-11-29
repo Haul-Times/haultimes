@@ -5199,7 +5199,7 @@
  "paused": null,
  "account": {
   "name": "HaulTimes",
-  "checked_at": "2026-11-28T15:03:14.635030+00:00",
+  "checked_at": "2026-11-29T15:11:43.511616+00:00",
   "checked_fp": "45e47322b1f3"
  },
  "log": [
@@ -5658,6 +5658,10 @@
   {
    "at": "2026-11-29T12:31:26.317141+00:00",
    "msg": "posted d444149e2b"
+  },
+  {
+   "at": "2026-11-29T15:11:43.511616+00:00",
+   "msg": "credentials OK: connected to HaulTimes"
   }
  ],
  "decided": {
@@ -6477,7 +6481,9 @@
   "3073c36d3a": "skipped|importance 50 is below this platform's threshold (65)",
   "6db8d7d902": "skipped|importance 45 is below this platform's threshold (65)",
   "d444149e2b": "posted|importance 67 (threshold 65), Cross-Border, trade publication; waited 10 min in queue",
-  "fd61ddd25f": "skipped|minor item (announcement) or low-quality source"
+  "fd61ddd25f": "skipped|minor item (announcement) or low-quality source",
+  "fcc55b6c74": "skipped|importance 50 is below this platform's threshold (65)",
+  "5b376cf570": "skipped|minor item (news) or low-quality source"
  },
  "decisions": [
   {
@@ -13269,6 +13275,20 @@
    "title": "Port of Oakland Opens Heavy-Duty Electric Truck Charging Depot",
    "action": "skipped",
    "reason": "minor item (announcement) or low-quality source"
+  },
+  {
+   "at": "2026-11-29T15:11:43.511616+00:00",
+   "story_id": "fcc55b6c74",
+   "title": "Transportation Department Announces 2,301 New Regulations to Combat Overregulation in Trucking WASHINGTON - The Department of Transportation",
+   "action": "skipped",
+   "reason": "importance 50 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-11-29T15:11:43.511616+00:00",
+   "story_id": "5b376cf570",
+   "title": "Big rig leaves scene of Arkansas fatality",
+   "action": "skipped",
+   "reason": "minor item (news) or low-quality source"
   }
  ],
  "visibility": {
