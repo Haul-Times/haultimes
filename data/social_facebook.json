@@ -6522,7 +6522,8 @@
   "5b376cf570": "skipped|minor item (news) or low-quality source",
   "border-sweetgrass-south-2026112913": "posted|unusual border delay; waited 19 min in queue",
   "aa5155f7a4": "skipped|importance 50 is below this platform's threshold (65)",
-  "3c7bf9fc74": "skipped|importance 55 is below this platform's threshold (65)"
+  "3c7bf9fc74": "skipped|importance 55 is below this platform's threshold (65)",
+  "99efd15ce7": "skipped|importance 57 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -13356,6 +13357,13 @@
    "title": "Nova Scotia says project to protect vital transport corridor will be completed by 2034",
    "action": "skipped",
    "reason": "importance 55 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-11-29T23:41:27.377792+00:00",
+   "story_id": "99efd15ce7",
+   "title": "Cargo theft goes strategic as AI hardware boom strains insurers",
+   "action": "skipped",
+   "reason": "importance 57 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
