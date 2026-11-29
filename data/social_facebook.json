@@ -5156,6 +5156,34 @@
     "created": "2026-11-28T15:51:23+0000",
     "at": "2026-11-28T16:01:16.349742+00:00"
    }
+  },
+  "d444149e2b": {
+   "story_id": "d444149e2b",
+   "title": "Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground",
+   "url_key": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc0QtaDV6THNMbGV2WnBrRG92VHNnT2JieGxkT3paeWFaTER4STBtc2FtSUxGTlZaWVRiX29kMFp1SzlTQUVMZWRUR1h3ZFRucUQ2T2Z5a1pRc0I2dkxWWl9nWmo4bUEtamhpc0xVUTFCZlVrWjNNdlU4ZHo1SDZkUFhBQW9uM2dqYlpTcGpZcUVRRmUxS1RCMDR6VzZRcnRlbDVHTHVtaWtIRFpiRmN2SnNXRWdmZndQNFBCa19USF9VQQ",
+   "category": "border",
+   "source": "FreightWaves",
+   "dest": "https://haultimes.com/story/borderlands-mexico-tariffs-squeeze-north-american-automakers-as-chines-d444149e2b/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=d444149e2b",
+   "caption": "Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #CrossBorder #Tariffs #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-11-29T12:21:23.999345+00:00",
+   "published": "2026-11-29T12:00:00+00:00",
+   "score": 67,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground | HaulTimes",
+    "og:description": "Reported by FreightWaves. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/f070867623.png",
+    "og:url": "https://haultimes.com/story/borderlands-mexico-tariffs-squeeze-north-american-automakers-as-chines-d444149e2b/"
+   },
+   "reason": "importance 67 (threshold 65), Cross-Border, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -6433,7 +6461,8 @@
   "3164b38c54": "skipped|minor item (crime) or low-quality source",
   "ad3a592bfc": "skipped|importance 57 is below this platform's threshold (65)",
   "3073c36d3a": "skipped|importance 50 is below this platform's threshold (65)",
-  "6db8d7d902": "skipped|importance 45 is below this platform's threshold (65)"
+  "6db8d7d902": "skipped|importance 45 is below this platform's threshold (65)",
+  "d444149e2b": "queued|importance 67 (threshold 65), Cross-Border, trade publication"
  },
  "decisions": [
   {
@@ -13204,6 +13233,13 @@
    "title": "Gov. Reynolds extends hours-of-service suspension for fuel deliveries in Iowa through Dec. 12",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-11-29T12:21:23.999345+00:00",
+   "story_id": "d444149e2b",
+   "title": "Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground",
+   "action": "queued",
+   "reason": "importance 67 (threshold 65), Cross-Border, trade publication"
   }
  ],
  "visibility": {
