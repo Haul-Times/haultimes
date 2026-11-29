@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:31:08.387443+00:00",
+ "updated": "2026-11-29T19:41:02.562623+00:00",
  "hour_now": 14,
  "have_us": true,
  "have_ca": true,
@@ -38,7 +38,7 @@
      7,
      7,
      11,
-     6,
+     7,
      3,
      11,
      11,
@@ -113,7 +113,7 @@
      0,
      3,
      11,
-     12,
+     14,
      4,
      6,
      5,
@@ -235,11 +235,11 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 49,
+    "wait": 45,
     "fast_wait": null,
     "lanes": "4",
     "status": "delay",
-    "updated": "At 2:17 pm EST",
+    "updated": "At 2:27 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -263,7 +263,7 @@
      5,
      14,
      21,
-     15,
+     17,
      0,
      0,
      0,
@@ -310,11 +310,11 @@
    "ports": "Lewiston, NY ↔ Queenston, ON",
    "region": "on-ny",
    "south": {
-    "wait": 28,
+    "wait": 36,
     "fast_wait": null,
     "lanes": "2",
     "status": "delay",
-    "updated": "At 2:17 pm EST",
+    "updated": "At 2:27 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -338,7 +338,7 @@
      0,
      2,
      7,
-     4,
+     6,
      0,
      0,
      0,
@@ -413,7 +413,7 @@
      5,
      5,
      6,
-     3,
+     4,
      0,
      0,
      0,
@@ -713,7 +713,7 @@
      0,
      0,
      0,
-     4,
+     5,
      4,
      6,
      7,
@@ -764,7 +764,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 1:00 pm EST",
+    "updated": "At 2:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -910,11 +910,11 @@
    "ports": "Houlton, ME ↔ Woodstock, NB",
    "region": "atl",
    "south": {
-    "wait": 0,
+    "wait": 15,
     "fast_wait": null,
     "lanes": "1",
-    "status": "no delay",
-    "updated": "At 1:00 pm EST",
+    "status": "delay",
+    "updated": "At 2:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -938,7 +938,7 @@
      0,
      0,
      0,
-     0,
+     1,
      0,
      0,
      0,
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "14:22:42",
+    "updated": "14:32:42",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1060,11 +1060,11 @@
    "ports": "Pembina, ND ↔ Emerson, MB",
    "region": "pra",
    "south": {
-    "wait": 0,
+    "wait": 60,
     "fast_wait": null,
-    "lanes": "1",
-    "status": "no delay",
-    "updated": "At 7:00 am CST",
+    "lanes": "2",
+    "status": "delay",
+    "updated": "At 1:00 pm CST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1088,7 +1088,7 @@
      11,
      17,
      16,
-     21,
+     23,
      24,
      40,
      39,
@@ -1231,7 +1231,7 @@
      0,
      14,
      35,
-     24,
+     28,
      0,
      0,
      0,
@@ -1345,7 +1345,7 @@
     ]
    },
    "best_south": "Usually fastest around 12 AM",
-   "best_north": "Usually fastest around 6 AM"
+   "best_north": "Usually fastest around 2 PM"
   },
   {
    "id": "sumas",
@@ -1477,8 +1477,8 @@
    },
    {
     "name": "Madawaska",
-    "wait": 20,
-    "status": "delay"
+    "wait": 0,
+    "status": "no delay"
    },
    {
     "name": "Norton",
