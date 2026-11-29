@@ -32,8 +32,8 @@
   "sum_status": "withheld",
   "source_fp": "3a20258203785b94",
   "source_scope": "full_article",
-  "sum_at": "2026-11-29T21:41:04.270248+00:00",
-  "sum_version": 1,
+  "sum_at": "2026-11-29T21:51:05.898284+00:00",
+  "sum_version": 2,
   "sum_model": "claude-haiku-5-5",
   "sum_evidence": [
    {
@@ -50,14 +50,16 @@
    },
    {
     "sentence": "4",
-    "quote": "73 involving commercial vehicles and 13 fatal crashes"
+    "quote": "nearly 1,100 crashes on Transmountain Road over the past decade"
    }
   ],
   "sum_problems": [
-   "name \"CVE Unit's\" is not in the source"
+   "name \"El Paso Police Department's Commercial Vehicle Enforcement\" is not in the source",
+   "copies a 12-word run from the source: 'on october 19, 2026, that occurred after a commercial truck experience'"
   ],
   "ai_category": "regs",
-  "ai_importance": 55
+  "ai_importance": 45,
+  "sum_v3": true
  },
  {
   "id": "352ad5d912",
@@ -8583,35 +8585,6 @@
   "sum_pending": false
  },
  {
-  "id": "75305066f0",
-  "slug": "gta-6-guide-palmer-fishing-warehouse-safe-code-75305066f0",
-  "title": "GTA 6 Guide: Palmer Fishing Warehouse Safe Code",
-  "orig_title": "GTA 6 Guide: Palmer Fishing Warehouse Safe Code",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "games.gg",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS05CQUF3N3FrdVI3bmpWbG5QZkEwemc5VC1KeFJ6SWVicTRJTlhsbnA5QVpSWmRSeXU3WGFna0d5ODBwcmxucGZfZTV5TjIzQzJFYmlDMWk3TGVOMFB6azgxYVozZUMwaVVrSlV3aFJmdEk5eDh2Nzg4eUtzRXhnVzdsaGpWMDQzekF2cXBtMk9adw?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS05CQUF3N3FrdVI3bmpWbG5QZkEwemc5VC1KeFJ6SWVicTRJTlhsbnA5QVpSWmRSeXU3WGFna0d5ODBwcmxucGZfZTV5TjIzQzJFYmlDMWk3TGVOMFB6azgxYVozZUMwaVVrSlV3aFJmdEk5eDh2Nzg4eUtzRXhnVzdsaGpWMDQzekF2cXBtMk9adw",
-  "snippet": "GTA 6 Guide: Palmer Fishing Warehouse Safe Code games.gg",
-  "published": "2026-11-25T21:06:12+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-25T21:51:03.112076+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
- },
- {
   "id": "1701013257",
   "slug": "saskatchewan-truckers-want-bc-style-three-strike-penalties-for-overpas-1701013257",
   "title": "Saskatchewan truckers want BC-style 'three-strike' penalties for overpass hits",
@@ -12239,35 +12212,6 @@
   "source_note": "excerpt only · 17 words",
   "sum_done": true,
   "sum_status": "excerpt too short to summarize"
- },
- {
-  "id": "72449556d2",
-  "slug": "autonomous-guided-vehicles-market-to-2035-automation-demand-supports-d-72449556d2",
-  "title": "Autonomous Guided Vehicles Market To 2035: Automation Demand Supports Double-Digit Growth - News and Statistics",
-  "orig_title": "Autonomous Guided Vehicles Market To 2035: Automation Demand Supports Double-Digit Growth - News and Statistics",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "IndexBox",
-  "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTEpERWp6RF9DYU9tY1BDT3N3UUFENElQRmQ4LXNzOWI1cTdLWXN1MnF3ajlPcWM5NktNaGlEb1ZVeUxwTmkxOHhaN1Y4QU8xbEE4RUc1MTYzaGVfeGY3cWkwSU85MzdtcHQ0SldqMmlTck1ZajNpS1l6WFh1OTlpQjdHVVoxd05jSUhnUFhHalJtZmQtQVczdElNR3p3dkx3MFcyeG1RdjZUbkV0amlNRXRpY0VXaVI4SDlPMGxLdmtvb3E2NFE4RmlBd09zN2U2VEl2ckxILUVTYnRYMmw4cmR5RmpKSXlaS19B?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTEpERWp6RF9DYU9tY1BDT3N3UUFENElQRmQ4LXNzOWI1cTdLWXN1MnF3ajlPcWM5NktNaGlEb1ZVeUxwTmkxOHhaN1Y4QU8xbEE4RUc1MTYzaGVfeGY3cWkwSU85MzdtcHQ0SldqMmlTck1ZajNpS1l6WFh1OTlpQjdHVVoxd05jSUhnUFhHalJtZmQtQVczdElNR3p3dkx3MFcyeG1RdjZUbkV0amlNRXRpY0VXaVI4SDlPMGxLdmtvb3E2NFE4RmlBd09zN2U2VEl2ckxILUVTYnRYMmw4cmR5RmpKSXlaS19B",
-  "snippet": "Autonomous Guided Vehicles Market To 2035: Automation Demand Supports Double-Digit Growth - News and Statistics IndexBox",
-  "published": "2026-11-24T14:31:04+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-25T21:41:14.881142+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "market-research sales page"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
  },
  {
   "id": "57fd7abc12",
