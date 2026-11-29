@@ -337,6 +337,72 @@
   "sum_pending": false
  },
  {
+  "id": "fd61ddd25f",
+  "slug": "port-of-oakland-opens-heavy-duty-electric-truck-charging-depot-fd61ddd25f",
+  "title": "Port of Oakland Opens Heavy-Duty Electric Truck Charging Depot",
+  "orig_title": "Port of Oakland Opens Heavy-Duty Electric Truck Charging Depot",
+  "summary": "",
+  "why": "",
+  "category": "equip",
+  "region": "US",
+  "importance": 35,
+  "source": "Wisevoter",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVGwxSDhqOGpJbnJ6eTFtNE9oQlhqUHZfZ1JEZkg3UFFwTDZqMlotVUVRNk9Kc3ZZRnFTYXFPajUtVlVkdEhyUkV5TERHN014VXNJOUFOQ0ZlOVRMTDhhY3dleTEyQ2l2YlF6S0k5RUxhRC1vWFFWaXlhZzhjaVprMEItV2xTeHd4YngxdWljRUVtMGZ1aEk2WGdWYw?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVGwxSDhqOGpJbnJ6eTFtNE9oQlhqUHZfZ1JEZkg3UFFwTDZqMlotVUVRNk9Kc3ZZRnFTYXFPajUtVlVkdEhyUkV5TERHN014VXNJOUFOQ0ZlOVRMTDhhY3dleTEyQ2l2YlF6S0k5RUxhRC1vWFFWaXlhZzhjaVprMEItV2xTeHd4YngxdWljRUVtMGZ1aEk2WGdWYw",
+  "snippet": "Port of Oakland Opens Heavy-Duty Electric Truck Charging Depot Wisevoter",
+  "published": "2026-11-29T03:32:20+00:00",
+  "date_known": true,
+  "first_seen": "2026-11-29T14:21:02.877108+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "ok",
+  "reasons": [],
+  "labels": [
+   "Company announcement"
+  ],
+  "kind": "announcement",
+  "sum_pending": false,
+  "sum_tries": 1,
+  "pub_url": "https://wisevoter.com/world/us/ca/oakland/2026/11/29/port-oakland-electric-truck-charging-depot",
+  "source_note": "ok · 465 words",
+  "sum_done": true,
+  "sum_status": "withheld",
+  "source_fp": "289bb0351ef4c756",
+  "source_scope": "full_article",
+  "sum_at": "2026-11-29T14:21:02.877108+00:00",
+  "sum_version": 1,
+  "sum_model": "claude-haiku-5-5",
+  "sum_evidence": [
+   {
+    "sentence": "1",
+    "quote": "has opened Northern California's first heavy-duty electric truck charging depot at 8407 Edgewater Drive"
+   },
+   {
+    "sentence": "2",
+    "quote": "The depot can charge 25 medium- and heavy-duty trucks at up to 240 kilowatts each"
+   },
+   {
+    "sentence": "3",
+    "quote": "WattEV says electric trucks could cost about half as much to operate"
+   },
+   {
+    "sentence": "4",
+    "quote": "The port also plans to purchase 300 Tesla electric semi-trucks"
+   },
+   {
+    "sentence": "5",
+    "quote": "aims to establish a zero-emission freight corridor"
+   }
+  ],
+  "sum_problems": [
+   "copies a 12-word run from the source: 'heavy-duty electric truck charging depot at 8407 edgewater drive in oa'"
+  ],
+  "ai_category": "equip",
+  "ai_importance": 45
+ },
+ {
   "id": "80868b0eb0",
   "slug": "jean-groce-brown-obituary-gallant-funeral-home-fayetteville-tn-80868b0eb0",
   "title": "Jean Groce Brown Obituary | Gallant Funeral Home | Fayetteville, TN",
@@ -10078,35 +10144,6 @@
   "source_note": "ok · 1283 words"
  },
  {
-  "id": "30ba7ca681",
-  "slug": "s-p-upgrades-cpkc-to-a-on-diversified-growth-mexico-us-corridor-30ba7ca681",
-  "title": "S&P upgrades CPKC to A- on diversified growth, Mexico-US corridor",
-  "orig_title": "S&P upgrades CPKC to A- on diversified growth, Mexico-US corridor",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 30,
-  "source": "FreightWaves",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcDY4b21qYUt0NmJ2eDItNmR1VUdEWGRjRjF6Slp0UlVMdUY0enJBNVNPTGhFamxaZ3pIZUN0a0U1XzJYSmdvQ2Qzd2JiTks3S3VSeWEyNjk0T1dkdV9WT2NqUnZfa1FIS1lHTlU3TGNHdG1HdHo3M3R1UEhlYmx1Q3d0QkdiSDR0WHFQMTVkbmU4QTFsR3k2bFRhZms?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcDY4b21qYUt0NmJ2eDItNmR1VUdEWGRjRjF6Slp0UlVMdUY0enJBNVNPTGhFamxaZ3pIZUN0a0U1XzJYSmdvQ2Qzd2JiTks3S3VSeWEyNjk0T1dkdV9WT2NqUnZfa1FIS1lHTlU3TGNHdG1HdHo3M3R1UEhlYmx1Q3d0QkdiSDR0WHFQMTVkbmU4QTFsR3k2bFRhZms",
-  "snippet": "S&P upgrades CPKC to A- on diversified growth, Mexico-US corridor FreightWaves",
-  "published": "2026-11-25T14:01:48+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-25T14:11:12.630853+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "review",
-  "reasons": [
-   "trade-press story with no clear trucking keyword"
-  ],
-  "labels": [],
-  "kind": "review",
-  "sum_pending": false
- },
- {
   "id": "ac36c12289",
   "slug": "374water-clears-second-factory-acceptance-test-at-59-above-accepted-ca-ac36c12289",
   "title": "374Water Clears Second Factory Acceptance Test at 59% Above Accepted Capacity; AirSCWO(TM) System Ships to Orange County Sanitation District Next Week",
@@ -10612,35 +10649,6 @@
   "source_note": "publisher refused (403)",
   "sum_done": true,
   "sum_status": "no source text (publisher refused (403))"
- },
- {
-  "id": "3d0d7fc061",
-  "slug": "bikewo-approves-15-crore-investment-for-25-stake-in-green-drive-mobili-3d0d7fc061",
-  "title": "BikeWo approves ₹15 crore investment for 25% stake in Green Drive Mobility",
-  "orig_title": "BikeWo approves ₹15 crore investment for 25% stake in Green Drive Mobility",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "ET Auto",
-  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSmJRMGd0TWNwajZhYWh2ZlBsR2JPUlJXRVJlandDWk9JS0tjTG9TMml6YUVJSjJnN184VDBPam9fMzJIWVk2a1hlTVlvV0VrOUJ4QVktUkloTndHX3lHUEVHSmV2NzFMZUQ0N1NOX3NhRW9lU2RzeWxpbzRxS19kRFkzNnZCOXQ3Um9zRE9JVW1VdElXUXZaZDdfMENzNUdDM1l2ZXB2SURJeXZGaWNjNkFtYXlvZWRsTzFxWHZqcnN0RWpUaW1nczNjemxicUNoZFNtNdIB2gFBVV95cUxOR0Q2NTBremdqQUlBNUdncmZOcU9wdkd1azBGUlI3dEpSb2hUZXZXcHI0eXQzT1VVOV9GTnp6WjdRcWV0MWRacFFSenZ2UGtYM1BmdVpsd0V4Um5ZalA5ZmRlMUs0X09Pc2pZZ002QU1UbGwzNU5Jclk4dGptemphVUZRbTdSaGN4dXNWb0IyaHZPQW5UMVcyLVdwUWlwZHF4NFdJdTdCRm91MS1paVJLY2cxY1l6ZjBUTVBlV3BNdzh0dktTRWYzVnROckVEdkVWM0VnOTlKSFBtUQ?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSmJRMGd0TWNwajZhYWh2ZlBsR2JPUlJXRVJlandDWk9JS0tjTG9TMml6YUVJSjJnN184VDBPam9fMzJIWVk2a1hlTVlvV0VrOUJ4QVktUkloTndHX3lHUEVHSmV2NzFMZUQ0N1NOX3NhRW9lU2RzeWxpbzRxS19kRFkzNnZCOXQ3Um9zRE9JVW1VdElXUXZaZDdfMENzNUdDM1l2ZXB2SURJeXZGaWNjNkFtYXlvZWRsTzFxWHZqcnN0RWpUaW1nczNjemxicUNoZFNtNdIB2gFBVV95cUxOR0Q2NTBremdqQUlBNUdncmZOcU9wdkd1azBGUlI3dEpSb2hUZXZXcHI0eXQzT1VVOV9GTnp6WjdRcWV0MWRacFFSenZ2UGtYM1BmdVpsd0V4Um5ZalA5ZmRlMUs0X09Pc2pZZ002QU1UbGwzNU5Jclk4dGptemphVUZRbTdSaGN4dXNWb0IyaHZPQW5UMVcyLVdwUWlwZHF4NFdJdTdCRm91MS1paVJLY2cxY1l6ZjBUTVBlV3BNdzh0dktTRWYzVnROckVEdkVWM0VnOTlKSFBtUQ",
-  "snippet": "BikeWo approves ₹15 crore investment for 25% stake in Green Drive Mobility ET Auto",
-  "published": "2026-11-25T08:23:00+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-25T14:11:12.630853+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "story about another country"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
  },
  {
   "id": "0432ac6450",
@@ -13606,35 +13614,6 @@
   "source_note": "publisher refused (403)",
   "sum_done": true,
   "sum_status": "no source text (publisher refused (403))"
- },
- {
-  "id": "4628c90d65",
-  "slug": "epicor-adds-amazon-shipping-to-quick-ship-4628c90d65",
-  "title": "Epicor Adds Amazon Shipping to Quick Ship",
-  "orig_title": "Epicor Adds Amazon Shipping to Quick Ship",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "Wisevoter",
-  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUXFXa3dUdlJ1QkFvRFdMdXQtVUJ4MnBRUk5fU1lGbm5nRTNEaURES25ldFd1VmRuX1Z2ZHdFM25Ibk53S1d6TkFyUzdBVkpZclRIc3M0SHVlN0JpZF8zWENJZU44eFdpb0h5cHZndDBhWTN3bjlpLVJkTDdtMEhLQU1RMA?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUXFXa3dUdlJ1QkFvRFdMdXQtVUJ4MnBRUk5fU1lGbm5nRTNEaURES25ldFd1VmRuX1Z2ZHdFM25Ibk53S1d6TkFyUzdBVkpZclRIc3M0SHVlN0JpZF8zWENJZU44eFdpb0h5cHZndDBhWTN3bjlpLVJkTDdtMEhLQU1RMA",
-  "snippet": "Epicor Adds Amazon Shipping to Quick Ship Wisevoter",
-  "published": "2026-11-24T00:51:57+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-25T14:11:12.630853+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
  },
  {
   "id": "5c25dc2917",

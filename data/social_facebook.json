@@ -6476,7 +6476,8 @@
   "ad3a592bfc": "skipped|importance 57 is below this platform's threshold (65)",
   "3073c36d3a": "skipped|importance 50 is below this platform's threshold (65)",
   "6db8d7d902": "skipped|importance 45 is below this platform's threshold (65)",
-  "d444149e2b": "posted|importance 67 (threshold 65), Cross-Border, trade publication; waited 10 min in queue"
+  "d444149e2b": "posted|importance 67 (threshold 65), Cross-Border, trade publication; waited 10 min in queue",
+  "fd61ddd25f": "skipped|minor item (announcement) or low-quality source"
  },
  "decisions": [
   {
@@ -13261,6 +13262,13 @@
    "title": "Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground",
    "action": "posted",
    "reason": "importance 67 (threshold 65), Cross-Border, trade publication; waited 10 min in queue"
+  },
+  {
+   "at": "2026-11-29T14:21:44.802346+00:00",
+   "story_id": "fd61ddd25f",
+   "title": "Port of Oakland Opens Heavy-Duty Electric Truck Charging Depot",
+   "action": "skipped",
+   "reason": "minor item (announcement) or low-quality source"
   }
  ],
  "visibility": {
