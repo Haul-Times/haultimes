@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T18:04:26.207197+00:00",
+ "updated": "2026-11-29T18:11:03.268792+00:00",
  "hour_now": 13,
  "have_us": true,
  "have_ca": true,
@@ -37,7 +37,7 @@
      7,
      7,
      7,
-     15,
+     14,
      5,
      3,
      11,
@@ -95,7 +95,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-11-29 12:35 EST"
+    "updated": "2026-11-29 13:04 EST"
    },
    "usual": {
     "south": [
@@ -235,17 +235,17 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 44,
+    "wait": 45,
     "fast_wait": null,
     "lanes": "4",
     "status": "delay",
-    "updated": "At 12:47 pm EST",
+    "updated": "At 1:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": 4,
     "status": "4 minutes",
-    "updated": "2026-11-29 12:40 EST"
+    "updated": "2026-11-29 13:00 EST"
    },
    "usual": {
     "south": [
@@ -262,7 +262,7 @@
      1,
      5,
      14,
-     8,
+     11,
      0,
      0,
      0,
@@ -288,7 +288,7 @@
      5,
      6,
      9,
-     9,
+     8,
      11,
      7,
      5,
@@ -310,17 +310,17 @@
    "ports": "Lewiston, NY ↔ Queenston, ON",
    "region": "on-ny",
    "south": {
-    "wait": 15,
+    "wait": 17,
     "fast_wait": null,
     "lanes": "2",
     "status": "delay",
-    "updated": "At 12:47 pm EST",
+    "updated": "At 1:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": 3,
     "status": "3 minutes",
-    "updated": "2026-11-29 12:40 EST"
+    "updated": "2026-11-29 13:00 EST"
    },
    "usual": {
     "south": [
@@ -337,7 +337,7 @@
      0,
      0,
      2,
-     2,
+     4,
      0,
      0,
      0,
@@ -412,7 +412,7 @@
      5,
      5,
      5,
-     3,
+     4,
      0,
      0,
      0,
@@ -689,7 +689,7 @@
     "fast_wait": 0,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 1:00 pm EST",
+    "updated": "At 2:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "12:57:38",
+    "updated": "13:07:38",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1087,7 +1087,7 @@
      11,
      11,
      17,
-     24,
+     22,
      27,
      24,
      40,
@@ -1203,11 +1203,11 @@
    "ports": "Sweetgrass, MT ↔ Coutts, AB",
    "region": "pra",
    "south": {
-    "wait": 45,
+    "wait": 90,
     "fast_wait": null,
     "lanes": "1",
     "status": "delay",
-    "updated": "At 10:00 am MST",
+    "updated": "At 11:00 am MST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1230,7 +1230,7 @@
      5,
      0,
      14,
-     11,
+     17,
      3,
      0,
      0,
@@ -1288,7 +1288,7 @@
    "north": {
     "wait": 5,
     "status": "5 minutes",
-    "updated": "2026-11-29 10:40 PDT"
+    "updated": "2026-11-29 11:00 PDT"
    },
    "usual": {
     "south": [
@@ -1305,7 +1305,7 @@
      12,
      19,
      14,
-     5,
+     7,
      0,
      0,
      0,
@@ -1363,7 +1363,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-11-29 10:40 PDT"
+    "updated": "2026-11-29 11:00 PDT"
    },
    "usual": {
     "south": [
