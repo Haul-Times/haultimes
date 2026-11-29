@@ -5165,14 +5165,14 @@
    "source": "FreightWaves",
    "dest": "https://haultimes.com/story/borderlands-mexico-tariffs-squeeze-north-american-automakers-as-chines-d444149e2b/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=d444149e2b",
    "caption": "Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #CrossBorder #Tariffs #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-11-29T12:21:23.999345+00:00",
    "published": "2026-11-29T12:00:00+00:00",
    "score": 67,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122114232969544428",
+   "posted_at": "2026-11-29T12:31:26.317141+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground | HaulTimes",
@@ -5183,7 +5183,9 @@
    "reason": "importance 67 (threshold 65), Cross-Border, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-11-29T12:31:26.317141+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122114232969544428"
   }
  },
  "paused": null,
@@ -5644,6 +5646,10 @@
   {
    "at": "2026-11-28T15:51:23.373902+00:00",
    "msg": "posted promo-20261128"
+  },
+  {
+   "at": "2026-11-29T12:31:26.317141+00:00",
+   "msg": "posted d444149e2b"
   }
  ],
  "decided": {
@@ -6462,7 +6468,7 @@
   "ad3a592bfc": "skipped|importance 57 is below this platform's threshold (65)",
   "3073c36d3a": "skipped|importance 50 is below this platform's threshold (65)",
   "6db8d7d902": "skipped|importance 45 is below this platform's threshold (65)",
-  "d444149e2b": "queued|importance 67 (threshold 65), Cross-Border, trade publication"
+  "d444149e2b": "posted|importance 67 (threshold 65), Cross-Border, trade publication; waited 10 min in queue"
  },
  "decisions": [
   {
@@ -13240,6 +13246,13 @@
    "title": "Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground",
    "action": "queued",
    "reason": "importance 67 (threshold 65), Cross-Border, trade publication"
+  },
+  {
+   "at": "2026-11-29T12:31:26.317141+00:00",
+   "story_id": "d444149e2b",
+   "title": "Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground",
+   "action": "posted",
+   "reason": "importance 67 (threshold 65), Cross-Border, trade publication; waited 10 min in queue"
   }
  ],
  "visibility": {
