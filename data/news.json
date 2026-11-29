@@ -486,6 +486,35 @@
   "sum_pending": false
  },
  {
+  "id": "b4a4d1b595",
+  "slug": "weather-creates-chaos-on-interstate-80-in-wyoming-b4a4d1b595",
+  "title": "Weather creates chaos on Interstate 80 in Wyoming",
+  "orig_title": "Weather creates chaos on Interstate 80 in Wyoming",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "NewsBreak: Local News & Alerts",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMWNuaktwZVdnQ2R6UU5QaFhZcjZOQjN2OVJfSGxpVlFqQTFMOE1hQ0cwd3hIbGhWWDZ6RmZFMS1fenZKOWxmUGRaUk1yNm02VGQtRWRDOWdNdUp1YklZd3ozU2ZEdHdoZng5MGw2amxYRks0VjNzTHFkSzFkaUZqbDJ1OHNXWGtuaWtzTWxUSW9tOENuWENMX3hmS1lpQXlJWl9tZkFXcVdGRjRUM1JhY29MMlo?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMWNuaktwZVdnQ2R6UU5QaFhZcjZOQjN2OVJfSGxpVlFqQTFMOE1hQ0cwd3hIbGhWWDZ6RmZFMS1fenZKOWxmUGRaUk1yNm02VGQtRWRDOWdNdUp1YklZd3ozU2ZEdHdoZng5MGw2amxYRks0VjNzTHFkSzFkaUZqbDJ1OHNXWGtuaWtzTWxUSW9tOENuWENMX3hmS1lpQXlJWl9tZkFXcVdGRjRUM1JhY29MMlo",
+  "snippet": "Weather creates chaos on Interstate 80 in Wyoming NewsBreak: Local News & Alerts",
+  "published": "2026-11-29T13:35:39+00:00",
+  "date_known": true,
+  "first_seen": "2026-11-29T22:31:01.262269+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
   "id": "5b376cf570",
   "slug": "big-rig-leaves-scene-of-arkansas-fatality-5b376cf570",
   "title": "Big rig leaves scene of Arkansas fatality",
@@ -13914,35 +13943,6 @@
   "source_note": "publisher refused (403)",
   "sum_done": true,
   "sum_status": "no source text (publisher refused (403))"
- },
- {
-  "id": "343f9259bf",
-  "slug": "ottawa-protester-who-used-squeaky-toy-found-guilty-of-causing-disturba-343f9259bf",
-  "title": "Ottawa protester who used squeaky toy found guilty of causing disturbance",
-  "orig_title": "Ottawa protester who used squeaky toy found guilty of causing disturbance",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "CBC",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSVhHNUZXMG90V2wweE9jR1pnTVpHS0dWZTRoNlBFWlpGSHJHa1JFVm44MHlPZmhGNTVWNFBJaVRrdVNEb200ZEFGUVgzLXFPdHpHVFVRallLcXRBaW01TXZiaC1tTlJ2X294T0lmSWpjMEpCRnhrVncxMTE0emU1WUVCUnVKZEY1U1EtRkFoZVkwUDE5em12SlhSd0hGQTQxeUpHZm1wUW56RXM2eWdtZGMzZVFmQkxmYlYxb1lB?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSVhHNUZXMG90V2wweE9jR1pnTVpHS0dWZTRoNlBFWlpGSHJHa1JFVm44MHlPZmhGNTVWNFBJaVRrdVNEb200ZEFGUVgzLXFPdHpHVFVRallLcXRBaW01TXZiaC1tTlJ2X294T0lmSWpjMEpCRnhrVncxMTE0emU1WUVCUnVKZEY1U1EtRkFoZVkwUDE5em12SlhSd0hGQTQxeUpHZm1wUW56RXM2eWdtZGMzZVFmQkxmYlYxb1lB",
-  "snippet": "Ottawa protester who used squeaky toy found guilty of causing disturbance CBC",
-  "published": "2026-11-23T17:00:23+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-25T22:21:06.508523+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "consumer vehicle / lifestyle story"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
  },
  {
   "id": "1923dc73ea",
