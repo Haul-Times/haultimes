@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:11:07.194148+00:00",
+ "updated": "2026-11-29T19:21:02.681778+00:00",
  "hour_now": 14,
  "have_us": true,
  "have_ca": true,
@@ -10,11 +10,11 @@
    "ports": "Detroit, MI ↔ Windsor, ON",
    "region": "on-mi",
    "south": {
-    "wait": 15,
-    "fast_wait": 15,
-    "lanes": "6",
+    "wait": 10,
+    "fast_wait": 0,
+    "lanes": "5",
     "status": "delay",
-    "updated": "At 1:00 pm EST",
+    "updated": "At 2:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -95,7 +95,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-11-29 13:44 EST"
+    "updated": "2026-11-29 14:07 EST"
    },
    "usual": {
     "south": [
@@ -113,7 +113,7 @@
      0,
      3,
      11,
-     8,
+     10,
      4,
      6,
      5,
@@ -235,11 +235,11 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 69,
+    "wait": 57,
     "fast_wait": null,
     "lanes": "4",
     "status": "delay",
-    "updated": "At 2:00 pm EST",
+    "updated": "At 2:07 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -263,7 +263,7 @@
      5,
      14,
      21,
-     9,
+     12,
      0,
      0,
      0,
@@ -310,11 +310,11 @@
    "ports": "Lewiston, NY ↔ Queenston, ON",
    "region": "on-ny",
    "south": {
-    "wait": 13,
+    "wait": 16,
     "fast_wait": null,
     "lanes": "2",
     "status": "delay",
-    "updated": "At 2:00 pm EST",
+    "updated": "At 2:07 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -338,7 +338,7 @@
      0,
      2,
      7,
-     2,
+     3,
      0,
      0,
      0,
@@ -364,7 +364,7 @@
      3,
      1,
      2,
-     2,
+     1,
      2,
      1,
      0,
@@ -413,7 +413,7 @@
      5,
      5,
      6,
-     2,
+     3,
      0,
      0,
      0,
@@ -713,7 +713,7 @@
      0,
      0,
      0,
-     3,
+     4,
      4,
      6,
      7,
@@ -770,7 +770,7 @@
    "north": {
     "wait": 10,
     "status": "10 minutes",
-    "updated": "2026-11-29 12:21 EST"
+    "updated": "2026-11-29 14:12 EST"
    },
    "usual": {
     "south": [
@@ -814,7 +814,7 @@
      0,
      2,
      4,
-     1,
+     2,
      3,
      12,
      15,
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "14:07:41",
+    "updated": "14:17:41",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1088,7 +1088,7 @@
      11,
      17,
      16,
-     24,
+     22,
      24,
      40,
      39,
@@ -1231,7 +1231,7 @@
      0,
      14,
      35,
-     15,
+     20,
      0,
      0,
      0,
@@ -1282,7 +1282,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 10:00 am PST",
+    "updated": "At 11:00 am PST",
     "hours": "24 hrs/day"
    },
    "north": {
