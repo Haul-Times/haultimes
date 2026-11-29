@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T05:01:01.340728+00:00",
+ "updated": "2026-11-29T05:11:00.724987+00:00",
  "hour_now": 0,
  "have_us": true,
  "have_ca": true,
@@ -10,11 +10,11 @@
    "ports": "Detroit, MI ↔ Windsor, ON",
    "region": "on-mi",
    "south": {
-    "wait": 0,
+    "wait": null,
     "fast_wait": null,
-    "lanes": "4",
-    "status": "no delay",
-    "updated": "At 11:00 pm EST",
+    "lanes": "",
+    "status": "Update Pending",
+    "updated": "00:01:25",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -85,11 +85,11 @@
    "ports": "Port Huron, MI ↔ Sarnia, ON",
    "region": "on-mi",
    "south": {
-    "wait": 0,
+    "wait": null,
     "fast_wait": null,
-    "lanes": "2",
-    "status": "no delay",
-    "updated": "At 11:00 pm EST",
+    "lanes": "",
+    "status": "Update Pending",
+    "updated": "00:01:26",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -160,11 +160,11 @@
    "ports": "Sault Ste. Marie, MI ↔ Sault Ste. Marie, ON",
    "region": "on-mi",
    "south": {
-    "wait": 0,
+    "wait": null,
     "fast_wait": null,
-    "lanes": "1",
-    "status": "no delay",
-    "updated": "At 11:00 pm EST",
+    "lanes": "",
+    "status": "Update Pending",
+    "updated": "00:01:26",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -235,17 +235,17 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 0,
+    "wait": null,
     "fast_wait": null,
-    "lanes": "4",
-    "status": "no delay",
-    "updated": "At 11:47 pm EST",
+    "lanes": "",
+    "status": "Update Pending",
+    "updated": "00:01:25",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 3,
-    "status": "3 minutes",
-    "updated": "2026-11-28 23:40 EST"
+    "wait": 6,
+    "status": "6 minutes",
+    "updated": "2026-11-29 00:00 EST"
    },
    "usual": {
     "south": [
@@ -310,17 +310,17 @@
    "ports": "Lewiston, NY ↔ Queenston, ON",
    "region": "on-ny",
    "south": {
-    "wait": 0,
+    "wait": null,
     "fast_wait": null,
-    "lanes": "2",
-    "status": "no delay",
-    "updated": "At 11:47 pm EST",
+    "lanes": "",
+    "status": "Update Pending",
+    "updated": "00:01:25",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 2,
-    "status": "2 minutes",
-    "updated": "2026-11-28 23:40 EST"
+    "wait": 0,
+    "status": "No Delay",
+    "updated": "2026-11-29 00:00 EST"
    },
    "usual": {
     "south": [
@@ -385,11 +385,11 @@
    "ports": "Alexandria Bay, NY ↔ Lansdowne, ON",
    "region": "on-ny",
    "south": {
-    "wait": 10,
+    "wait": null,
     "fast_wait": null,
-    "lanes": "1",
-    "status": "delay",
-    "updated": "At 11:00 pm EST",
+    "lanes": "",
+    "status": "Update Pending",
+    "updated": "00:01:25",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -460,11 +460,11 @@
    "ports": "Ogdensburg, NY ↔ Prescott, ON",
    "region": "on-ny",
    "south": {
-    "wait": 0,
+    "wait": null,
     "fast_wait": null,
-    "lanes": "1",
-    "status": "no delay",
-    "updated": "At 11:00 pm EST",
+    "lanes": "",
+    "status": "Update Pending",
+    "updated": "00:01:26",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -535,11 +535,11 @@
    "ports": "Massena, NY ↔ Cornwall, ON",
    "region": "on-ny",
    "south": {
-    "wait": 0,
+    "wait": null,
     "fast_wait": null,
-    "lanes": "1",
-    "status": "no delay",
-    "updated": "At 10:00 pm EST",
+    "lanes": "",
+    "status": "Update Pending",
+    "updated": "00:01:25",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -685,11 +685,11 @@
    "ports": "Champlain, NY ↔ Lacolle, QC",
    "region": "qc",
    "south": {
-    "wait": 0,
+    "wait": null,
     "fast_wait": null,
-    "lanes": "1",
-    "status": "no delay",
-    "updated": "At 11:00 pm EST",
+    "lanes": "",
+    "status": "Update Pending",
+    "updated": "00:01:25",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -760,11 +760,11 @@
    "ports": "Highgate Springs, VT ↔ Saint-Armand, QC",
    "region": "qc",
    "south": {
-    "wait": 0,
+    "wait": null,
     "fast_wait": null,
-    "lanes": "1",
-    "status": "no delay",
-    "updated": "At 11:00 pm EST",
+    "lanes": "",
+    "status": "Update Pending",
+    "updated": "00:01:25",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -835,11 +835,11 @@
    "ports": "Derby Line, VT ↔ Stanstead, QC",
    "region": "qc",
    "south": {
-    "wait": 0,
+    "wait": null,
     "fast_wait": null,
-    "lanes": "1",
-    "status": "no delay",
-    "updated": "At 8:00 pm EST",
+    "lanes": "",
+    "status": "Update Pending",
+    "updated": "00:01:25",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -914,7 +914,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 11:00 pm EST",
+    "updated": "At Midnight EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -988,8 +988,8 @@
     "wait": null,
     "fast_wait": null,
     "lanes": "",
-    "status": "N/A",
-    "updated": "23:51:24",
+    "status": "Update Pending",
+    "updated": "00:01:25",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1074,7 +1074,7 @@
    },
    "usual": {
     "south": [
-     1,
+     2,
      0,
      null,
      null,
@@ -1282,13 +1282,13 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 8:00 pm PST",
+    "updated": "At 9:00 pm PST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 10,
-    "status": "10 minutes",
-    "updated": "2026-11-28 21:40 PDT"
+    "wait": 5,
+    "status": "5 minutes",
+    "updated": "2026-11-28 22:00 PDT"
    },
    "usual": {
     "south": [
@@ -1363,7 +1363,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-11-28 21:40 PDT"
+    "updated": "2026-11-28 22:00 PDT"
    },
    "usual": {
     "south": [
@@ -1438,7 +1438,7 @@
    {
     "name": "Buffalo/Niagara Falls Rainbow Bridge",
     "wait": null,
-    "status": "N/A"
+    "status": "Update Pending"
    },
    {
     "name": "Buffalo/Niagara Falls Whirlpool Bridge",
@@ -1447,28 +1447,28 @@
    },
    {
     "name": "Calais International Avenue",
-    "wait": 0,
-    "status": "no delay"
+    "wait": null,
+    "status": "Update Pending"
    },
    {
     "name": "Calais Milltown",
     "wait": null,
-    "status": "N/A"
+    "status": "Update Pending"
    },
    {
     "name": "Detroit Gordie Howe International Bridge",
-    "wait": 0,
-    "status": "no delay"
+    "wait": null,
+    "status": "Update Pending"
    },
    {
     "name": "Detroit Windsor Tunnel",
     "wait": null,
-    "status": "Lanes Closed"
+    "status": "Update Pending"
    },
    {
     "name": "Jackman",
-    "wait": 0,
-    "status": "no delay"
+    "wait": null,
+    "status": "Update Pending"
    },
    {
     "name": "Lynden",
@@ -1482,8 +1482,8 @@
    },
    {
     "name": "Norton",
-    "wait": 0,
-    "status": "no delay"
+    "wait": null,
+    "status": "Update Pending"
    }
   ],
   "north": [
