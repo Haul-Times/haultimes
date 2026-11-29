@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T16:21:04.910955+00:00",
+ "updated": "2026-11-29T16:31:01.200149+00:00",
  "hour_now": 11,
  "have_us": true,
  "have_ca": true,
@@ -35,7 +35,7 @@
      0,
      0,
      7,
-     9,
+     8,
      11,
      18,
      5,
@@ -95,7 +95,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-11-29 11:12 EST"
+    "updated": "2026-11-29 11:16 EST"
    },
    "usual": {
     "south": [
@@ -243,9 +243,9 @@
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 6,
-    "status": "6 minutes",
-    "updated": "2026-11-29 11:00 EST"
+    "wait": 15,
+    "status": "15 minutes",
+    "updated": "2026-11-29 11:20 EST"
    },
    "usual": {
     "south": [
@@ -260,7 +260,7 @@
      10,
      2,
      1,
-     3,
+     4,
      1,
      1,
      0,
@@ -286,7 +286,7 @@
      5,
      3,
      5,
-     4,
+     5,
      9,
      10,
      11,
@@ -318,9 +318,9 @@
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 6,
-    "status": "6 minutes",
-    "updated": "2026-11-29 11:00 EST"
+    "wait": 0,
+    "status": "No Delay",
+    "updated": "2026-11-29 11:20 EST"
    },
    "usual": {
     "south": [
@@ -395,7 +395,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-11-29 09:15 EST"
+    "updated": "2026-11-29 11:15 EST"
    },
    "usual": {
     "south": [
@@ -410,7 +410,7 @@
      5,
      5,
      5,
-     3,
+     4,
      0,
      0,
      0,
@@ -470,7 +470,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-11-29 09:15 EST"
+    "updated": "2026-11-29 11:15 EST"
    },
    "usual": {
     "south": [
@@ -845,7 +845,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-11-29 09:15 EST"
+    "updated": "2026-11-29 11:15 EST"
    },
    "usual": {
     "south": [
@@ -995,7 +995,7 @@
    "north": {
     "wait": null,
     "status": "Not Applicable",
-    "updated": "2026-11-29 12:04 AST"
+    "updated": "2026-11-29 12:15 AST"
    },
    "usual": {
     "south": [
@@ -1085,7 +1085,7 @@
      0,
      13,
      11,
-     14,
+     13,
      27,
      28,
      27,
@@ -1138,7 +1138,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-11-29 08:15 CST"
+    "updated": "2026-11-29 10:15 CST"
    },
    "usual": {
     "south": [
@@ -1288,7 +1288,7 @@
    "north": {
     "wait": 5,
     "status": "5 minutes",
-    "updated": "2026-11-29 09:00 PDT"
+    "updated": "2026-11-29 09:20 PDT"
    },
    "usual": {
     "south": [
@@ -1303,7 +1303,7 @@
      2,
      3,
      12,
-     16,
+     17,
      5,
      0,
      0,
@@ -1363,7 +1363,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-11-29 09:00 PDT"
+    "updated": "2026-11-29 09:20 PDT"
    },
    "usual": {
     "south": [
