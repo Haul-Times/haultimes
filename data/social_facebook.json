@@ -5203,19 +5203,21 @@
    "source": "HaulTimes",
    "dest": "https://haultimes.com/s/border-sweetgrass-south-2026112913/?utm_source=facebook&utm_medium=organic_social&utm_campaign=border",
    "caption": "Long truck wait at the Sweetgrass–Coutts (Sweetgrass, MT - Coutts, AB): about 1 hr 30 min for commercial vehicles entering the US, per CBP, against a usual 17 min at this hour.\n\nLive waits at every crossing on HaulTimes.\n\n#CrossBorder #Trucking #CanadianTrucking #BorderWaitTimes #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-11-29T18:11:26.851087+00:00",
    "published": "2026-11-29T18:11:26.851087+00:00",
    "score": 85,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122114324073544428",
+   "posted_at": "2026-11-29T18:31:23.102209+00:00",
    "next_attempt_at": null,
    "preview": {},
    "house": "border",
    "reason": "HaulTimes update: border",
-   "breaking": "unusual border delay"
+   "breaking": "unusual border delay",
+   "last_attempt_at": "2026-11-29T18:31:23.102209+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122114324073544428"
   }
  },
  "paused": null,
@@ -5684,6 +5686,10 @@
   {
    "at": "2026-11-29T15:11:43.511616+00:00",
    "msg": "credentials OK: connected to HaulTimes"
+  },
+  {
+   "at": "2026-11-29T18:31:23.102209+00:00",
+   "msg": "posted border-sweetgrass-south-2026112913"
   }
  ],
  "decided": {
@@ -6506,7 +6512,7 @@
   "fd61ddd25f": "skipped|minor item (announcement) or low-quality source",
   "fcc55b6c74": "skipped|importance 50 is below this platform's threshold (65)",
   "5b376cf570": "skipped|minor item (news) or low-quality source",
-  "border-sweetgrass-south-2026112913": "queued|HaulTimes update"
+  "border-sweetgrass-south-2026112913": "posted|unusual border delay; waited 19 min in queue"
  },
  "decisions": [
   {
@@ -13319,6 +13325,13 @@
    "title": "Long truck wait at the Sweetgrass–Coutts (Sweetgrass, MT - Coutts, AB): about 1 hr 30 min ",
    "action": "queued",
    "reason": "HaulTimes update: border"
+  },
+  {
+   "at": "2026-11-29T18:31:23.102209+00:00",
+   "story_id": "border-sweetgrass-south-2026112913",
+   "title": "Long truck wait at the Sweetgrass–Coutts (Sweetgrass, MT - Coutts, AB): about 1 hr 30 min ",
+   "action": "posted",
+   "reason": "unusual border delay; waited 19 min in queue"
   }
  ],
  "visibility": {
