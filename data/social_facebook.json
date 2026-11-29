@@ -6521,7 +6521,8 @@
   "fcc55b6c74": "skipped|importance 50 is below this platform's threshold (65)",
   "5b376cf570": "skipped|minor item (news) or low-quality source",
   "border-sweetgrass-south-2026112913": "posted|unusual border delay; waited 19 min in queue",
-  "aa5155f7a4": "skipped|importance 50 is below this platform's threshold (65)"
+  "aa5155f7a4": "skipped|importance 50 is below this platform's threshold (65)",
+  "3c7bf9fc74": "skipped|importance 55 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -13348,6 +13349,13 @@
    "title": "El Paso police find 268 commercial vehicle violations during Transmountain truck patrols",
    "action": "skipped",
    "reason": "importance 50 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-11-29T23:01:23.412970+00:00",
+   "story_id": "3c7bf9fc74",
+   "title": "Nova Scotia says project to protect vital transport corridor will be completed by 2034",
+   "action": "skipped",
+   "reason": "importance 55 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
