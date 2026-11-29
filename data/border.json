@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T17:31:03.938989+00:00",
+ "updated": "2026-11-29T17:41:01.595705+00:00",
  "hour_now": 12,
  "have_us": true,
  "have_ca": true,
@@ -20,7 +20,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-11-29 12:15 EST"
+    "updated": "2026-11-29 12:30 EST"
    },
    "usual": {
     "south": [
@@ -36,7 +36,7 @@
      0,
      7,
      7,
-     8,
+     7,
      18,
      5,
      3,
@@ -89,7 +89,7 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 9:00 am EST",
+    "updated": "At Noon EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -235,11 +235,11 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 41,
+    "wait": 33,
     "fast_wait": null,
     "lanes": "4",
     "status": "delay",
-    "updated": "At 12:17 pm EST",
+    "updated": "At 12:27 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -261,7 +261,7 @@
      2,
      1,
      5,
-     12,
+     13,
      1,
      0,
      0,
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "delay",
-    "updated": "At 12:17 pm EST",
+    "updated": "At 12:27 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -411,7 +411,7 @@
      5,
      5,
      5,
-     4,
+     5,
      0,
      0,
      0,
@@ -470,7 +470,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-11-29 11:15 EST"
+    "updated": "2026-11-29 12:31 EST"
    },
    "usual": {
     "south": [
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "12:27:35",
+    "updated": "12:37:35",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1086,7 +1086,7 @@
      13,
      11,
      11,
-     20,
+     19,
      28,
      27,
      24,
@@ -1229,7 +1229,7 @@
      0,
      5,
      0,
-     9,
+     12,
      4,
      3,
      0,
@@ -1304,7 +1304,7 @@
      3,
      12,
      19,
-     12,
+     13,
      0,
      0,
      0,
