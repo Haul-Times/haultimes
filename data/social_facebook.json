@@ -6528,7 +6528,8 @@
   "d55f7971ad": "skipped|importance 51 is below this platform's threshold (65)",
   "1a340228fa": "skipped|importance 62 is below this platform's threshold (65)",
   "f7ac1eab1b": "skipped|importance 55 is below this platform's threshold (65)",
-  "a176666f64": "skipped|minor item (news) or low-quality source"
+  "a176666f64": "skipped|minor item (news) or low-quality source",
+  "d96d1f05df": "skipped|importance 55 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -13404,6 +13405,13 @@
    "title": "Why do trucks keep hitting Saskatoon's overpasses? And who's paying?",
    "action": "skipped",
    "reason": "minor item (news) or low-quality source"
+  },
+  {
+   "at": "2026-11-30T11:32:08.742536+00:00",
+   "story_id": "d96d1f05df",
+   "title": "Transportation companies ramp up hiring and marketing as revenue rises",
+   "action": "skipped",
+   "reason": "importance 55 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
