@@ -6616,7 +6616,8 @@
   "35c03dd62a": "skipped|importance 55 is below this platform's threshold (65)",
   "c0199ea28e": "posted|importance 73 (threshold 65), Cross-Border, trade publication; waited 10 min in queue",
   "bef0e73367": "skipped|minor item (feature) or low-quality source",
-  "e21f60294e": "queued|importance 67 (threshold 65), Regulations, trade publication"
+  "e21f60294e": "queued|importance 67 (threshold 65), Regulations, trade publication",
+  "1f74fd7f44": "skipped|minor item (announcement) or low-quality source"
  },
  "decisions": [
   {
@@ -13597,6 +13598,13 @@
    "title": "California cites New York CDL ruling in $158M FMCSA dispute",
    "action": "queued",
    "reason": "importance 67 (threshold 65), Regulations, trade publication"
+  },
+  {
+   "at": "2026-11-30T16:11:38.918643+00:00",
+   "story_id": "1f74fd7f44",
+   "title": "Pinnacle Freight Systems launches LTL relay network across the Southeast",
+   "action": "skipped",
+   "reason": "minor item (announcement) or low-quality source"
   }
  ],
  "visibility": {
