@@ -25,7 +25,7 @@
   "labels": [],
   "kind": "news",
   "sum_pending": true,
-  "sum_tries": 1
+  "sum_tries": 2
  },
  {
   "id": "1bd0bfafc2",
@@ -9633,35 +9633,6 @@
   "source_note": "paywalled: excerpt only · 26 words",
   "sum_done": true,
   "sum_status": "excerpt too short to summarize"
- },
- {
-  "id": "1bbaa01f8f",
-  "slug": "pakistan-35-injured-after-fire-at-customs-warehouse-in-balochistan-1bbaa01f8f",
-  "title": "Pakistan: 35 injured after fire at customs warehouse in Balochistan",
-  "orig_title": "Pakistan: 35 injured after fire at customs warehouse in Balochistan",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "DD News",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQU1FYdE1oTG41cEtqZFBadFRnZWJtTXZkcTFnQVdvSkZmSnQ2dnNoTVV6V19pLVlWLTU2c2tRUVNRQ19Rd0p2QlZjTHJ5SHk4d0prbDJoYVZCWElPMzQwUnB2dVJ1NEJ3Qm9fcW5mWHRoSHdpQXRzNTVqNjM2ejdEQUVDTGJud2tlczRNZEVqMzd0VllfWEF3?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQU1FYdE1oTG41cEtqZFBadFRnZWJtTXZkcTFnQVdvSkZmSnQ2dnNoTVV6V19pLVlWLTU2c2tRUVNRQ19Rd0p2QlZjTHJ5SHk4d0prbDJoYVZCWElPMzQwUnB2dVJ1NEJ3Qm9fcW5mWHRoSHdpQXRzNTVqNjM2ejdEQUVDTGJud2tlczRNZEVqMzd0VllfWEF3",
-  "snippet": "Pakistan: 35 injured after fire at customs warehouse in Balochistan DD News",
-  "published": "2026-11-25T18:39:29+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-26T11:21:00.508122+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "story about another country"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
  },
  {
   "id": "18cf5abff4",
