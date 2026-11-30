@@ -6532,7 +6532,8 @@
   "d96d1f05df": "skipped|importance 55 is below this platform's threshold (65)",
   "349731598f": "skipped|importance 45 is below this platform's threshold (65)",
   "b5a77b52eb": "skipped|importance 55 is below this platform's threshold (65)",
-  "0bc357208b": "skipped|importance 56 is below this platform's threshold (65)"
+  "0bc357208b": "skipped|importance 56 is below this platform's threshold (65)",
+  "91a5cdee20": "skipped|importance 45 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -13436,6 +13437,13 @@
    "title": "Preliminary October Trailer Orders Rise 126%, ACT Reports",
    "action": "skipped",
    "reason": "importance 56 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-11-30T13:31:23.160131+00:00",
+   "story_id": "91a5cdee20",
+   "title": "C.H. Robinson Recognized as a Leader in 2026 Gartner® Magic Quadrant™ for Fourth-Party Logistics",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
