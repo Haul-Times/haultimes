@@ -5387,14 +5387,14 @@
    "source": "Truck News",
    "dest": "https://haultimes.com/story/us-spot-rates-strengthen-despite-thanksgiving-week-slowdown-ef95a4d2bd/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=ef95a4d2bd",
    "caption": "US spot rates strengthen despite Thanksgiving week slowdown.\n\nReported by Truck News. The link has the details and the original article.\n\n#Trucking #Freight #FreightRates #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-11-30T20:31:37.865061+00:00",
    "published": "2026-11-30T20:24:26+00:00",
    "score": 72,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122114712135544428",
+   "posted_at": "2026-11-30T20:51:21.719506+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "US spot rates strengthen despite Thanksgiving week slowdown | HaulTimes",
@@ -5403,6 +5403,64 @@
     "og:url": "https://haultimes.com/story/us-spot-rates-strengthen-despite-thanksgiving-week-slowdown-ef95a4d2bd/"
    },
    "reason": "importance 72 (threshold 65), Rates & Market, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false,
+   "last_attempt_at": "2026-11-30T20:51:21.719506+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122114712135544428"
+  },
+  "2f4fe4d37e": {
+   "story_id": "2f4fe4d37e",
+   "title": "U.S. warns on China risks as new rules target supply chains",
+   "url_key": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11M293aW0weWJscWM0aUJ2dGdRV3hQdnFrclVlbjNjTHZzbko5aV9zZTk2MEdWTjVlNzZmdkJPWXZFdXQ1TzhRMGNTM0NSaHFJYUoyUlZSVlJKaFFGc2N0dFl5YXgzdXVGVDQzWA",
+   "category": "other",
+   "source": "Transport Topics",
+   "dest": "https://haultimes.com/story/u-s-warns-on-china-risks-as-new-rules-target-supply-chains-2f4fe4d37e/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=2f4fe4d37e",
+   "caption": "U.S. warns on China risks as new rules target supply chains.\n\nReported by Transport Topics. The link has the details and the original article.\n\n#Trucking #SupplyChain #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-11-30T20:51:21.719506+00:00",
+   "published": "2026-11-30T20:22:43+00:00",
+   "score": 86,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "U.S. warns on China risks as new rules target supply chains | HaulTimes",
+    "og:description": "Reported by Transport Topics. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/5ccca87991.png",
+    "og:url": "https://haultimes.com/story/u-s-warns-on-china-risks-as-new-rules-target-supply-chains-2f4fe4d37e/"
+   },
+   "reason": "importance 86 (threshold 65), Industry, trade publication",
+   "breaking": "breaking: importance 86, reported by a trade publication of record",
+   "edited": false,
+   "wait_summary": false
+  },
+  "3a8e6fb9d8": {
+   "story_id": "3a8e6fb9d8",
+   "title": "Used Class 8 truck prices remain 13% above year-ago levels in US: ACT",
+   "url_key": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd1ZmZnpVZV9ZY2NUckx1cF9tSV9RSWtHU3ZSUjZHeThNbm00XzhfODRsQWlMbnkxRUFyQmNHVjZzRmppT290Q3lwaFg3anFjVU1fOUFCdF90T19nOGRrTVlTTjR2WklFSzY1aFJGOUM0OWpOVHFaX00wMzNPTFV3emhwNG1WcXlGazhyd09XeklxdEJRRW5VM2V4ZWRYMlYtcEp6c1lpOTB6S3JZNE0tTUJqRGxvZw",
+   "category": "other",
+   "source": "Truck News",
+   "dest": "https://haultimes.com/story/used-class-8-truck-prices-remain-13-above-year-ago-levels-in-us-act-3a8e6fb9d8/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=3a8e6fb9d8",
+   "caption": "Used Class 8 truck prices remain 13% above year-ago levels in US: ACT.\n\nReported by Truck News. The link has the details and the original article.\n\n#Trucking #TruckingEquipment #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-11-30T20:51:21.719506+00:00",
+   "published": "2026-11-30T20:38:37+00:00",
+   "score": 66,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Used Class 8 truck prices remain 13% above year-ago levels in US: ACT | HaulTimes",
+    "og:description": "Reported by Truck News. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/45b723c689.png",
+    "og:url": "https://haultimes.com/story/used-class-8-truck-prices-remain-13-above-year-ago-levels-in-us-act-3a8e6fb9d8/"
+   },
+   "reason": "importance 66 (threshold 65), Industry, trade publication",
    "breaking": null,
    "edited": false,
    "wait_summary": false
@@ -5898,6 +5956,10 @@
   {
    "at": "2026-11-30T19:01:27.300015+00:00",
    "msg": "posted ffdd8098cb"
+  },
+  {
+   "at": "2026-11-30T20:51:21.719506+00:00",
+   "msg": "posted ef95a4d2bd"
   }
  ],
  "decided": {
@@ -6764,7 +6826,9 @@
   "5ee00b3404": "skipped|importance 45 is below this platform's threshold (65)",
   "0d2c08dc2a": "skipped|importance 60 is below this platform's threshold (65)",
   "0ea937b21a": "skipped|importance 55 is below this platform's threshold (65)",
-  "ef95a4d2bd": "queued|importance 72 (threshold 65), Rates & Market, trade publication"
+  "ef95a4d2bd": "posted|importance 72 (threshold 65), Rates & Market, trade publication; waited 19 min in queue",
+  "2f4fe4d37e": "queued|importance 86 (threshold 65), Industry, trade publication",
+  "3a8e6fb9d8": "queued|importance 66 (threshold 65), Industry, trade publication"
  },
  "decisions": [
   {
@@ -13920,6 +13984,27 @@
    "title": "US spot rates strengthen despite Thanksgiving week slowdown",
    "action": "queued",
    "reason": "importance 72 (threshold 65), Rates & Market, trade publication"
+  },
+  {
+   "at": "2026-11-30T20:51:21.719506+00:00",
+   "story_id": "2f4fe4d37e",
+   "title": "U.S. warns on China risks as new rules target supply chains",
+   "action": "queued",
+   "reason": "importance 86 (threshold 65), Industry, trade publication"
+  },
+  {
+   "at": "2026-11-30T20:51:21.719506+00:00",
+   "story_id": "3a8e6fb9d8",
+   "title": "Used Class 8 truck prices remain 13% above year-ago levels in US: ACT",
+   "action": "queued",
+   "reason": "importance 66 (threshold 65), Industry, trade publication"
+  },
+  {
+   "at": "2026-11-30T20:51:21.719506+00:00",
+   "story_id": "ef95a4d2bd",
+   "title": "US spot rates strengthen despite Thanksgiving week slowdown",
+   "action": "posted",
+   "reason": "importance 72 (threshold 65), Rates & Market, trade publication; waited 19 min in queue"
   }
  ],
  "visibility": {
