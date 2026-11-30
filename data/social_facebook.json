@@ -5226,6 +5226,34 @@
     "created": "2026-11-29T18:31:23+0000",
     "at": "2026-11-29T18:41:27.762478+00:00"
    }
+  },
+  "c0199ea28e": {
+   "story_id": "c0199ea28e",
+   "title": "Trump administration proposes fresh tariffs of up to 35% on 14 countries",
+   "url_key": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT19ZWE9ucnM2czZ1djlXMUI5bnlfcUJLTk1Fa0wxZzRSaDFsallkUjBrZEZtUTR5MUJYeVl3czMwSm05SWY2STBFekpIbjdtMUI0eHdGMU1BajNLdXkwOVlpT01seFJ0QTdTXzBqZTlJQ09CSFFTd0ZsTXNfdnFVaVdfYUlGdWdKVWp3NEt6M2dCZkZVNmNoZHVFSEZxR1FzUFdTWXI2UXk",
+   "category": "border",
+   "source": "FreightWaves",
+   "dest": "https://haultimes.com/story/trump-administration-proposes-fresh-tariffs-of-up-to-35-on-14-countrie-c0199ea28e/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=c0199ea28e",
+   "caption": "Trump administration proposes fresh tariffs of up to 35% on 14 countries.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #CrossBorder #Tariffs #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-11-30T15:31:26.187079+00:00",
+   "published": "2026-11-30T15:17:47+00:00",
+   "score": 73,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Trump administration proposes fresh tariffs of up to 35% on 14 countries | HaulTimes",
+    "og:description": "Reported by FreightWaves. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/2c3bf362f9.png",
+    "og:url": "https://haultimes.com/story/trump-administration-proposes-fresh-tariffs-of-up-to-35-on-14-countrie-c0199ea28e/"
+   },
+   "reason": "importance 73 (threshold 65), Cross-Border, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -6543,7 +6571,8 @@
   "5894fa2674": "skipped|importance 57 is below this platform's threshold (65)",
   "3462081aad": "skipped|importance 55 is below this platform's threshold (65)",
   "388d653363": "skipped|importance 60 is below this platform's threshold (65)",
-  "35c03dd62a": "skipped|importance 55 is below this platform's threshold (65)"
+  "35c03dd62a": "skipped|importance 55 is below this platform's threshold (65)",
+  "c0199ea28e": "queued|importance 73 (threshold 65), Cross-Border, trade publication"
  },
  "decisions": [
   {
@@ -13496,6 +13525,13 @@
    "title": "Perspective: Trailer lease fraud is a problem for trucking",
    "action": "skipped",
    "reason": "importance 55 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-11-30T15:31:26.187079+00:00",
+   "story_id": "c0199ea28e",
+   "title": "Trump administration proposes fresh tariffs of up to 35% on 14 countries",
+   "action": "queued",
+   "reason": "importance 73 (threshold 65), Cross-Border, trade publication"
   }
  ],
  "visibility": {
