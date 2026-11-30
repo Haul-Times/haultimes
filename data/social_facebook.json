@@ -6634,7 +6634,10 @@
   "1f74fd7f44": "skipped|minor item (announcement) or low-quality source",
   "065647ea2e": "skipped|importance 55 is below this platform's threshold (65)",
   "387658ad42": "skipped|minor item (announcement) or low-quality source",
-  "755c8858b1": "skipped|importance 45 is below this platform's threshold (65)"
+  "755c8858b1": "skipped|importance 45 is below this platform's threshold (65)",
+  "22d55e0790": "skipped|importance 56 is below this platform's threshold (65)",
+  "3e3e452883": "skipped|importance 50 is below this platform's threshold (65)",
+  "49ed14e380": "skipped|minor item (feature) or low-quality source"
  },
  "decisions": [
   {
@@ -13650,6 +13653,27 @@
    "title": "Wisconsin Faces Shortage of Truck Drivers as Shipments by Truck Rise",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-11-30T17:12:09.513068+00:00",
+   "story_id": "22d55e0790",
+   "title": "October reports: Growing freight demand fuels trucking rate recovery",
+   "action": "skipped",
+   "reason": "importance 56 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-11-30T17:12:09.513068+00:00",
+   "story_id": "3e3e452883",
+   "title": "Fleet Charging Depots Add Nearly 22 MW Across Four Cities",
+   "action": "skipped",
+   "reason": "importance 50 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-11-30T17:12:09.513068+00:00",
+   "story_id": "49ed14e380",
+   "title": "Truckers Recognized as Highway Angels for Rescues",
+   "action": "skipped",
+   "reason": "minor item (feature) or low-quality source"
   }
  ],
  "visibility": {
