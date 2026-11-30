@@ -6716,7 +6716,8 @@
   "bec61889be": "skipped|minor item (incident) or low-quality source",
   "861009381b": "skipped|importance 55 is below this platform's threshold (65)",
   "ffdd8098cb": "queued|importance 67 (threshold 65), Regulations, trade publication",
-  "10dd862141": "skipped|importance 61 is below this platform's threshold (65)"
+  "10dd862141": "skipped|importance 61 is below this platform's threshold (65)",
+  "4176207a8d": "skipped|minor item (crime) or low-quality source"
  },
  "decisions": [
   {
@@ -13823,6 +13824,13 @@
    "title": "CargoNet warns cargo thieves are getting hired by trucking companies to steal freight",
    "action": "skipped",
    "reason": "importance 61 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-11-30T18:51:24.887993+00:00",
+   "story_id": "4176207a8d",
+   "title": "Truckers arrested in Laois after failing drugs test",
+   "action": "skipped",
+   "reason": "minor item (crime) or low-quality source"
   }
  ],
  "visibility": {
