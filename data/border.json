@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T10:51:02.790043+00:00",
- "hour_now": 5,
+ "updated": "2026-11-30T11:01:15.687329+00:00",
+ "hour_now": 6,
  "have_us": true,
  "have_ca": true,
  "crossings": [
@@ -239,7 +239,7 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 5:37 am EST",
+    "updated": "At 5:47 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 5:37 am EST",
+    "updated": "At 5:47 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -389,7 +389,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "05:49:00",
+    "updated": "05:59:01",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -689,7 +689,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Lanes Closed",
-    "updated": "05:49:00",
+    "updated": "05:59:01",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -839,7 +839,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "05:49:00",
+    "updated": "05:59:01",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "05:49:00",
+    "updated": "05:59:01",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1064,7 +1064,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "04:49:01",
+    "updated": "04:59:01",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1298,7 +1298,7 @@
      0,
      0,
      4,
-     8,
+     9,
      8,
      14,
      16,
@@ -1345,7 +1345,7 @@
     ]
    },
    "best_south": "Usually fastest around 12 AM",
-   "best_north": "Usually fastest around 11 PM"
+   "best_north": "Usually fastest around 6 AM"
   },
   {
    "id": "sumas",
@@ -1399,7 +1399,7 @@
      0,
      0,
      0,
-     null,
+     0,
      null,
      null,
      0,
