@@ -6899,7 +6899,8 @@
   "864a045762": "skipped|importance 56 is below this platform's threshold (65)",
   "4b902b3036": "skipped|minor item (crime) or low-quality source",
   "a6563a63c2": "skipped|importance 45 is below this platform's threshold (65)",
-  "6fb45724af": "queued|importance 75 (threshold 65), Equipment, trade publication"
+  "6fb45724af": "queued|importance 75 (threshold 65), Equipment, trade publication",
+  "5f35c6f36b": "skipped|importance 55 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -14139,6 +14140,13 @@
    "title": "State's short 1,600 truck parking spaces | 900 trucks in steering recall",
    "action": "queued",
    "reason": "importance 75 (threshold 65), Equipment, trade publication"
+  },
+  {
+   "at": "2026-11-30T22:21:20.820892+00:00",
+   "story_id": "5f35c6f36b",
+   "title": "Owner-op idea factory: Trucker of the Year exit interviews",
+   "action": "skipped",
+   "reason": "importance 55 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
