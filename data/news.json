@@ -95,11 +95,11 @@
   "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": false,
+  "sum_pending": true,
   "sum_tries": 1,
   "pub_url": "https://www.thetrucker.com/trucking-news/business/october-reports-growing-freight-demand-fuels-trucking-rate-recovery",
   "source_note": "ok · 1062 words",
-  "sum_done": true,
+  "sum_done": false,
   "sum_status": "withheld",
   "source_fp": "b866358e8b3ba174",
   "source_scope": "full_article",
@@ -110,7 +110,8 @@
   "sum_problems": [
    "your answer could not be read as complete JSON (max_tokens: ); answer with the JSON object only, keep evidence quotes short"
   ],
-  "ai_importance": 56
+  "ai_importance": 56,
+  "sum_v4": true
  },
  {
   "id": "3e3e452883",
@@ -247,6 +248,35 @@
   "sum_status": "no source text (publisher refused (403))"
  },
  {
+  "id": "e304ba7f30",
+  "slug": "the-new-york-times-what-happens-to-all-the-stuff-you-return-some-of-it-e304ba7f30",
+  "title": "The New York Times. . What happens to all the stuff you return? Some of it gets donated, some of it makes its way back to the manufacturer or retail partner, and some of it ends up here. Wirecutter bought 450 pounds of mystery products at a liquidation wareho",
+  "orig_title": "The New York Times. . What happens to all the stuff you return? Some of it gets donated, some of it makes its way back to the manufacturer or retail partner, and some of it ends up here. Wirecutter bought 450 pounds of mystery products at a liquidation wareho",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "Facebook",
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZzRLY21VbmtoaXVxcDNwSXh6SWJUemlQSFN1dFNaMW1IRjBYQmFFMFl5RGxERE5GSUdxelhKaWc1RWdOUjBzejdnZnk5YnhnS09PUi05amNlbGMwYWhMYWNHdDNsbnE5ZmtUMTZPUm9PSy1SV1hvc2tBbDJZQzZmdEdzUjFnd1FsYTZoUGJ6OHVObFhlVHNTeUprX2JsMHQxTUJGRkhud3FlQkktZjE0eHduUTI0YUVJWkFTeVo0T0dqdzJKSTNiSXlEeXNNMnBpaHhPSw?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZzRLY21VbmtoaXVxcDNwSXh6SWJUemlQSFN1dFNaMW1IRjBYQmFFMFl5RGxERE5GSUdxelhKaWc1RWdOUjBzejdnZnk5YnhnS09PUi05amNlbGMwYWhMYWNHdDNsbnE5ZmtUMTZPUm9PSy1SV1hvc2tBbDJZQzZmdEdzUjFnd1FsYTZoUGJ6OHVObFhlVHNTeUprX2JsMHQxTUJGRkhud3FlQkktZjE0eHduUTI0YUVJWkFTeVo0T0dqdzJKSTNiSXlEeXNNMnBpaHhPSw",
+  "snippet": "The New York Times. . What happens to all the stuff you return? Some of it gets donated, some of it makes its way back to the manufacturer or retail partner, and some of it ends up here. Wirecutter bought 450 pounds of mystery products at a liquidation wareho Facebook",
+  "published": "2026-11-30T16:40:02+00:00",
+  "date_known": true,
+  "first_seen": "2026-11-30T17:21:05.444120+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
   "id": "755c8858b1",
   "slug": "wisconsin-faces-shortage-of-truck-drivers-as-shipments-by-truck-rise-755c8858b1",
   "title": "Wisconsin Faces Shortage of Truck Drivers as Shipments by Truck Rise",
@@ -308,6 +338,35 @@
   "source_note": "publisher refused (403)",
   "sum_done": true,
   "sum_status": "no source text (publisher refused (403))"
+ },
+ {
+  "id": "d4f45fdf17",
+  "slug": "body-of-missing-berwick-boater-found-d4f45fdf17",
+  "title": "Body of missing Berwick boater found",
+  "orig_title": "Body of missing Berwick boater found",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "KATC",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdGNoS2cwanBOeEkzQ29mNkYyVmFWNGFlX3l6WkYwX3hPdXBUMmwyNTY2M1NOUFFQbXdXNnYzRTdOM3dqNHVjb01rY1BsQ3F2dUFiOEZwYnBKY0lidUFhakExd0FOajJHTmtEWmRXaENrWTNtSHVYbEdKSXA5Wk93cEtRVi02emZLZjNvQ01wV1kxZEpEZTVaeEJn0gGaAUFVX3lxTE90Y2hLZzBqcE54STNDb2Y2RjJWYVY0YWVfeXpaRjBfeE91cFQybDI1NjYzU05QUVBtd1c2djNFN04zd2o0dWNvTWtjUGxDcXZ1QWI4RnBicEpjSWJ1QWFqQTF3QU5qMkdOa0RaZFdoQ2tZM21IdVhsR0pJcDlaT3dwS1FWLTZ6ZktmM29DTXBXWTFkSkRlNVp4Qmc?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdGNoS2cwanBOeEkzQ29mNkYyVmFWNGFlX3l6WkYwX3hPdXBUMmwyNTY2M1NOUFFQbXdXNnYzRTdOM3dqNHVjb01rY1BsQ3F2dUFiOEZwYnBKY0lidUFhakExd0FOajJHTmtEWmRXaENrWTNtSHVYbEdKSXA5Wk93cEtRVi02emZLZjNvQ01wV1kxZEpEZTVaeEJn0gGaAUFVX3lxTE90Y2hLZzBqcE54STNDb2Y2RjJWYVY0YWVfeXpaRjBfeE91cFQybDI1NjYzU05QUVBtd1c2djNFN04zd2o0dWNvTWtjUGxDcXZ1QWI4RnBicEpjSWJ1QWFqQTF3QU5qMkdOa0RaZFdoQ2tZM21IdVhsR0pJcDlaT3dwS1FWLTZ6ZktmM29DTXBXWTFkSkRlNVp4Qmc",
+  "snippet": "Body of missing Berwick boater found KATC",
+  "published": "2026-11-30T16:31:23+00:00",
+  "date_known": true,
+  "first_seen": "2026-11-30T17:21:05.444120+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
  },
  {
   "id": "9ddb040e9e",
