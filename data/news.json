@@ -812,10 +812,12 @@
   "reasons": [],
   "labels": [],
   "kind": "incident",
-  "sum_pending": true,
-  "sum_tries": 2,
+  "sum_pending": false,
+  "sum_tries": 3,
   "pub_url": "https://www.newsbreak.com/cdllife-2245284/5038680447882-truck-driver-booked-for-homicide-in-triple-fatality-26-vehicle-pileup-in-wyoming-s-green-river-tunnel",
-  "source_note": "ok · 833 words"
+  "source_note": "no publisher address: google decode request HTTPError",
+  "sum_done": true,
+  "sum_status": "no source text (no publisher address: google decode request HTTPError)"
  },
  {
   "id": "bbb0c3f803",
