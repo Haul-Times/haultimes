@@ -6523,7 +6523,8 @@
   "border-sweetgrass-south-2026112913": "posted|unusual border delay; waited 19 min in queue",
   "aa5155f7a4": "skipped|importance 50 is below this platform's threshold (65)",
   "3c7bf9fc74": "skipped|importance 55 is below this platform's threshold (65)",
-  "99efd15ce7": "skipped|importance 57 is below this platform's threshold (65)"
+  "99efd15ce7": "skipped|importance 57 is below this platform's threshold (65)",
+  "8560b2551b": "skipped|importance 55 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -13364,6 +13365,13 @@
    "title": "Cargo theft goes strategic as AI hardware boom strains insurers",
    "action": "skipped",
    "reason": "importance 57 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-11-30T00:41:26.414589+00:00",
+   "story_id": "8560b2551b",
+   "title": "CTOA flexes economic muscle, honors trucking professionals",
+   "action": "skipped",
+   "reason": "importance 55 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
