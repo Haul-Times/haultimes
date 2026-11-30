@@ -51,7 +51,10 @@
   "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": true
+  "sum_pending": true,
+  "sum_tries": 1,
+  "pub_url": "https://www.thetrucker.com/trucking-news/business/dat-van-spot-rate-climbs-limbs-10-cents-to-3-18-per-mile-largest-thanksgiving-week-increase-since-at-least-2016",
+  "source_note": "ok · 739 words"
  },
  {
   "id": "509662ecd9",
@@ -274,7 +277,7 @@
   "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": true,
+  "sum_pending": false,
   "sum_tries": 3,
   "pub_url": "https://www.thetrucker.com/trucking-news/business/october-reports-growing-freight-demand-fuels-trucking-rate-recovery",
   "source_note": "ok · 1062 words",
@@ -10203,35 +10206,6 @@
   "kind": "news",
   "sum_pending": false,
   "sum_tries": 3
- },
- {
-  "id": "3e19058ad3",
-  "slug": "iran-truckers-strike-continues-for-the-fifth-day-and-expands-to-14-pro-3e19058ad3",
-  "title": "Iran: Truckers’ Strike Continues for the Fifth Day and Expands to 14 Provinces",
-  "orig_title": "Iran: Truckers’ Strike Continues for the Fifth Day and Expands to 14 Provinces",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "مریم رجوی",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUTdoeDI0ZFZ2dTROTFhudXJZSTNrWlJVcmxBbGxMUVlvelZxcXB0ZHA4N3NLeVlhaUh2TzY4b1pvYXhoZ2prMGNjMkQ5b05WU1FIVDZ4NVVaaWZHbDVQa09UTUdJVVZSdHpMbVd5MmxMbTRUOVlEd0hmR003U2U3SnVXbkl0ZDl2MS12bllvTW5pY00?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUTdoeDI0ZFZ2dTROTFhudXJZSTNrWlJVcmxBbGxMUVlvelZxcXB0ZHA4N3NLeVlhaUh2TzY4b1pvYXhoZ2prMGNjMkQ5b05WU1FIVDZ4NVVaaWZHbDVQa09UTUdJVVZSdHpMbVd5MmxMbTRUOVlEd0hmR003U2U3SnVXbkl0ZDl2MS12bllvTW5pY00",
-  "snippet": "Iran: Truckers’ Strike Continues for the Fifth Day and Expands to 14 Provinces مریم رجوی",
-  "published": "2026-11-26T17:45:49+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-26T17:51:03.658654+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "story about another country"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
  },
  {
   "id": "69f6a6148d",
