@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T03:11:12.846381+00:00",
+ "updated": "2026-11-30T03:21:02.122549+00:00",
  "hour_now": 22,
  "have_us": true,
  "have_ca": true,
@@ -121,7 +121,7 @@
      1,
      0,
      0,
-     1,
+     2,
      0
     ],
     "north": [
@@ -239,7 +239,7 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 9:57 pm EST",
+    "updated": "At 10:07 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -271,7 +271,7 @@
      7,
      3,
      6,
-     2,
+     1,
      0
     ],
     "north": [
@@ -297,7 +297,7 @@
      10,
      7,
      6,
-     6,
+     5,
      4
     ]
    },
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 9:57 pm EST",
+    "updated": "At 10:07 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -421,7 +421,7 @@
      4,
      3,
      4,
-     2,
+     3,
      0
     ],
     "north": [
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "22:03:13",
+    "updated": "22:13:13",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1096,7 +1096,7 @@
      15,
      12,
      16,
-     22,
+     21,
      27
     ],
     "north": [
@@ -1203,11 +1203,11 @@
    "ports": "Sweetgrass, MT ↔ Coutts, AB",
    "region": "pra",
    "south": {
-    "wait": 0,
+    "wait": 10,
     "fast_wait": null,
     "lanes": "1",
-    "status": "no delay",
-    "updated": "At 7:00 pm MST",
+    "status": "delay",
+    "updated": "At 8:00 pm MST",
     "hours": "24 hrs/day"
    },
    "north": {
