@@ -5293,7 +5293,15 @@
    "edited": false,
    "wait_summary": false,
    "last_attempt_at": "2026-11-30T16:31:26.605800+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122114648607544428"
+   "post_url": "https://www.facebook.com/1476615495528085_122114648607544428",
+   "fb_check": {
+    "is_published": true,
+    "is_hidden": false,
+    "privacy": "EVERYONE",
+    "permalink": "https://www.facebook.com/122100287007544428/posts/122114648607544428",
+    "created": "2026-11-30T16:31:26+0000",
+    "at": "2026-11-30T16:41:22.388883+00:00"
+   }
   }
  },
  "paused": null,
@@ -6623,7 +6631,8 @@
   "c0199ea28e": "posted|importance 73 (threshold 65), Cross-Border, trade publication; waited 10 min in queue",
   "bef0e73367": "skipped|minor item (feature) or low-quality source",
   "e21f60294e": "posted|importance 67 (threshold 65), Regulations, trade publication; waited 40 min in queue",
-  "1f74fd7f44": "skipped|minor item (announcement) or low-quality source"
+  "1f74fd7f44": "skipped|minor item (announcement) or low-quality source",
+  "065647ea2e": "skipped|importance 55 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -13618,16 +13627,23 @@
    "title": "California cites New York CDL ruling in $158M FMCSA dispute",
    "action": "posted",
    "reason": "importance 67 (threshold 65), Regulations, trade publication; waited 40 min in queue"
+  },
+  {
+   "at": "2026-11-30T16:41:22.388883+00:00",
+   "story_id": "065647ea2e",
+   "title": "Fleet Employee Retention: How Talent Development Reduces Turnover",
+   "action": "skipped",
+   "reason": "importance 55 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
-  "post": "1476615495528085_122114639469544428",
+  "post": "1476615495528085_122114648607544428",
   "is_published": true,
   "is_hidden": false,
   "privacy": "EVERYONE",
-  "permalink": "https://www.facebook.com/122100287007544428/posts/122114639469544428",
-  "created": "2026-11-30T15:41:31+0000",
-  "at": "2026-11-30T15:51:24.811736+00:00"
+  "permalink": "https://www.facebook.com/122100287007544428/posts/122114648607544428",
+  "created": "2026-11-30T16:31:26+0000",
+  "at": "2026-11-30T16:41:22.388883+00:00"
  },
  "promo_i": 3
 }
