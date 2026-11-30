@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T19:21:04.733532+00:00",
+ "updated": "2026-11-30T19:31:01.806563+00:00",
  "hour_now": 14,
  "have_us": true,
  "have_ca": true,
@@ -20,7 +20,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-11-30 12:15 EST"
+    "updated": "2026-11-30 14:15 EST"
    },
    "usual": {
     "south": [
@@ -113,7 +113,7 @@
      29,
      36,
      35,
-     39,
+     37,
      43,
      28,
      18,
@@ -170,7 +170,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-11-30 12:15 EST"
+    "updated": "2026-11-30 14:15 EST"
    },
    "usual": {
     "south": [
@@ -239,13 +239,13 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 2:07 pm EST",
+    "updated": "At 2:17 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 3,
-    "status": "3 minutes",
-    "updated": "2026-11-30 14:00 EST"
+    "wait": 1,
+    "status": "1 minute",
+    "updated": "2026-11-30 14:20 EST"
    },
    "usual": {
     "south": [
@@ -314,13 +314,13 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 2:07 pm EST",
+    "updated": "At 2:17 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 2,
-    "status": "2 minutes",
-    "updated": "2026-11-30 14:00 EST"
+    "wait": 1,
+    "status": "1 minute",
+    "updated": "2026-11-30 14:20 EST"
    },
    "usual": {
     "south": [
@@ -338,7 +338,7 @@
      0,
      1,
      1,
-     1,
+     0,
      0,
      1,
      8,
@@ -470,7 +470,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-11-30 12:39 EST"
+    "updated": "2026-11-30 14:17 EST"
    },
    "usual": {
     "south": [
@@ -545,7 +545,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-11-30 12:15 EST"
+    "updated": "2026-11-30 14:15 EST"
    },
    "usual": {
     "south": [
@@ -764,13 +764,13 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Lanes Closed",
-    "updated": "14:14:39",
+    "updated": "14:24:39",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-11-30 12:15 EST"
+    "updated": "2026-11-30 14:15 EST"
    },
    "usual": {
     "south": [
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "14:14:39",
+    "updated": "14:24:39",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1088,7 +1088,7 @@
      29,
      33,
      34,
-     33,
+     34,
      30,
      40,
      35,
@@ -1213,7 +1213,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-11-30 11:55 MDT"
+    "updated": "2026-11-30 13:15 MDT"
    },
    "usual": {
     "south": [
@@ -1231,7 +1231,7 @@
      10,
      10,
      10,
-     9,
+     10,
      8,
      8,
      8,
@@ -1286,9 +1286,9 @@
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 5,
-    "status": "5 minutes",
-    "updated": "2026-11-30 12:00 PDT"
+    "wait": 10,
+    "status": "10 minutes",
+    "updated": "2026-11-30 12:20 PDT"
    },
    "usual": {
     "south": [
@@ -1306,7 +1306,7 @@
      18,
      12,
      6,
-     3,
+     2,
      0,
      0,
      0,
@@ -1363,7 +1363,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-11-30 12:00 PDT"
+    "updated": "2026-11-30 12:20 PDT"
    },
    "usual": {
     "south": [
@@ -1498,7 +1498,7 @@
     "status": "No Delay"
    },
    {
-    "name": "Lacolle: Route 221",
+    "name": "Lacolle: Route 223",
     "wait": 0,
     "status": "No Delay"
    },
