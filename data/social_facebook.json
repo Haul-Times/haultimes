@@ -6535,7 +6535,8 @@
   "0bc357208b": "skipped|importance 56 is below this platform's threshold (65)",
   "91a5cdee20": "skipped|importance 45 is below this platform's threshold (65)",
   "db89d64744": "skipped|importance 55 is below this platform's threshold (65)",
-  "40952dfaac": "skipped|importance 50 is below this platform's threshold (65)"
+  "40952dfaac": "skipped|importance 50 is below this platform's threshold (65)",
+  "5894fa2674": "skipped|importance 57 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -13460,6 +13461,13 @@
    "title": "US shippers shift heavier freight to LTL as truckload rates rise",
    "action": "skipped",
    "reason": "importance 50 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-11-30T14:51:19.050351+00:00",
+   "story_id": "5894fa2674",
+   "title": "Truck drivers face fresh restrictions as KeNHA steps up highway enforcement",
+   "action": "skipped",
+   "reason": "importance 57 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
