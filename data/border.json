@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T14:11:04.715883+00:00",
+ "updated": "2026-11-30T14:21:10.085900+00:00",
  "hour_now": 9,
  "have_us": true,
  "have_ca": true,
@@ -33,7 +33,7 @@
      6,
      7,
      6,
-     9,
+     8,
      8,
      6,
      6,
@@ -239,7 +239,7 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 8:57 am EST",
+    "updated": "At 9:07 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 8:57 am EST",
+    "updated": "At 9:07 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -359,7 +359,7 @@
      2,
      1,
      1,
-     2,
+     1,
      1,
      1,
      2,
@@ -539,7 +539,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 8:00 am EST",
+    "updated": "At 11:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -614,7 +614,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 6:00 am CST",
+    "updated": "At 10:00 am CST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -760,11 +760,11 @@
    "ports": "Highgate Springs, VT ↔ Saint-Armand, QC",
    "region": "qc",
    "south": {
-    "wait": 0,
+    "wait": null,
     "fast_wait": null,
-    "lanes": "1",
-    "status": "no delay",
-    "updated": "At 6:00 am EST",
+    "lanes": "",
+    "status": "Lanes Closed",
+    "updated": "09:19:19",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "09:04:18",
+    "updated": "09:19:19",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1083,7 +1083,7 @@
      0,
      14,
      38,
-     23,
+     24,
      15,
      20,
      26,
@@ -1203,11 +1203,11 @@
    "ports": "Sweetgrass, MT ↔ Coutts, AB",
    "region": "pra",
    "south": {
-    "wait": 0,
+    "wait": 15,
     "fast_wait": null,
     "lanes": "1",
-    "status": "no delay",
-    "updated": "At 6:00 am MST",
+    "status": "delay",
+    "updated": "At 7:00 am MST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1252,7 +1252,7 @@
      0,
      0,
      0,
-     1,
+     0,
      1,
      0,
      0,
@@ -1280,9 +1280,9 @@
    "south": {
     "wait": 45,
     "fast_wait": null,
-    "lanes": "1",
+    "lanes": "3",
     "status": "delay",
-    "updated": "At 5:00 am PST",
+    "updated": "At 6:00 am PST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1301,7 +1301,7 @@
      11,
      20,
      26,
-     20,
+     22,
      23,
      18,
      18,
