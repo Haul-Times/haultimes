@@ -60,6 +60,35 @@
   "sum_pending": false
  },
  {
+  "id": "016424cb2c",
+  "slug": "kodiak-ai-inc-kdk-q-press-releases-016424cb2c",
+  "title": "Kodiak AI Inc (KDK-Q) Press Releases",
+  "orig_title": "Kodiak AI Inc (KDK-Q) Press Releases",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "The Globe and Mail",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMU5MaWFMajZkbjVTb2NMVGk3SW1hRmx4cHIya0ZOT3ZablNMTHduT0ZUa0pGSmRQWkwzd25iaThDWGUzc1NOdkpxZmIzSm5FRDQzWFl6czdLa2JSME43aG1DWm56TUwtMjUwSzM1N3QyQlR4TE5ra1lHVldpdGZCY1FYdw?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMU5MaWFMajZkbjVTb2NMVGk3SW1hRmx4cHIya0ZOT3ZablNMTHduT0ZUa0pGSmRQWkwzd25iaThDWGUzc1NOdkpxZmIzSm5FRDQzWFl6czdLa2JSME43aG1DWm56TUwtMjUwSzM1N3QyQlR4TE5ra1lHVldpdGZCY1FYdw",
+  "snippet": "Kodiak AI Inc (KDK-Q) Press Releases The Globe and Mail",
+  "published": "2026-11-30T19:55:38+00:00",
+  "date_known": true,
+  "first_seen": "2026-11-30T20:41:08.759878+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
   "id": "dba29b081c",
   "slug": "middlebury-conservation-commission-refers-warehouse-data-center-air-po-dba29b081c",
   "title": "Middlebury Conservation Commission Refers Warehouse, Data Center Air Pollution Proposal To Town Attorney",
@@ -1905,7 +1934,7 @@
   "labels": [],
   "kind": "news",
   "sum_pending": true,
-  "sum_tries": 2,
+  "sum_tries": 3,
   "pub_url": "https://ibmadison.com/viewpoints-some-follow-ups-on-past-tom-still-columns-and-news/",
   "source_note": "ok · 714 words"
  },
