@@ -6534,7 +6534,8 @@
   "b5a77b52eb": "skipped|importance 55 is below this platform's threshold (65)",
   "0bc357208b": "skipped|importance 56 is below this platform's threshold (65)",
   "91a5cdee20": "skipped|importance 45 is below this platform's threshold (65)",
-  "db89d64744": "skipped|importance 55 is below this platform's threshold (65)"
+  "db89d64744": "skipped|importance 55 is below this platform's threshold (65)",
+  "40952dfaac": "skipped|importance 50 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -13452,6 +13453,13 @@
    "title": "Saskatchewan RCMP suspend 10 commercial drivers over alcohol, drug use",
    "action": "skipped",
    "reason": "importance 55 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-11-30T14:31:44.664614+00:00",
+   "story_id": "40952dfaac",
+   "title": "US shippers shift heavier freight to LTL as truckload rates rise",
+   "action": "skipped",
+   "reason": "importance 50 is below this platform's threshold (65)"
   }
  ],
  "visibility": {

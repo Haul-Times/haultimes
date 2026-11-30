@@ -777,6 +777,72 @@
   "ai_relevant": false
  },
  {
+  "id": "40952dfaac",
+  "slug": "us-shippers-shift-heavier-freight-to-ltl-as-truckload-rates-rise-40952dfaac",
+  "title": "US shippers shift heavier freight to LTL as truckload rates rise",
+  "orig_title": "US shippers shift heavier freight to LTL as truckload rates rise",
+  "summary": "US shippers are moving larger and heavier freight from full truckload to less-than-truckload networks as truckload prices rise faster than LTL prices. Several LTL carrier executives identified the trend during recent earnings calls. Truckload capacity among major publicly traded carriers has recovered from a low near 73.5 points at the end of 2025 to about 80.5 points, but it remains around 13% below the 2022 peak of about 93. The index covers carriers with combined annual revenues exceeding USD 10 billion and does not represent the whole US trucking industry.",
+  "why": "",
+  "category": "rates",
+  "region": "US",
+  "importance": 50,
+  "source": "Breakbulk.News",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWl9WaFgxbjNPSTd3Vmp0SDhWZE9hbVhkMGIwd1VmWEJ5UDhDbExQS0NhWnBQMVVOd2RsdlhuXzVlXzJhV3NWTXVOTmV0MTdZZXYya0hiNHdmeXdzbUE2LUVCejZzV2w3bUhId2h1QlpyZnktckZyZDhYN3VGeGp4Y1RJVm0xRTFYekt4SjhsZlZyZw?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWl9WaFgxbjNPSTd3Vmp0SDhWZE9hbVhkMGIwd1VmWEJ5UDhDbExQS0NhWnBQMVVOd2RsdlhuXzVlXzJhV3NWTXVOTmV0MTdZZXYya0hiNHdmeXdzbUE2LUVCejZzV2w3bUhId2h1QlpyZnktckZyZDhYN3VGeGp4Y1RJVm0xRTFYekt4SjhsZlZyZw",
+  "snippet": "US shippers shift heavier freight to LTL as truckload rates rise Breakbulk.News",
+  "published": "2026-11-30T10:15:19+00:00",
+  "date_known": true,
+  "first_seen": "2026-11-30T14:31:03.972835+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "ok",
+  "reasons": [],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": false,
+  "sum_tries": 1,
+  "pub_url": "https://breakbulk.news/us-shippers-shift-heavier-freight-to-ltl-as-truckload-rates-rise/",
+  "source_note": "ok · 764 words",
+  "sum_done": true,
+  "sum_status": "published",
+  "source_fp": "26ceb93bb096f08a",
+  "source_scope": "full_article",
+  "sum_at": "2026-11-30T14:31:03.972835+00:00",
+  "sum_version": 1,
+  "sum_model": "claude-haiku-5-5",
+  "sum_evidence": [
+   {
+    "sentence": "1",
+    "quote": "truckload prices are increasing at a faster pace"
+   },
+   {
+    "sentence": "2",
+    "quote": "identified by several LTL carrier executives during recent earnings calls"
+   },
+   {
+    "sentence": "3",
+    "quote": "declining steadily to around 73.5 points towards the end of 2025"
+   },
+   {
+    "sentence": "4",
+    "quote": "latest reading stands at approximately 80.5 points"
+   },
+   {
+    "sentence": "4",
+    "quote": "remaining around 13% below the 2022 peak"
+   },
+   {
+    "sentence": "5",
+    "quote": "combined annual revenues exceeding USD 10 billion"
+   }
+  ],
+  "sum_problems": [],
+  "ai_category": "rates",
+  "ai_importance": 60
+ },
+ {
   "id": "eee1a8086d",
   "slug": "quiet-start-to-the-week-but-storms-are-on-the-horizon-eee1a8086d",
   "title": "Quiet start to the week but storms are on the horizon",
@@ -9173,35 +9239,6 @@
   "source_note": "publisher refused (403)",
   "sum_done": true,
   "sum_status": "no source text (publisher refused (403))"
- },
- {
-  "id": "dc8a950b3a",
-  "slug": "1911-gold-announces-upsize-of-previously-announced-best-efforts-life-o-dc8a950b3a",
-  "title": "1911 Gold Announces Upsize of Previously Announced “Best Efforts” Life Offering to Up to C$14.1 Million",
-  "orig_title": "1911 Gold Announces Upsize of Previously Announced “Best Efforts” Life Offering to Up to C$14.1 Million",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "thecanadianpressnews.ca",
-  "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQdWs2ZzBHU09aeHZzSFRjbVhxMkcxa01GbDlPTk1tXzhPN2R4cmhfNkp6QmVFbnhLNkdjZU1QdE8tSTFtVGpqdk5MbGF1c0xYdU96clRWeFRhSWlBclpzak5KRnBwc1dCdDhGYXdCeDFnYmtUei1qWVBVUEYtYU5JLTdLN3h0Xzdoc1RvdS1IX3ZnR1JWY2lhY09pV1lvb2ktV1F2QWF4dHV6UkRDX3JJekpienFCakc5LUd6Y1V6TnI0WEo5bkl4Y1VUNFN4MGpwMGZMZVpKNVRIaWdpbEdhTGwyNWt3OXJGNHoyYlBFY0VRSzNfZ1JVQ2tjMjZtcDBOUGdEczh1dVF4QnNFNUVNVTVIX2xpQk5VbHREcGlOb3QyeGtsckFlY0dpdw?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQdWs2ZzBHU09aeHZzSFRjbVhxMkcxa01GbDlPTk1tXzhPN2R4cmhfNkp6QmVFbnhLNkdjZU1QdE8tSTFtVGpqdk5MbGF1c0xYdU96clRWeFRhSWlBclpzak5KRnBwc1dCdDhGYXdCeDFnYmtUei1qWVBVUEYtYU5JLTdLN3h0Xzdoc1RvdS1IX3ZnR1JWY2lhY09pV1lvb2ktV1F2QWF4dHV6UkRDX3JJekpienFCakc5LUd6Y1V6TnI0WEo5bkl4Y1VUNFN4MGpwMGZMZVpKNVRIaWdpbEdhTGwyNWt3OXJGNHoyYlBFY0VRSzNfZ1JVQ2tjMjZtcDBOUGdEczh1dVF4QnNFNUVNVTVIX2xpQk5VbHREcGlOb3QyeGtsckFlY0dpdw",
-  "snippet": "1911 Gold Announces Upsize of Previously Announced “Best Efforts” Life Offering to Up to C$14.1 Million thecanadianpressnews.ca",
-  "published": "2026-11-26T13:20:47+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-26T14:31:03.775344+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
  },
  {
   "id": "57cae11b90",
