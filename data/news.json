@@ -1,5 +1,73 @@
 [
  {
+  "id": "0bc357208b",
+  "slug": "preliminary-october-trailer-orders-rise-126-act-reports-0bc357208b",
+  "title": "Preliminary October Trailer Orders Rise 126%, ACT Reports",
+  "orig_title": "Preliminary October Trailer Orders Rise 126%, ACT Reports",
+  "summary": "",
+  "why": "",
+  "category": "equip",
+  "region": "US",
+  "importance": 56,
+  "source": "Fleet Equipment Magazine",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNN1k4Qzd4bXJVSlZGRnYxZkVfc1F2ME1ONkloUnhtVFBxYkRWZ3FjbDZIUUM1ZGtxSm94ZEVPN3hTZHVJYUhwc0Izcmt2Yzlac0F1MHAwdTNWNTZXYndpTENvNElNN19lYmxORFhHcGZFSXRialpuTE5XSE9acXBpUGRxYlU?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNN1k4Qzd4bXJVSlZGRnYxZkVfc1F2ME1ONkloUnhtVFBxYkRWZ3FjbDZIUUM1ZGtxSm94ZEVPN3hTZHVJYUhwc0Izcmt2Yzlac0F1MHAwdTNWNTZXYndpTENvNElNN19lYmxORFhHcGZFSXRialpuTE5XSE9acXBpUGRxYlU",
+  "snippet": "Preliminary October Trailer Orders Rise 126%, ACT Reports Fleet Equipment Magazine",
+  "published": "2026-11-30T12:45:00+00:00",
+  "date_known": true,
+  "first_seen": "2026-11-30T13:21:05.826206+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "ok",
+  "reasons": [],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": false,
+  "sum_tries": 1,
+  "pub_url": "https://www.fleetequipmentmag.com/preliminary-october-2026-trailer-orders-act/",
+  "source_note": "ok · 274 words",
+  "sum_done": true,
+  "sum_status": "withheld",
+  "source_fp": "c52c4694600ec806",
+  "source_scope": "full_article",
+  "sum_at": "2026-11-30T13:21:05.826206+00:00",
+  "sum_version": 1,
+  "sum_model": "claude-haiku-5-5",
+  "sum_evidence": [
+   {
+    "sentence": "1",
+    "quote": "Preliminary October trailer orders totaled 35,800 units, up 126% year-over-year"
+   },
+   {
+    "sentence": "2",
+    "quote": "Orders fell by 6,900 units, or 16%, from September on an unadjusted basis."
+   },
+   {
+    "sentence": "3",
+    "quote": "October orders totaled 25,200 units, down 31%, or about 11,500 units"
+   },
+   {
+    "sentence": "4",
+    "quote": "the dip from September was somewhat surprising"
+   },
+   {
+    "sentence": "5",
+    "quote": "ACT identified four factors behind the order strength"
+   },
+   {
+    "sentence": "6",
+    "quote": "expected industry backlogs to increase by about 16,800 units"
+   }
+  ],
+  "sum_problems": [
+   "copies a 12-word run from the source: 'after seasonal adjustment, october orders totaled 25,200 units, down 3'"
+  ],
+  "ai_category": "equip",
+  "ai_importance": 45
+ },
+ {
   "id": "7cc7b03158",
   "slug": "co-op-takes-delivery-of-bespoke-new-zero-emission-truck-from-daf-to-tr-7cc7b03158",
   "title": "Co-op takes delivery of bespoke new zero emission truck from DAF to trial electric multi-drop convenience distribution",
@@ -3289,6 +3357,35 @@
   "published": "2026-11-28T16:17:32+00:00",
   "date_known": true,
   "first_seen": "2026-11-28T17:21:06.207307+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
+  "id": "a797441db8",
+  "slug": "nec-extends-voter-registration-amid-access-concerns-and-logistical-cha-a797441db8",
+  "title": "NEC extends voter registration amid access concerns and logistical challenges",
+  "orig_title": "NEC extends voter registration amid access concerns and logistical challenges",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "Eye Radio",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMTFIRmNTRXJORWtTQWtBdDhNUHBHeDV6Yk1TaHJCQkVEcGNkX1R2WFBXSGp2VllCMnhXSjNVdnF5YS00djAzUU9GdXViQVg0VW42aG5HNmZVN2NQalVkWUhvejJyMEI5cVpwTVVqc1J5SVRtdTJpSFpJVkxyLUpoWGNoRDA1MHpOODFGZEhpaVdMYnBfaU9WRGh0Q1pRUmNx0gGmAUFVX3lxTE5pcWNZVVZRS2Vrbk8tbDk3RlZjU3dCTUpUdE9aVndEeU9yTVRJZHExN2RMQlZPOUVfai1EbGR3dll6UHh2YlRjSzdINTZzWEZjWXJ2aW1QdTE0MEpSRXRpd0x3cnYyX1d6bk52VDA0a2xBa3FFVnVJMXMzcHJ0a3JmNmJjUEpQTWlBV3lpQzcxSmMxVUhjX0Nlb1lpZGM5RjktTnNMbXc?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMTFIRmNTRXJORWtTQWtBdDhNUHBHeDV6Yk1TaHJCQkVEcGNkX1R2WFBXSGp2VllCMnhXSjNVdnF5YS00djAzUU9GdXViQVg0VW42aG5HNmZVN2NQalVkWUhvejJyMEI5cVpwTVVqc1J5SVRtdTJpSFpJVkxyLUpoWGNoRDA1MHpOODFGZEhpaVdMYnBfaU9WRGh0Q1pRUmNx0gGmAUFVX3lxTE5pcWNZVVZRS2Vrbk8tbDk3RlZjU3dCTUpUdE9aVndEeU9yTVRJZHExN2RMQlZPOUVfai1EbGR3dll6UHh2YlRjSzdINTZzWEZjWXJ2aW1QdTE0MEpSRXRpd0x3cnYyX1d6bk52VDA0a2xBa3FFVnVJMXMzcHJ0a3JmNmJjUEpQTWlBV3lpQzcxSmMxVUhjX0Nlb1lpZGM5RjktTnNMbXc",
+  "snippet": "NEC extends voter registration amid access concerns and logistical challenges Eye Radio",
+  "published": "2026-11-28T16:14:57+00:00",
+  "date_known": true,
+  "first_seen": "2026-11-30T13:21:05.826206+00:00",
   "image": "",
   "ai": false,
   "lang": "en",
