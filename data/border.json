@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T09:51:08.079078+00:00",
- "hour_now": 4,
+ "updated": "2026-11-30T10:01:05.019463+00:00",
+ "hour_now": 5,
  "have_us": true,
  "have_ca": true,
  "crossings": [
@@ -29,7 +29,7 @@
      7,
      4,
      5,
-     8,
+     7,
      9,
      12,
      10,
@@ -86,10 +86,10 @@
    "region": "on-mi",
    "south": {
     "wait": 0,
-    "fast_wait": null,
-    "lanes": "3",
+    "fast_wait": 0,
+    "lanes": "4",
     "status": "no delay",
-    "updated": "At 5:00 am EST",
+    "updated": "At 6:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -239,7 +239,7 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 4:37 am EST",
+    "updated": "At 4:47 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -254,7 +254,7 @@
      0,
      1,
      0,
-     2,
+     1,
      0,
      0,
      14,
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 4:37 am EST",
+    "updated": "At 4:47 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -389,7 +389,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "04:48:54",
+    "updated": "04:58:55",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -545,7 +545,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-11-30 04:15 EST"
+    "updated": "2026-11-30 04:45 EST"
    },
    "usual": {
     "south": [
@@ -689,7 +689,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Lanes Closed",
-    "updated": "04:48:54",
+    "updated": "04:58:55",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -839,7 +839,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "04:48:54",
+    "updated": "04:58:55",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -988,8 +988,8 @@
     "wait": null,
     "fast_wait": null,
     "lanes": "",
-    "status": "Update Pending",
-    "updated": "04:48:54",
+    "status": "N/A",
+    "updated": "04:58:55",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1064,7 +1064,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "03:48:54",
+    "updated": "03:58:55",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1323,7 +1323,7 @@
      5,
      6,
      6,
-     5,
+     6,
      5,
      6,
      5,
@@ -1398,7 +1398,7 @@
      0,
      0,
      0,
-     null,
+     0,
      null,
      null,
      null,
@@ -1447,13 +1447,13 @@
    },
    {
     "name": "Calais International Avenue",
-    "wait": null,
-    "status": "Update Pending"
+    "wait": 0,
+    "status": "no delay"
    },
    {
     "name": "Calais Milltown",
     "wait": null,
-    "status": "Update Pending"
+    "status": "N/A"
    },
    {
     "name": "Detroit Gordie Howe International Bridge",
