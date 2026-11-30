@@ -5349,14 +5349,14 @@
    "source": "Land Line Media",
    "dest": "https://haultimes.com/story/denied-fmcsa-again-rejects-prison-transport-company-s-exemption-ffdd8098cb/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=ffdd8098cb",
    "caption": "Denied: FMCSA again rejects prison transport company’s exemption.\n\nReported by Land Line Media. The link has the details and the original article.\n\n#Trucking #FMCSA #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-11-30T18:41:33.910380+00:00",
    "published": "2026-11-30T18:32:29+00:00",
    "score": 67,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122114687583544428",
+   "posted_at": "2026-11-30T19:01:27.300015+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "Denied: FMCSA again rejects prison transport company’s exemption | HaulTimes",
@@ -5367,7 +5367,9 @@
    "reason": "importance 67 (threshold 65), Regulations, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-11-30T19:01:27.300015+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122114687583544428"
   }
  },
  "paused": null,
@@ -5856,6 +5858,10 @@
   {
    "at": "2026-11-30T17:51:27.817691+00:00",
    "msg": "posted 05eec2c785"
+  },
+  {
+   "at": "2026-11-30T19:01:27.300015+00:00",
+   "msg": "posted ffdd8098cb"
   }
  ],
  "decided": {
@@ -6715,7 +6721,7 @@
   "bbb0c3f803": "skipped|importance 45 is below this platform's threshold (65)",
   "bec61889be": "skipped|minor item (incident) or low-quality source",
   "861009381b": "skipped|importance 55 is below this platform's threshold (65)",
-  "ffdd8098cb": "queued|importance 67 (threshold 65), Regulations, trade publication",
+  "ffdd8098cb": "posted|importance 67 (threshold 65), Regulations, trade publication; waited 19 min in queue",
   "10dd862141": "skipped|importance 61 is below this platform's threshold (65)",
   "4176207a8d": "skipped|minor item (crime) or low-quality source"
  },
@@ -13831,6 +13837,13 @@
    "title": "Truckers arrested in Laois after failing drugs test",
    "action": "skipped",
    "reason": "minor item (crime) or low-quality source"
+  },
+  {
+   "at": "2026-11-30T19:01:27.300015+00:00",
+   "story_id": "ffdd8098cb",
+   "title": "Denied: FMCSA again rejects prison transport company’s exemption",
+   "action": "posted",
+   "reason": "importance 67 (threshold 65), Regulations, trade publication; waited 19 min in queue"
   }
  ],
  "visibility": {

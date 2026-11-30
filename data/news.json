@@ -24,7 +24,41 @@
   "reasons": [],
   "labels": [],
   "kind": "crime",
-  "sum_pending": true
+  "sum_pending": false,
+  "sum_tries": 1,
+  "pub_url": "https://www.leinsterexpress.ie/news/crime-courts/truckers-arrested-in-laois-after-failing-drugs-test-9383676",
+  "source_note": "paywalled: excerpt only · 12 words",
+  "sum_done": true,
+  "sum_status": "excerpt too short to summarize"
+ },
+ {
+  "id": "bfede4858c",
+  "slug": "new-brad-jacobs-venture-renamed-jxo-bfede4858c",
+  "title": "New Brad Jacobs venture renamed JXO",
+  "orig_title": "New Brad Jacobs venture renamed JXO",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 30,
+  "source": "Transport Topics",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oNlRoQXZPcUVBbHJvblh2TVdUcnB2Um9KUWMxbXd0WGg5bHJpTmJrc25mX2hyaWNoeFJHUVhFOWNZQXdzZ1hpN1FpMXNOeUhSdi1PdHg1eGlhMFBGWi1xX1NjS0x3MzVmZkM0?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oNlRoQXZPcUVBbHJvblh2TVdUcnB2Um9KUWMxbXd0WGg5bHJpTmJrc25mX2hyaWNoeFJHUVhFOWNZQXdzZ1hpN1FpMXNOeUhSdi1PdHg1eGlhMFBGWi1xX1NjS0x3MzVmZkM0",
+  "snippet": "New Brad Jacobs venture renamed JXO Transport Topics",
+  "published": "2026-11-30T18:40:32+00:00",
+  "date_known": true,
+  "first_seen": "2026-11-30T19:01:04.928722+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "review",
+  "reasons": [
+   "trade-press story with no clear trucking keyword"
+  ],
+  "labels": [],
+  "kind": "review",
+  "sum_pending": false
  },
  {
   "id": "45331ce8a3",
@@ -550,7 +584,7 @@
   "labels": [],
   "kind": "feature",
   "sum_pending": true,
-  "sum_tries": 1,
+  "sum_tries": 2,
   "pub_url": "https://wisevoter.com/world/us/2026/11/30/truckers-honored-highway-angels-roadside-rescues",
   "source_note": "ok · 513 words"
  },
@@ -10410,35 +10444,6 @@
   "sum_pending": false
  },
  {
-  "id": "6d44cd3cd3",
-  "slug": "new-brunswick-s-centennial-bridge-set-to-reopen-dec-4-6d44cd3cd3",
-  "title": "New Brunswick’s Centennial Bridge set to reopen Dec. 4",
-  "orig_title": "New Brunswick’s Centennial Bridge set to reopen Dec. 4",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 30,
-  "source": "Truck News",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd01xM1VfSXBFcDA3cVJ2X3p3emo3MGtrdUhDd1M5MGtnNE5WLV8tTUREVkJqbldiOTNMaXBQTFdrc2hQM29VZldMLVBVcTJkQVA5MjhsZ1dQc3NUenZ4RWhmbk9vc2ppbXJKdU9DSE5POG9lSzA1WWRfVjlfeUdfM2tWS3RTM0xoSFg5UGp0UFR1TDE1MmduaW1VUktqWmlPM1R2TW9VWTM?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd01xM1VfSXBFcDA3cVJ2X3p3emo3MGtrdUhDd1M5MGtnNE5WLV8tTUREVkJqbldiOTNMaXBQTFdrc2hQM29VZldMLVBVcTJkQVA5MjhsZ1dQc3NUenZ4RWhmbk9vc2ppbXJKdU9DSE5POG9lSzA1WWRfVjlfeUdfM2tWS3RTM0xoSFg5UGp0UFR1TDE1MmduaW1VUktqWmlPM1R2TW9VWTM",
-  "snippet": "New Brunswick’s Centennial Bridge set to reopen Dec. 4 Truck News",
-  "published": "2026-11-26T18:59:34+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-26T19:01:04.519317+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "review",
-  "reasons": [
-   "trade-press story with no clear trucking keyword"
-  ],
-  "labels": [],
-  "kind": "review",
-  "sum_pending": false
- },
- {
   "id": "88cd210e0c",
   "slug": "ua-p-engineering-expo-spotlights-supply-chain-innovation-and-solutions-88cd210e0c",
   "title": "UA&P Engineering Expo spotlights supply chain innovation and solutions",
@@ -11159,35 +11164,6 @@
   "status": "rejected",
   "reasons": [
    "story about another country"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
- },
- {
-  "id": "e1ea10da8b",
-  "slug": "two-oil-tankers-hit-naval-mines-in-strait-of-hormuz-irgc-says-e1ea10da8b",
-  "title": "Two oil tankers hit naval mines in Strait of Hormuz, IRGC says",
-  "orig_title": "Two oil tankers hit naval mines in Strait of Hormuz, IRGC says",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "Iran International",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjZ09vLU52UzJHQm14ZXBwTW5fQ1JtbkJuRVBOeUtybG4wUVBKSW5KdzJjd29Vd25ENXgxaTZSY0ZZM3BJb1JKc3RFNlU3Sm5DQmc?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjZ09vLU52UzJHQm14ZXBwTW5fQ1JtbkJuRVBOeUtybG4wUVBKSW5KdzJjd29Vd25ENXgxaTZSY0ZZM3BJb1JKc3RFNlU3Sm5DQmc",
-  "snippet": "Two oil tankers hit naval mines in Strait of Hormuz, IRGC says Iran International",
-  "published": "2026-11-26T10:20:26+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-26T19:01:04.519317+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "ocean/air freight with no North American trucking link"
   ],
   "labels": [],
   "kind": "rejected",
