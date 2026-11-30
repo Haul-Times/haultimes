@@ -31,6 +31,35 @@
   "sum_status": "no source text (publisher refused (403))"
  },
  {
+  "id": "b9e8ce05ef",
+  "slug": "hormuz-crisis-pushes-container-shipping-spot-rates-up-300-to-us-west-c-b9e8ce05ef",
+  "title": "Hormuz crisis pushes container shipping spot rates up 300% to US West Coast",
+  "orig_title": "Hormuz crisis pushes container shipping spot rates up 300% to US West Coast",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "FreightWaves",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOXlzWmNTNWc5ek04RUg1UncxSGRTa3B0Qmg5QkVNR2IxQl9NQ3hQT1FYNFlOendtVzJHZDkxUWZTbFRIcmZGWG92cV8tN3VyOW1vallCcXM0SllZbU0zTUFJb0ZPQXlMNEs2YkVHTEU1alFWejZqdlk1T1JGanZGemRZX0RMZXdwdFg1eEstVWt1MG9yc0N1Q1BCbE8tdnBQWWdwbnJTZG5jSlM0?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOXlzWmNTNWc5ek04RUg1UncxSGRTa3B0Qmg5QkVNR2IxQl9NQ3hQT1FYNFlOendtVzJHZDkxUWZTbFRIcmZGWG92cV8tN3VyOW1vallCcXM0SllZbU0zTUFJb0ZPQXlMNEs2YkVHTEU1alFWejZqdlk1T1JGanZGemRZX0RMZXdwdFg1eEstVWt1MG9yc0N1Q1BCbE8tdnBQWWdwbnJTZG5jSlM0",
+  "snippet": "Hormuz crisis pushes container shipping spot rates up 300% to US West Coast FreightWaves",
+  "published": "2026-11-30T14:47:47+00:00",
+  "date_known": true,
+  "first_seen": "2026-11-30T15:01:04.378712+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "ocean/air freight with no North American trucking link"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
   "id": "adf0e5ecb7",
   "slug": "mexico-us-freight-consolidation-faces-a-profitability-test-adf0e5ecb7",
   "title": "Mexico-US Freight Consolidation Faces a Profitability Test",
@@ -2095,6 +2124,35 @@
   "ai_category": "regs",
   "ai_importance": 45,
   "sum_v3": true
+ },
+ {
+  "id": "d19baa941c",
+  "slug": "toyota-honda-ford-recalls-in-canada-affect-over-22k-vehicles-following-d19baa941c",
+  "title": "Toyota, Honda, Ford recalls in Canada affect over 22K vehicles following US and Australian safety recalls",
+  "orig_title": "Toyota, Honda, Ford recalls in Canada affect over 22K vehicles following US and Australian safety recalls",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "Beinsure",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1TDBUZEdVdHk1UnFhOHlBY05LRTBPSDdjVWFaMFlObUxjaVBvQlJ2ZGlMaVJWZ1N0bzNjckRkbXNQdVpoTmxJaHpsNEY2MlhrNm1weV8yeEdGZHpBNGlzdi05TWlmc29qYVl2dkkxNA?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1TDBUZEdVdHk1UnFhOHlBY05LRTBPSDdjVWFaMFlObUxjaVBvQlJ2ZGlMaVJWZ1N0bzNjckRkbXNQdVpoTmxJaHpsNEY2MlhrNm1weV8yeEdGZHpBNGlzdi05TWlmc29qYVl2dkkxNA",
+  "snippet": "Toyota, Honda, Ford recalls in Canada affect over 22K vehicles following US and Australian safety recalls Beinsure",
+  "published": "2026-11-29T18:34:58+00:00",
+  "date_known": true,
+  "first_seen": "2026-11-30T15:01:04.378712+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
  },
  {
   "id": "9107e33b47",
