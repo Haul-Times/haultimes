@@ -6525,7 +6525,8 @@
   "3c7bf9fc74": "skipped|importance 55 is below this platform's threshold (65)",
   "99efd15ce7": "skipped|importance 57 is below this platform's threshold (65)",
   "8560b2551b": "skipped|importance 55 is below this platform's threshold (65)",
-  "d55f7971ad": "skipped|importance 51 is below this platform's threshold (65)"
+  "d55f7971ad": "skipped|importance 51 is below this platform's threshold (65)",
+  "1a340228fa": "skipped|importance 62 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -13380,6 +13381,13 @@
    "title": "Scott County trucking jobs pay 26% above local average, stud...",
    "action": "skipped",
    "reason": "importance 51 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-11-30T07:01:30.922246+00:00",
+   "story_id": "1a340228fa",
+   "title": "Diesel Prices Are the Thing to Watch for Signs of Hidden Inflation",
+   "action": "skipped",
+   "reason": "importance 62 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
