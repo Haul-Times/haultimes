@@ -6684,7 +6684,8 @@
   "735cfc2c4c": "skipped|importance 60 is below this platform's threshold (65)",
   "37b0dc93e5": "skipped|importance 61 is below this platform's threshold (65)",
   "9176f5f3fb": "skipped|importance 50 is below this platform's threshold (65)",
-  "bbb0c3f803": "skipped|importance 45 is below this platform's threshold (65)"
+  "bbb0c3f803": "skipped|importance 45 is below this platform's threshold (65)",
+  "bec61889be": "skipped|minor item (incident) or low-quality source"
  },
  "decisions": [
   {
@@ -13763,6 +13764,13 @@
    "title": "‘Huge moment’ as Whistl banned from using trucks at controversial Astley warehouse site ‼️",
    "action": "posted",
    "reason": "importance 65 (threshold 65), Industry, local/other outlet; waited 19 min in queue"
+  },
+  {
+   "at": "2026-11-30T18:11:26.593854+00:00",
+   "story_id": "bec61889be",
+   "title": "Convoy (1978) Blu-ray Review: No Story, But Trucks Crash",
+   "action": "skipped",
+   "reason": "minor item (incident) or low-quality source"
   }
  ],
  "visibility": {
