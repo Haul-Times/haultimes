@@ -5378,6 +5378,34 @@
     "created": "2026-11-30T19:01:27+0000",
     "at": "2026-11-30T19:11:28.996308+00:00"
    }
+  },
+  "ef95a4d2bd": {
+   "story_id": "ef95a4d2bd",
+   "title": "US spot rates strengthen despite Thanksgiving week slowdown",
+   "url_key": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNVFybmlHVDlQdGJuZGVIOHBCdXlyU0lCdHhBYlJpcHNtTzc4eHBtSjB0NGVKSDAtX2E4ZlNpcjR3SE5nTEhudGdGRFlkdDhOeGdvSHU3OTdNcnZhR3Y4dDhwM1lFRHpaVDU0aFRvOXdsSFB0UE5GNGlRck9wbWlzT0JIUlItMUFsbHAzR0hBUlF6RHQwUXZJRmd3U1lnRlJnM3FvdHhQYi1kanRRR0FEanpXYkkwYVJ6",
+   "category": "rates",
+   "source": "Truck News",
+   "dest": "https://haultimes.com/story/us-spot-rates-strengthen-despite-thanksgiving-week-slowdown-ef95a4d2bd/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=ef95a4d2bd",
+   "caption": "US spot rates strengthen despite Thanksgiving week slowdown.\n\nReported by Truck News. The link has the details and the original article.\n\n#Trucking #Freight #FreightRates #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-11-30T20:31:37.865061+00:00",
+   "published": "2026-11-30T20:24:26+00:00",
+   "score": 72,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "US spot rates strengthen despite Thanksgiving week slowdown | HaulTimes",
+    "og:description": "Reported by Truck News. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/27203c3fa9.png",
+    "og:url": "https://haultimes.com/story/us-spot-rates-strengthen-despite-thanksgiving-week-slowdown-ef95a4d2bd/"
+   },
+   "reason": "importance 72 (threshold 65), Rates & Market, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -6735,7 +6763,8 @@
   "310a77b32a": "skipped|importance 45 is below this platform's threshold (65)",
   "5ee00b3404": "skipped|importance 45 is below this platform's threshold (65)",
   "0d2c08dc2a": "skipped|importance 60 is below this platform's threshold (65)",
-  "0ea937b21a": "skipped|importance 55 is below this platform's threshold (65)"
+  "0ea937b21a": "skipped|importance 55 is below this platform's threshold (65)",
+  "ef95a4d2bd": "queued|importance 72 (threshold 65), Rates & Market, trade publication"
  },
  "decisions": [
   {
@@ -13884,6 +13913,13 @@
    "title": "Autonomous Trucks: Why Driverless Tech Isn’t Ubiquitous (Yet)",
    "action": "skipped",
    "reason": "importance 55 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-11-30T20:31:37.865061+00:00",
+   "story_id": "ef95a4d2bd",
+   "title": "US spot rates strengthen despite Thanksgiving week slowdown",
+   "action": "queued",
+   "reason": "importance 72 (threshold 65), Rates & Market, trade publication"
   }
  ],
  "visibility": {
