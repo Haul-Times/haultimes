@@ -6530,7 +6530,8 @@
   "f7ac1eab1b": "skipped|importance 55 is below this platform's threshold (65)",
   "a176666f64": "skipped|minor item (news) or low-quality source",
   "d96d1f05df": "skipped|importance 55 is below this platform's threshold (65)",
-  "349731598f": "skipped|importance 45 is below this platform's threshold (65)"
+  "349731598f": "skipped|importance 45 is below this platform's threshold (65)",
+  "b5a77b52eb": "skipped|importance 55 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -13420,6 +13421,13 @@
    "title": "Fewer people are licensed to drive semitrucks in Wisconsin, demand for drivers remains high",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-11-30T12:51:21.568407+00:00",
+   "story_id": "b5a77b52eb",
+   "title": "TransUnion says aging drivers, high diesel raise commercial auto insurance risk",
+   "action": "skipped",
+   "reason": "importance 55 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
