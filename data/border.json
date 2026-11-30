@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T21:01:09.302281+00:00",
+ "updated": "2026-11-30T21:11:03.881193+00:00",
  "hour_now": 16,
  "have_us": true,
  "have_ca": true,
@@ -40,7 +40,7 @@
      3,
      8,
      4,
-     15,
+     14,
      14,
      8,
      2,
@@ -115,7 +115,7 @@
      35,
      34,
      33,
-     26,
+     25,
      18,
      22,
      19,
@@ -239,13 +239,13 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 3:47 pm EST",
+    "updated": "At 3:57 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 2,
-    "status": "2 minutes",
-    "updated": "2026-11-30 15:40 EST"
+    "wait": 3,
+    "status": "3 minutes",
+    "updated": "2026-11-30 16:00 EST"
    },
    "usual": {
     "south": [
@@ -265,7 +265,7 @@
      5,
      5,
      10,
-     25,
+     23,
      7,
      0,
      0,
@@ -314,13 +314,13 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 3:47 pm EST",
+    "updated": "At 3:57 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": 1,
     "status": "1 minute",
-    "updated": "2026-11-30 15:40 EST"
+    "updated": "2026-11-30 16:00 EST"
    },
    "usual": {
     "south": [
@@ -760,11 +760,11 @@
    "ports": "Highgate Springs, VT ↔ Saint-Armand, QC",
    "region": "qc",
    "south": {
-    "wait": null,
+    "wait": 0,
     "fast_wait": null,
-    "lanes": "",
-    "status": "Lanes Closed",
-    "updated": "15:54:46",
+    "lanes": "1",
+    "status": "no delay",
+    "updated": "At 4:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "15:54:46",
+    "updated": "16:04:47",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1090,7 +1090,7 @@
      34,
      35,
      35,
-     40,
+     41,
      35,
      27,
      54,
@@ -1233,7 +1233,7 @@
      10,
      10,
      10,
-     8,
+     9,
      8,
      13,
      5,
@@ -1288,7 +1288,7 @@
    "north": {
     "wait": 5,
     "status": "5 minutes",
-    "updated": "2026-11-30 13:40 PDT"
+    "updated": "2026-11-30 14:00 PDT"
    },
    "usual": {
     "south": [
@@ -1363,7 +1363,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-11-30 13:40 PDT"
+    "updated": "2026-11-30 14:00 PDT"
    },
    "usual": {
     "south": [
