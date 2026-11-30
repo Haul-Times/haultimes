@@ -146,7 +146,7 @@
   "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": true,
+  "sum_pending": false,
   "sum_tries": 3,
   "pub_url": "https://www.kmmo.com/2026/11/30/sfcc-hosting-free-cdl-information-session/",
   "source_note": "ok · 197 words"
@@ -1870,7 +1870,10 @@
   "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": true
+  "sum_pending": true,
+  "sum_tries": 1,
+  "pub_url": "https://ibmadison.com/viewpoints-some-follow-ups-on-past-tom-still-columns-and-news/",
+  "source_note": "ok · 714 words"
  },
  {
   "id": "5894fa2674",
