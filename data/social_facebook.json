@@ -6853,7 +6853,9 @@
   "3a8e6fb9d8": "queued|importance 66 (threshold 65), Industry, trade publication",
   "91345bf064": "skipped|importance 45 is below this platform's threshold (65)",
   "c889ba1eae": "skipped|minor item (incident) or low-quality source",
-  "753dbdea6c": "skipped|importance 50 is below this platform's threshold (65)"
+  "753dbdea6c": "skipped|importance 50 is below this platform's threshold (65)",
+  "864a045762": "skipped|importance 56 is below this platform's threshold (65)",
+  "4b902b3036": "skipped|minor item (crime) or low-quality source"
  },
  "decisions": [
   {
@@ -14058,6 +14060,20 @@
    "title": "Free truck parking facility adds 32 spaces along Texas SH 130",
    "action": "skipped",
    "reason": "importance 50 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-11-30T21:41:25.348768+00:00",
+   "story_id": "864a045762",
+   "title": "Commercial Refinish Survey Seeks Fleet Maintenance Input",
+   "action": "skipped",
+   "reason": "importance 56 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-11-30T21:41:25.348768+00:00",
+   "story_id": "4b902b3036",
+   "title": "Commercial vehicle driver suspected of DUI after crashing into light pole at CHP scale facility",
+   "action": "skipped",
+   "reason": "minor item (crime) or low-quality source"
   }
  ],
  "visibility": {
