@@ -6733,7 +6733,9 @@
   "10dd862141": "skipped|importance 61 is below this platform's threshold (65)",
   "4176207a8d": "skipped|minor item (crime) or low-quality source",
   "310a77b32a": "skipped|importance 45 is below this platform's threshold (65)",
-  "5ee00b3404": "skipped|importance 45 is below this platform's threshold (65)"
+  "5ee00b3404": "skipped|importance 45 is below this platform's threshold (65)",
+  "0d2c08dc2a": "skipped|importance 60 is below this platform's threshold (65)",
+  "0ea937b21a": "skipped|importance 55 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -13868,6 +13870,20 @@
    "title": "Viewpoints: Some follow-ups on past Tom Still columns and news",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-11-30T20:11:30.981182+00:00",
+   "story_id": "0d2c08dc2a",
+   "title": "The “Boring” Freight Market: Shippers’ Dream, Carriers’ Calm",
+   "action": "skipped",
+   "reason": "importance 60 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-11-30T20:11:30.981182+00:00",
+   "story_id": "0ea937b21a",
+   "title": "Autonomous Trucks: Why Driverless Tech Isn’t Ubiquitous (Yet)",
+   "action": "skipped",
+   "reason": "importance 55 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
