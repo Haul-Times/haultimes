@@ -6945,7 +6945,8 @@
   "5f35c6f36b": "skipped|importance 55 is below this platform's threshold (65)",
   "3095a2cfd7": "skipped|importance 45 is below this platform's threshold (65)",
   "db1497d325": "queued|importance 82 (threshold 65), Regulations, established outlet",
-  "b326aa80a7": "skipped|importance 50 is below this platform's threshold (65)"
+  "b326aa80a7": "skipped|importance 50 is below this platform's threshold (65)",
+  "60969a2a98": "skipped|importance 45 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -14220,6 +14221,13 @@
    "title": "Family-owned trucking company selling the business after 93 years",
    "action": "skipped",
    "reason": "importance 50 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-11-30T23:22:02.666135+00:00",
+   "story_id": "60969a2a98",
+   "title": "Fleets to Order Autonomous Trucks to Ramp by 2027",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
