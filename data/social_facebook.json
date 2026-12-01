@@ -5596,6 +5596,34 @@
     "created": "2026-12-01T14:31:31+0000",
     "at": "2026-12-01T14:41:33.621805+00:00"
    }
+  },
+  "6df078d87f": {
+   "story_id": "6df078d87f",
+   "title": "Freight fraud thrives when employees rely on technology without understanding the risk",
+   "url_key": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaHZCZlltMHp3cU1MWkdiUy1nUXh6SFFGLTc5eThVY05uMHlsazNUQzE1Y2JaX0pYNFFXaWVZdGRpeVZiaGVWUEpsRE05YTNlcFB3OEpKN3FOcmlfUW15Y1VLNzEzbTc5cGdNVk5DUVlEc3Y1VUNpaUo5QTFLS0szcGJtTjYtanQzMGVoenIxLVl2V2praXdvQjE5ZGx4RkhubzNwQ0RPTXZrdDlaVFVPcjBBMkw3NE9KTEVqUw",
+   "category": "equip",
+   "source": "FreightWaves",
+   "dest": "https://haultimes.com/story/freight-fraud-thrives-when-employees-rely-on-technology-without-unders-6df078d87f/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=6df078d87f",
+   "caption": "Freight fraud thrives when employees rely on technology without understanding the risk.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #FreightFraud #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-01T15:12:02.482903+00:00",
+   "published": "2026-12-01T15:00:29+00:00",
+   "score": 67,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Freight fraud thrives when employees rely on technology without understanding the risk | HaulTimes",
+    "og:description": "Reported by FreightWaves. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/58e497bd4d.png",
+    "og:url": "https://haultimes.com/story/freight-fraud-thrives-when-employees-rely-on-technology-without-unders-6df078d87f/"
+   },
+   "reason": "importance 67 (threshold 65), Equipment, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -7003,7 +7031,10 @@
   "ce54b52b8f": "skipped|importance 55 is below this platform's threshold (65)",
   "c29f3a867a": "skipped|importance 45 is below this platform's threshold (65)",
   "22048622d1": "skipped|importance 55 is below this platform's threshold (65)",
-  "59e61064e9": "posted|breaking"
+  "59e61064e9": "posted|breaking",
+  "6df078d87f": "queued|importance 67 (threshold 65), Equipment, trade publication",
+  "ed1f67bb60": "skipped|importance 55 is below this platform's threshold (65)",
+  "08e84bcb61": "skipped|importance 50 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -14404,6 +14435,27 @@
    "title": "Transportation capacity tightens, supply chain costs surge in November",
    "action": "posted",
    "reason": "breaking: importance 93, reported by a trade publication of record; waited 19 min in queue"
+  },
+  {
+   "at": "2026-12-01T15:12:02.482903+00:00",
+   "story_id": "6df078d87f",
+   "title": "Freight fraud thrives when employees rely on technology without understanding the risk",
+   "action": "queued",
+   "reason": "importance 67 (threshold 65), Equipment, trade publication"
+  },
+  {
+   "at": "2026-12-01T15:12:02.482903+00:00",
+   "story_id": "ed1f67bb60",
+   "title": "XPO sets eyes on growth through greater AI use",
+   "action": "skipped",
+   "reason": "importance 55 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-01T15:12:02.482903+00:00",
+   "story_id": "08e84bcb61",
+   "title": "EXCLUSIVE: Senator Demands FBI Probe Trucking Industry’s Trail Of Red Flags",
+   "action": "skipped",
+   "reason": "importance 50 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
