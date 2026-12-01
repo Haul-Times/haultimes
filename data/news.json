@@ -24,7 +24,12 @@
   "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": true
+  "sum_pending": false,
+  "sum_tries": 1,
+  "pub_url": "https://www.wfmj.com/news/local-news/ohio-turnpike-recovers-over-1-million-in-unpaid-trucker-tolls/article_64a5d2db-1ee7-4b46-a0f3-b8ad1917ab14.html",
+  "source_note": "paywalled: excerpt only · 17 words",
+  "sum_done": true,
+  "sum_status": "excerpt too short to summarize"
  },
  {
   "id": "ef0dc47c09",
@@ -83,7 +88,7 @@
   "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": true,
+  "sum_pending": false,
   "sum_tries": 3,
   "pub_url": "https://www.thetrucker.com/trucking-news/business/diesel-prices-continue-to-nosedive",
   "source_note": "ok · 163 words"
@@ -410,7 +415,12 @@
   "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": true
+  "sum_pending": false,
+  "sum_tries": 1,
+  "pub_url": "https://landline.media/is-trucking-oversight-failing-senator-wants-answers/",
+  "source_note": "excerpt only · 22 words",
+  "sum_done": true,
+  "sum_status": "excerpt too short to summarize"
  },
  {
   "id": "2bc63ddf24",
