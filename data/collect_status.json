@@ -1,9 +1,9 @@
 {
- "last_attempt": "2026-12-01T22:31:03.471234+00:00",
- "sources_ok": 3,
- "sources_failed": 20,
+ "last_attempt": "2026-12-01T22:41:04.129055+00:00",
+ "sources_ok": 23,
+ "sources_failed": 0,
  "interval_minutes": 10,
- "last_success": "2026-12-01T22:21:03.651929+00:00",
- "last_new_story": "2026-12-01T22:11:09.543770+00:00",
- "last_result": "partial"
+ "last_success": "2026-12-01T22:41:04.129055+00:00",
+ "last_new_story": "2026-12-01T22:41:04.129055+00:00",
+ "last_result": "ok"
 }

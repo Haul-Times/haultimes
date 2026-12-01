@@ -7356,7 +7356,8 @@
   "17fd1b0232": "skipped|importance 62 is below this platform's threshold (65)",
   "ef0dc47c09": "queued|importance 67 (threshold 65), Industry, trade publication",
   "026f60fcb2": "skipped|importance 55 is below this platform's threshold (65)",
-  "6daf1195f4": "skipped|importance 51 is below this platform's threshold (65)"
+  "6daf1195f4": "skipped|importance 51 is below this platform's threshold (65)",
+  "163489e3cb": "skipped|minor item (announcement) or low-quality source"
  },
  "decisions": [
   {
@@ -15093,6 +15094,13 @@
    "title": "Ohio Turnpike recovers over $1 million in unpaid trucker tolls",
    "action": "skipped",
    "reason": "importance 51 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-01T22:41:23.295445+00:00",
+   "story_id": "163489e3cb",
+   "title": "Nebraska Rolls Out Human Trafficking Training for Hotels and Truckers",
+   "action": "skipped",
+   "reason": "minor item (announcement) or low-quality source"
   }
  ],
  "visibility": {
