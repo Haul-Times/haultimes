@@ -1,5 +1,36 @@
 [
  {
+  "id": "ce54b52b8f",
+  "slug": "rosie-the-rpa-bot-decker-truck-line-s-night-shift-ce54b52b8f",
+  "title": "Rosie the RPA Bot: Decker Truck Line's Night Shift",
+  "orig_title": "Rosie the RPA Bot: Decker Truck Line's Night Shift",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 55,
+  "source": "Commercial Carrier Journal",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOW95TTJNb0JMX2pTUjgxWlpDS3d0SDNJUm5hOUZEc05GRVNwVU92alhIOU5tNWQ2UVVPNlBmRlRiM3N6M3pOZjN0MDJwY3NNbENUQW9TMEw3STRnaWtHMFZHS29QajBVZFJJekFVdkMzYjdhYlRMMkhaZU5nRUJPNzhGa2YyMVJ0b3BNREpNZEctMmJaTU0xX1ZmTGo2aFVvNGRZQ3FjenJ5Qlk?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOW95TTJNb0JMX2pTUjgxWlpDS3d0SDNJUm5hOUZEc05GRVNwVU92alhIOU5tNWQ2UVVPNlBmRlRiM3N6M3pOZjN0MDJwY3NNbENUQW9TMEw3STRnaWtHMFZHS29QajBVZFJJekFVdkMzYjdhYlRMMkhaZU5nRUJPNzhGa2YyMVJ0b3BNREpNZEctMmJaTU0xX1ZmTGo2aFVvNGRZQ3FjenJ5Qlk",
+  "snippet": "Rosie the RPA Bot: Decker Truck Line's Night Shift Commercial Carrier Journal",
+  "published": "2026-12-01T08:16:51+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-01T08:31:04.810453+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "ok",
+  "reasons": [],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": false,
+  "sum_tries": 1,
+  "source_note": "publisher refused (403)",
+  "sum_done": true,
+  "sum_status": "no source text (publisher refused (403))"
+ },
+ {
   "id": "ec2894ee5e",
   "slug": "romanian-petition-brings-the-issue-of-cargo-theft-and-truck-driver-saf-ec2894ee5e",
   "title": "Romanian Petition Brings the Issue of Cargo Theft and Truck Driver Safety Before the European Parliament",
@@ -260,6 +291,35 @@
   "ai_category": "fuel",
   "ai_importance": 12,
   "ai_relevant": false
+ },
+ {
+  "id": "7c3afe40b0",
+  "slug": "maersk-ikea-launch-electric-inland-container-transport-project-in-spai-7c3afe40b0",
+  "title": "Maersk, IKEA launch electric inland container transport project in Spain",
+  "orig_title": "Maersk, IKEA launch electric inland container transport project in Spain",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "Trend News Agency",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HT3RnLVE2S2tkRnpoempwS3R5WEhiUFo3NEpTY2U3Z3BDRkFSdGtqeVdNSzc3ZW5ITTQtQllneUJ2TjlzUXNSZ28ybGE2bmZUMlpiZXpyX1czdw?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HT3RnLVE2S2tkRnpoempwS3R5WEhiUFo3NEpTY2U3Z3BDRkFSdGtqeVdNSzc3ZW5ITTQtQllneUJ2TjlzUXNSZ28ybGE2bmZUMlpiZXpyX1czdw",
+  "snippet": "Maersk, IKEA launch electric inland container transport project in Spain Trend News Agency",
+  "published": "2026-12-01T05:54:03+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-01T08:31:04.810453+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "story about another country"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
  },
  {
   "id": "a1571d0fd7",
@@ -12237,71 +12297,6 @@
   "labels": [],
   "kind": "rejected",
   "sum_pending": false
- },
- {
-  "id": "fbb22207a6",
-  "slug": "oregon-truckers-and-road-trippers-still-pull-into-these-6-highway-cafe-fbb22207a6",
-  "title": "Oregon Truckers And Road-Trippers Still Pull Into These 6 Highway Cafes For Pie And Coffee",
-  "orig_title": "Oregon Truckers And Road-Trippers Still Pull Into These 6 Highway Cafes For Pie And Coffee",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "US",
-  "importance": 30,
-  "source": "Fast Food Club",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZVhMQ3VDQk9qazFtaHV6S28tOS1tM1NQNmR3aHJWVl8tZlZqMnU4V2RTdGpRTjRENG9SbncwRnp4Nm80OHI5UlFlVUlnbWVZYjJPQ0c3a0JGVVdlR1k0NF9ZVlB0Q25jT1RZeTNxWTZLZFhFTXBObVM4SEVPSF9VOUpVNXE5Ul9raGRVSHc1QzB1V1JiWjJKVWpIUDJ1WEk0QzFvOG1nYllTYndCZW0zeF80U0VxdGhaSlE?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZVhMQ3VDQk9qazFtaHV6S28tOS1tM1NQNmR3aHJWVl8tZlZqMnU4V2RTdGpRTjRENG9SbncwRnp4Nm80OHI5UlFlVUlnbWVZYjJPQ0c3a0JGVVdlR1k0NF9ZVlB0Q25jT1RZeTNxWTZLZFhFTXBObVM4SEVPSF9VOUpVNXE5Ul9raGRVSHc1QzB1V1JiWjJKVWpIUDJ1WEk0QzFvOG1nYllTYndCZW0zeF80U0VxdGhaSlE",
-  "snippet": "Oregon Truckers And Road-Trippers Still Pull Into These 6 Highway Cafes For Pie And Coffee Fast Food Club",
-  "published": "2026-11-27T08:18:00+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-27T08:21:11.916373+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "Claude judged it off-topic"
-  ],
-  "labels": [],
-  "kind": "news",
-  "sum_pending": false,
-  "sum_tries": 1,
-  "pub_url": "https://fastfoodclub.com/p/oregon-truckers-and-road-trippers-still-pull-into-these-6-highway-cafes-for-pie-and-coffee/",
-  "source_note": "ok · 879 words",
-  "sum_done": true,
-  "sum_status": "irrelevant",
-  "source_fp": "17c16b0b49389cd7",
-  "source_scope": "full_article",
-  "sum_at": "2026-11-27T08:21:11.916373+00:00",
-  "sum_version": 1,
-  "sum_model": "claude-haiku-5-5",
-  "sum_evidence": [
-   {
-    "sentence": "1",
-    "quote": "these six stops still serve homemade pie and hot coffee"
-   },
-   {
-    "sentence": "2",
-    "quote": "Beckie’s Café has been a mainstay in the Union Creek area since 1926"
-   },
-   {
-    "sentence": "3",
-    "quote": "Heaven On Earth Restaurant offers semi tractor parking"
-   },
-   {
-    "sentence": "4",
-    "quote": "A pie vending machine that works around the clock."
-   },
-   {
-    "sentence": "5",
-    "quote": "with large-vehicle parking"
-   }
-  ],
-  "sum_problems": [],
-  "ai_category": "other",
-  "ai_importance": 12,
-  "ai_relevant": false
  },
  {
   "id": "382ed04054",

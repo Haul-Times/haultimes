@@ -6957,7 +6957,8 @@
   "36675f5247": "skipped|importance 45 is below this platform's threshold (65)",
   "840801a288": "skipped|minor item (news) or low-quality source",
   "416092380d": "skipped|importance 56 is below this platform's threshold (65)",
-  "0f3b8f9145": "skipped|importance 45 is below this platform's threshold (65)"
+  "0f3b8f9145": "skipped|importance 45 is below this platform's threshold (65)",
+  "ce54b52b8f": "skipped|importance 55 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -14316,6 +14317,13 @@
    "title": "Co-op Electric Truck Trial Tests Store Delivery Routes",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-01T08:31:25.854916+00:00",
+   "story_id": "ce54b52b8f",
+   "title": "Rosie the RPA Bot: Decker Truck Line's Night Shift",
+   "action": "skipped",
+   "reason": "importance 55 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
