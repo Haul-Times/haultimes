@@ -5732,7 +5732,15 @@
    "edited": false,
    "wait_summary": false,
    "last_attempt_at": "2026-12-01T18:11:31.047644+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122115062145544428"
+   "post_url": "https://www.facebook.com/1476615495528085_122115062145544428",
+   "fb_check": {
+    "is_published": true,
+    "is_hidden": false,
+    "privacy": "EVERYONE",
+    "permalink": "https://www.facebook.com/122100287007544428/posts/122115062145544428",
+    "created": "2026-12-01T18:11:31+0000",
+    "at": "2026-12-01T18:21:20.632364+00:00"
+   }
   }
  },
  "paused": null,
@@ -7179,7 +7187,8 @@
   "818a03fdea": "skipped|importance 57 is below this platform's threshold (65)",
   "b5f02092d5": "skipped|minor item (feature) or low-quality source",
   "1576c0c244": "skipped|importance 55 is below this platform's threshold (65)",
-  "cc575317f9": "skipped|minor item (announcement) or low-quality source"
+  "cc575317f9": "skipped|minor item (announcement) or low-quality source",
+  "7551a8b52e": "skipped|importance 55 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -14741,16 +14750,23 @@
    "title": "Freight distress hits Texas as bankruptcies, layoffs mount",
    "action": "posted",
    "reason": "breaking: importance 87, reported by a trade publication of record; waited 19 min in queue"
+  },
+  {
+   "at": "2026-12-01T18:21:20.632364+00:00",
+   "story_id": "7551a8b52e",
+   "title": "Why experienced trucking journalists matter in the age of social media influencers",
+   "action": "skipped",
+   "reason": "importance 55 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
-  "post": "1476615495528085_122115052827544428",
+  "post": "1476615495528085_122115062145544428",
   "is_published": true,
   "is_hidden": false,
   "privacy": "EVERYONE",
-  "permalink": "https://www.facebook.com/122100287007544428/posts/122115052827544428",
-  "created": "2026-12-01T17:41:30+0000",
-  "at": "2026-12-01T17:51:35.129935+00:00"
+  "permalink": "https://www.facebook.com/122100287007544428/posts/122115062145544428",
+  "created": "2026-12-01T18:11:31+0000",
+  "at": "2026-12-01T18:21:20.632364+00:00"
  },
  "promo_i": 4
 }
