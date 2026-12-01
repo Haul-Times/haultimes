@@ -5694,7 +5694,43 @@
    "edited": false,
    "wait_summary": false,
    "last_attempt_at": "2026-12-01T17:41:30.774963+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122115052827544428"
+   "post_url": "https://www.facebook.com/1476615495528085_122115052827544428",
+   "fb_check": {
+    "is_published": true,
+    "is_hidden": false,
+    "privacy": "EVERYONE",
+    "permalink": "https://www.facebook.com/122100287007544428/posts/122115052827544428",
+    "created": "2026-12-01T17:41:30+0000",
+    "at": "2026-12-01T17:51:35.129935+00:00"
+   }
+  },
+  "0a22f62c3d": {
+   "story_id": "0a22f62c3d",
+   "title": "Freight distress hits Texas as bankruptcies, layoffs mount",
+   "url_key": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOajN4OUJRUV9JbzI2T2lybW1KWEdPTDNSa29hYkpudEFiVWhaSklHdHExVkNfWlF3aVdmdnVDQllGcWRldk1OV2lKejNETTEzNkFnc2N0R2ZWVjFqWmJFNG1ISTBfeUV0aElUZ2FybXktUENjamlzalNxVmk0WjFQWXRLdno4X2RWazlTWXp5cmFVOTZodXc",
+   "category": "other",
+   "source": "FreightWaves",
+   "dest": "https://haultimes.com/story/freight-distress-hits-texas-as-bankruptcies-layoffs-mount-0a22f62c3d/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=0a22f62c3d",
+   "caption": "Freight distress hits Texas as bankruptcies, layoffs mount.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-01T17:51:35.129935+00:00",
+   "published": "2026-12-01T17:10:35+00:00",
+   "score": 87,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Freight distress hits Texas as bankruptcies, layoffs mount | HaulTimes",
+    "og:description": "Reported by FreightWaves. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/a711ffb626.png",
+    "og:url": "https://haultimes.com/story/freight-distress-hits-texas-as-bankruptcies-layoffs-mount-0a22f62c3d/"
+   },
+   "reason": "importance 87 (threshold 65), Industry, trade publication",
+   "breaking": "breaking: importance 87, reported by a trade publication of record",
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -7132,7 +7168,10 @@
   "bdf8370757": "skipped|importance 55 is below this platform's threshold (65)",
   "6e8d0d7cb7": "posted|importance 67 (threshold 65), Regulations, trade publication; waited 10 min in queue",
   "203d861ebe": "skipped|importance 62 is below this platform's threshold (65)",
-  "b000eb445d": "skipped|importance 61 is below this platform's threshold (65)"
+  "b000eb445d": "skipped|importance 61 is below this platform's threshold (65)",
+  "0a22f62c3d": "queued|importance 87 (threshold 65), Industry, trade publication",
+  "818a03fdea": "skipped|importance 57 is below this platform's threshold (65)",
+  "b5f02092d5": "skipped|minor item (feature) or low-quality source"
  },
  "decisions": [
   {
@@ -14652,16 +14691,37 @@
    "title": "FMCSA recognizes young artists for promoting truck safety",
    "action": "posted",
    "reason": "importance 67 (threshold 65), Regulations, trade publication; waited 10 min in queue"
+  },
+  {
+   "at": "2026-12-01T17:51:35.129935+00:00",
+   "story_id": "0a22f62c3d",
+   "title": "Freight distress hits Texas as bankruptcies, layoffs mount",
+   "action": "queued",
+   "reason": "importance 87 (threshold 65), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-01T17:51:35.129935+00:00",
+   "story_id": "818a03fdea",
+   "title": "Moreno Urges FBI to Investigate Links Between Ohio Medicaid Fraud, Trucking, and Cargo Theft",
+   "action": "skipped",
+   "reason": "importance 57 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-01T17:51:35.129935+00:00",
+   "story_id": "b5f02092d5",
+   "title": "FMCSA Names 2026 Road Safety Student Art Contest Winners",
+   "action": "skipped",
+   "reason": "minor item (feature) or low-quality source"
   }
  ],
  "visibility": {
-  "post": "1476615495528085_122115025923544428",
+  "post": "1476615495528085_122115052827544428",
   "is_published": true,
   "is_hidden": false,
   "privacy": "EVERYONE",
-  "permalink": "https://www.facebook.com/122100287007544428/posts/122115025923544428",
-  "created": "2026-12-01T16:21:20+0000",
-  "at": "2026-12-01T16:31:35.172337+00:00"
+  "permalink": "https://www.facebook.com/122100287007544428/posts/122115052827544428",
+  "created": "2026-12-01T17:41:30+0000",
+  "at": "2026-12-01T17:51:35.129935+00:00"
  },
  "promo_i": 4
 }
