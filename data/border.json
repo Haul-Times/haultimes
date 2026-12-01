@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T12:31:04.209707+00:00",
+ "updated": "2026-12-01T12:41:13.275627+00:00",
  "hour_now": 7,
  "have_us": true,
  "have_ca": true,
@@ -239,7 +239,7 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 7:17 am EST",
+    "updated": "At 7:27 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 7:17 am EST",
+    "updated": "At 7:27 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -389,7 +389,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "07:26:12",
+    "updated": "07:31:12",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -689,7 +689,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Lanes Closed",
-    "updated": "07:26:12",
+    "updated": "07:31:13",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -764,7 +764,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "07:26:12",
+    "updated": "07:31:13",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "07:26:12",
+    "updated": "07:31:13",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1064,7 +1064,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "06:26:12",
+    "updated": "06:31:13",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1278,11 +1278,11 @@
    "ports": "Blaine, WA ↔ Surrey, BC",
    "region": "bc",
    "south": {
-    "wait": 40,
+    "wait": 45,
     "fast_wait": null,
     "lanes": "1",
     "status": "delay",
-    "updated": "At 3:00 am PST",
+    "updated": "At 4:00 am PST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1299,7 +1299,7 @@
      7,
      7,
      12,
-     21,
+     22,
      22,
      26,
      28,
@@ -1325,7 +1325,7 @@
      7,
      5,
      5,
-     8,
+     9,
      9,
      5,
      5,
@@ -1357,7 +1357,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "04:26:12",
+    "updated": "04:31:13",
     "hours": "24 hrs/day"
    },
    "north": {
