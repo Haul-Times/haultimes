@@ -7078,7 +7078,9 @@
   "e8eb5e2011": "skipped|importance 61 is below this platform's threshold (65)",
   "e664e8c9d1": "skipped|importance 55 is below this platform's threshold (65)",
   "0e106c92b7": "skipped|minor item (press_release) or low-quality source",
-  "promo-20261201": "queued|HaulTimes update"
+  "promo-20261201": "queued|HaulTimes update",
+  "129abb0a6e": "skipped|importance 55 is below this platform's threshold (65)",
+  "39103c7f4b": "skipped|minor item (announcement) or low-quality source"
  },
  "decisions": [
   {
@@ -14542,6 +14544,20 @@
    "title": "Freight Market reminder",
    "action": "queued",
    "reason": "HaulTimes update: promo"
+  },
+  {
+   "at": "2026-12-01T15:51:24.694732+00:00",
+   "story_id": "129abb0a6e",
+   "title": "Five cargo aircraft damaged in airport mishaps since September",
+   "action": "skipped",
+   "reason": "importance 55 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-01T15:51:24.694732+00:00",
+   "story_id": "39103c7f4b",
+   "title": "Kodiak rolls out updated driverless safety report ahead of IKEA launch",
+   "action": "skipped",
+   "reason": "minor item (announcement) or low-quality source"
   }
  ],
  "visibility": {
