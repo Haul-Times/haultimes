@@ -6946,7 +6946,8 @@
   "3095a2cfd7": "skipped|importance 45 is below this platform's threshold (65)",
   "db1497d325": "queued|importance 82 (threshold 65), Regulations, established outlet",
   "b326aa80a7": "skipped|importance 50 is below this platform's threshold (65)",
-  "60969a2a98": "skipped|importance 45 is below this platform's threshold (65)"
+  "60969a2a98": "skipped|importance 45 is below this platform's threshold (65)",
+  "99a008ae6d": "skipped|importance 50 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -14228,6 +14229,13 @@
    "title": "Fleets to Order Autonomous Trucks to Ramp by 2027",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-01T00:21:35.760720+00:00",
+   "story_id": "99a008ae6d",
+   "title": "Christmas lights on your semi truck? Festive but could cost you a ticket.",
+   "action": "skipped",
+   "reason": "importance 50 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
