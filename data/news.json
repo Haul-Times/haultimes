@@ -26,7 +26,11 @@
    "Company announcement"
   ],
   "kind": "announcement",
-  "sum_pending": true
+  "sum_pending": false,
+  "sum_tries": 1,
+  "source_note": "publisher refused (403)",
+  "sum_done": true,
+  "sum_status": "no source text (publisher refused (403))"
  },
  {
   "id": "0962122ddd",
@@ -53,7 +57,12 @@
   "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": true
+  "sum_pending": false,
+  "sum_tries": 1,
+  "pub_url": "https://www.facebook.com/ManchesterEveningNews/posts/neighbours-living-yards-away-from-the-towering-astley-warehouses-have-won-a-two/1678224964339862/",
+  "source_note": "robots.txt disallows",
+  "sum_done": true,
+  "sum_status": "no source text (robots.txt disallows)"
  },
  {
   "id": "31e233eca1",
@@ -352,7 +361,7 @@
   "reasons": [],
   "labels": [],
   "kind": "event",
-  "sum_pending": true,
+  "sum_pending": false,
   "sum_tries": 3,
   "pub_url": "https://live.freightwaves.com/cross-border-logistics-summit-2026",
   "source_note": "ok · 981 words"
@@ -624,7 +633,7 @@
   "labels": [],
   "kind": "feature",
   "sum_pending": true,
-  "sum_tries": 1,
+  "sum_tries": 2,
   "pub_url": "https://wisevoter.com/world/us/2026/12/01/fmcsa-2026-road-safety-student-art-contest-winners",
   "source_note": "ok · 412 words"
  },
