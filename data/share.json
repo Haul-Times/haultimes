@@ -253,5 +253,34 @@
   },
   "target": "/freight-market/#chk",
   "created": "2026-12-01T15:41:28.240856+00:00"
+ },
+ "diesel-2026-11-30": {
+  "title": "US & Canada diesel prices: week of November 30",
+  "desc": "US diesel averaged $5.47 a gallon for the week of November 30, down 22¢ from the week before, according to the US Energy Information Administration. Highest: California at $7.18. Lowest: Gulf Coast at $5.10.",
+  "card": {
+   "type": "stat",
+   "kicker": "Diesel",
+   "big": "$5.47",
+   "label": "US average per gallon, week of Nov 30 (US EIA)",
+   "footer": "Weekly diesel prices · US & Canada",
+   "details": [
+    [
+     "Highest",
+     "California $7.18"
+    ],
+    [
+     "Lowest",
+     "Gulf Coast $5.10"
+    ],
+    [
+     "Ontario",
+     "215.7¢/L"
+    ]
+   ],
+   "change": "22¢",
+   "dir": "down"
+  },
+  "target": "/freight-market/#fuel-h",
+  "created": "2026-12-01T20:11:24.049991+00:00"
  }
 }

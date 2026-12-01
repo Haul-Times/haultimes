@@ -1347,8 +1347,22 @@
  },
  "eia_diesel": {
   "status": "ok",
-  "week": "2026-11-23",
+  "week": "2026-11-30",
   "prices": {
+   "US": 5.474,
+   "1": 5.449,
+   "1A": 5.868,
+   "1B": 5.945,
+   "1C": 5.223,
+   "2": 5.388,
+   "3": 5.104,
+   "4": 5.528,
+   "5": 6.501,
+   "5XCA": 5.91,
+   "CA": 7.184
+  },
+  "prev_week": "2026-11-23",
+  "prev_prices": {
    "US": 5.695,
    "1": 5.619,
    "1A": 6.064,
@@ -1361,30 +1375,16 @@
    "5XCA": 6.079,
    "CA": 7.436
   },
-  "prev_week": "2026-11-16",
-  "prev_prices": {
-   "US": 5.937,
-   "1": 5.782,
-   "1A": 6.225,
-   "1B": 6.309,
-   "1C": 5.541,
-   "2": 5.967,
-   "3": 5.547,
-   "4": 6.011,
-   "5": 6.948,
-   "5XCA": 6.269,
-   "CA": 7.733
-  },
   "units": "US$ per gallon",
-  "retrieved_at": "2026-12-01T14:01:49.885178+00:00",
-  "last_attempt_at": "2026-12-01T14:01:49.885178+00:00",
+  "retrieved_at": "2026-12-01T20:11:23.721760+00:00",
+  "last_attempt_at": "2026-12-01T20:11:23.721760+00:00",
   "last_error": null,
   "source_url": "https://www.eia.gov/petroleum/gasdiesel/",
   "parser": 3,
   "debug": {
    "tables": [
     {
-     "us": 3.642,
+     "us": 3.505,
      "regions": [
       "1",
       "1A",
@@ -1398,10 +1398,10 @@
       "US"
      ],
      "diesel_heading": true,
-     "before": "e:  November 24, 2026    Next Release Date:  December 1, 2026      Diesel Fuel Release Date:  November 24, 2026    Next Release Date:  December 1, 2026         "
+     "before": "ate:  December 1, 2026    Next Release Date:  December 8, 2026      Diesel Fuel Release Date:  December 1, 2026    Next Release Date:  December 8, 2026         "
     },
     {
-     "us": 5.695,
+     "us": 5.474,
      "regions": [
       "1",
       "1A",

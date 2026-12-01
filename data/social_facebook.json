@@ -5788,14 +5788,14 @@
    "source": "Truck News",
    "dest": "https://haultimes.com/story/internal-trade-barriers-amount-to-10-tariff-on-canadian-transportation-29a46ad627/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=29a46ad627",
    "caption": "Internal trade barriers amount to 10% tariff on Canadian transportation services: Deloitte.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #CrossBorder #Tariffs #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-01T19:21:25.243677+00:00",
    "published": "2026-12-01T19:10:05+00:00",
    "score": 78,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122115091977544428",
+   "posted_at": "2026-12-01T20:11:24.049991+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "Internal trade barriers amount to 10% tariff on Canadian transportation services: Deloitte | HaulTimes",
@@ -5806,7 +5806,30 @@
    "reason": "importance 78 (threshold 65), Cross-Border, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-01T20:11:24.049991+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122115091977544428"
+  },
+  "diesel-2026-11-30": {
+   "story_id": "diesel-2026-11-30",
+   "title": "Diesel prices, week of 2026-11-30",
+   "url_key": "diesel-2026-11-30",
+   "category": "house:diesel",
+   "source": "HaulTimes",
+   "dest": "https://haultimes.com/s/diesel-2026-11-30/?utm_source=facebook&utm_medium=organic_social&utm_campaign=diesel",
+   "caption": "US diesel averaged $5.47 a gallon for the week of November 30, down 22¢ from the week before, according to the US Energy Information Administration. Highest: California at $7.18. Lowest: Gulf Coast at $5.10.\n\nIn Ontario, diesel averaged 215.7¢ a litre (week of November 30). Every state and province on the HaulTimes diesel map.\n\n#Diesel #Trucking #FuelPrices #FreightRates #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-01T20:11:24.049991+00:00",
+   "published": "2026-12-01T20:11:24.049991+00:00",
+   "score": 75,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {},
+   "house": "diesel",
+   "reason": "HaulTimes update: diesel"
   }
  },
  "paused": null,
@@ -6343,6 +6366,10 @@
   {
    "at": "2026-12-01T19:21:25.243677+00:00",
    "msg": "posted ddb6193d65"
+  },
+  {
+   "at": "2026-12-01T20:11:24.049991+00:00",
+   "msg": "posted 29a46ad627"
   }
  ],
  "decided": {
@@ -7263,10 +7290,11 @@
   "ddb6193d65": "posted|importance 70 (threshold 65), Regulations, established outlet; waited 29 min in queue",
   "38b8babda0": "skipped|minor item (news) or low-quality source",
   "e06d9e2054": "skipped|importance 55 is below this platform's threshold (65)",
-  "29a46ad627": "queued|importance 78 (threshold 65), Cross-Border, trade publication",
+  "29a46ad627": "posted|importance 78 (threshold 65), Cross-Border, trade publication; waited 49 min in queue",
   "06969df022": "skipped|importance 61 is below this platform's threshold (65)",
   "d2fb901e80": "skipped|importance 62 is below this platform's threshold (65)",
-  "07bb55d181": "skipped|minor item (announcement) or low-quality source"
+  "07bb55d181": "skipped|minor item (announcement) or low-quality source",
+  "diesel-2026-11-30": "queued|HaulTimes update"
  },
  "decisions": [
   {
@@ -14898,6 +14926,20 @@
    "title": "Ohio State expands heavy-duty truck testing research",
    "action": "skipped",
    "reason": "minor item (announcement) or low-quality source"
+  },
+  {
+   "at": "2026-12-01T20:11:24.049991+00:00",
+   "story_id": "diesel-2026-11-30",
+   "title": "Diesel prices, week of 2026-11-30",
+   "action": "queued",
+   "reason": "HaulTimes update: diesel"
+  },
+  {
+   "at": "2026-12-01T20:11:24.049991+00:00",
+   "story_id": "29a46ad627",
+   "title": "Internal trade barriers amount to 10% tariff on Canadian transportation services: Deloitte",
+   "action": "posted",
+   "reason": "importance 78 (threshold 65), Cross-Border, trade publication; waited 49 min in queue"
   }
  ],
  "visibility": {
