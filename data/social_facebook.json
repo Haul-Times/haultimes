@@ -6954,7 +6954,8 @@
   "e352bf2fe0": "skipped|importance 57 is below this platform's threshold (65)",
   "961450e51c": "skipped|importance 45 is below this platform's threshold (65)",
   "7794663e1d": "skipped|minor item (incident) or low-quality source",
-  "36675f5247": "skipped|importance 45 is below this platform's threshold (65)"
+  "36675f5247": "skipped|importance 45 is below this platform's threshold (65)",
+  "840801a288": "skipped|minor item (news) or low-quality source"
  },
  "decisions": [
   {
@@ -14292,6 +14293,13 @@
    "title": "41-cent-per-gallon gas tax returns in North Carolina, car owners, truckers fill up ahead of expiration time",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-01T06:31:22.910933+00:00",
+   "story_id": "840801a288",
+   "title": "Where Does Your Fleet Stand?",
+   "action": "skipped",
+   "reason": "minor item (news) or low-quality source"
   }
  ],
  "visibility": {
