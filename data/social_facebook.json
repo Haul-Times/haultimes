@@ -6952,7 +6952,8 @@
   "1459da209c": "skipped|minor item (news) or low-quality source",
   "b9ad67d80f": "skipped|importance 45 is below this platform's threshold (65)",
   "e352bf2fe0": "skipped|importance 57 is below this platform's threshold (65)",
-  "961450e51c": "skipped|importance 45 is below this platform's threshold (65)"
+  "961450e51c": "skipped|importance 45 is below this platform's threshold (65)",
+  "7794663e1d": "skipped|minor item (incident) or low-quality source"
  },
  "decisions": [
   {
@@ -14276,6 +14277,13 @@
    "title": "CHP targets unsafe truck drivers with special patrol cars",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-01T04:01:31.142500+00:00",
+   "story_id": "7794663e1d",
+   "title": "Two box truck drivers injured in Walford crash",
+   "action": "skipped",
+   "reason": "minor item (incident) or low-quality source"
   }
  ],
  "visibility": {
