@@ -264,5 +264,23 @@
   },
   "target": "/border-wait-times/",
   "created": "2026-11-29T18:11:26.851087+00:00"
+ },
+ "promo-20261201": {
+  "title": "HaulTimes Freight Market: See what your lane is paying",
+  "desc": "Before you book, see what your lane is paying. Typical all-in rates from real reports by carriers and brokers, for dry van, reefer, flatbed and step deck.",
+  "card": {
+   "type": "promo",
+   "kicker": "Freight Market",
+   "headline": "See what your lane is paying",
+   "sub": "Typical all-in rates from real carrier and broker reports.",
+   "chips": [
+    "Dry van",
+    "Reefer",
+    "Flatbed",
+    "Step deck"
+   ]
+  },
+  "target": "/freight-market/#chk",
+  "created": "2026-12-01T15:41:28.240856+00:00"
  }
 }
