@@ -7360,7 +7360,8 @@
   "163489e3cb": "skipped|minor item (announcement) or low-quality source",
   "2a9920b150": "skipped|importance 50 is below this platform's threshold (65)",
   "f5f06b8327": "skipped|importance 56 is below this platform's threshold (65)",
-  "2bf7db1602": "skipped|minor item (announcement) or low-quality source"
+  "2bf7db1602": "skipped|minor item (announcement) or low-quality source",
+  "4afeb1cb0a": "skipped|importance 55 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -15125,6 +15126,13 @@
    "title": "Kuebix AI Adds Routing Rules and Automated Truckload Tendering",
    "action": "skipped",
    "reason": "minor item (announcement) or low-quality source"
+  },
+  {
+   "at": "2026-12-01T23:51:28.288126+00:00",
+   "story_id": "4afeb1cb0a",
+   "title": "Replacing a Factory Semi-Truck Stereo",
+   "action": "skipped",
+   "reason": "importance 55 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
