@@ -6950,7 +6950,8 @@
   "99a008ae6d": "skipped|importance 50 is below this platform's threshold (65)",
   "0a37f90aff": "skipped|importance 45 is below this platform's threshold (65)",
   "1459da209c": "skipped|minor item (news) or low-quality source",
-  "b9ad67d80f": "skipped|importance 45 is below this platform's threshold (65)"
+  "b9ad67d80f": "skipped|importance 45 is below this platform's threshold (65)",
+  "e352bf2fe0": "skipped|importance 57 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -14260,6 +14261,13 @@
    "title": "WTF IS WRONG WITH THESE TRUCK DRIVERS?! Writer: Sol",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-01T01:31:48.709228+00:00",
+   "story_id": "e352bf2fe0",
+   "title": "FMCSA Weighs Safety Vision Camera Mirror Exemption",
+   "action": "skipped",
+   "reason": "importance 57 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
