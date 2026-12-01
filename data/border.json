@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T17:11:08.605363+00:00",
+ "updated": "2026-12-01T17:21:06.033390+00:00",
  "hour_now": 12,
  "have_us": true,
  "have_ca": true,
@@ -18,9 +18,9 @@
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 50,
-    "status": "50 minutes",
-    "updated": "2026-12-01 11:42 EST"
+    "wait": 55,
+    "status": "55 minutes",
+    "updated": "2026-12-01 12:12 EST"
    },
    "usual": {
     "south": [
@@ -62,7 +62,7 @@
      0,
      0,
      11,
-     6,
+     9,
      0,
      5,
      10,
@@ -89,7 +89,7 @@
     "fast_wait": 1,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 11:00 am EST",
+    "updated": "At Noon EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -111,7 +111,7 @@
      14,
      12,
      12,
-     20,
+     19,
      24,
      28,
      30,
@@ -239,7 +239,7 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 11:57 am EST",
+    "updated": "At 12:07 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 11:57 am EST",
+    "updated": "At 12:07 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -411,7 +411,7 @@
      5,
      3,
      3,
-     5,
+     4,
      5,
      5,
      5,
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "12:01:46",
+    "updated": "12:11:47",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1070,7 +1070,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-01 11:15 CDT"
+    "updated": "2026-12-01 12:13 CDT"
    },
    "usual": {
     "south": [
@@ -1086,7 +1086,7 @@
      18,
      25,
      26,
-     15,
+     14,
      20,
      8,
      0,
@@ -1229,7 +1229,7 @@
      10,
      10,
      12,
-     17,
+     15,
      20,
      20,
      20,
@@ -1357,7 +1357,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "09:01:47",
+    "updated": "09:11:48",
     "hours": "24 hrs/day"
    },
    "north": {
