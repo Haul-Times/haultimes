@@ -7324,7 +7324,8 @@
   "bac9944455": "skipped|importance 50 is below this platform's threshold (65)",
   "495643cd2b": "skipped|importance 55 is below this platform's threshold (65)",
   "3a7ebbe05e": "skipped|minor item (incident) or low-quality source",
-  "84a5ea9e7d": "skipped|minor item (announcement) or low-quality source"
+  "84a5ea9e7d": "skipped|minor item (announcement) or low-quality source",
+  "17fd1b0232": "skipped|importance 62 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -15033,6 +15034,13 @@
    "title": "ODFL adds specialized, time-definite service in reach beyond LTL",
    "action": "skipped",
    "reason": "minor item (announcement) or low-quality source"
+  },
+  {
+   "at": "2026-12-01T21:51:20.606916+00:00",
+   "story_id": "17fd1b0232",
+   "title": "Diesel prices continue to nosedive",
+   "action": "skipped",
+   "reason": "importance 62 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
