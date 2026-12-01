@@ -7302,7 +7302,10 @@
   "06969df022": "skipped|importance 61 is below this platform's threshold (65)",
   "d2fb901e80": "skipped|importance 62 is below this platform's threshold (65)",
   "07bb55d181": "skipped|minor item (announcement) or low-quality source",
-  "diesel-2026-11-30": "queued|HaulTimes update"
+  "diesel-2026-11-30": "queued|HaulTimes update",
+  "31e233eca1": "skipped|importance 55 is below this platform's threshold (65)",
+  "b1cf6173c9": "skipped|minor item (announcement) or low-quality source",
+  "0962122ddd": "skipped|importance 45 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -14948,6 +14951,27 @@
    "title": "Internal trade barriers amount to 10% tariff on Canadian transportation services: Deloitte",
    "action": "posted",
    "reason": "importance 78 (threshold 65), Cross-Border, trade publication; waited 49 min in queue"
+  },
+  {
+   "at": "2026-12-01T20:31:39.222172+00:00",
+   "story_id": "31e233eca1",
+   "title": "Trailer orders stay high despite October dip",
+   "action": "skipped",
+   "reason": "importance 55 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-01T20:31:39.222172+00:00",
+   "story_id": "b1cf6173c9",
+   "title": "New Bendix trailer wheel-end offers less weight, improved safety From: Bendix Commercial Vehicle Systems",
+   "action": "skipped",
+   "reason": "minor item (announcement) or low-quality source"
+  },
+  {
+   "at": "2026-12-01T20:31:39.222172+00:00",
+   "story_id": "0962122ddd",
+   "title": "Neighbours living yards away from the towering Astley warehouses have won a two-year battle to stop delivery giant Whistl keeping 50 trucks ",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
