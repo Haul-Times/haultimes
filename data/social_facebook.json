@@ -5643,18 +5643,20 @@
    "source": "HaulTimes",
    "dest": "https://haultimes.com/s/promo-20261201/?utm_source=facebook&utm_medium=organic_social&utm_campaign=freight_market",
    "caption": "Before you book, see what your lane is paying. Typical all-in rates from real reports by carriers and brokers, for dry van, reefer, flatbed and step deck.\n\n#FreightRates #Trucking #StepDeck #Flatbed",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-01T15:41:28.240856+00:00",
    "published": "2026-12-01T15:41:28.240856+00:00",
    "score": 65,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122115025923544428",
+   "posted_at": "2026-12-01T16:21:20.913906+00:00",
    "next_attempt_at": null,
    "preview": {},
    "house": "promo",
-   "reason": "HaulTimes update: promo"
+   "reason": "HaulTimes update: promo",
+   "last_attempt_at": "2026-12-01T16:21:20.913906+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122115025923544428"
   }
  },
  "paused": null,
@@ -6175,6 +6177,10 @@
   {
    "at": "2026-12-01T15:31:45.210920+00:00",
    "msg": "posted 6df078d87f"
+  },
+  {
+   "at": "2026-12-01T16:21:20.913906+00:00",
+   "msg": "posted promo-20261201"
   }
  ],
  "decided": {
@@ -7078,7 +7084,7 @@
   "e8eb5e2011": "skipped|importance 61 is below this platform's threshold (65)",
   "e664e8c9d1": "skipped|importance 55 is below this platform's threshold (65)",
   "0e106c92b7": "skipped|minor item (press_release) or low-quality source",
-  "promo-20261201": "queued|HaulTimes update",
+  "promo-20261201": "posted|HaulTimes update",
   "129abb0a6e": "skipped|importance 55 is below this platform's threshold (65)",
   "39103c7f4b": "skipped|minor item (announcement) or low-quality source"
  },
@@ -14558,6 +14564,13 @@
    "title": "Kodiak rolls out updated driverless safety report ahead of IKEA launch",
    "action": "skipped",
    "reason": "minor item (announcement) or low-quality source"
+  },
+  {
+   "at": "2026-12-01T16:21:20.913906+00:00",
+   "story_id": "promo-20261201",
+   "title": "Freight Market reminder",
+   "action": "posted",
+   "reason": "HaulTimes update: promo; waited 39 min in queue"
   }
  ],
  "visibility": {
