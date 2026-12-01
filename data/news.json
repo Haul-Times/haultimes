@@ -1778,6 +1778,35 @@
   "sum_pending": false
  },
  {
+  "id": "a110abec1b",
+  "slug": "meta-title-sectors-a110abec1b",
+  "title": "META_TITLE_SECTORS",
+  "orig_title": "META_TITLE_SECTORS",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tN0RpWG1mVVJTWTlROHhDblVFejVfUmV2c1FRVXE0dHphaWc1SFBpTnBrUldWLS1YcHlqTS05Mm1lTzJlRGJZd3d1dWpVS0E3LXBRTWJhTkNjQ3dvMUI4cFgzRy1HUQ?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tN0RpWG1mVVJTWTlROHhDblVFejVfUmV2c1FRVXE0dHphaWc1SFBpTnBrUldWLS1YcHlqTS05Mm1lTzJlRGJZd3d1dWpVS0E3LXBRTWJhTkNjQ3dvMUI4cFgzRy1HUQ",
+  "snippet": "META_TITLE_SECTORS Yahoo Finance",
+  "published": "2026-11-30T20:56:30+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-01T07:21:05.697542+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "broken or publisher-only headline"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
   "id": "c61a061e06",
   "slug": "new-hydropower-developer-energen-aims-to-consolidate-aging-plants-dams-c61a061e06",
   "title": "New hydropower developer Energen aims to consolidate aging plants, dams in Eastern Canada",
@@ -14931,35 +14960,6 @@
   "source_note": "publisher refused (403)",
   "sum_done": true,
   "sum_status": "no source text (publisher refused (403))"
- },
- {
-  "id": "aa09ede917",
-  "slug": "sr-maintenance-technician-in-dallas-tx-for-chick-fil-a-supply-aa09ede917",
-  "title": "Sr. Maintenance Technician in Dallas, TX for Chick-fil-A Supply",
-  "orig_title": "Sr. Maintenance Technician in Dallas, TX for Chick-fil-A Supply",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 30,
-  "source": "Transport Topics",
-  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4teWtWMG54RVVqd3daV2V0aDA2NW4xTm5fc19kYjZTRkl1T0JLYmVOU3RJZU1YY1QtRFdfUEdBVkx6aFNRVUUtaXo4TUhQZzg0ZE5WTE1DZTVMRi1aa19yX0FCUFFBTmFNSF9UbXlPN2hnQXBh?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4teWtWMG54RVVqd3daV2V0aDA2NW4xTm5fc19kYjZTRkl1T0JLYmVOU3RJZU1YY1QtRFdfUEdBVkx6aFNRVUUtaXo4TUhQZzg0ZE5WTE1DZTVMRi1aa19yX0FCUFFBTmFNSF9UbXlPN2hnQXBh",
-  "snippet": "Sr. Maintenance Technician in Dallas, TX for Chick-fil-A Supply Transport Topics",
-  "published": "2026-11-25T08:00:00+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-27T07:21:02.500284+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "review",
-  "reasons": [
-   "trade-press story with no clear trucking keyword"
-  ],
-  "labels": [],
-  "kind": "review",
-  "sum_pending": false
  },
  {
   "id": "0c805a7171",
