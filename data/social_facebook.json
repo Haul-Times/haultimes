@@ -6951,7 +6951,8 @@
   "0a37f90aff": "skipped|importance 45 is below this platform's threshold (65)",
   "1459da209c": "skipped|minor item (news) or low-quality source",
   "b9ad67d80f": "skipped|importance 45 is below this platform's threshold (65)",
-  "e352bf2fe0": "skipped|importance 57 is below this platform's threshold (65)"
+  "e352bf2fe0": "skipped|importance 57 is below this platform's threshold (65)",
+  "961450e51c": "skipped|importance 45 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -14268,6 +14269,13 @@
    "title": "FMCSA Weighs Safety Vision Camera Mirror Exemption",
    "action": "skipped",
    "reason": "importance 57 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-01T02:11:36.902270+00:00",
+   "story_id": "961450e51c",
+   "title": "CHP targets unsafe truck drivers with special patrol cars",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
