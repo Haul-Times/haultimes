@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T13:31:07.118970+00:00",
+ "updated": "2026-12-01T13:41:04.428586+00:00",
  "hour_now": 8,
  "have_us": true,
  "have_ca": true,
@@ -12,9 +12,9 @@
    "south": {
     "wait": 0,
     "fast_wait": 5,
-    "lanes": "5",
+    "lanes": "4",
     "status": "no delay",
-    "updated": "At 7:00 am EST",
+    "updated": "At 8:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -107,7 +107,7 @@
      0,
      2,
      2,
-     7,
+     6,
      20,
      17,
      17,
@@ -235,11 +235,11 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 0,
+    "wait": 10,
     "fast_wait": null,
     "lanes": "4",
-    "status": "no delay",
-    "updated": "At 8:17 am EST",
+    "status": "delay",
+    "updated": "At 8:27 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -257,7 +257,7 @@
      3,
      4,
      6,
-     15,
+     14,
      11,
      2,
      0,
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 8:17 am EST",
+    "updated": "At 8:27 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -389,7 +389,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "08:21:19",
+    "updated": "08:31:23",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -764,7 +764,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "08:21:19",
+    "updated": "08:31:23",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "08:21:19",
+    "updated": "08:31:23",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1138,7 +1138,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-01 07:15 CST"
+    "updated": "2026-12-01 07:33 CST"
    },
    "usual": {
     "south": [
@@ -1300,7 +1300,7 @@
      7,
      12,
      23,
-     28,
+     29,
      26,
      28,
      23,
@@ -1357,7 +1357,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "05:21:20",
+    "updated": "05:31:23",
     "hours": "24 hrs/day"
    },
    "north": {
