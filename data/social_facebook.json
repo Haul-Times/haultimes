@@ -6949,7 +6949,8 @@
   "60969a2a98": "skipped|importance 45 is below this platform's threshold (65)",
   "99a008ae6d": "skipped|importance 50 is below this platform's threshold (65)",
   "0a37f90aff": "skipped|importance 45 is below this platform's threshold (65)",
-  "1459da209c": "skipped|minor item (news) or low-quality source"
+  "1459da209c": "skipped|minor item (news) or low-quality source",
+  "b9ad67d80f": "skipped|importance 45 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -14252,6 +14253,13 @@
    "title": "Watch a tractor trailer straddle an elevated highway divide after losing control on Thanksgiving",
    "action": "skipped",
    "reason": "minor item (news) or low-quality source"
+  },
+  {
+   "at": "2026-12-01T01:21:29.778148+00:00",
+   "story_id": "b9ad67d80f",
+   "title": "WTF IS WRONG WITH THESE TRUCK DRIVERS?! Writer: Sol",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
