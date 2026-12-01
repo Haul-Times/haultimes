@@ -7357,7 +7357,8 @@
   "ef0dc47c09": "queued|importance 67 (threshold 65), Industry, trade publication",
   "026f60fcb2": "skipped|importance 55 is below this platform's threshold (65)",
   "6daf1195f4": "skipped|importance 51 is below this platform's threshold (65)",
-  "163489e3cb": "skipped|minor item (announcement) or low-quality source"
+  "163489e3cb": "skipped|minor item (announcement) or low-quality source",
+  "2a9920b150": "skipped|importance 50 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -15101,6 +15102,13 @@
    "title": "Nebraska Rolls Out Human Trafficking Training for Hotels and Truckers",
    "action": "skipped",
    "reason": "minor item (announcement) or low-quality source"
+  },
+  {
+   "at": "2026-12-01T23:01:31.531171+00:00",
+   "story_id": "2a9920b150",
+   "title": "Trucking industry backs Waitematā Harbour tunnel plan",
+   "action": "skipped",
+   "reason": "importance 50 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
