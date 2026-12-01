@@ -7323,7 +7323,8 @@
   "1b51f941ad": "skipped|importance 50 is below this platform's threshold (65)",
   "bac9944455": "skipped|importance 50 is below this platform's threshold (65)",
   "495643cd2b": "skipped|importance 55 is below this platform's threshold (65)",
-  "3a7ebbe05e": "skipped|minor item (incident) or low-quality source"
+  "3a7ebbe05e": "skipped|minor item (incident) or low-quality source",
+  "84a5ea9e7d": "skipped|minor item (announcement) or low-quality source"
  },
  "decisions": [
   {
@@ -15025,6 +15026,13 @@
    "title": "VIDEO: Officers are just on a regular patrol when trucker behind them crashes and needs rescue",
    "action": "skipped",
    "reason": "minor item (incident) or low-quality source"
+  },
+  {
+   "at": "2026-12-01T21:31:29.975177+00:00",
+   "story_id": "84a5ea9e7d",
+   "title": "ODFL adds specialized, time-definite service in reach beyond LTL",
+   "action": "skipped",
+   "reason": "minor item (announcement) or low-quality source"
   }
  ],
  "visibility": {

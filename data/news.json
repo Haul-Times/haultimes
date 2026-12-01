@@ -1,5 +1,39 @@
 [
  {
+  "id": "84a5ea9e7d",
+  "slug": "odfl-adds-specialized-time-definite-service-in-reach-beyond-ltl-84a5ea9e7d",
+  "title": "ODFL adds specialized, time-definite service in reach beyond LTL",
+  "orig_title": "ODFL adds specialized, time-definite service in reach beyond LTL",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 45,
+  "source": "Journal of Commerce",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaFBVRnpWZy02UlVXN0FpLXVWV05IZ1UyNTNaVEQzLTYzOTdJNkRvMThYMS1TQWpxZUpudF8yVzFDVkdtWHpFOE5Hek9NcEFiMkZHSk9NVHlLMEVoTjlMSEVtU2xra25TcXI4T2ZDZGZTNDJCUk1OZWY4c1VORDFQd2VrOGVSdXVOUVdNUXJQaThOYlhCM25OcXhuSHpZMERz?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaFBVRnpWZy02UlVXN0FpLXVWV05IZ1UyNTNaVEQzLTYzOTdJNkRvMThYMS1TQWpxZUpudF8yVzFDVkdtWHpFOE5Hek9NcEFiMkZHSk9NVHlLMEVoTjlMSEVtU2xra25TcXI4T2ZDZGZTNDJCUk1OZWY4c1VORDFQd2VrOGVSdXVOUVdNUXJQaThOYlhCM25OcXhuSHpZMERz",
+  "snippet": "ODFL adds specialized, time-definite service in reach beyond LTL Journal of Commerce",
+  "published": "2026-12-01T21:23:00+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-01T21:31:06.100909+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "ok",
+  "reasons": [],
+  "labels": [
+   "Company announcement"
+  ],
+  "kind": "announcement",
+  "sum_pending": false,
+  "sum_tries": 1,
+  "pub_url": "https://www.joc.com/article/odfl-adds-specialized-time-definite-service-in-reach-beyond-ltl-6333201",
+  "source_note": "paywalled: excerpt only · 26 words",
+  "sum_done": true,
+  "sum_status": "excerpt too short to summarize"
+ },
+ {
   "id": "047c42e4d0",
   "slug": "augment-raises-100-million-to-expand-ai-agents-across-freight-and-dist-047c42e4d0",
   "title": "Augment raises $100 million to expand AI agents across freight and distribution",
@@ -112,7 +146,7 @@
   "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": true,
+  "sum_pending": false,
   "sum_tries": 3
  },
  {
@@ -479,7 +513,12 @@
   "reasons": [],
   "labels": [],
   "kind": "incident",
-  "sum_pending": true
+  "sum_pending": false,
+  "sum_tries": 1,
+  "pub_url": "https://cdllife.com/2026/video-officers-are-just-on-a-regular-patrol-when-trucker-behind-them-crashes-and-needs-rescue/?amp",
+  "source_note": "excerpt only · 27 words",
+  "sum_done": true,
+  "sum_status": "excerpt too short to summarize"
  },
  {
   "id": "a128b492dd",
@@ -771,7 +810,7 @@
   "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": true,
+  "sum_pending": false,
   "sum_tries": 3,
   "pub_url": "https://247wallst.com/investing/2026/12/01/old-dominion-freight-line-is-up-more-than-25-in-the-past-year-but-1000-from-five-years-ago-is-still-worth-less-than-1100/",
   "source_note": "ok · 865 words"
@@ -1736,8 +1775,10 @@
   "ai": false,
   "lang": "en",
   "source_type": "reporting",
-  "status": "ok",
-  "reasons": [],
+  "status": "duplicate",
+  "reasons": [
+   "same story as: ODFL adds specialized, time-definite service in reach beyond LTL"
+  ],
   "labels": [
    "Press release"
   ],
@@ -1746,7 +1787,8 @@
   "sum_tries": 1,
   "source_note": "publisher refused (403)",
   "sum_done": true,
-  "sum_status": "no source text (publisher refused (403))"
+  "sum_status": "no source text (publisher refused (403))",
+  "dup_of": "84a5ea9e7d"
  },
  {
   "id": "e8eb5e2011",
@@ -2572,6 +2614,35 @@
   ],
   "labels": [],
   "kind": "review",
+  "sum_pending": false
+ },
+ {
+  "id": "b40850c516",
+  "slug": "system-report-figs-finds-flexible-automation-prescription-for-fulfillm-b40850c516",
+  "title": "System Report: FIGS finds flexible automation prescription for fulfillment",
+  "orig_title": "System Report: FIGS finds flexible automation prescription for fulfillment",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "Modern Materials Handling",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVHd2SURzcy1MenVob1dZblR6azZQX1RYVDhNTExvVHMwSl9TbUNGaFhXY2FPeWltanJaZVJibVJOUWVrUDlydzhOeWZ4c29LNlh2ZXVsRW9CTnpXWEN6X2FoOE8tUHlqOU56Y29RSU8wbGIxc3ZmQnpDaGk0QllKeklyY2s1TkxyZFF3cE1VTUlnSjZkS1RadE5qVnZmbjAtb0NV?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVHd2SURzcy1MenVob1dZblR6azZQX1RYVDhNTExvVHMwSl9TbUNGaFhXY2FPeWltanJaZVJibVJOUWVrUDlydzhOeWZ4c29LNlh2ZXVsRW9CTnpXWEN6X2FoOE8tUHlqOU56Y29RSU8wbGIxc3ZmQnpDaGk0QllKeklyY2s1TkxyZFF3cE1VTUlnSjZkS1RadE5qVnZmbjAtb0NV",
+  "snippet": "System Report: FIGS finds flexible automation prescription for fulfillment Modern Materials Handling",
+  "published": "2026-12-01T14:00:00+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-01T21:31:06.100909+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
   "sum_pending": false
  },
  {
@@ -14285,35 +14356,6 @@
   "published": "2026-11-27T21:35:06+00:00",
   "date_known": true,
   "first_seen": "2026-11-27T21:41:03.381797+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "story about another country"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
- },
- {
-  "id": "1e269f2964",
-  "slug": "japan-s-recruitment-of-foreign-truck-drivers-at-just-4-of-goal-1e269f2964",
-  "title": "Japan's recruitment of foreign truck drivers at just 4% of goal",
-  "orig_title": "Japan's recruitment of foreign truck drivers at just 4% of goal",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "Nikkei Asia",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa0RPbWZZWjluLUN1LXc2aHZYdGVkMVRhM2Q4QUhpWWp6SkdCSHdfM1dXTnpwUWZNMnEzdEFxemg0VXhLbVpzUWo2RUlrZHdtdU5NS0JDNXFYYUN0NVZFcS12YWtJT05vUDQyUFJZbHczODBPZS0zelFTbldfN01Ed0dBWXdxWUFEYTMxNUtHTnIwTUZfdWxuMkJhaWFVdEpIQ1RNUzhkWVNraUJQSmg4dFBpWC0?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa0RPbWZZWjluLUN1LXc2aHZYdGVkMVRhM2Q4QUhpWWp6SkdCSHdfM1dXTnpwUWZNMnEzdEFxemg0VXhLbVpzUWo2RUlrZHdtdU5NS0JDNXFYYUN0NVZFcS12YWtJT05vUDQyUFJZbHczODBPZS0zelFTbldfN01Ed0dBWXdxWUFEYTMxNUtHTnIwTUZfdWxuMkJhaWFVdEpIQ1RNUzhkWVNraUJQSmg4dFBpWC0",
-  "snippet": "Japan's recruitment of foreign truck drivers at just 4% of goal Nikkei Asia",
-  "published": "2026-11-27T21:19:00+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-27T21:31:04.876150+00:00",
   "image": "",
   "ai": false,
   "lang": "en",
