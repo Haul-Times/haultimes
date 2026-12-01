@@ -5808,7 +5808,15 @@
    "edited": false,
    "wait_summary": false,
    "last_attempt_at": "2026-12-01T20:11:24.049991+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122115091977544428"
+   "post_url": "https://www.facebook.com/1476615495528085_122115091977544428",
+   "fb_check": {
+    "is_published": true,
+    "is_hidden": false,
+    "privacy": "EVERYONE",
+    "permalink": "https://www.facebook.com/122100287007544428/posts/122115091977544428",
+    "created": "2026-12-01T20:11:24+0000",
+    "at": "2026-12-01T20:21:35.551267+00:00"
+   }
   },
   "diesel-2026-11-30": {
    "story_id": "diesel-2026-11-30",
@@ -14943,13 +14951,13 @@
   }
  ],
  "visibility": {
-  "post": "1476615495528085_122115079803544428",
+  "post": "1476615495528085_122115091977544428",
   "is_published": true,
   "is_hidden": false,
   "privacy": "EVERYONE",
-  "permalink": "https://www.facebook.com/122100287007544428/posts/122115079803544428",
-  "created": "2026-12-01T19:21:25+0000",
-  "at": "2026-12-01T19:31:33.298606+00:00"
+  "permalink": "https://www.facebook.com/122100287007544428/posts/122115091977544428",
+  "created": "2026-12-01T20:11:24+0000",
+  "at": "2026-12-01T20:21:35.551267+00:00"
  },
  "promo_i": 4
 }
