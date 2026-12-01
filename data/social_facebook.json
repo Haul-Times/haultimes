@@ -6959,7 +6959,8 @@
   "416092380d": "skipped|importance 56 is below this platform's threshold (65)",
   "0f3b8f9145": "skipped|importance 45 is below this platform's threshold (65)",
   "ce54b52b8f": "skipped|importance 55 is below this platform's threshold (65)",
-  "c29f3a867a": "skipped|importance 45 is below this platform's threshold (65)"
+  "c29f3a867a": "skipped|importance 45 is below this platform's threshold (65)",
+  "22048622d1": "skipped|importance 55 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -14339,6 +14340,13 @@
    "title": "Non-domiciled drivers make new push to defeat FMCSA's CDL ban",
    "action": "expired",
    "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-01T14:01:50.219641+00:00",
+   "story_id": "22048622d1",
+   "title": "Trucking Tech Today: Overhaul, Teletrac Navman, and Geotab expand fleet safety and security technology",
+   "action": "skipped",
+   "reason": "importance 55 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
