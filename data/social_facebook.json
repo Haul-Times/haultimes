@@ -5567,14 +5567,14 @@
    "source": "FreightWaves",
    "dest": "https://haultimes.com/story/transportation-capacity-tightens-supply-chain-costs-surge-in-november-59e61064e9/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=59e61064e9",
    "caption": "Transportation capacity tightens, supply chain costs surge in November.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #Freight #FreightMarket #SupplyChain #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-01T14:11:33.400004+00:00",
    "published": "2026-12-01T13:55:44+00:00",
    "score": 93,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122115001455544428",
+   "posted_at": "2026-12-01T14:31:31.627008+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "Transportation capacity tightens, supply chain costs surge in November | HaulTimes",
@@ -5585,7 +5585,9 @@
    "reason": "importance 93 (threshold 65), Rates & Market, trade publication",
    "breaking": "breaking: importance 93, reported by a trade publication of record",
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-01T14:31:31.627008+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122115001455544428"
   }
  },
  "paused": null,
@@ -6094,6 +6096,10 @@
   {
    "at": "2026-11-30T22:41:51.236066+00:00",
    "msg": "posted 6fb45724af"
+  },
+  {
+   "at": "2026-12-01T14:31:31.627008+00:00",
+   "msg": "posted 59e61064e9"
   }
  ],
  "decided": {
@@ -6989,7 +6995,7 @@
   "ce54b52b8f": "skipped|importance 55 is below this platform's threshold (65)",
   "c29f3a867a": "skipped|importance 45 is below this platform's threshold (65)",
   "22048622d1": "skipped|importance 55 is below this platform's threshold (65)",
-  "59e61064e9": "queued|importance 93 (threshold 65), Rates & Market, trade publication"
+  "59e61064e9": "posted|breaking"
  },
  "decisions": [
   {
@@ -14383,6 +14389,13 @@
    "title": "Transportation capacity tightens, supply chain costs surge in November",
    "action": "queued",
    "reason": "importance 93 (threshold 65), Rates & Market, trade publication"
+  },
+  {
+   "at": "2026-12-01T14:31:31.627008+00:00",
+   "story_id": "59e61064e9",
+   "title": "Transportation capacity tightens, supply chain costs surge in November",
+   "action": "posted",
+   "reason": "breaking: importance 93, reported by a trade publication of record; waited 19 min in queue"
   }
  ],
  "visibility": {
