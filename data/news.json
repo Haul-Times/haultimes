@@ -24,7 +24,11 @@
   "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": true
+  "sum_pending": false,
+  "sum_tries": 1,
+  "source_note": "publisher refused (403)",
+  "sum_done": true,
+  "sum_status": "no source text (publisher refused (403))"
  },
  {
   "id": "cc575317f9",
@@ -53,7 +57,11 @@
    "Company announcement"
   ],
   "kind": "announcement",
-  "sum_pending": true
+  "sum_pending": false,
+  "sum_tries": 1,
+  "source_note": "publisher refused (403)",
+  "sum_done": true,
+  "sum_status": "no source text (publisher refused (403))"
  },
  {
   "id": "1576c0c244",
@@ -80,7 +88,11 @@
   "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": true
+  "sum_pending": false,
+  "sum_tries": 1,
+  "source_note": "publisher refused (403)",
+  "sum_done": true,
+  "sum_status": "no source text (publisher refused (403))"
  },
  {
   "id": "b5f02092d5",
@@ -107,7 +119,10 @@
   "reasons": [],
   "labels": [],
   "kind": "feature",
-  "sum_pending": true
+  "sum_pending": true,
+  "sum_tries": 1,
+  "pub_url": "https://wisevoter.com/world/us/2026/12/01/fmcsa-2026-road-safety-student-art-contest-winners",
+  "source_note": "ok · 412 words"
  },
  {
   "id": "0d67816bd3",
@@ -256,7 +271,7 @@
   "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": true,
+  "sum_pending": false,
   "sum_tries": 3,
   "pub_url": "https://www.moreno.senate.gov/newsroom/press-releases/moreno-urges-fbi-to-investigate-links-between-ohio-medicaid-fraud-trucking-and-cargo-theft/",
   "source_note": "ok · 1449 words"
@@ -2724,6 +2739,35 @@
   "status": "rejected",
   "reasons": [
    "music / entertainment"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
+  "id": "b5373043c7",
+  "slug": "this-is-a-siege-canadian-convoy-stirs-concern-as-republicans-in-us-off-b5373043c7",
+  "title": "'This is a siege': Canadian convoy stirs concern as Republicans in US offer support",
+  "orig_title": "'This is a siege': Canadian convoy stirs concern as Republicans in US offer support",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "KDBC",
+  "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQVU1UODhqVXloSWdWeVFzdUxVUl90dDdVS1VueXRpeDVwOG5sc0U4dHFLbjRKd3Vvd2M0UTREbmFkT185TXFBTFZuUml3Y1lOS0J3QjZBUzB4Qjc5TWs0RmFZQzh5d25EVW9Cb1AxOTgwVTFENmprai1paTZFNGhoWTlJa2Zzbmc5TTJRZ0JtNEEwVXB3dnpuR3BaZEQ1dURTVnIwVklRcGMwR1E4dUxjMHdWUy1QVTJoNzdTUWRKSEhNU0otNjJrVmpQQjIzVkZRLTIySWpIWl9FcTd4ZVgzWk9MbW9qMlJudlYxU2FmTFhPa0tURzJiTVVIVHVZQTdYTjlZb1hCUHJKWFIxa3NCSWJ4VV9JQUcwNkE?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQVU1UODhqVXloSWdWeVFzdUxVUl90dDdVS1VueXRpeDVwOG5sc0U4dHFLbjRKd3Vvd2M0UTREbmFkT185TXFBTFZuUml3Y1lOS0J3QjZBUzB4Qjc5TWs0RmFZQzh5d25EVW9Cb1AxOTgwVTFENmprai1paTZFNGhoWTlJa2Zzbmc5TTJRZ0JtNEEwVXB3dnpuR3BaZEQ1dURTVnIwVklRcGMwR1E4dUxjMHdWUy1QVTJoNzdTUWRKSEhNU0otNjJrVmpQQjIzVkZRLTIySWpIWl9FcTd4ZVgzWk9MbW9qMlJudlYxU2FmTFhPa0tURzJiTVVIVHVZQTdYTjlZb1hCUHJKWFIxa3NCSWJ4VV9JQUcwNkE",
+  "snippet": "'This is a siege': Canadian convoy stirs concern as Republicans in US offer support KDBC",
+  "published": "2026-12-01T07:08:21+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-01T18:31:09.913013+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
   ],
   "labels": [],
   "kind": "rejected",
@@ -14041,35 +14085,6 @@
   "source_note": "publisher refused (403)",
   "sum_done": true,
   "sum_status": "no source text (publisher refused (403))"
- },
- {
-  "id": "1d3891ae1f",
-  "slug": "live-kuwait-summons-iranian-envoy-over-drone-attack-tehran-denies-carr-1d3891ae1f",
-  "title": "Live - Kuwait summons Iranian envoy over drone attack Tehran denies carrying out",
-  "orig_title": "Live - Kuwait summons Iranian envoy over drone attack Tehran denies carrying out",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "Iran International",
-  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QSGNMZThLWmFoay1wNWFqWEZVdjRnOVAtQ2RmSFJVallkTWFxWE5oVWlXUF93MHByYlYyWWFMZEpTdEJkT2hpWm9GblNFdGpnU1lpaGF5Rl9RcFlMX1E?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QSGNMZThLWmFoay1wNWFqWEZVdjRnOVAtQ2RmSFJVallkTWFxWE5oVWlXUF93MHByYlYyWWFMZEpTdEJkT2hpWm9GblNFdGpnU1lpaGF5Rl9RcFlMX1E",
-  "snippet": "Live - Kuwait summons Iranian envoy over drone attack Tehran denies carrying out Iran International",
-  "published": "2026-11-27T16:27:21+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-27T18:31:05.815354+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "story about another country"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
  },
  {
   "id": "b92934b4a9",
