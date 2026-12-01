@@ -1,33 +1,4 @@
 {
- "diesel-2026-11-09": {
-  "title": "US & Canada diesel prices: week of November 9",
-  "desc": "US diesel averaged $6.13 a gallon for the week of November 9, down 17¢ from the week before, according to the US Energy Information Administration. Highest: California at $7.90. Lowest: Lower Atlantic at $5.69.",
-  "card": {
-   "type": "stat",
-   "kicker": "Diesel · week of Nov 9",
-   "big": "$6.13",
-   "label": "US average per gallon (US Energy Information Administration)",
-   "footer": "Weekly diesel prices · US & Canada",
-   "details": [
-    [
-     "Highest",
-     "California $7.90"
-    ],
-    [
-     "Lowest",
-     "Lower Atlantic $5.69"
-    ],
-    [
-     "Ontario",
-     "243.1¢/L"
-    ]
-   ],
-   "change": "17¢",
-   "dir": "down"
-  },
-  "target": "/freight-market/#fuel-h",
-  "created": "2026-11-10T18:01:20.585765+00:00"
- },
  "promo-20261113": {
   "title": "HaulTimes Freight Market: How's your market this week?",
   "desc": "How's your market this week? Tell us in one tap: Hot, Normal or Slow. Every answer adds to a live load-market map for the US and Canada. No name, no email.",
