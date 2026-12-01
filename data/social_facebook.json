@@ -7219,7 +7219,8 @@
   "7551a8b52e": "skipped|importance 55 is below this platform's threshold (65)",
   "df24535310": "skipped|minor item (event) or low-quality source",
   "ddb6193d65": "queued|importance 70 (threshold 65), Regulations, established outlet",
-  "38b8babda0": "skipped|minor item (news) or low-quality source"
+  "38b8babda0": "skipped|minor item (news) or low-quality source",
+  "e06d9e2054": "skipped|importance 55 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -14809,6 +14810,13 @@
    "title": "Old Dominion Freight Line Is Up More Than 25% in the Past Year, but $1,000 From Five Years Ago Is Still Worth Less Than $1,100",
    "action": "skipped",
    "reason": "minor item (news) or low-quality source"
+  },
+  {
+   "at": "2026-12-01T19:11:24.056220+00:00",
+   "story_id": "e06d9e2054",
+   "title": "Today’s Trucking December 2026",
+   "action": "skipped",
+   "reason": "importance 55 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
