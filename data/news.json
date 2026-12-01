@@ -25,7 +25,7 @@
   "labels": [],
   "kind": "news",
   "sum_pending": true,
-  "sum_tries": 1,
+  "sum_tries": 2,
   "pub_url": "https://autotalk.co.nz/trucking-industry-backs-waitemata-harbour-tunnel-plan/",
   "source_note": "ok · 687 words"
  },
@@ -14403,35 +14403,6 @@
   "status": "rejected",
   "reasons": [
    "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
- },
- {
-  "id": "3c28515d9c",
-  "slug": "ethiopia-ceasefire-reported-in-moyale-as-federal-forces-escort-300-ken-3c28515d9c",
-  "title": "Ethiopia : Ceasefire Reported in Moyale as Federal Forces Escort 300 Kenyan Trucks Across Border",
-  "orig_title": "Ethiopia : Ceasefire Reported in Moyale as Federal Forces Escort 300 Kenyan Trucks Across Border",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "Borkena",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaURqMks0ZUxKX2lrYXNvdjI2WjJKRkNGcWlnX29janhtVTMtTGhlMmFIMDliNmxhY2dXUWcyRkZPT0Zrek9fLWdhQ1VtWHNydktjd1liR1A3NjJMZjhvQkcxU1dMVUsxTi0zUmxIWF9qZURFWGhXUGY5TWxuMmlqYlBqZFZuamh2X0NOc3hlTldnSU9vcEtrWENRcWZ1X053SFpMbE1NQk5VQS1PdEc1N3VEaGJkQQ?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaURqMks0ZUxKX2lrYXNvdjI2WjJKRkNGcWlnX29janhtVTMtTGhlMmFIMDliNmxhY2dXUWcyRkZPT0Zrek9fLWdhQ1VtWHNydktjd1liR1A3NjJMZjhvQkcxU1dMVUsxTi0zUmxIWF9qZURFWGhXUGY5TWxuMmlqYlBqZFZuamh2X0NOc3hlTldnSU9vcEtrWENRcWZ1X053SFpMbE1NQk5VQS1PdEc1N3VEaGJkQQ",
-  "snippet": "Ethiopia : Ceasefire Reported in Moyale as Federal Forces Escort 300 Kenyan Trucks Across Border Borkena",
-  "published": "2026-11-27T22:56:19+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-27T23:01:06.324991+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "story about another country"
   ],
   "labels": [],
   "kind": "rejected",
