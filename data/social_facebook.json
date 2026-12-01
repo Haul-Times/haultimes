@@ -6947,7 +6947,9 @@
   "db1497d325": "queued|importance 82 (threshold 65), Regulations, established outlet",
   "b326aa80a7": "skipped|importance 50 is below this platform's threshold (65)",
   "60969a2a98": "skipped|importance 45 is below this platform's threshold (65)",
-  "99a008ae6d": "skipped|importance 50 is below this platform's threshold (65)"
+  "99a008ae6d": "skipped|importance 50 is below this platform's threshold (65)",
+  "0a37f90aff": "skipped|importance 45 is below this platform's threshold (65)",
+  "1459da209c": "skipped|minor item (news) or low-quality source"
  },
  "decisions": [
   {
@@ -14236,6 +14238,20 @@
    "title": "Christmas lights on your semi truck? Festive but could cost you a ticket.",
    "action": "skipped",
    "reason": "importance 50 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-01T00:31:32.814495+00:00",
+   "story_id": "0a37f90aff",
+   "title": "Freightos, Visa and American Airlines Push Cargo Payments Online",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-01T00:31:32.814495+00:00",
+   "story_id": "1459da209c",
+   "title": "Watch a tractor trailer straddle an elevated highway divide after losing control on Thanksgiving",
+   "action": "skipped",
+   "reason": "minor item (news) or low-quality source"
   }
  ],
  "visibility": {
