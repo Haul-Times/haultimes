@@ -31,6 +31,71 @@
   "sum_status": "no source text (publisher refused (403))"
  },
  {
+  "id": "4b9d53f9de",
+  "slug": "truckers-press-government-on-dec-1-for-35-baht-litre-diesel-4b9d53f9de",
+  "title": "Truckers press government on Dec 1 for 35-baht/litre diesel",
+  "orig_title": "Truckers press government on Dec 1 for 35-baht/litre diesel",
+  "summary": "",
+  "why": "",
+  "category": "fuel",
+  "region": "Other",
+  "importance": 45,
+  "source": "Nation Thailand",
+  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtSEJQZHpWaThMclBHY0dkd2ZKSmNQS3RITEJHcXZYYTZCZkxIclkwczBieVp6Q19VUHp3MEl0cnVPeEp1ZUFjbHQtZHJ5VFBqUnBxNFVBTkFXdjAzTkw5Q3NFSQ?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtSEJQZHpWaThMclBHY0dkd2ZKSmNQS3RITEJHcXZYYTZCZkxIclkwczBieVp6Q19VUHp3MEl0cnVPeEp1ZUFjbHQtZHJ5VFBqUnBxNFVBTkFXdjAzTkw5Q3NFSQ",
+  "snippet": "Truckers press government on Dec 1 for 35-baht/litre diesel Nation Thailand",
+  "published": "2026-12-01T06:01:00+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-01T06:41:01.632494+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "Claude judged it off-topic"
+  ],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": false,
+  "sum_tries": 1,
+  "pub_url": "https://www.nationthailand.com/news/politics/40074135",
+  "source_note": "ok · 979 words",
+  "sum_done": true,
+  "sum_status": "irrelevant",
+  "source_fp": "a0d002c5e734be90",
+  "source_scope": "full_article",
+  "sum_at": "2026-12-01T06:41:01.632494+00:00",
+  "sum_version": 1,
+  "sum_model": "claude-haiku-5-5",
+  "sum_evidence": [
+   {
+    "sentence": "1",
+    "quote": "staged a truck convoy in Bangkok on December 1, 2026"
+   },
+   {
+    "sentence": "2",
+    "quote": "described the convoy around the Ratchadaphisek ring road as an initial mobilisation on the outskirts"
+   },
+   {
+    "sentence": "3",
+    "quote": "feeble government"
+   },
+   {
+    "sentence": "4",
+    "quote": "On October 28, the the Cabinet resolved to give a B20 excise reduction"
+   },
+   {
+    "sentence": "5",
+    "quote": "Thongyoo put B20 consumption at 4 million litres a day, up from 3 million"
+   }
+  ],
+  "sum_problems": [],
+  "ai_category": "fuel",
+  "ai_importance": 12,
+  "ai_relevant": false
+ },
+ {
   "id": "a1571d0fd7",
   "slug": "iran-s-road-to-ruin-a1571d0fd7",
   "title": "Iran's Road to Ruin",
