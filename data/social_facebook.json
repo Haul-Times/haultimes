@@ -6955,7 +6955,9 @@
   "961450e51c": "skipped|importance 45 is below this platform's threshold (65)",
   "7794663e1d": "skipped|minor item (incident) or low-quality source",
   "36675f5247": "skipped|importance 45 is below this platform's threshold (65)",
-  "840801a288": "skipped|minor item (news) or low-quality source"
+  "840801a288": "skipped|minor item (news) or low-quality source",
+  "416092380d": "skipped|importance 56 is below this platform's threshold (65)",
+  "0f3b8f9145": "skipped|importance 45 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -14300,6 +14302,20 @@
    "title": "Where Does Your Fleet Stand?",
    "action": "skipped",
    "reason": "minor item (news) or low-quality source"
+  },
+  {
+   "at": "2026-12-01T08:11:32.886602+00:00",
+   "story_id": "416092380d",
+   "title": "Construction - Small US trucking firms scramble to survive mounting diesel costs",
+   "action": "skipped",
+   "reason": "importance 56 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-01T08:11:32.886602+00:00",
+   "story_id": "0f3b8f9145",
+   "title": "Co-op Electric Truck Trial Tests Store Delivery Routes",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
