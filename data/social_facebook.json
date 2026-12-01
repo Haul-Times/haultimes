@@ -5656,7 +5656,15 @@
    "house": "promo",
    "reason": "HaulTimes update: promo",
    "last_attempt_at": "2026-12-01T16:21:20.913906+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122115025923544428"
+   "post_url": "https://www.facebook.com/1476615495528085_122115025923544428",
+   "fb_check": {
+    "is_published": true,
+    "is_hidden": false,
+    "privacy": "EVERYONE",
+    "permalink": "https://www.facebook.com/122100287007544428/posts/122115025923544428",
+    "created": "2026-12-01T16:21:20+0000",
+    "at": "2026-12-01T16:31:35.172337+00:00"
+   }
   }
  },
  "paused": null,
@@ -7086,7 +7094,8 @@
   "0e106c92b7": "skipped|minor item (press_release) or low-quality source",
   "promo-20261201": "posted|HaulTimes update",
   "129abb0a6e": "skipped|importance 55 is below this platform's threshold (65)",
-  "39103c7f4b": "skipped|minor item (announcement) or low-quality source"
+  "39103c7f4b": "skipped|minor item (announcement) or low-quality source",
+  "bdf8370757": "skipped|importance 55 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -14571,16 +14580,23 @@
    "title": "Freight Market reminder",
    "action": "posted",
    "reason": "HaulTimes update: promo; waited 39 min in queue"
+  },
+  {
+   "at": "2026-12-01T16:31:35.172337+00:00",
+   "story_id": "bdf8370757",
+   "title": "Trucking Tech: AI Monitoring, Trimble Updates & Apps",
+   "action": "skipped",
+   "reason": "importance 55 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
-  "post": "1476615495528085_122115013737544428",
+  "post": "1476615495528085_122115025923544428",
   "is_published": true,
   "is_hidden": false,
   "privacy": "EVERYONE",
-  "permalink": "https://www.facebook.com/122100287007544428/posts/122115013737544428",
-  "created": "2026-12-01T15:31:45+0000",
-  "at": "2026-12-01T15:41:28.240856+00:00"
+  "permalink": "https://www.facebook.com/122100287007544428/posts/122115025923544428",
+  "created": "2026-12-01T16:21:20+0000",
+  "at": "2026-12-01T16:31:35.172337+00:00"
  },
  "promo_i": 4
 }
