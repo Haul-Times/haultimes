@@ -5558,6 +5558,34 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "59e61064e9": {
+   "story_id": "59e61064e9",
+   "title": "Transportation capacity tightens, supply chain costs surge in November",
+   "url_key": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWVA1WWJfWUR0V3l2MFN3aUVwRVZFWDNvVjczUElHcGRyZ0x1Y3dDSno5V094anNXT2lpZzlNTk01dTN4U3ItX2hBODZ6aEVuYWI2a2xua0poTmdrenRWZmFFYm00YnhGVFZuME83V3JqWXo4Smt1Q1pPOGhVaGpHTkRxbUhTcTF0T0tFVUtxMkVUUV94NEpZQXg2b3ZwMncxRVNMQkNBcjVEdw",
+   "category": "rates",
+   "source": "FreightWaves",
+   "dest": "https://haultimes.com/story/transportation-capacity-tightens-supply-chain-costs-surge-in-november-59e61064e9/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=59e61064e9",
+   "caption": "Transportation capacity tightens, supply chain costs surge in November.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #Freight #FreightMarket #SupplyChain #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-01T14:11:33.400004+00:00",
+   "published": "2026-12-01T13:55:44+00:00",
+   "score": 93,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Transportation capacity tightens, supply chain costs surge in November | HaulTimes",
+    "og:description": "Reported by FreightWaves. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/b63ba2a083.png",
+    "og:url": "https://haultimes.com/story/transportation-capacity-tightens-supply-chain-costs-surge-in-november-59e61064e9/"
+   },
+   "reason": "importance 93 (threshold 65), Rates & Market, trade publication",
+   "breaking": "breaking: importance 93, reported by a trade publication of record",
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -6960,7 +6988,8 @@
   "0f3b8f9145": "skipped|importance 45 is below this platform's threshold (65)",
   "ce54b52b8f": "skipped|importance 55 is below this platform's threshold (65)",
   "c29f3a867a": "skipped|importance 45 is below this platform's threshold (65)",
-  "22048622d1": "skipped|importance 55 is below this platform's threshold (65)"
+  "22048622d1": "skipped|importance 55 is below this platform's threshold (65)",
+  "59e61064e9": "queued|importance 93 (threshold 65), Rates & Market, trade publication"
  },
  "decisions": [
   {
@@ -14347,6 +14376,13 @@
    "title": "Trucking Tech Today: Overhaul, Teletrac Navman, and Geotab expand fleet safety and security technology",
    "action": "skipped",
    "reason": "importance 55 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-01T14:11:33.400004+00:00",
+   "story_id": "59e61064e9",
+   "title": "Transportation capacity tightens, supply chain costs surge in November",
+   "action": "queued",
+   "reason": "importance 93 (threshold 65), Rates & Market, trade publication"
   }
  ],
  "visibility": {

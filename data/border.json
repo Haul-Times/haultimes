@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T14:01:06.120643+00:00",
+ "updated": "2026-12-01T14:11:04.044132+00:00",
  "hour_now": 9,
  "have_us": true,
  "have_ca": true,
@@ -108,7 +108,7 @@
      2,
      2,
      6,
-     19,
+     18,
      17,
      17,
      23,
@@ -239,13 +239,13 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 8:47 am EST",
+    "updated": "At 9:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 15,
-    "status": "15 minutes",
-    "updated": "2026-12-01 08:40 EST"
+    "wait": 1,
+    "status": "1 minute",
+    "updated": "2026-12-01 09:00 EST"
    },
    "usual": {
     "south": [
@@ -258,7 +258,7 @@
      4,
      6,
      14,
-     10,
+     9,
      2,
      0,
      1,
@@ -314,13 +314,13 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 8:47 am EST",
+    "updated": "At 9:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 4,
-    "status": "4 minutes",
-    "updated": "2026-12-01 08:40 EST"
+    "wait": 2,
+    "status": "2 minutes",
+    "updated": "2026-12-01 09:00 EST"
    },
    "usual": {
     "south": [
@@ -389,7 +389,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "08:56:27",
+    "updated": "09:06:27",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -689,7 +689,7 @@
     "fast_wait": 0,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 8:00 am EST",
+    "updated": "At 9:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -764,7 +764,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "08:56:27",
+    "updated": "09:06:28",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -914,7 +914,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 8:00 am EST",
+    "updated": "At 9:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "08:56:27",
+    "updated": "09:06:28",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1060,11 +1060,11 @@
    "ports": "Pembina, ND ↔ Emerson, MB",
    "region": "pra",
    "south": {
-    "wait": 0,
+    "wait": 10,
     "fast_wait": null,
     "lanes": "1",
-    "status": "no delay",
-    "updated": "At 7:00 am CST",
+    "status": "delay",
+    "updated": "At 8:00 am CST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1083,7 +1083,7 @@
      0,
      2,
      0,
-     21,
+     20,
      29,
      18,
      13,
@@ -1207,7 +1207,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 6:00 am MST",
+    "updated": "At 7:00 am MST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1226,7 +1226,7 @@
      0,
      0,
      0,
-     16,
+     14,
      20,
      20,
      20,
@@ -1278,17 +1278,17 @@
    "ports": "Blaine, WA ↔ Surrey, BC",
    "region": "bc",
    "south": {
-    "wait": 50,
+    "wait": 45,
     "fast_wait": null,
-    "lanes": "1",
+    "lanes": "2",
     "status": "delay",
-    "updated": "At 5:00 am PST",
+    "updated": "At 6:00 am PST",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": 5,
     "status": "5 minutes",
-    "updated": "2026-12-01 06:40 PDT"
+    "updated": "2026-12-01 07:00 PDT"
    },
    "usual": {
     "south": [
@@ -1301,7 +1301,7 @@
      12,
      23,
      30,
-     28,
+     29,
      28,
      23,
      14,
@@ -1357,13 +1357,13 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "05:56:27",
+    "updated": "06:06:28",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-01 06:40 PDT"
+    "updated": "2026-12-01 07:00 PDT"
    },
    "usual": {
     "south": [
