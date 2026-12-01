@@ -58,6 +58,64 @@
   "sum_pending": false
  },
  {
+  "id": "36675f5247",
+  "slug": "41-cent-per-gallon-gas-tax-returns-in-north-carolina-car-owners-trucke-36675f5247",
+  "title": "41-cent-per-gallon gas tax returns in North Carolina, car owners, truckers fill up ahead of expiration time",
+  "orig_title": "41-cent-per-gallon gas tax returns in North Carolina, car owners, truckers fill up ahead of expiration time",
+  "summary": "North Carolina's temporary suspension of its gas tax ends at midnight Monday, and the state's 41-cent-per-gallon tax returns Tuesday. Drivers across the Triangle lined up at stations Monday night, and the average price was about $2.88 per gallon, compared with about $3.44 a month earlier. Lawrence Carpenter, owner of C-Tran Trucking, said the suspension helped his diesel-fueled trucks, which he said had been costing nearly $450 a day in fuel per truck before it began. He said the tax's return will cut into profits because other costs remain high.",
+  "why": "",
+  "category": "fuel",
+  "region": "US",
+  "importance": 45,
+  "source": "ABC11 News",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTjh4SkN2SG9PZXJZQjRGdzBWWkNyOG9yV2p0bFRUbU5lQXlrS255S3g4UWttSHdLODhXd09qRmxGV2s4ZkhJT2hwcU0xQ3djLU12eE1UWlhnZDg4TUhMZW8xeURucGZ5aDEzdXJOMWU0S1RGOS1QMVhrQjZZLUtSbFBMdE1rWjdWdlIzTFo5cWJCa3Z2Q3VDckRIendVeUt3bE9YZzBEZ29kaHk4bUFpMzEzUmdBRVgxTzBWaW0tbHM0cDTSAcgBQVVfeXFMTmNSZWszMU5BTHg4LU5RajZLOFVhWmZ1YndROVpjZTU1cG9UbDk4bG8tWEpKSEtQOEZ4NmxXYktBemR4Ym5UelJGTkpOVENKcTVFTDd5c0p2YVJlZ2VKZF9HWHMyOW4xSjV2eERRZmpocEVvU2MyWnhPSzBlWjVCVUFQckNVMS00b0F0aVFTeWVMWl85MG1ZQk5PZGpWbGtOVm5LZTh2Zy1TTGlZUENiX2lsMXBqVFNwQ3FJUk9JbzFMSXFTZk1lUDY?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTjh4SkN2SG9PZXJZQjRGdzBWWkNyOG9yV2p0bFRUbU5lQXlrS255S3g4UWttSHdLODhXd09qRmxGV2s4ZkhJT2hwcU0xQ3djLU12eE1UWlhnZDg4TUhMZW8xeURucGZ5aDEzdXJOMWU0S1RGOS1QMVhrQjZZLUtSbFBMdE1rWjdWdlIzTFo5cWJCa3Z2Q3VDckRIendVeUt3bE9YZzBEZ29kaHk4bUFpMzEzUmdBRVgxTzBWaW0tbHM0cDTSAcgBQVVfeXFMTmNSZWszMU5BTHg4LU5RajZLOFVhWmZ1YndROVpjZTU1cG9UbDk4bG8tWEpKSEtQOEZ4NmxXYktBemR4Ym5UelJGTkpOVENKcTVFTDd5c0p2YVJlZ2VKZF9HWHMyOW4xSjV2eERRZmpocEVvU2MyWnhPSzBlWjVCVUFQckNVMS00b0F0aVFTeWVMWl85MG1ZQk5PZGpWbGtOVm5LZTh2Zy1TTGlZUENiX2lsMXBqVFNwQ3FJUk9JbzFMSXFTZk1lUDY",
+  "snippet": "41-cent-per-gallon gas tax returns in North Carolina, car owners, truckers fill up ahead of expiration time ABC11 News",
+  "published": "2026-12-01T04:29:24+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-01T06:21:10.299290+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "ok",
+  "reasons": [],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": false,
+  "sum_tries": 1,
+  "pub_url": "https://abc11.com/post/41-cent-gallon-gas-tax-returns-north-carolina-car-owners-truckers-fill-ahead-expiration-time/20105194/",
+  "source_note": "ok · 342 words",
+  "sum_done": true,
+  "sum_status": "published",
+  "source_fp": "70ab39ad4444a366",
+  "source_scope": "full_article",
+  "sum_at": "2026-12-01T06:21:10.299290+00:00",
+  "sum_version": 1,
+  "sum_model": "claude-haiku-5-5",
+  "sum_evidence": [
+   {
+    "sentence": "1",
+    "quote": "The state's 41-cent-per-gallon gas tax returns Tuesday."
+   },
+   {
+    "sentence": "2",
+    "quote": "Drivers are paying an average of about $2.88 per gallon."
+   },
+   {
+    "sentence": "3",
+    "quote": "paying nearly $450 a day for fuel costs for each truck"
+   },
+   {
+    "sentence": "4",
+    "quote": "the return of the gas tax will cut into the company's profits"
+   }
+  ],
+  "sum_problems": [],
+  "ai_category": "fuel",
+  "ai_importance": 55
+ },
+ {
   "id": "9db6cdf0ea",
   "slug": "minister-seeks-greater-economic-opportunities-for-women-9db6cdf0ea",
   "title": "Minister Seeks Greater Economic Opportunities For Women",
@@ -12576,35 +12634,6 @@
   "source_note": "publisher refused (403)",
   "sum_done": true,
   "sum_status": "no source text (publisher refused (403))"
- },
- {
-  "id": "fae07d353e",
-  "slug": "lithuania-visa-changes-what-african-truck-drivers-need-to-know-fae07d353e",
-  "title": "Lithuania Visa Changes: What African Truck Drivers Need To Know",
-  "orig_title": "Lithuania Visa Changes: What African Truck Drivers Need To Know",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "SA Trucker",
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9TaHBaSUx5dkFDa21pRzZQc0I2blU0dlFUT0ktbGlJSzJWSTdmem50Y3lkNTEzMm5YMnl4bWtvZWxWeTVRVG5zR3dpU2w5R0RFQm5DcWJKdTd3VF84VjRUTkw1cllPSFlCOEcxQlY3UkcxQkc5Q3k5VWxYRjB0QdIBfkFVX3lxTE9TaHBaSUx5dkFDa21pRzZQc0I2blU0dlFUT0ktbGlJSzJWSTdmem50Y3lkNTEzMm5YMnl4bWtvZWxWeTVRVG5zR3dpU2w5R0RFQm5DcWJKdTd3VF84VjRUTkw1cllPSFlCOEcxQlY3UkcxQkc5Q3k5VWxYRjB0QQ?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9TaHBaSUx5dkFDa21pRzZQc0I2blU0dlFUT0ktbGlJSzJWSTdmem50Y3lkNTEzMm5YMnl4bWtvZWxWeTVRVG5zR3dpU2w5R0RFQm5DcWJKdTd3VF84VjRUTkw1cllPSFlCOEcxQlY3UkcxQkc5Q3k5VWxYRjB0QdIBfkFVX3lxTE9TaHBaSUx5dkFDa21pRzZQc0I2blU0dlFUT0ktbGlJSzJWSTdmem50Y3lkNTEzMm5YMnl4bWtvZWxWeTVRVG5zR3dpU2w5R0RFQm5DcWJKdTd3VF84VjRUTkw1cllPSFlCOEcxQlY3UkcxQkc5Q3k5VWxYRjB0QQ",
-  "snippet": "Lithuania Visa Changes: What African Truck Drivers Need To Know SA Trucker",
-  "published": "2026-11-27T04:02:00+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-27T06:11:06.392955+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "non-North American source"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
  },
  {
   "id": "2ec104765a",

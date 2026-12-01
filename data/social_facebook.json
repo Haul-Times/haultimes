@@ -6953,7 +6953,8 @@
   "b9ad67d80f": "skipped|importance 45 is below this platform's threshold (65)",
   "e352bf2fe0": "skipped|importance 57 is below this platform's threshold (65)",
   "961450e51c": "skipped|importance 45 is below this platform's threshold (65)",
-  "7794663e1d": "skipped|minor item (incident) or low-quality source"
+  "7794663e1d": "skipped|minor item (incident) or low-quality source",
+  "36675f5247": "skipped|importance 45 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -14284,6 +14285,13 @@
    "title": "Two box truck drivers injured in Walford crash",
    "action": "skipped",
    "reason": "minor item (incident) or low-quality source"
+  },
+  {
+   "at": "2026-12-01T06:21:49.553956+00:00",
+   "story_id": "36675f5247",
+   "title": "41-cent-per-gallon gas tax returns in North Carolina, car owners, truckers fill up ahead of expiration time",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
