@@ -1,5 +1,34 @@
 [
  {
+  "id": "a128b492dd",
+  "slug": "fedex-orders-16-boeing-777-freighter-aircraft-to-replace-md-11s-a128b492dd",
+  "title": "FedEx orders 16 Boeing 777 freighter aircraft to replace MD-11s",
+  "orig_title": "FedEx orders 16 Boeing 777 freighter aircraft to replace MD-11s",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "FreightWaves",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTTQyTkpzNFllVXo5djN6ZXBOa2U2ekJhazV6c2RSUHJYMHp2d2lIMy15UDF1andaSzhSbllZa0ZhYzVZR0hjWlQ2bHFVR2tXSW41OVdLZjgyUmhMM3BHQnVhSUI1bjRKM1lYWHl5V05XMTluOW9UZEZibnpiWi1PN05zSUhaRF9FVGZyT2VidWp0dlBP?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTTQyTkpzNFllVXo5djN6ZXBOa2U2ekJhazV6c2RSUHJYMHp2d2lIMy15UDF1andaSzhSbllZa0ZhYzVZR0hjWlQ2bHFVR2tXSW41OVdLZjgyUmhMM3BHQnVhSUI1bjRKM1lYWHl5V05XMTluOW9UZEZibnpiWi1PN05zSUhaRF9FVGZyT2VidWp0dlBP",
+  "snippet": "FedEx orders 16 Boeing 777 freighter aircraft to replace MD-11s FreightWaves",
+  "published": "2026-12-01T19:26:49+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-01T19:51:05.699670+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "ocean/air freight with no North American trucking link"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
   "id": "06969df022",
   "slug": "upcoming-navigating-the-2027-freight-outlook-with-ata-s-bob-costello-06969df022",
   "title": "UPCOMING | Navigating the 2027 Freight Outlook with ATA's Bob Costello",
@@ -383,7 +412,7 @@
   "labels": [],
   "kind": "news",
   "sum_pending": true,
-  "sum_tries": 1,
+  "sum_tries": 2,
   "pub_url": "https://cdllife.com/2026/ohio-senator-demands-fbi-investigate-link-between-shady-trucking-companies-cargo-theft-and-medicaid-fraud/",
   "source_note": "ok · 1565 words"
  },
