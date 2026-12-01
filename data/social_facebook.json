@@ -7358,7 +7358,9 @@
   "026f60fcb2": "skipped|importance 55 is below this platform's threshold (65)",
   "6daf1195f4": "skipped|importance 51 is below this platform's threshold (65)",
   "163489e3cb": "skipped|minor item (announcement) or low-quality source",
-  "2a9920b150": "skipped|importance 50 is below this platform's threshold (65)"
+  "2a9920b150": "skipped|importance 50 is below this platform's threshold (65)",
+  "f5f06b8327": "skipped|importance 56 is below this platform's threshold (65)",
+  "2bf7db1602": "skipped|minor item (announcement) or low-quality source"
  },
  "decisions": [
   {
@@ -15109,6 +15111,20 @@
    "title": "Trucking industry backs Waitematā Harbour tunnel plan",
    "action": "skipped",
    "reason": "importance 50 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-01T23:41:28.241652+00:00",
+   "story_id": "f5f06b8327",
+   "title": "Ohio Turnpike says 387 ‘rogue’ trucking companies owe nearly $6.6 million in unpaid tolls",
+   "action": "skipped",
+   "reason": "importance 56 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-01T23:41:28.241652+00:00",
+   "story_id": "2bf7db1602",
+   "title": "Kuebix AI Adds Routing Rules and Automated Truckload Tendering",
+   "action": "skipped",
+   "reason": "minor item (announcement) or low-quality source"
   }
  ],
  "visibility": {
