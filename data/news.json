@@ -153,6 +153,71 @@
   "sum_status": "excerpt too short to summarize"
  },
  {
+  "id": "d77e1bb7af",
+  "slug": "heavy-truck-drivers-decry-poor-welfare-stress-as-road-accidents-rise-d77e1bb7af",
+  "title": "Heavy Truck Drivers Decry Poor Welfare, Stress as Road Accidents Rise",
+  "orig_title": "Heavy Truck Drivers Decry Poor Welfare, Stress as Road Accidents Rise",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "Other",
+  "importance": 45,
+  "source": "Nilepost",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVW5HZjZXXzNIVlNTYTFwcXFlQ0l3WTc1QnJqRGdFdWVpNm5CbDhVc05uRHE4bUg0OWtaY2RwcGJNYThiaXBnSEJTZ2NxQ0hqSURtSUdCZno5b1Q4RjhXLVZ5YTE3NnA0QWZHWEdoVEVNeG9OdDljWWdXbWZtbU1odFRjaFFrdnc5X21CV3drVVVnNUc5dmlwNXJxbHcxYnRBYlpJbnBR0gGuAUFVX3lxTE91bEU0RUsxSVhEdk91OEoydTdMMF9kRkxBMzJCSXdJbFNpY0lld3pYcXBxTXNYSGN6Vk02dkNWWXJ3LUhYVnJvU1otMGhMWEZwMENIbUd3RnB6RVlSZEFnREpzVDhUWi1rX3hreDBKWGZZVmhLOHdSRHZUcF9iaGNmc2pQWnRUY3dsUk5pSGtnT1RZbW5ZcDJLQS16djNfYXh6UGNmLUJmV0wxZ1o2Zw?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVW5HZjZXXzNIVlNTYTFwcXFlQ0l3WTc1QnJqRGdFdWVpNm5CbDhVc05uRHE4bUg0OWtaY2RwcGJNYThiaXBnSEJTZ2NxQ0hqSURtSUdCZno5b1Q4RjhXLVZ5YTE3NnA0QWZHWEdoVEVNeG9OdDljWWdXbWZtbU1odFRjaFFrdnc5X21CV3drVVVnNUc5dmlwNXJxbHcxYnRBYlpJbnBR0gGuAUFVX3lxTE91bEU0RUsxSVhEdk91OEoydTdMMF9kRkxBMzJCSXdJbFNpY0lld3pYcXBxTXNYSGN6Vk02dkNWWXJ3LUhYVnJvU1otMGhMWEZwMENIbUd3RnB6RVlSZEFnREpzVDhUWi1rX3hreDBKWGZZVmhLOHdSRHZUcF9iaGNmc2pQWnRUY3dsUk5pSGtnT1RZbW5ZcDJLQS16djNfYXh6UGNmLUJmV0wxZ1o2Zw",
+  "snippet": "Heavy Truck Drivers Decry Poor Welfare, Stress as Road Accidents Rise Nilepost",
+  "published": "2026-12-01T07:18:14+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-01T08:51:05.320988+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "Claude judged it off-topic"
+  ],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": false,
+  "sum_tries": 1,
+  "pub_url": "https://nilepost.co.ug/news/392058/heavy-truck-drivers-decry-poor-welfare-stress-as-road-accidents-rise",
+  "source_note": "ok · 341 words",
+  "sum_done": true,
+  "sum_status": "irrelevant",
+  "source_fp": "0cd0478cc179daf8",
+  "source_scope": "full_article",
+  "sum_at": "2026-12-01T08:51:05.320988+00:00",
+  "sum_version": 1,
+  "sum_model": "claude-haiku-5-5",
+  "sum_evidence": [
+   {
+    "sentence": "1",
+    "quote": "Heavy truck drivers in Uganda have raised concerns over poor working conditions"
+   },
+   {
+    "sentence": "2",
+    "quote": "social neglect and discrimination remain among the industry's major challenges"
+   },
+   {
+    "sentence": "3",
+    "quote": "partly to the stress and anxiety associated with poor working conditions"
+   },
+   {
+    "sentence": "4",
+    "quote": "deaths of Ugandan truck drivers in neighbouring countries"
+   },
+   {
+    "sentence": "5",
+    "quote": "looking forward to government intervention to improve drivers' welfare"
+   }
+  ],
+  "sum_problems": [],
+  "ai_category": "drivers",
+  "ai_importance": 8,
+  "ai_relevant": false
+ },
+ {
   "id": "e4a346cd12",
   "slug": "why-poach-me-exists-when-orders-surge-the-warehouse-workers-employers-e4a346cd12",
   "title": "Why Poach Me Exists: When Orders Surge, the Warehouse Workers Employers Trust Are Already Stacking Shelves Somewhere Else",
