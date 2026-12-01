@@ -358,6 +358,36 @@
   "sum_status": "no source text (publisher refused (403))"
  },
  {
+  "id": "d2fb901e80",
+  "slug": "ohio-senator-demands-fbi-investigate-link-between-shady-trucking-compa-d2fb901e80",
+  "title": "Ohio Senator demands FBI investigate link between shady trucking companies, cargo theft, and Medicaid fraud",
+  "orig_title": "Ohio Senator demands FBI investigate link between shady trucking companies, cargo theft, and Medicaid fraud",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 62,
+  "source": "CDLLife",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVWFUbmptUEE4VTJwb3JLZU01VUpkZzRxc0k3R2JWVTJlS3NvMWFqNlJkM0JmTW5NaERQM3UxU0JVT25VTElYQVRfbHM3dXlIOEl3bkVrc0RRR3htdnFKcGczWnM0ODdYR2xicWNEcjZ3NEtxUXFYaEZ3RTd0djJHNnNTb3ZWZURzbnJBMEtSdGdNZ2x5N253bzZBNFhOVlYxUDQ1QnZMRmxIQVNaRWtJYldISGhqNVlDZk5yOElQa3JWRW1CdDZZRUptWQ?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVWFUbmptUEE4VTJwb3JLZU01VUpkZzRxc0k3R2JWVTJlS3NvMWFqNlJkM0JmTW5NaERQM3UxU0JVT25VTElYQVRfbHM3dXlIOEl3bkVrc0RRR3htdnFKcGczWnM0ODdYR2xicWNEcjZ3NEtxUXFYaEZ3RTd0djJHNnNTb3ZWZURzbnJBMEtSdGdNZ2x5N253bzZBNFhOVlYxUDQ1QnZMRmxIQVNaRWtJYldISGhqNVlDZk5yOElQa3JWRW1CdDZZRUptWQ",
+  "snippet": "Ohio Senator demands FBI investigate link between shady trucking companies, cargo theft, and Medicaid fraud CDLLife",
+  "published": "2026-12-01T17:53:51+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-01T19:41:05.452928+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "ok",
+  "reasons": [],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": true,
+  "sum_tries": 1,
+  "pub_url": "https://cdllife.com/2026/ohio-senator-demands-fbi-investigate-link-between-shady-trucking-companies-cargo-theft-and-medicaid-fraud/",
+  "source_note": "ok · 1565 words"
+ },
+ {
   "id": "e06d9e2054",
   "slug": "today-s-trucking-december-2026-e06d9e2054",
   "title": "Today’s Trucking December 2026",
@@ -587,14 +617,17 @@
   "ai": false,
   "lang": "en",
   "source_type": "reporting",
-  "status": "ok",
-  "reasons": [],
+  "status": "duplicate",
+  "reasons": [
+   "same story as: Ohio Senator demands FBI investigate link between shady trucking companies, cargo theft, a"
+  ],
   "labels": [],
   "kind": "news",
   "sum_pending": false,
   "sum_tries": 3,
   "pub_url": "https://www.moreno.senate.gov/newsroom/press-releases/moreno-urges-fbi-to-investigate-links-between-ohio-medicaid-fraud-trucking-and-cargo-theft/",
-  "source_note": "ok · 1449 words"
+  "source_note": "ok · 1449 words",
+  "dup_of": "d2fb901e80"
  },
  {
   "id": "0cf5a5a563",
@@ -1389,8 +1422,10 @@
   "ai": false,
   "lang": "en",
   "source_type": "reporting",
-  "status": "ok",
-  "reasons": [],
+  "status": "duplicate",
+  "reasons": [
+   "same story as: Ohio Senator demands FBI investigate link between shady trucking companies, cargo theft, a"
+  ],
   "labels": [],
   "kind": "news",
   "sum_pending": false,
@@ -1440,7 +1475,8 @@
   "ai_importance": 55,
   "sum_v4": true,
   "ai_category": "other",
-  "sum_v3": true
+  "sum_v3": true,
+  "dup_of": "d2fb901e80"
  },
  {
   "id": "9f9d8c2cc5",
@@ -15083,35 +15119,6 @@
   "sum_problems": [],
   "ai_category": "drivers",
   "ai_importance": 22
- },
- {
-  "id": "e0e10e6fff",
-  "slug": "trump-e0e10e6fff",
-  "title": "Trump",
-  "orig_title": "Trump",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "The Grand Junction Daily Sentinel",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZGgwMTdfTm1xTTdGc0lBY0dOYjN4UFF5YjlNZjNMXzBSRFlTNW0yNDFKSDV6WWZPU29qcmQyaVkzbkVMOWdMLVZQNW12MWpqSTc3OE5EX0VBVy1HZGZLc0RFenVrVGgweWEwZWtnNG9HRWl1REVyQ09QLWdrdkkycVV5bU9UNWNxQmVfUXJXSVZDQQ?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZGgwMTdfTm1xTTdGc0lBY0dOYjN4UFF5YjlNZjNMXzBSRFlTNW0yNDFKSDV6WWZPU29qcmQyaVkzbkVMOWdMLVZQNW12MWpqSTc3OE5EX0VBVy1HZGZLc0RFenVrVGgweWEwZWtnNG9HRWl1REVyQ09QLWdrdkkycVV5bU9UNWNxQmVfUXJXSVZDQQ",
-  "snippet": "Trump The Grand Junction Daily Sentinel",
-  "published": "2026-11-26T23:20:11+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-27T19:41:03.355273+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "broken or publisher-only headline"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
  },
  {
   "id": "9e5490fcc0",

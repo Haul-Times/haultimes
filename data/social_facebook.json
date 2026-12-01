@@ -7264,7 +7264,8 @@
   "38b8babda0": "skipped|minor item (news) or low-quality source",
   "e06d9e2054": "skipped|importance 55 is below this platform's threshold (65)",
   "29a46ad627": "queued|importance 78 (threshold 65), Cross-Border, trade publication",
-  "06969df022": "skipped|importance 61 is below this platform's threshold (65)"
+  "06969df022": "skipped|importance 61 is below this platform's threshold (65)",
+  "d2fb901e80": "skipped|importance 62 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -14882,6 +14883,13 @@
    "title": "Ontario police knock big rig hauling crane out-of-service after seeing load moving on the trailer",
    "action": "posted",
    "reason": "importance 70 (threshold 65), Regulations, established outlet; waited 29 min in queue"
+  },
+  {
+   "at": "2026-12-01T19:41:28.394843+00:00",
+   "story_id": "d2fb901e80",
+   "title": "Ohio Senator demands FBI investigate link between shady trucking companies, cargo theft, and Medicaid fraud",
+   "action": "skipped",
+   "reason": "importance 62 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
