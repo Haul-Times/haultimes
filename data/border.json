@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:31:05.937262+00:00",
+ "updated": "2026-12-01T21:41:04.316557+00:00",
  "hour_now": 16,
  "have_us": true,
  "have_ca": true,
@@ -66,7 +66,7 @@
      16,
      19,
      22,
-     11,
+     13,
      0,
      0,
      0,
@@ -239,7 +239,7 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "delay",
-    "updated": "At 4:17 pm EST",
+    "updated": "At 4:27 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -310,11 +310,11 @@
    "ports": "Lewiston, NY ↔ Queenston, ON",
    "region": "on-ny",
    "south": {
-    "wait": 0,
+    "wait": 11,
     "fast_wait": null,
     "lanes": "2",
-    "status": "no delay",
-    "updated": "At 4:17 pm EST",
+    "status": "delay",
+    "updated": "At 4:27 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -415,7 +415,7 @@
      3,
      3,
      3,
-     4,
+     3,
      5,
      5,
      5,
@@ -914,7 +914,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 3:00 pm EST",
+    "updated": "At 4:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "16:27:08",
+    "updated": "16:32:09",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1233,7 +1233,7 @@
      12,
      12,
      12,
-     14,
+     13,
      20,
      32,
      37,
@@ -1308,7 +1308,7 @@
      10,
      9,
      9,
-     6,
+     7,
      0,
      0,
      0,
@@ -1357,7 +1357,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "13:27:08",
+    "updated": "13:32:09",
     "hours": "24 hrs/day"
    },
    "north": {
