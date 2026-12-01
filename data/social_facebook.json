@@ -7305,7 +7305,8 @@
   "diesel-2026-11-30": "queued|HaulTimes update",
   "31e233eca1": "skipped|importance 55 is below this platform's threshold (65)",
   "b1cf6173c9": "skipped|minor item (announcement) or low-quality source",
-  "0962122ddd": "skipped|importance 45 is below this platform's threshold (65)"
+  "0962122ddd": "skipped|importance 45 is below this platform's threshold (65)",
+  "1b51f941ad": "skipped|importance 50 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -14972,6 +14973,13 @@
    "title": "Neighbours living yards away from the towering Astley warehouses have won a two-year battle to stop delivery giant Whistl keeping 50 trucks ",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-01T20:51:31.708981+00:00",
+   "story_id": "1b51f941ad",
+   "title": "More truck parking for busy Texas freight corridor",
+   "action": "skipped",
+   "reason": "importance 50 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
