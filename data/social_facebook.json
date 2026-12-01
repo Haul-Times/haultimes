@@ -6958,7 +6958,8 @@
   "840801a288": "skipped|minor item (news) or low-quality source",
   "416092380d": "skipped|importance 56 is below this platform's threshold (65)",
   "0f3b8f9145": "skipped|importance 45 is below this platform's threshold (65)",
-  "ce54b52b8f": "skipped|importance 55 is below this platform's threshold (65)"
+  "ce54b52b8f": "skipped|importance 55 is below this platform's threshold (65)",
+  "c29f3a867a": "skipped|importance 45 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -14324,6 +14325,13 @@
    "title": "Rosie the RPA Bot: Decker Truck Line's Night Shift",
    "action": "skipped",
    "reason": "importance 55 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-01T09:41:21.493243+00:00",
+   "story_id": "c29f3a867a",
+   "title": "November product roundup: Bendix rolls out new trailer braking solutions",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
