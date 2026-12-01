@@ -5605,14 +5605,14 @@
    "source": "FreightWaves",
    "dest": "https://haultimes.com/story/freight-fraud-thrives-when-employees-rely-on-technology-without-unders-6df078d87f/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=6df078d87f",
    "caption": "Freight fraud thrives when employees rely on technology without understanding the risk.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #FreightFraud #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-01T15:12:02.482903+00:00",
    "published": "2026-12-01T15:00:29+00:00",
    "score": 67,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122115013737544428",
+   "posted_at": "2026-12-01T15:31:45.210920+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "Freight fraud thrives when employees rely on technology without understanding the risk | HaulTimes",
@@ -5623,7 +5623,9 @@
    "reason": "importance 67 (threshold 65), Equipment, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-01T15:31:45.210920+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122115013737544428"
   }
  },
  "paused": null,
@@ -6140,6 +6142,10 @@
   {
    "at": "2026-12-01T15:21:54.771072+00:00",
    "msg": "credentials OK: connected to HaulTimes"
+  },
+  {
+   "at": "2026-12-01T15:31:45.210920+00:00",
+   "msg": "posted 6df078d87f"
   }
  ],
  "decided": {
@@ -7036,10 +7042,12 @@
   "c29f3a867a": "skipped|importance 45 is below this platform's threshold (65)",
   "22048622d1": "skipped|importance 55 is below this platform's threshold (65)",
   "59e61064e9": "posted|breaking",
-  "6df078d87f": "queued|importance 67 (threshold 65), Equipment, trade publication",
+  "6df078d87f": "posted|importance 67 (threshold 65), Equipment, trade publication; waited 19 min in queue",
   "ed1f67bb60": "skipped|importance 55 is below this platform's threshold (65)",
   "08e84bcb61": "skipped|importance 50 is below this platform's threshold (65)",
-  "4234aa9153": "skipped|importance 55 is below this platform's threshold (65)"
+  "4234aa9153": "skipped|importance 55 is below this platform's threshold (65)",
+  "e8eb5e2011": "skipped|importance 61 is below this platform's threshold (65)",
+  "e664e8c9d1": "skipped|importance 55 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -14468,6 +14476,27 @@
    "title": "Diesel’s slide at pump continues, with variances in price estimates",
    "action": "skipped",
    "reason": "importance 55 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-01T15:31:45.210920+00:00",
+   "story_id": "e8eb5e2011",
+   "title": "SONAR Pricing Power Index Falls to 66 as Thanksgiving Slows Freight",
+   "action": "skipped",
+   "reason": "importance 61 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-01T15:31:45.210920+00:00",
+   "story_id": "e664e8c9d1",
+   "title": "Urgent, Valuable and Unconventional Freight: Introducing OD Critical",
+   "action": "skipped",
+   "reason": "importance 55 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-01T15:31:45.210920+00:00",
+   "story_id": "6df078d87f",
+   "title": "Freight fraud thrives when employees rely on technology without understanding the risk",
+   "action": "posted",
+   "reason": "importance 67 (threshold 65), Equipment, trade publication; waited 19 min in queue"
   }
  ],
  "visibility": {
