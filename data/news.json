@@ -1,5 +1,35 @@
 [
  {
+  "id": "047c42e4d0",
+  "slug": "augment-raises-100-million-to-expand-ai-agents-across-freight-and-dist-047c42e4d0",
+  "title": "Augment raises $100 million to expand AI agents across freight and distribution",
+  "orig_title": "Augment raises $100 million to expand AI agents across freight and distribution",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 61,
+  "source": "FreightWaves",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORGFuemVKYXExSkVwOFFEZGdfWHR3VnE5VXdtb1AzVGJVZHRqWmtMNmJlRjN3X0tWbm9BZTN1eU81QXJBcWFmUmRpRTU1Z1UwY1NoMmhuaF9mXzFSRjRITEJ6ZlNaRm5IQmRoU1NYa3d0QTdwR24xMVFDTTNFSTdXZi1jRHpNaDNHNUozZ1BpOXZBRGdLYkRHZWh2NjFZTVhkZFBBTTFyWTg3d3dYVUpDczR3?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORGFuemVKYXExSkVwOFFEZGdfWHR3VnE5VXdtb1AzVGJVZHRqWmtMNmJlRjN3X0tWbm9BZTN1eU81QXJBcWFmUmRpRTU1Z1UwY1NoMmhuaF9mXzFSRjRITEJ6ZlNaRm5IQmRoU1NYa3d0QTdwR24xMVFDTTNFSTdXZi1jRHpNaDNHNUozZ1BpOXZBRGdLYkRHZWh2NjFZTVhkZFBBTTFyWTg3d3dYVUpDczR3",
+  "snippet": "Augment raises $100 million to expand AI agents across freight and distribution FreightWaves",
+  "published": "2026-12-01T21:11:12+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-01T21:21:05.148533+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "duplicate",
+  "reasons": [
+   "same story as: Augment raises $100 million for logistics AI software"
+  ],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": false,
+  "dup_of": "b000eb445d"
+ },
+ {
   "id": "dfb0cd100c",
   "slug": "groupe-morneau-appoints-roussel-coo-bourque-named-vp-of-operational-ex-dfb0cd100c",
   "title": "Groupe Morneau appoints Roussel COO, Bourque named VP of operational excellence",
@@ -83,7 +113,7 @@
   "labels": [],
   "kind": "news",
   "sum_pending": true,
-  "sum_tries": 2
+  "sum_tries": 3
  },
  {
   "id": "5cbf22c196",
@@ -425,6 +455,33 @@
   "sum_status": "excerpt too short to summarize"
  },
  {
+  "id": "3a7ebbe05e",
+  "slug": "video-officers-are-just-on-a-regular-patrol-when-trucker-behind-them-c-3a7ebbe05e",
+  "title": "VIDEO: Officers are just on a regular patrol when trucker behind them crashes and needs rescue",
+  "orig_title": "VIDEO: Officers are just on a regular patrol when trucker behind them crashes and needs rescue",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 25,
+  "source": "CDLLife",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYUY3cEl2VkZIZHJ6LVB1Rm5OcUtwWG5hVkNKUjhTX2pDOW9jRk9OMDJLS0F3RjR2RkhlZ1B6dEV5Wi1Rd2w1WHZZSlRKb25GM212T0R0T2kxMzZOQWlCc2s2VmNnNGdxeUJJbEFhcVl5anYtY1BXSi1xU21MOTY5TXlhNzNKZnRxWW9YZndIUm9zY0huTDBMb2p6cmJGXzROTXg4clhfalhLdHQ4TFJIbVBrdFVRLWkxVEVQVWRYOXE?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYUY3cEl2VkZIZHJ6LVB1Rm5OcUtwWG5hVkNKUjhTX2pDOW9jRk9OMDJLS0F3RjR2RkhlZ1B6dEV5Wi1Rd2w1WHZZSlRKb25GM212T0R0T2kxMzZOQWlCc2s2VmNnNGdxeUJJbEFhcVl5anYtY1BXSi1xU21MOTY5TXlhNzNKZnRxWW9YZndIUm9zY0huTDBMb2p6cmJGXzROTXg4clhfalhLdHQ4TFJIbVBrdFVRLWkxVEVQVWRYOXE",
+  "snippet": "VIDEO: Officers are just on a regular patrol when trucker behind them crashes and needs rescue CDLLife",
+  "published": "2026-12-01T19:32:55+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-01T21:21:05.148533+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "ok",
+  "reasons": [],
+  "labels": [],
+  "kind": "incident",
+  "sum_pending": true
+ },
+ {
   "id": "a128b492dd",
   "slug": "fedex-orders-16-boeing-777-freighter-aircraft-to-replace-md-11s-a128b492dd",
   "title": "FedEx orders 16 Boeing 777 freighter aircraft to replace MD-11s",
@@ -715,7 +772,7 @@
   "labels": [],
   "kind": "news",
   "sum_pending": true,
-  "sum_tries": 2,
+  "sum_tries": 3,
   "pub_url": "https://247wallst.com/investing/2026/12/01/old-dominion-freight-line-is-up-more-than-25-in-the-past-year-but-1000-from-five-years-ago-is-still-worth-less-than-1100/",
   "source_note": "ok · 865 words"
  },

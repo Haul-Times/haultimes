@@ -7322,7 +7322,8 @@
   "0962122ddd": "skipped|importance 45 is below this platform's threshold (65)",
   "1b51f941ad": "skipped|importance 50 is below this platform's threshold (65)",
   "bac9944455": "skipped|importance 50 is below this platform's threshold (65)",
-  "495643cd2b": "skipped|importance 55 is below this platform's threshold (65)"
+  "495643cd2b": "skipped|importance 55 is below this platform's threshold (65)",
+  "3a7ebbe05e": "skipped|minor item (incident) or low-quality source"
  },
  "decisions": [
   {
@@ -15017,6 +15018,13 @@
    "title": "Cheaper truck parking? Newcomer bets on a smaller middleman cut",
    "action": "skipped",
    "reason": "importance 55 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-01T21:21:57.926036+00:00",
+   "story_id": "3a7ebbe05e",
+   "title": "VIDEO: Officers are just on a regular patrol when trucker behind them crashes and needs rescue",
+   "action": "skipped",
+   "reason": "minor item (incident) or low-quality source"
   }
  ],
  "visibility": {
