@@ -5943,7 +5943,15 @@
    "edited": false,
    "wait_summary": false,
    "last_attempt_at": "2026-12-02T12:31:29.676110+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122115307989544428"
+   "post_url": "https://www.facebook.com/1476615495528085_122115307989544428",
+   "fb_check": {
+    "is_published": true,
+    "is_hidden": false,
+    "privacy": "EVERYONE",
+    "permalink": "https://www.facebook.com/122100287007544428/posts/122115307989544428",
+    "created": "2026-12-02T12:31:29+0000",
+    "at": "2026-12-02T12:41:32.684005+00:00"
+   }
   }
  },
  "paused": null,
@@ -7444,7 +7452,8 @@
   "66d237457f": "skipped|minor item (announcement) or low-quality source",
   "11b084b853": "skipped|importance 45 is below this platform's threshold (65)",
   "41d0f9a907": "posted|importance 83 (threshold 65), Industry, local/other outlet; waited 20 min in queue",
-  "19c7c02552": "posted|importance 67 (threshold 65), Cross-Border, trade publication; waited 19 min in queue"
+  "19c7c02552": "posted|importance 67 (threshold 65), Cross-Border, trade publication; waited 19 min in queue",
+  "c9d07a0df7": "skipped|importance 55 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -15286,16 +15295,23 @@
    "title": "Importers risk $5,000 per late ISF as customs enforcement tightens",
    "action": "posted",
    "reason": "importance 67 (threshold 65), Cross-Border, trade publication; waited 19 min in queue"
+  },
+  {
+   "at": "2026-12-02T12:41:32.684005+00:00",
+   "story_id": "c9d07a0df7",
+   "title": "Electric trucks can compete on cost on select runs in California, Texas",
+   "action": "skipped",
+   "reason": "importance 55 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
-  "post": "1476615495528085_122115284487544428",
+  "post": "1476615495528085_122115307989544428",
   "is_published": true,
   "is_hidden": false,
   "privacy": "EVERYONE",
-  "permalink": "https://www.facebook.com/122100287007544428/posts/122115284487544428",
-  "created": "2026-12-02T11:11:32+0000",
-  "at": "2026-12-02T11:21:20.067634+00:00"
+  "permalink": "https://www.facebook.com/122100287007544428/posts/122115307989544428",
+  "created": "2026-12-02T12:31:29+0000",
+  "at": "2026-12-02T12:41:32.684005+00:00"
  },
  "promo_i": 4
 }
