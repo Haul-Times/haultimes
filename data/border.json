@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T04:21:08.672895+00:00",
+ "updated": "2026-12-02T04:31:07.147062+00:00",
  "hour_now": 23,
  "have_us": true,
  "have_ca": true,
@@ -73,7 +73,7 @@
      14,
      13,
      15,
-     9
+     11
     ]
    },
    "best_south": "Usually fastest around 10 PM",
@@ -95,7 +95,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-01 21:15 EST"
+    "updated": "2026-12-01 23:15 EST"
    },
    "usual": {
     "south": [
@@ -170,7 +170,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-01 21:15 EST"
+    "updated": "2026-12-01 23:15 EST"
    },
    "usual": {
     "south": [
@@ -243,9 +243,9 @@
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 4,
-    "status": "4 minutes",
-    "updated": "2026-12-01 23:00 EST"
+    "wait": 2,
+    "status": "2 minutes",
+    "updated": "2026-12-01 23:20 EST"
    },
    "usual": {
     "south": [
@@ -272,7 +272,7 @@
      13,
      11,
      1,
-     2
+     1
     ],
     "north": [
      4,
@@ -320,7 +320,7 @@
    "north": {
     "wait": 1,
     "status": "1 minute",
-    "updated": "2026-12-01 23:00 EST"
+    "updated": "2026-12-01 23:20 EST"
    },
    "usual": {
     "south": [
@@ -373,7 +373,7 @@
      9,
      19,
      18,
-     20
+     18
     ]
    },
    "best_south": "Usually fastest around 1 AM",
@@ -395,7 +395,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-01 21:15 EST"
+    "updated": "2026-12-01 23:15 EST"
    },
    "usual": {
     "south": [
@@ -470,7 +470,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-01 21:37 EST"
+    "updated": "2026-12-01 23:15 EST"
    },
    "usual": {
     "south": [
@@ -695,7 +695,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-01 21:18 EST"
+    "updated": "2026-12-01 23:15 EST"
    },
    "usual": {
     "south": [
@@ -770,7 +770,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-01 21:15 EST"
+    "updated": "2026-12-01 23:15 EST"
    },
    "usual": {
     "south": [
@@ -1097,7 +1097,7 @@
      12,
      18,
      9,
-     11
+     10
     ],
     "north": [
      0,
@@ -1138,7 +1138,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-01 20:39 CST"
+    "updated": "2026-12-01 22:15 CST"
    },
    "usual": {
     "south": [
@@ -1213,7 +1213,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-01 20:15 MDT"
+    "updated": "2026-12-01 22:15 MDT"
    },
    "usual": {
     "south": [
@@ -1288,7 +1288,7 @@
    "north": {
     "wait": 5,
     "status": "5 minutes",
-    "updated": "2026-12-01 21:00 PDT"
+    "updated": "2026-12-01 21:20 PDT"
    },
    "usual": {
     "south": [
@@ -1363,7 +1363,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-01 21:00 PDT"
+    "updated": "2026-12-01 21:20 PDT"
    },
    "usual": {
     "south": [
