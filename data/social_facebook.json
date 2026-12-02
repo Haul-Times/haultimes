@@ -6141,14 +6141,14 @@
    "source": "Truck News",
    "dest": "https://haultimes.com/story/ohio-senator-asks-fbi-to-examine-possible-links-between-trucking-fraud-dde5e93c03/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=dde5e93c03",
    "caption": "Ohio senator asks FBI to examine possible links between trucking fraud, cargo theft, and Medicaid billing.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #Freight #CargoTheft #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-02T15:51:29.054090+00:00",
    "published": "2026-12-02T15:46:04+00:00",
    "score": 67,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122115430323544428",
+   "posted_at": "2026-12-02T18:01:24.466381+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "Ohio senator asks FBI to examine possible links between trucking fraud, cargo theft, and Medicaid billing | HaulTimes",
@@ -6159,7 +6159,9 @@
    "reason": "importance 67 (threshold 65), Industry, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-02T18:01:24.466381+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122115430323544428"
   }
  },
  "paused": null,
@@ -6732,6 +6734,10 @@
   {
    "at": "2026-12-02T17:11:28.520051+00:00",
    "msg": "posted 25c6de98d6"
+  },
+  {
+   "at": "2026-12-02T18:01:24.466381+00:00",
+   "msg": "posted dde5e93c03"
   }
  ],
  "decided": {
@@ -7697,7 +7703,7 @@
   "a3e1d941b8": "skipped|importance 55 is below this platform's threshold (65)",
   "cf1ef15284": "skipped|importance 51 is below this platform's threshold (65)",
   "af18cca3c3": "skipped|importance 50 is below this platform's threshold (65)",
-  "dde5e93c03": "queued|importance 67 (threshold 65), Industry, trade publication",
+  "dde5e93c03": "posted|importance 67 (threshold 65), Industry, trade publication; waited 129 min in queue",
   "4f0758a91c": "skipped|minor item (announcement) or low-quality source",
   "d97264111c": "skipped|importance 50 is below this platform's threshold (65)",
   "3db1dd542f": "skipped|minor item (announcement) or low-quality source"
@@ -15710,6 +15716,13 @@
    "title": "Cold chain logistics adds 120,000-square-foot refrigerated warehouse at Port of Wilmington, NC",
    "action": "skipped",
    "reason": "minor item (announcement) or low-quality source"
+  },
+  {
+   "at": "2026-12-02T18:01:24.466381+00:00",
+   "story_id": "dde5e93c03",
+   "title": "Ohio senator asks FBI to examine possible links between trucking fraud, cargo theft, and Medicaid billing",
+   "action": "posted",
+   "reason": "importance 67 (threshold 65), Industry, trade publication; waited 129 min in queue"
   }
  ],
  "visibility": {
