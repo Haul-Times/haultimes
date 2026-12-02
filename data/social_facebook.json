@@ -6027,14 +6027,14 @@
    "source": "FreightWaves",
    "dest": "https://haultimes.com/story/diesel-price-shock-futures-soar-16-cents-amid-market-chaos-d8a045a00e/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=d8a045a00e",
    "caption": "Diesel Price SHOCK: Futures Soar 16 Cents Amid Market Chaos.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #Diesel #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-02T15:11:34.222574+00:00",
    "published": "2026-12-02T14:19:46+00:00",
    "score": 87,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122115356781544428",
+   "posted_at": "2026-12-02T15:31:41.011004+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "Diesel Price SHOCK: Futures Soar 16 Cents Amid Market Chaos | HaulTimes",
@@ -6045,7 +6045,9 @@
    "reason": "importance 87 (threshold 65), Fuel, trade publication",
    "breaking": "breaking: importance 87, reported by a trade publication of record",
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-02T15:31:41.011004+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122115356781544428"
   },
   "25c6de98d6": {
    "story_id": "25c6de98d6",
@@ -6107,7 +6109,7 @@
  "paused": null,
  "account": {
   "name": "HaulTimes",
-  "checked_at": "2026-12-01T15:21:54.771072+00:00",
+  "checked_at": "2026-12-02T15:31:41.011004+00:00",
   "checked_fp": "45e47322b1f3"
  },
  "log": [
@@ -6658,6 +6660,14 @@
   {
    "at": "2026-12-02T15:01:48.824862+00:00",
    "msg": "posted c6fa0fe720"
+  },
+  {
+   "at": "2026-12-02T15:31:41.011004+00:00",
+   "msg": "credentials OK: connected to HaulTimes"
+  },
+  {
+   "at": "2026-12-02T15:31:41.011004+00:00",
+   "msg": "posted d8a045a00e"
   }
  ],
  "decided": {
@@ -7615,10 +7625,11 @@
   "a6fcd6b61e": "skipped|minor item (news) or low-quality source",
   "ebee326f79": "queued|importance 67 (threshold 65), Regulations, trade publication",
   "69a490eb8b": "skipped|minor item (press_release) or low-quality source",
-  "d8a045a00e": "queued|importance 87 (threshold 65), Fuel, trade publication",
+  "d8a045a00e": "posted|breaking",
   "25c6de98d6": "queued|importance 72 (threshold 65), Cross-Border, trade publication",
   "c4bf8dde4b": "queued|importance 72 (threshold 65), Cross-Border, trade publication",
-  "a19da21cf9": "skipped|importance 45 is below this platform's threshold (65)"
+  "a19da21cf9": "skipped|importance 45 is below this platform's threshold (65)",
+  "59b91a401b": "skipped|importance 61 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -15551,6 +15562,20 @@
    "title": "Samsara Earns Recognition From Industry Analysts and High Praise From Customers",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-02T15:31:41.011004+00:00",
+   "story_id": "59b91a401b",
+   "title": "Waabi autonomous trucks haul cement for Crusoe’s AI data center buildout",
+   "action": "skipped",
+   "reason": "importance 61 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-02T15:31:41.011004+00:00",
+   "story_id": "d8a045a00e",
+   "title": "Diesel Price SHOCK: Futures Soar 16 Cents Amid Market Chaos",
+   "action": "posted",
+   "reason": "breaking: importance 87, reported by a trade publication of record; waited 20 min in queue"
   }
  ],
  "visibility": {
