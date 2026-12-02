@@ -5914,6 +5914,34 @@
     "created": "2026-12-02T11:11:32+0000",
     "at": "2026-12-02T11:21:20.067634+00:00"
    }
+  },
+  "19c7c02552": {
+   "story_id": "19c7c02552",
+   "title": "Importers risk $5,000 per late ISF as customs enforcement tightens",
+   "url_key": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA2ZjZsdEMxTURVREJsYkxTdExzOXJKZHBEVm9mNkhNZndkT2NiODl4WEVLN0U0N2VRRENheWg3c2tOT3RRVV9kbmpkNWJnazk5dW5UR3dTVW9QZE5hMkVKMjR3WUk5dURteUZtam5LUGdyYVlITnNsZg",
+   "category": "border",
+   "source": "FreightWaves",
+   "dest": "https://haultimes.com/story/importers-risk-5-000-per-late-isf-as-customs-enforcement-tightens-19c7c02552/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=19c7c02552",
+   "caption": "Importers risk $5,000 per late ISF as customs enforcement tightens.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #CrossBorder #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-02T12:11:31.199387+00:00",
+   "published": "2026-12-02T12:00:00+00:00",
+   "score": 67,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Importers risk $5,000 per late ISF as customs enforcement tightens | HaulTimes",
+    "og:description": "Reported by FreightWaves. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/7e935cb8ac.png",
+    "og:url": "https://haultimes.com/story/importers-risk-5-000-per-late-isf-as-customs-enforcement-tightens-19c7c02552/"
+   },
+   "reason": "importance 67 (threshold 65), Cross-Border, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -7409,7 +7437,8 @@
   "b828a60942": "skipped|importance 45 is below this platform's threshold (65)",
   "66d237457f": "skipped|minor item (announcement) or low-quality source",
   "11b084b853": "skipped|importance 45 is below this platform's threshold (65)",
-  "41d0f9a907": "posted|importance 83 (threshold 65), Industry, local/other outlet; waited 20 min in queue"
+  "41d0f9a907": "posted|importance 83 (threshold 65), Industry, local/other outlet; waited 20 min in queue",
+  "19c7c02552": "queued|importance 67 (threshold 65), Cross-Border, trade publication"
  },
  "decisions": [
   {
@@ -15237,6 +15266,13 @@
    "title": "Cargo theft losses surge 78.6% in October",
    "action": "posted",
    "reason": "importance 83 (threshold 65), Industry, local/other outlet; waited 20 min in queue"
+  },
+  {
+   "at": "2026-12-02T12:11:31.199387+00:00",
+   "story_id": "19c7c02552",
+   "title": "Importers risk $5,000 per late ISF as customs enforcement tightens",
+   "action": "queued",
+   "reason": "importance 67 (threshold 65), Cross-Border, trade publication"
   }
  ],
  "visibility": {
