@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:21:06.449857+00:00",
+ "updated": "2026-12-02T20:31:07.720160+00:00",
  "hour_now": 15,
  "have_us": true,
  "have_ca": true,
@@ -20,7 +20,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-02 13:56 EST"
+    "updated": "2026-12-02 15:15 EST"
    },
    "usual": {
     "south": [
@@ -65,7 +65,7 @@
      21,
      15,
      7,
-     12,
+     11,
      16,
      16,
      31,
@@ -170,7 +170,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-02 13:15 EST"
+    "updated": "2026-12-02 15:15 EST"
    },
    "usual": {
     "south": [
@@ -235,17 +235,17 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 12,
+    "wait": 16,
     "fast_wait": null,
     "lanes": "4",
     "status": "delay",
-    "updated": "At 3:07 pm EST",
+    "updated": "At 3:17 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 11,
-    "status": "11 minutes",
-    "updated": "2026-12-02 15:00 EST"
+    "wait": 12,
+    "status": "12 minutes",
+    "updated": "2026-12-02 15:20 EST"
    },
    "usual": {
     "south": [
@@ -310,17 +310,17 @@
    "ports": "Lewiston, NY ↔ Queenston, ON",
    "region": "on-ny",
    "south": {
-    "wait": 15,
+    "wait": 20,
     "fast_wait": null,
     "lanes": "2",
     "status": "delay",
-    "updated": "At 3:07 pm EST",
+    "updated": "At 3:17 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 3,
-    "status": "3 minutes",
-    "updated": "2026-12-02 15:00 EST"
+    "wait": 5,
+    "status": "5 minutes",
+    "updated": "2026-12-02 15:20 EST"
    },
    "usual": {
     "south": [
@@ -339,7 +339,7 @@
      0,
      0,
      5,
-     10,
+     11,
      2,
      0,
      6,
@@ -464,13 +464,13 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 4:00 pm EST",
+    "updated": "At 5:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-02 14:15 EST"
+    "updated": "2026-12-02 15:17 EST"
    },
    "usual": {
     "south": [
@@ -845,7 +845,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-02 13:15 EST"
+    "updated": "2026-12-02 15:15 EST"
    },
    "usual": {
     "south": [
@@ -989,13 +989,13 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "15:14:10",
+    "updated": "15:24:11",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": null,
     "status": "Not Applicable",
-    "updated": "2026-12-02 14:55 AST"
+    "updated": "2026-12-02 16:15 AST"
    },
    "usual": {
     "south": [
@@ -1070,7 +1070,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-02 13:15 CDT"
+    "updated": "2026-12-02 15:15 CDT"
    },
    "usual": {
     "south": [
@@ -1089,7 +1089,7 @@
      2,
      2,
      2,
-     15,
+     14,
      24,
      21,
      5,
@@ -1138,7 +1138,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-02 12:15 CST"
+    "updated": "2026-12-02 14:15 CST"
    },
    "usual": {
     "south": [
@@ -1288,7 +1288,7 @@
    "north": {
     "wait": 15,
     "status": "15 minutes",
-    "updated": "2026-12-02 13:00 PDT"
+    "updated": "2026-12-02 13:20 PDT"
    },
    "usual": {
     "south": [
@@ -1363,7 +1363,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-02 13:00 PDT"
+    "updated": "2026-12-02 13:20 PDT"
    },
    "usual": {
     "south": [
