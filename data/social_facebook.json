@@ -6074,6 +6074,34 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "c4bf8dde4b": {
+   "story_id": "c4bf8dde4b",
+   "title": "BMW pays $24M to settle US claim of tariff fraud",
+   "url_key": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRVdLVUlEQkxtU1FaTmxFSGc2bGNsNWJMbDNvNTBjMk0wcnNRb2YtTVd3VExMQ0Iya0FQMVdCazBCUS13eVYzMHlHT3NVSjV1RkJic1p4aENGU0JZRjRYSThSc3FSbVpjSmRSOV9GaHdCVFFmUkR2Zzg1XzRlYzBaeFpnRURWVU53",
+   "category": "border",
+   "source": "FreightWaves",
+   "dest": "https://haultimes.com/story/bmw-pays-24m-to-settle-us-claim-of-tariff-fraud-c4bf8dde4b/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=c4bf8dde4b",
+   "caption": "BMW pays $24M to settle US claim of tariff fraud.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #CrossBorder #FreightFraud #Tariffs #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-02T15:21:26.211758+00:00",
+   "published": "2026-12-02T15:12:58+00:00",
+   "score": 72,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "BMW pays $24M to settle US claim of tariff fraud | HaulTimes",
+    "og:description": "Reported by FreightWaves. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/cabb6a05d3.png",
+    "og:url": "https://haultimes.com/story/bmw-pays-24m-to-settle-us-claim-of-tariff-fraud-c4bf8dde4b/"
+   },
+   "reason": "importance 72 (threshold 65), Cross-Border, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -7588,7 +7616,9 @@
   "ebee326f79": "queued|importance 67 (threshold 65), Regulations, trade publication",
   "69a490eb8b": "skipped|minor item (press_release) or low-quality source",
   "d8a045a00e": "queued|importance 87 (threshold 65), Fuel, trade publication",
-  "25c6de98d6": "queued|importance 72 (threshold 65), Cross-Border, trade publication"
+  "25c6de98d6": "queued|importance 72 (threshold 65), Cross-Border, trade publication",
+  "c4bf8dde4b": "queued|importance 72 (threshold 65), Cross-Border, trade publication",
+  "a19da21cf9": "skipped|importance 45 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -15507,6 +15537,20 @@
    "title": "New U.S. tariffs on China goods sets up another trans-Pacific shipping rush",
    "action": "queued",
    "reason": "importance 72 (threshold 65), Cross-Border, trade publication"
+  },
+  {
+   "at": "2026-12-02T15:21:26.211758+00:00",
+   "story_id": "c4bf8dde4b",
+   "title": "BMW pays $24M to settle US claim of tariff fraud",
+   "action": "queued",
+   "reason": "importance 72 (threshold 65), Cross-Border, trade publication"
+  },
+  {
+   "at": "2026-12-02T15:21:26.211758+00:00",
+   "story_id": "a19da21cf9",
+   "title": "Samsara Earns Recognition From Industry Analysts and High Praise From Customers",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
