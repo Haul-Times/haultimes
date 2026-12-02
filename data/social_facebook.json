@@ -7698,7 +7698,8 @@
   "cf1ef15284": "skipped|importance 51 is below this platform's threshold (65)",
   "af18cca3c3": "skipped|importance 50 is below this platform's threshold (65)",
   "dde5e93c03": "queued|importance 67 (threshold 65), Industry, trade publication",
-  "4f0758a91c": "skipped|minor item (announcement) or low-quality source"
+  "4f0758a91c": "skipped|minor item (announcement) or low-quality source",
+  "d97264111c": "skipped|importance 50 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -15694,6 +15695,13 @@
    "title": "Geotab launches Geotab on the Road, a look at how commercial vehicles moved in 2026",
    "action": "skipped",
    "reason": "minor item (announcement) or low-quality source"
+  },
+  {
+   "at": "2026-12-02T17:41:41.404348+00:00",
+   "story_id": "d97264111c",
+   "title": "U.S. Customs Sets 2027 Anti-Terrorism Rules for Foreign Importers",
+   "action": "skipped",
+   "reason": "importance 50 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
