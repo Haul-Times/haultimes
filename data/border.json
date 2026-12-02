@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T23:51:05.145778+00:00",
- "hour_now": 18,
+ "updated": "2026-12-02T00:01:09.124027+00:00",
+ "hour_now": 19,
  "have_us": true,
  "have_ca": true,
  "crossings": [
@@ -43,7 +43,7 @@
      13,
      8,
      5,
-     0,
+     1,
      0,
      0,
      0,
@@ -69,14 +69,14 @@
      15,
      15,
      15,
-     0,
+     3,
      0,
      0,
      0,
      0
     ]
    },
-   "best_south": "Usually fastest around 7 PM",
+   "best_south": "Usually fastest around 8 PM",
    "best_north": "Usually fastest around 12 AM"
   },
   {
@@ -118,7 +118,7 @@
      25,
      19,
      13,
-     4,
+     5,
      0,
      6,
      4,
@@ -239,7 +239,7 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 6:37 pm EST",
+    "updated": "At 6:47 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -294,7 +294,7 @@
      7,
      8,
      13,
-     20,
+     19,
      18,
      16,
      11,
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 6:37 pm EST",
+    "updated": "At 6:47 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -764,7 +764,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 4:00 pm EST",
+    "updated": "At 7:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -845,7 +845,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-01 17:15 EST"
+    "updated": "2026-12-01 18:53 EST"
    },
    "usual": {
     "south": [
@@ -914,7 +914,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 6:00 pm EST",
+    "updated": "At 7:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "18:47:21",
+    "updated": "18:57:21",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1236,7 +1236,7 @@
      12,
      12,
      20,
-     37,
+     34,
      40,
      16,
      19,
@@ -1337,7 +1337,7 @@
      6,
      8,
      14,
-     20,
+     19,
      5,
      6,
      6,
@@ -1357,7 +1357,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "15:47:21",
+    "updated": "15:57:21",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1498,7 +1498,7 @@
     "status": "No Delay"
    },
    {
-    "name": "Lacolle: Route 223",
+    "name": "Lacolle: Route 221",
     "wait": 0,
     "status": "No Delay"
    },

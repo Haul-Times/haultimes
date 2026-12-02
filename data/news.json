@@ -7,7 +7,7 @@
   "summary": "",
   "why": "",
   "category": "other",
-  "region": "",
+  "region": "US",
   "importance": 55,
   "source": "Heavy Duty Trucking",
   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOakNfRUVqd0d3YWNyMGZQcFV2TmVrdmg0WkdoMzkydGJYQXdWdUs0dHFzbGJnVHNKYUU3cW96LXJnbkJvSm5nODB0QlRDdE1BcXM4R0IyZzVralhhNjEycGVPOWxoLV9fSkRhZmhlWG0zNlI3QXctSW5ZNTNMb1hjWA?oc=5",
@@ -24,7 +24,46 @@
   "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": true
+  "sum_pending": false,
+  "sum_tries": 1,
+  "pub_url": "https://www.truckinginfo.com/articles/replacing-a-factory-semi-truck-stereo",
+  "source_note": "ok · 2207 words",
+  "sum_done": true,
+  "sum_status": "review",
+  "source_fp": "ecbd64e22238de83",
+  "source_scope": "full_article",
+  "sum_at": "2026-12-02T00:01:09.259714+00:00",
+  "sum_version": 1,
+  "sum_model": "claude-haiku-5-5",
+  "sum_evidence": [
+   {
+    "sentence": "1",
+    "quote": "John Martin is the owner of Semi Truck Stereos"
+   },
+   {
+    "sentence": "2",
+    "quote": "For most heavy trucks built after about 2005"
+   },
+   {
+    "sentence": "3",
+    "quote": "trucks from 2017 and older came with the first generation"
+   },
+   {
+    "sentence": "4",
+    "quote": "Kenworth NavPlus and Peterbilt SmartNav units were discontinued in early 2025."
+   },
+   {
+    "sentence": "5",
+    "quote": "Every splice is a potential failure point."
+   }
+  ],
+  "sum_problems": [
+   "Vendor-authored advice piece by a stereo supplier; product and availability claims come from the author and should be treated as the author's views."
+  ],
+  "ai_category": "equip",
+  "ai_importance": 35,
+  "pending_summary": "Heavy Duty Trucking published a how-to piece by John Martin, owner of Semi Truck Stereos, on replacing factory stereos in Class 8 trucks. He says many trucks built after about 2005 can take a plug-and-play stereo, while older trucks usually need a wiring adapter. For Kenworth NavPlus and Peterbilt SmartNav systems, he gives a rule of thumb: trucks from 2017 and older have first-generation units, and trucks from around 2018 onward have second-generation units. The volume knob position tells them apart. He says both units were discontinued in early 2025, so only remaining manufacturer stock is available. He advises checking steering wheel controls, sleeper controls and digital gauge function before approving a replacement, and notes that cut-and-splice installs add failure points.",
+  "pending_why": ""
  },
  {
   "id": "aaa9ecdf45",
@@ -270,10 +309,10 @@
   "slug": "ohio-turnpike-says-387-rogue-trucking-companies-owe-nearly-6-6-million-f5f06b8327",
   "title": "Ohio Turnpike says 387 ‘rogue’ trucking companies owe nearly $6.6 million in unpaid tolls",
   "orig_title": "Ohio Turnpike says 387 ‘rogue’ trucking companies owe nearly $6.6 million in unpaid tolls",
-  "summary": "",
+  "summary": "The Ohio Turnpike and Infrastructure Commission said 387 trucking companies from 28 states still owe nearly $6.6 million in unpaid tolls, according to a December 1 news release. Each owes at least $5,000, and eleven companies owe more than $100,000.\n\nSince officials published a list of carriers with outstanding balances in April 2026, nearly $1.1 million has been collected, and 154 companies were added to the list. Executive Director Ferzan M. Ahmed said more operators are coming forward to set up payment agreements, but added that significant work remains. The commission said it will pursue every available option, including a $100 fine per toll evasion and civil litigation against repeat offenders.",
   "why": "",
   "category": "other",
-  "region": "",
+  "region": "US",
   "importance": 56,
   "source": "CDLLife",
   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQc1AxS0R2ZzhJWWdCd2FRQ19xU2kzeGFMYWNycVhmX1I2cDRwaGl6dGRtZDdIWG5GTEdJd3pWcEZfaUxzcEJ3NXVweEljZktmY1dPUUE3TUJGQl9HNjlkdjBhakZqUFpFY2tsd0pRcUcyM0VtWWhRTnJ3TG9qa0h6ZEZvenJyQXJuWWg2SGRib2dWZFBhQ0pFUjk2dWtzSWdFUnM0UGJFNzVxT2huNVZ4US11dzBxU0U?oc=5",
@@ -290,10 +329,42 @@
   "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": true,
-  "sum_tries": 2,
+  "sum_pending": false,
+  "sum_tries": 3,
   "pub_url": "https://cdllife.com/2026/ohio-turnpike-says-387-rogue-trucking-companies-owe-nearly-6-6-million-in-unpaid-tolls/?amp",
-  "source_note": "ok · 272 words"
+  "source_note": "ok · 272 words",
+  "sum_done": true,
+  "sum_status": "published",
+  "source_fp": "78fb9b561d5df759",
+  "source_scope": "full_article",
+  "sum_at": "2026-12-02T00:01:09.259714+00:00",
+  "sum_version": 1,
+  "sum_model": "claude-haiku-5-5",
+  "sum_evidence": [
+   {
+    "sentence": "1",
+    "quote": "collectively owe nearly $6.6 million in unpaid Ohio Turnpike tolls"
+   },
+   {
+    "sentence": "2",
+    "quote": "Each of the trucking companies owes at least $5,000"
+   },
+   {
+    "sentence": "3",
+    "quote": "nearly $1.1 million in payments toward unpaid tolls has been collected"
+   },
+   {
+    "sentence": "4",
+    "quote": "More trucking operators are coming forward to resolve outstanding balances and establish payment agreements"
+   },
+   {
+    "sentence": "5",
+    "quote": "we will pursue every available option to recover the money owed"
+   }
+  ],
+  "sum_problems": [],
+  "ai_category": "other",
+  "ai_importance": 45
  },
  {
   "id": "d5b3f68341",
@@ -2733,10 +2804,10 @@
   "slug": "kuebix-ai-adds-routing-rules-and-automated-truckload-tendering-2bf7db1602",
   "title": "Kuebix AI Adds Routing Rules and Automated Truckload Tendering",
   "orig_title": "Kuebix AI Adds Routing Rules and Automated Truckload Tendering",
-  "summary": "",
+  "summary": "FreightWise has added Routing Guide and Waterfall Tendering to its Kuebix AI transportation management system, which targets small and midsize shippers. The tools let shippers set rules for how freight moves and send truckload loads to carriers in a chosen order without manual steps. Routing Guide applies these rules across LTL, truckload and parcel shipments, and Waterfall Tendering offers a load to each carrier on the list in turn until one accepts. Rules can cover everything from country or state requirements to specific lanes and product types, and a matching shipment goes to the designated carrier, location or mode rather than the cheapest option. Shippers can order truckload carriers by cost or by their own routing priorities. FreightWise said the company plans more AI-backed functions in 2027 and beyond.",
   "why": "",
   "category": "other",
-  "region": "",
+  "region": "Other",
   "importance": 40,
   "source": "Fleet Equipment Magazine",
   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZFBxUU92V2pkVjc1QVBKOEdweGFkWnlvWS1sSGNqcksxdFJzNHpMdW5LLTV6NG9VSmpiZnBwWFNvaWN2UHhFaFZ0RGFxaHR4QTE4RU82UERUdHdvWkRtREw0TGJuNGZpYlM4M3UwSko4eDFHMWNiUmp3ZkxYdWlIR0p4MzI?oc=5",
@@ -2755,7 +2826,46 @@
    "Company announcement"
   ],
   "kind": "announcement",
-  "sum_pending": true
+  "sum_pending": false,
+  "sum_tries": 1,
+  "pub_url": "https://www.fleetequipmentmag.com/kuebix-ai-routing-guide-waterfall-tendering/",
+  "source_note": "ok · 357 words",
+  "sum_done": true,
+  "sum_status": "published",
+  "source_fp": "e0deaeead13e0870",
+  "source_scope": "full_article",
+  "sum_at": "2026-12-02T00:01:09.259714+00:00",
+  "sum_version": 1,
+  "sum_model": "claude-haiku-5-5",
+  "sum_evidence": [
+   {
+    "sentence": "1",
+    "quote": "FreightWise added Routing Guide and Waterfall Tendering to Kuebix AI"
+   },
+   {
+    "sentence": "2",
+    "quote": "automatically offer truckload shipments to carriers in a specified order"
+   },
+   {
+    "sentence": "3",
+    "quote": "working through the list until a carrier accepts the load"
+   },
+   {
+    "sentence": "4",
+    "quote": "instead of defaulting to the lowest-cost option"
+   },
+   {
+    "sentence": "5",
+    "quote": "reducing phone calls and emails"
+   },
+   {
+    "sentence": "6",
+    "quote": "The company plans further AI-backed functionality in 2027 and beyond."
+   }
+  ],
+  "sum_problems": [],
+  "ai_category": "other",
+  "ai_importance": 30
  },
  {
   "id": "7041eaf8dd",
