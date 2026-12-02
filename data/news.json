@@ -1,5 +1,34 @@
 [
  {
+  "id": "5a3743b23c",
+  "slug": "over-1m-in-unpaid-tolls-collected-5a3743b23c",
+  "title": "Over $1M in unpaid tolls collected",
+  "orig_title": "Over $1M in unpaid tolls collected",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "The VW independent",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWDF2eUFJV0hnVmdtY1BxS1J0MXhLRmRGdXNLVzhra05FbVZXT0RReU15ZnJrMGZ6WUVlUTZpU3JjU18wSTcwODBUUEktdmUxc1ZuS3VFVXNQTXBnZW5yUXlydjV6VU1KaTdPSk9hTS1xUGM5b3AzWmEtNVZPdWJ3WWJlc0xidw?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWDF2eUFJV0hnVmdtY1BxS1J0MXhLRmRGdXNLVzhra05FbVZXT0RReU15ZnJrMGZ6WUVlUTZpU3JjU18wSTcwODBUUEktdmUxc1ZuS3VFVXNQTXBnZW5yUXlydjV6VU1KaTdPSk9hTS1xUGM5b3AzWmEtNVZPdWJ3WWJlc0xidw",
+  "snippet": "Over $1M in unpaid tolls collected The VW independent",
+  "published": "2026-12-02T02:48:33+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-02T02:51:03.274519+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
   "id": "c7d841ab41",
   "slug": "brampton-crash-involving-alleged-stolen-truck-drivers-rights-c7d841ab41",
   "title": "Brampton Crash Involving Alleged Stolen Truck: Drivers' Rights",
@@ -164,6 +193,35 @@
   ],
   "labels": [],
   "kind": "rejected",
+  "sum_pending": false
+ },
+ {
+  "id": "5936f00a5a",
+  "slug": "cat-scale-rig-of-the-week-amanda-saumier-drives-with-a-purpose-5936f00a5a",
+  "title": "CAT Scale Rig of the Week | Amanda Saumier drives with a purpose",
+  "orig_title": "CAT Scale Rig of the Week | Amanda Saumier drives with a purpose",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 30,
+  "source": "TheTrucker.com",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQck9ZdUlvTDJrUmZhUnhfNTVvQXE5VW5NV042LTlPT2FNTEpqbjE0eHloNUJvN1hfa2ZBeWxaaVljZzZfQ290ODV2NHJfUkpoTUFRN3N6MXdFOEwzWUpCNExWazFGR2xlTTMyNm9KS2otVl84dHVkcE5aY29nZThwSVNGODZzREFsZ3V0cnFmbXdaVUNfdnRmLUdKNU5aUEFPUnJpODRFTHNzTmNoc1Y3eU56M25qWkxOd0Jz?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQck9ZdUlvTDJrUmZhUnhfNTVvQXE5VW5NV042LTlPT2FNTEpqbjE0eHloNUJvN1hfa2ZBeWxaaVljZzZfQ290ODV2NHJfUkpoTUFRN3N6MXdFOEwzWUpCNExWazFGR2xlTTMyNm9KS2otVl84dHVkcE5aY29nZThwSVNGODZzREFsZ3V0cnFmbXdaVUNfdnRmLUdKNU5aUEFPUnJpODRFTHNzTmNoc1Y3eU56M25qWkxOd0Jz",
+  "snippet": "CAT Scale Rig of the Week | Amanda Saumier drives with a purpose TheTrucker.com",
+  "published": "2026-12-02T01:59:57+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-02T02:51:03.274519+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "review",
+  "reasons": [
+   "trade-press story with no clear trucking keyword"
+  ],
+  "labels": [],
+  "kind": "review",
   "sum_pending": false
  },
  {
