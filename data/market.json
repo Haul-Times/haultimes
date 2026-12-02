@@ -1480,9 +1480,9 @@
   "period": "2026-10",
   "value": 230.994,
   "prev": 218.727,
-  "retrieved_at": "2026-12-01T14:41:29.037007+00:00",
-  "last_attempt_at": "2026-12-02T02:41:52.737918+00:00",
-  "last_error": "BLS PCU484121484121: ValueError: BLS status REQUEST_NOT_PROCESSED",
+  "retrieved_at": "2026-12-02T03:51:24.001009+00:00",
+  "last_attempt_at": "2026-12-02T03:51:24.001009+00:00",
+  "last_error": null,
   "source_url": "https://fred.stlouisfed.org/series/PCU484121484121"
  },
  "bls_specialized": {
@@ -1543,9 +1543,9 @@
   "period": "2026-10",
   "value": 183.018,
   "prev": 177.013,
-  "retrieved_at": "2026-12-01T14:41:29.037007+00:00",
-  "last_attempt_at": "2026-12-02T02:41:52.737918+00:00",
-  "last_error": "BLS PCU484230484230: ValueError: BLS status REQUEST_NOT_PROCESSED",
+  "retrieved_at": "2026-12-02T03:51:24.001009+00:00",
+  "last_attempt_at": "2026-12-02T03:51:24.001009+00:00",
+  "last_error": null,
   "source_url": "https://fred.stlouisfed.org/series/PCU484230484230"
  },
  "statcan_trucking": {
