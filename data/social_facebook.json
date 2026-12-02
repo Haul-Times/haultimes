@@ -7745,7 +7745,8 @@
   "3db1dd542f": "skipped|minor item (announcement) or low-quality source",
   "e66a6a2e73": "queued|importance 67 (threshold 65), Equipment, trade publication",
   "988012a64c": "skipped|importance 50 is below this platform's threshold (65)",
-  "4acd73a15c": "skipped|minor item (announcement) or low-quality source"
+  "4acd73a15c": "skipped|minor item (announcement) or low-quality source",
+  "e4a30dca2e": "skipped|importance 55 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -15783,6 +15784,13 @@
    "title": "Avianca Cargo names replacement CEO for departed Diego Elias",
    "action": "skipped",
    "reason": "minor item (announcement) or low-quality source"
+  },
+  {
+   "at": "2026-12-02T18:41:32.398957+00:00",
+   "story_id": "e4a30dca2e",
+   "title": "New Jersey to trim diesel tax as other states extend relief",
+   "action": "skipped",
+   "reason": "importance 55 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
