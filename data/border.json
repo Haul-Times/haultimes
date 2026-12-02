@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:21:13.522181+00:00",
+ "updated": "2026-12-02T17:31:09.520451+00:00",
  "hour_now": 12,
  "have_us": true,
  "have_ca": true,
@@ -10,11 +10,11 @@
    "ports": "Detroit, MI ↔ Windsor, ON",
    "region": "on-mi",
    "south": {
-    "wait": 15,
-    "fast_wait": 15,
+    "wait": 10,
+    "fast_wait": 10,
     "lanes": "5",
     "status": "delay",
-    "updated": "At 11:00 am EST",
+    "updated": "At Noon EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -36,7 +36,7 @@
      2,
      2,
      5,
-     5,
+     6,
      6,
      8,
      7,
@@ -62,7 +62,7 @@
      7,
      14,
      19,
-     19,
+     20,
      15,
      10,
      14,
@@ -111,7 +111,7 @@
      6,
      12,
      19,
-     23,
+     22,
      17,
      2,
      5,
@@ -239,13 +239,13 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 12:07 pm EST",
+    "updated": "At 12:17 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 17,
-    "status": "17 minutes",
-    "updated": "2026-12-02 12:00 EST"
+    "wait": 11,
+    "status": "11 minutes",
+    "updated": "2026-12-02 12:20 EST"
    },
    "usual": {
     "south": [
@@ -314,13 +314,13 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 12:07 pm EST",
+    "updated": "At 12:17 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 1,
-    "status": "1 minute",
-    "updated": "2026-12-02 12:00 EST"
+    "wait": 2,
+    "status": "2 minutes",
+    "updated": "2026-12-02 12:20 EST"
    },
    "usual": {
     "south": [
@@ -395,7 +395,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-02 10:15 EST"
+    "updated": "2026-12-02 12:15 EST"
    },
    "usual": {
     "south": [
@@ -545,7 +545,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-02 10:15 EST"
+    "updated": "2026-12-02 12:15 EST"
    },
    "usual": {
     "south": [
@@ -620,7 +620,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-02 10:15 CDT"
+    "updated": "2026-12-02 12:15 CDT"
    },
    "usual": {
     "south": [
@@ -695,7 +695,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-02 10:15 EST"
+    "updated": "2026-12-02 12:15 EST"
    },
    "usual": {
     "south": [
@@ -764,13 +764,13 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "12:13:48",
+    "updated": "12:23:48",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-02 10:15 EST"
+    "updated": "2026-12-02 12:15 EST"
    },
    "usual": {
     "south": [
@@ -920,7 +920,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-02 11:15 AST"
+    "updated": "2026-12-02 13:15 AST"
    },
    "usual": {
     "south": [
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "12:13:48",
+    "updated": "12:23:48",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1213,7 +1213,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-02 09:15 MDT"
+    "updated": "2026-12-02 11:15 MDT"
    },
    "usual": {
     "south": [
@@ -1286,9 +1286,9 @@
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 5,
-    "status": "5 minutes",
-    "updated": "2026-12-02 10:00 PDT"
+    "wait": 15,
+    "status": "15 minutes",
+    "updated": "2026-12-02 10:20 PDT"
    },
    "usual": {
     "south": [
@@ -1304,7 +1304,7 @@
      7,
      7,
      7,
-     11,
+     12,
      9,
      7,
      2,
@@ -1330,7 +1330,7 @@
      5,
      5,
      6,
-     5,
+     6,
      5,
      9,
      7,
@@ -1363,7 +1363,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-02 10:00 PDT"
+    "updated": "2026-12-02 10:20 PDT"
    },
    "usual": {
     "south": [
