@@ -7861,7 +7861,8 @@
   "d89b345a34": "skipped|importance 55 is below this platform's threshold (65)",
   "3ec59985ea": "skipped|importance 50 is below this platform's threshold (65)",
   "54b0d4c970": "queued|importance 68 (threshold 65), Fuel, local/other outlet",
-  "65313ceff2": "skipped|importance 61 is below this platform's threshold (65)"
+  "65313ceff2": "skipped|importance 61 is below this platform's threshold (65)",
+  "832fc0c736": "skipped|importance 51 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -16032,6 +16033,13 @@
    "title": "Dollar Tree feels weight of tighter trucking market, fuel costs",
    "action": "skipped",
    "reason": "importance 61 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-02T22:11:29.710827+00:00",
+   "story_id": "832fc0c736",
+   "title": "Five California truck drivers said they were punished for reporting dangerous working conditions; a jury",
+   "action": "skipped",
+   "reason": "importance 51 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
