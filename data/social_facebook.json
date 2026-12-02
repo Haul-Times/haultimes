@@ -6264,6 +6264,34 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "54b0d4c970": {
+   "story_id": "54b0d4c970",
+   "title": "Falling diesel prices add up to small break for Western Canadian truckers",
+   "url_key": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY3h1d2FNVjJjM0NxdU0yOFlUMkdEMWhiWHd1cWdMQVNIVWFpcU41TFprRU5HNmRLNDB2cHJveEJjS1EzV1Y4UFhxNFRTZjdkSzR0VGVURjFXbzBhOGNienlxVDA5Q3JkeWJyN3IxVm1sckhReVRpdmNUOXMyYlpWRFpWNkxJaGxLN0ItNHJteGVWSGd3cnBMc0hVOWc4bDNpSXVhekN3VmNDNk5CT2hEaEl3",
+   "category": "fuel",
+   "source": "Vancouver Sun",
+   "dest": "https://haultimes.com/story/falling-diesel-prices-add-up-to-small-break-for-western-canadian-truck-54b0d4c970/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=54b0d4c970",
+   "caption": "Falling diesel prices add up to small break for Western Canadian truckers.\n\nReported by Vancouver Sun. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #Diesel #TruckDrivers #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-02T21:41:36.155101+00:00",
+   "published": "2026-12-02T21:17:54+00:00",
+   "score": 68,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Falling diesel prices add up to small break for Western Canadian truckers | HaulTimes",
+    "og:description": "Reported by Vancouver Sun. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/80add87622.png",
+    "og:url": "https://haultimes.com/story/falling-diesel-prices-add-up-to-small-break-for-western-canadian-truck-54b0d4c970/"
+   },
+   "reason": "importance 68 (threshold 65), Fuel, local/other outlet",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -7831,7 +7859,9 @@
   "f3c68d677d": "skipped|minor item (feature) or low-quality source",
   "cf0d36009a": "skipped|importance 55 is below this platform's threshold (65)",
   "d89b345a34": "skipped|importance 55 is below this platform's threshold (65)",
-  "3ec59985ea": "skipped|importance 50 is below this platform's threshold (65)"
+  "3ec59985ea": "skipped|importance 50 is below this platform's threshold (65)",
+  "54b0d4c970": "queued|importance 68 (threshold 65), Fuel, local/other outlet",
+  "65313ceff2": "skipped|importance 61 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -15988,6 +16018,20 @@
    "title": "Spot Edge Trucking Highlights Nationwide Freight Operations and Commitment to Driver Success",
    "action": "skipped",
    "reason": "importance 50 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-02T21:41:36.155101+00:00",
+   "story_id": "54b0d4c970",
+   "title": "Falling diesel prices add up to small break for Western Canadian truckers",
+   "action": "queued",
+   "reason": "importance 68 (threshold 65), Fuel, local/other outlet"
+  },
+  {
+   "at": "2026-12-02T21:41:36.155101+00:00",
+   "story_id": "65313ceff2",
+   "title": "Dollar Tree feels weight of tighter trucking market, fuel costs",
+   "action": "skipped",
+   "reason": "importance 61 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
