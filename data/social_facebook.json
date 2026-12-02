@@ -6199,7 +6199,15 @@
    "edited": false,
    "wait_summary": false,
    "last_attempt_at": "2026-12-02T18:51:35.883617+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122115445185544428"
+   "post_url": "https://www.facebook.com/1476615495528085_122115445185544428",
+   "fb_check": {
+    "is_published": true,
+    "is_hidden": false,
+    "privacy": "EVERYONE",
+    "permalink": "https://www.facebook.com/122100287007544428/posts/122115445185544428",
+    "created": "2026-12-02T18:51:36+0000",
+    "at": "2026-12-02T19:01:35.079437+00:00"
+   }
   }
  },
  "paused": null,
@@ -7754,7 +7762,8 @@
   "4acd73a15c": "skipped|minor item (announcement) or low-quality source",
   "e4a30dca2e": "skipped|importance 55 is below this platform's threshold (65)",
   "73e454ad3d": "skipped|minor item (news) or low-quality source",
-  "2b75533dc9": "skipped|importance 50 is below this platform's threshold (65)"
+  "2b75533dc9": "skipped|importance 50 is below this platform's threshold (65)",
+  "7f94b9ca77": "skipped|importance 61 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -15820,16 +15829,23 @@
    "title": "TEN acquires seven Great Western Trailer service locations",
    "action": "posted",
    "reason": "importance 67 (threshold 65), Equipment, trade publication; waited 30 min in queue"
+  },
+  {
+   "at": "2026-12-02T19:01:35.079437+00:00",
+   "story_id": "7f94b9ca77",
+   "title": "High water, high fuel costs: Truckers face another emergency",
+   "action": "skipped",
+   "reason": "importance 61 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
-  "post": "1476615495528085_122115430323544428",
+  "post": "1476615495528085_122115445185544428",
   "is_published": true,
   "is_hidden": false,
   "privacy": "EVERYONE",
-  "permalink": "https://www.facebook.com/122100287007544428/posts/122115430323544428",
-  "created": "2026-12-02T18:01:24+0000",
-  "at": "2026-12-02T18:11:32.296621+00:00"
+  "permalink": "https://www.facebook.com/122100287007544428/posts/122115445185544428",
+  "created": "2026-12-02T18:51:36+0000",
+  "at": "2026-12-02T19:01:35.079437+00:00"
  },
  "promo_i": 4
 }
