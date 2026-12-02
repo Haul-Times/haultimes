@@ -6292,6 +6292,34 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "f0d81903b3": {
+   "story_id": "f0d81903b3",
+   "title": "Nimule trucker strike is a security issue, says Chamber of Commerce Chair",
+   "url_key": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMFdnd2p5Z1FZRE1KOWNKU2dEUXJ0TTJ1MFhGZWxKNVQ5X2JJRng3YlV4b3lob191dFpESmxPeGtRaUxidm5iLWlUc3NMaXB0QmtNQ01DLXpKNjRaQzdsTFdkQlVsdzBkd253RmZ2WFBNWktpem43Mm4xa3lPdVZvazhTbUVMZGc5MkNrRFduemFza1A0RGotSmpB0gGfAUFVX3lxTE9OYjZHVndtU1NFSzk3ZEx5SVoyMHZmT0hfcmY4OGl2Y1pybXg5YmJWTExCM3dJdDh0STlEY3dYdDlsck94dUJhV09oM09fV2E1ODVqbTZkSnJab0swXzhDSlZBMjROc0JIVzJOekY3T1V6eUY0aFlOSDI5aGJvSngzWXc0c041cExPVGFsSHlPYk5KRGdyWVQxWXVaTTlJQQ",
+   "category": "drivers",
+   "source": "Eye Radio",
+   "dest": "https://haultimes.com/story/nimule-trucker-strike-is-a-security-issue-says-chamber-of-commerce-cha-f0d81903b3/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=f0d81903b3",
+   "caption": "Nimule trucker strike is a security issue, says Chamber of Commerce Chair.\n\nReported by Eye Radio. The link has the details and the original article.\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-02T23:21:30.997321+00:00",
+   "published": "2026-12-02T16:53:50+00:00",
+   "score": 65,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Nimule trucker strike is a security issue, says Chamber of Commerce Chair | HaulTimes",
+    "og:description": "Reported by Eye Radio. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/0d9e688f91.png",
+    "og:url": "https://haultimes.com/story/nimule-trucker-strike-is-a-security-issue-says-chamber-of-commerce-cha-f0d81903b3/"
+   },
+   "reason": "importance 65 (threshold 65), Drivers & Jobs, local/other outlet",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": true
   }
  },
  "paused": null,
@@ -7868,7 +7896,8 @@
   "6d0205dc9b": "skipped|minor item (incident) or low-quality source",
   "b0ae44bc40": "skipped|importance 50 is below this platform's threshold (65)",
   "05d9de245a": "skipped|importance 50 is below this platform's threshold (65)",
-  "5d08260427": "skipped|minor item (announcement) or low-quality source"
+  "5d08260427": "skipped|minor item (announcement) or low-quality source",
+  "f0d81903b3": "queued|importance 65 (threshold 65), Drivers & Jobs, local/other outlet"
  },
  "decisions": [
   {
@@ -16088,6 +16117,13 @@
    "title": "Old Dominion Freight Line Launches Service for Demanding, Time-Sensitive Loads",
    "action": "skipped",
    "reason": "minor item (announcement) or low-quality source"
+  },
+  {
+   "at": "2026-12-02T23:21:30.997321+00:00",
+   "story_id": "f0d81903b3",
+   "title": "Nimule trucker strike is a security issue, says Chamber of Commerce Chair",
+   "action": "queued",
+   "reason": "importance 65 (threshold 65), Drivers & Jobs, local/other outlet"
   }
  ],
  "visibility": {
