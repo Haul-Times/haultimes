@@ -6112,6 +6112,34 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "dde5e93c03": {
+   "story_id": "dde5e93c03",
+   "title": "Ohio senator asks FBI to examine possible links between trucking fraud, cargo theft, and Medicaid billing",
+   "url_key": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMjRSREhyZ18xMTg4b29BeXM5cVNFMF9iMW9tRFpocGh1T055OXR6bUVxUDJVTXFLdFc4eWlzak9laHhDVFc1RjVBeG5LZDNzYzVnWmdFMjRyM0lOQ3F5d1lJNzBFWWpmN2hOSjJRcUpGaVBYczlaV3NmRmtGUnJVYlotMTZWVXBzNUhmLUNGT0NrUDEtUHZ5ODFXcFdJemR1Tl9OanRpV2JCTjBZRkliaDhUdVFGX3FFSHdoNnZNY2lmbFI1SXQwMTdiSXloS2hUVUJ5bjVTMHE0T1pReTFzZFR4VmQ",
+   "category": "other",
+   "source": "Truck News",
+   "dest": "https://haultimes.com/story/ohio-senator-asks-fbi-to-examine-possible-links-between-trucking-fraud-dde5e93c03/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=dde5e93c03",
+   "caption": "Ohio senator asks FBI to examine possible links between trucking fraud, cargo theft, and Medicaid billing.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #Freight #CargoTheft #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-02T15:51:29.054090+00:00",
+   "published": "2026-12-02T15:46:04+00:00",
+   "score": 67,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Ohio senator asks FBI to examine possible links between trucking fraud, cargo theft, and Medicaid billing | HaulTimes",
+    "og:description": "Reported by Truck News. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/fc1dff07b1.png",
+    "og:url": "https://haultimes.com/story/ohio-senator-asks-fbi-to-examine-possible-links-between-trucking-fraud-dde5e93c03/"
+   },
+   "reason": "importance 67 (threshold 65), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -7640,7 +7668,8 @@
   "59b91a401b": "skipped|importance 61 is below this platform's threshold (65)",
   "a3e1d941b8": "skipped|importance 55 is below this platform's threshold (65)",
   "cf1ef15284": "skipped|importance 51 is below this platform's threshold (65)",
-  "af18cca3c3": "skipped|importance 50 is below this platform's threshold (65)"
+  "af18cca3c3": "skipped|importance 50 is below this platform's threshold (65)",
+  "dde5e93c03": "queued|importance 67 (threshold 65), Industry, trade publication"
  },
  "decisions": [
   {
@@ -15608,6 +15637,13 @@
    "title": "Simplifying heavy vehicle tax compliance: How Consulics is making Form 2290 E filing more accessible for the trucking industry",
    "action": "skipped",
    "reason": "importance 50 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-02T15:51:29.054090+00:00",
+   "story_id": "dde5e93c03",
+   "title": "Ohio senator asks FBI to examine possible links between trucking fraud, cargo theft, and Medicaid billing",
+   "action": "queued",
+   "reason": "importance 67 (threshold 65), Industry, trade publication"
   }
  ],
  "visibility": {

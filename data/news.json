@@ -1,5 +1,65 @@
 [
  {
+  "id": "093211b93b",
+  "slug": "2027-shell-rotella-superrigs-calendar-now-available-093211b93b",
+  "title": "2027 Shell Rotella SuperRigs calendar now available",
+  "orig_title": "2027 Shell Rotella SuperRigs calendar now available",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 30,
+  "source": "Truck News",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdkdOMzJhU2pfOGFqSWo0WE5hUGxycUpGY0pQR0hVYVFMdWFDZ1lXcFg4bG1HZm9QaGNlbFNFZXpQRXluMWo3TnRXdUJ6aXBIMzZDRzFwNWRETElEWGlUYlVzenFsNnBmb0tjN3BweXIwNEtmOWhHM3ZWb1hFMTduOEJqTlFZRHFodHl3eURCeU4?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdkdOMzJhU2pfOGFqSWo0WE5hUGxycUpGY0pQR0hVYVFMdWFDZ1lXcFg4bG1HZm9QaGNlbFNFZXpQRXluMWo3TnRXdUJ6aXBIMzZDRzFwNWRETElEWGlUYlVzenFsNnBmb0tjN3BweXIwNEtmOWhHM3ZWb1hFMTduOEJqTlFZRHFodHl3eURCeU4",
+  "snippet": "2027 Shell Rotella SuperRigs calendar now available Truck News",
+  "published": "2026-12-02T15:48:51+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-02T15:51:06.652042+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "review",
+  "reasons": [
+   "trade-press story with no clear trucking keyword"
+  ],
+  "labels": [],
+  "kind": "review",
+  "sum_pending": false
+ },
+ {
+  "id": "dde5e93c03",
+  "slug": "ohio-senator-asks-fbi-to-examine-possible-links-between-trucking-fraud-dde5e93c03",
+  "title": "Ohio senator asks FBI to examine possible links between trucking fraud, cargo theft, and Medicaid billing",
+  "orig_title": "Ohio senator asks FBI to examine possible links between trucking fraud, cargo theft, and Medicaid billing",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 67,
+  "source": "Truck News",
+  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMjRSREhyZ18xMTg4b29BeXM5cVNFMF9iMW9tRFpocGh1T055OXR6bUVxUDJVTXFLdFc4eWlzak9laHhDVFc1RjVBeG5LZDNzYzVnWmdFMjRyM0lOQ3F5d1lJNzBFWWpmN2hOSjJRcUpGaVBYczlaV3NmRmtGUnJVYlotMTZWVXBzNUhmLUNGT0NrUDEtUHZ5ODFXcFdJemR1Tl9OanRpV2JCTjBZRkliaDhUdVFGX3FFSHdoNnZNY2lmbFI1SXQwMTdiSXloS2hUVUJ5bjVTMHE0T1pReTFzZFR4VmQ?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMjRSREhyZ18xMTg4b29BeXM5cVNFMF9iMW9tRFpocGh1T055OXR6bUVxUDJVTXFLdFc4eWlzak9laHhDVFc1RjVBeG5LZDNzYzVnWmdFMjRyM0lOQ3F5d1lJNzBFWWpmN2hOSjJRcUpGaVBYczlaV3NmRmtGUnJVYlotMTZWVXBzNUhmLUNGT0NrUDEtUHZ5ODFXcFdJemR1Tl9OanRpV2JCTjBZRkliaDhUdVFGX3FFSHdoNnZNY2lmbFI1SXQwMTdiSXloS2hUVUJ5bjVTMHE0T1pReTFzZFR4VmQ",
+  "snippet": "Ohio senator asks FBI to examine possible links between trucking fraud, cargo theft, and Medicaid billing Truck News",
+  "published": "2026-12-02T15:46:04+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-02T15:51:06.652042+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "ok",
+  "reasons": [],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": false,
+  "sum_tries": 1,
+  "source_note": "publisher refused (403)",
+  "sum_done": true,
+  "sum_status": "no source text (publisher refused (403))"
+ },
+ {
   "id": "cf1ef15284",
   "slug": "trucking-congestion-costs-hit-128-2-billion-cf1ef15284",
   "title": "Trucking Congestion Costs Hit $128.2 Billion",
@@ -120,7 +180,7 @@
   "labels": [],
   "kind": "news",
   "sum_pending": true,
-  "sum_tries": 1,
+  "sum_tries": 2,
   "pub_url": "https://www.ajot.com/news/simplifying-heavy-vehicle-tax-compliance-how-consulics-is-making-form-2290-e-filing-more-accessible-for-the-trucking-industry",
   "source_note": "ok · 850 words"
  },
@@ -3839,14 +3899,17 @@
   "ai": false,
   "lang": "en",
   "source_type": "reporting",
-  "status": "ok",
-  "reasons": [],
+  "status": "duplicate",
+  "reasons": [
+   "same story as: Ohio senator asks FBI to examine possible links between trucking fraud, cargo theft, and M"
+  ],
   "labels": [],
   "kind": "news",
   "sum_pending": false,
   "sum_tries": 3,
   "pub_url": "https://cdllife.com/2026/ohio-senator-demands-fbi-investigate-link-between-shady-trucking-companies-cargo-theft-and-medicaid-fraud/",
-  "source_note": "ok · 1565 words"
+  "source_note": "ok · 1565 words",
+  "dup_of": "dde5e93c03"
  },
  {
   "id": "e06d9e2054",
@@ -4084,7 +4147,7 @@
   "source_type": "reporting",
   "status": "duplicate",
   "reasons": [
-   "same story as: Ohio Senator demands FBI investigate link between shady trucking companies, cargo theft, a"
+   "same story as: Ohio senator asks FBI to examine possible links between trucking fraud, cargo theft, and M"
   ],
   "labels": [],
   "kind": "news",
@@ -4092,7 +4155,7 @@
   "sum_tries": 3,
   "pub_url": "https://www.moreno.senate.gov/newsroom/press-releases/moreno-urges-fbi-to-investigate-links-between-ohio-medicaid-fraud-trucking-and-cargo-theft/",
   "source_note": "ok · 1449 words",
-  "dup_of": "d2fb901e80"
+  "dup_of": "dde5e93c03"
  },
  {
   "id": "0cf5a5a563",
@@ -4919,10 +4982,8 @@
   "ai": false,
   "lang": "en",
   "source_type": "reporting",
-  "status": "duplicate",
-  "reasons": [
-   "same story as: Ohio Senator demands FBI investigate link between shady trucking companies, cargo theft, a"
-  ],
+  "status": "ok",
+  "reasons": [],
   "labels": [],
   "kind": "news",
   "sum_pending": false,
@@ -4972,8 +5033,7 @@
   "ai_importance": 55,
   "sum_v4": true,
   "ai_category": "other",
-  "sum_v3": true,
-  "dup_of": "d2fb901e80"
+  "sum_v3": true
  },
  {
   "id": "9f9d8c2cc5",
@@ -16221,35 +16281,6 @@
   "published": "2026-11-28T16:14:57+00:00",
   "date_known": true,
   "first_seen": "2026-11-30T13:21:05.826206+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
- },
- {
-  "id": "8ef3be540c",
-  "slug": "kimball-township-traffic-stop-leads-to-93-kilos-of-cocaine-8ef3be540c",
-  "title": "Kimball Township Traffic Stop Leads to 93 Kilos of Cocaine",
-  "orig_title": "Kimball Township Traffic Stop Leads to 93 Kilos of Cocaine",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "Hoodline",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ1E2MGFMYzhYeUVPSkRtbmJhZWppdGh0V0pfZG1UaUdVemFidmFaSURac1Z0bU1GbVlaSDJMSERyc2NlWVI5dFZMREtRSWdnQXRfcDdPS0YxUU5wUXBlVzZQYXVQajBzVDM1bm5zanlHRm5KckhkRkk3S0FCeDFNLU5pck1UUU5ZOXBsZEg3dWJTeFVNdUxMekJHSUkxRm9MTmF6QXJocTNzRUphX2pF?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ1E2MGFMYzhYeUVPSkRtbmJhZWppdGh0V0pfZG1UaUdVemFidmFaSURac1Z0bU1GbVlaSDJMSERyc2NlWVI5dFZMREtRSWdnQXRfcDdPS0YxUU5wUXBlVzZQYXVQajBzVDM1bm5zanlHRm5KckhkRkk3S0FCeDFNLU5pck1UUU5ZOXBsZEg3dWJTeFVNdUxMekJHSUkxRm9MTmF6QXJocTNzRUphX2pF",
-  "snippet": "Kimball Township Traffic Stop Leads to 93 Kilos of Cocaine Hoodline",
-  "published": "2026-11-28T15:46:06+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-28T15:51:06.232319+00:00",
   "image": "",
   "ai": false,
   "lang": "en",
