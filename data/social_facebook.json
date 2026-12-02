@@ -7826,7 +7826,8 @@
   "897d03e45e": "skipped|importance 50 is below this platform's threshold (65)",
   "0dc0cc0f4e": "queued|importance 67 (threshold 65), Cross-Border, established outlet",
   "8c336e2c1a": "queued|importance 67 (threshold 65), Industry, trade publication",
-  "7e6155c410": "skipped|importance 55 is below this platform's threshold (65)"
+  "7e6155c410": "skipped|importance 55 is below this platform's threshold (65)",
+  "997e9102cc": "skipped|importance 57 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -15948,6 +15949,13 @@
    "title": "Applications open for 2027 Samsara-THRC scholarships",
    "action": "skipped",
    "reason": "importance 55 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-02T20:21:29.500191+00:00",
+   "story_id": "997e9102cc",
+   "title": "Rail suppliers and Mexican railroads seek USMCA extension after July review",
+   "action": "skipped",
+   "reason": "importance 57 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
