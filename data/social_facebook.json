@@ -6179,14 +6179,14 @@
    "source": "Truck News",
    "dest": "https://haultimes.com/story/ten-acquires-seven-great-western-trailer-service-locations-e66a6a2e73/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=e66a6a2e73",
    "caption": "TEN acquires seven Great Western Trailer service locations.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckingEquipment #TruckingBusiness #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-02T18:21:33.692272+00:00",
    "published": "2026-12-02T18:11:59+00:00",
    "score": 67,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122115445185544428",
+   "posted_at": "2026-12-02T18:51:35.883617+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "TEN acquires seven Great Western Trailer service locations | HaulTimes",
@@ -6197,7 +6197,9 @@
    "reason": "importance 67 (threshold 65), Equipment, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-02T18:51:35.883617+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122115445185544428"
   }
  },
  "paused": null,
@@ -6774,6 +6776,10 @@
   {
    "at": "2026-12-02T18:01:24.466381+00:00",
    "msg": "posted dde5e93c03"
+  },
+  {
+   "at": "2026-12-02T18:51:35.883617+00:00",
+   "msg": "posted e66a6a2e73"
   }
  ],
  "decided": {
@@ -7743,10 +7749,12 @@
   "4f0758a91c": "skipped|minor item (announcement) or low-quality source",
   "d97264111c": "skipped|importance 50 is below this platform's threshold (65)",
   "3db1dd542f": "skipped|minor item (announcement) or low-quality source",
-  "e66a6a2e73": "queued|importance 67 (threshold 65), Equipment, trade publication",
+  "e66a6a2e73": "posted|importance 67 (threshold 65), Equipment, trade publication; waited 30 min in queue",
   "988012a64c": "skipped|importance 50 is below this platform's threshold (65)",
   "4acd73a15c": "skipped|minor item (announcement) or low-quality source",
-  "e4a30dca2e": "skipped|importance 55 is below this platform's threshold (65)"
+  "e4a30dca2e": "skipped|importance 55 is below this platform's threshold (65)",
+  "73e454ad3d": "skipped|minor item (news) or low-quality source",
+  "2b75533dc9": "skipped|importance 50 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -15791,6 +15799,27 @@
    "title": "New Jersey to trim diesel tax as other states extend relief",
    "action": "skipped",
    "reason": "importance 55 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-02T18:51:35.883617+00:00",
+   "story_id": "73e454ad3d",
+   "title": "Diesel prices bite. Can state tax breaks help truckers?",
+   "action": "skipped",
+   "reason": "minor item (news) or low-quality source"
+  },
+  {
+   "at": "2026-12-02T18:51:35.883617+00:00",
+   "story_id": "2b75533dc9",
+   "title": "Federal Pilot Programs Could Extend Truck Drivers’ Workdays to 17 Hours by 2027",
+   "action": "skipped",
+   "reason": "importance 50 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-02T18:51:35.883617+00:00",
+   "story_id": "e66a6a2e73",
+   "title": "TEN acquires seven Great Western Trailer service locations",
+   "action": "posted",
+   "reason": "importance 67 (threshold 65), Equipment, trade publication; waited 30 min in queue"
   }
  ],
  "visibility": {
