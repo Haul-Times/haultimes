@@ -5876,6 +5876,34 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "41d0f9a907": {
+   "story_id": "41d0f9a907",
+   "title": "Cargo theft losses surge 78.6% in October",
+   "url_key": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWnc0a0NOSGRrR3F6aTlaREY2LWtGQk5uYVY4TzUyOF9BbDJ6cVhSRTRTSDJKVlRHWTBTMGdWanF3djhZUGNJNmRyZV9ZZzRkN1JKUWlqc3RfcmxRakVlVXNRekJfZGxnMnl2WGk1VnZRNWVlaXYxM1IzdDlHTThQX1lWR1BwMmZIQm5VTlRqektheEpX",
+   "category": "other",
+   "source": "Trans.INFO",
+   "dest": "https://haultimes.com/story/cargo-theft-losses-surge-78-6-in-october-41d0f9a907/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=41d0f9a907",
+   "caption": "Cargo theft losses surge 78.6% in October.\n\nReported by Trans. The link has the details and the original article.\n\n#Trucking #Freight #CargoTheft #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-02T10:51:28.109308+00:00",
+   "published": "2026-12-02T10:48:28+00:00",
+   "score": 83,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Cargo theft losses surge 78.6% in October | HaulTimes",
+    "og:description": "Reported by Trans.INFO. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/bab5d0655e.png",
+    "og:url": "https://haultimes.com/story/cargo-theft-losses-surge-78-6-in-october-41d0f9a907/"
+   },
+   "reason": "importance 83 (threshold 65), Industry, local/other outlet",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -7366,7 +7394,8 @@
   "6819f5771e": "skipped|importance 45 is below this platform's threshold (65)",
   "b828a60942": "skipped|importance 45 is below this platform's threshold (65)",
   "66d237457f": "skipped|minor item (announcement) or low-quality source",
-  "11b084b853": "skipped|importance 45 is below this platform's threshold (65)"
+  "11b084b853": "skipped|importance 45 is below this platform's threshold (65)",
+  "41d0f9a907": "queued|importance 83 (threshold 65), Industry, local/other outlet"
  },
  "decisions": [
   {
@@ -15180,6 +15209,13 @@
    "title": "Parents of Kansas Girl Scouts seek sanctions against trucking firm",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-02T10:51:28.109308+00:00",
+   "story_id": "41d0f9a907",
+   "title": "Cargo theft losses surge 78.6% in October",
+   "action": "queued",
+   "reason": "importance 83 (threshold 65), Industry, local/other outlet"
   }
  ],
  "visibility": {
