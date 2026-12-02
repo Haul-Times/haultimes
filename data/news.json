@@ -1,5 +1,35 @@
 [
  {
+  "id": "a58fda0625",
+  "slug": "why-do-truckers-keep-hitting-saskatoon-s-overpasses-a58fda0625",
+  "title": "Why do truckers keep hitting Saskatoon’s overpasses?",
+  "orig_title": "Why do truckers keep hitting Saskatoon’s overpasses?",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 45,
+  "source": "CBC",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kOEpVNjZZZkdJU3hvOW1tVndRX003Vm1QdExfWV81NENNeXZNRWVfeHVsVHlqdGlWbDBmbmF3a3BBbWdqa1JOZnVVRlFKZ21KdldWcHJZSEtaUQ?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kOEpVNjZZZkdJU3hvOW1tVndRX003Vm1QdExfWV81NENNeXZNRWVfeHVsVHlqdGlWbDBmbmF3a3BBbWdqa1JOZnVVRlFKZ21KdldWcHJZSEtaUQ",
+  "snippet": "Why do truckers keep hitting Saskatoon’s overpasses? CBC",
+  "published": "2026-12-02T19:09:55+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-02T19:21:09.671975+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "duplicate",
+  "reasons": [
+   "same story as: Why do trucks keep hitting Saskatoon's overpasses? And who's paying?"
+  ],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": false,
+  "dup_of": "a176666f64"
+ },
+ {
   "id": "897d03e45e",
   "slug": "ai-in-the-workplace-how-trucking-companies-can-protect-themselves-from-897d03e45e",
   "title": "AI in the workplace: How trucking companies can protect themselves from emerging cyberthreats",
@@ -422,7 +452,7 @@
   "labels": [],
   "kind": "news",
   "sum_pending": true,
-  "sum_tries": 1,
+  "sum_tries": 2,
   "pub_url": "https://www.fleetowner.com/perspectives/ideaxchange/blog/55422337/trucking-capacity-shortages-reshape-freight-rates-and-the-industrys-recovery",
   "source_note": "ok · 1004 words"
  },
