@@ -6065,14 +6065,14 @@
    "source": "FreightWaves",
    "dest": "https://haultimes.com/story/new-u-s-tariffs-on-china-goods-sets-up-another-trans-pacific-shipping-25c6de98d6/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=25c6de98d6",
    "caption": "New U.S. tariffs on China goods sets up another trans-Pacific shipping rush.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #CrossBorder #Tariffs #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-02T15:11:34.222574+00:00",
    "published": "2026-12-02T14:58:14+00:00",
    "score": 72,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122115415293544428",
+   "posted_at": "2026-12-02T17:11:28.520051+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "New U.S. tariffs on China goods sets up another trans-Pacific shipping rush | HaulTimes",
@@ -6083,7 +6083,9 @@
    "reason": "importance 72 (threshold 65), Cross-Border, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-02T17:11:28.520051+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122115415293544428"
   },
   "c4bf8dde4b": {
    "story_id": "c4bf8dde4b",
@@ -6718,6 +6720,10 @@
   {
    "at": "2026-12-02T16:21:30.424667+00:00",
    "msg": "posted c4bf8dde4b"
+  },
+  {
+   "at": "2026-12-02T17:11:28.520051+00:00",
+   "msg": "posted 25c6de98d6"
   }
  ],
  "decided": {
@@ -7676,7 +7682,7 @@
   "ebee326f79": "queued|importance 67 (threshold 65), Regulations, trade publication",
   "69a490eb8b": "skipped|minor item (press_release) or low-quality source",
   "d8a045a00e": "posted|breaking",
-  "25c6de98d6": "queued|importance 72 (threshold 65), Cross-Border, trade publication",
+  "25c6de98d6": "posted|importance 72 (threshold 65), Cross-Border, trade publication; waited 119 min in queue",
   "c4bf8dde4b": "posted|importance 72 (threshold 65), Cross-Border, trade publication; waited 60 min in queue",
   "a19da21cf9": "skipped|importance 45 is below this platform's threshold (65)",
   "59b91a401b": "skipped|importance 61 is below this platform's threshold (65)",
@@ -15665,6 +15671,13 @@
    "title": "BMW pays $24M to settle US claim of tariff fraud",
    "action": "posted",
    "reason": "importance 72 (threshold 65), Cross-Border, trade publication; waited 60 min in queue"
+  },
+  {
+   "at": "2026-12-02T17:11:28.520051+00:00",
+   "story_id": "25c6de98d6",
+   "title": "New U.S. tariffs on China goods sets up another trans-Pacific shipping rush",
+   "action": "posted",
+   "reason": "importance 72 (threshold 65), Cross-Border, trade publication; waited 119 min in queue"
   }
  ],
  "visibility": {
