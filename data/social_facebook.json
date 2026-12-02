@@ -6093,14 +6093,14 @@
    "source": "FreightWaves",
    "dest": "https://haultimes.com/story/bmw-pays-24m-to-settle-us-claim-of-tariff-fraud-c4bf8dde4b/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=c4bf8dde4b",
    "caption": "BMW pays $24M to settle US claim of tariff fraud.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #CrossBorder #FreightFraud #Tariffs #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-02T15:21:26.211758+00:00",
    "published": "2026-12-02T15:12:58+00:00",
    "score": 72,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122115366939544428",
+   "posted_at": "2026-12-02T16:21:30.424667+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "BMW pays $24M to settle US claim of tariff fraud | HaulTimes",
@@ -6111,7 +6111,9 @@
    "reason": "importance 72 (threshold 65), Cross-Border, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-02T16:21:30.424667+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122115366939544428"
   },
   "dde5e93c03": {
    "story_id": "dde5e93c03",
@@ -6704,6 +6706,10 @@
   {
    "at": "2026-12-02T15:31:41.011004+00:00",
    "msg": "posted d8a045a00e"
+  },
+  {
+   "at": "2026-12-02T16:21:30.424667+00:00",
+   "msg": "posted c4bf8dde4b"
   }
  ],
  "decided": {
@@ -7663,7 +7669,7 @@
   "69a490eb8b": "skipped|minor item (press_release) or low-quality source",
   "d8a045a00e": "posted|breaking",
   "25c6de98d6": "queued|importance 72 (threshold 65), Cross-Border, trade publication",
-  "c4bf8dde4b": "queued|importance 72 (threshold 65), Cross-Border, trade publication",
+  "c4bf8dde4b": "posted|importance 72 (threshold 65), Cross-Border, trade publication; waited 60 min in queue",
   "a19da21cf9": "skipped|importance 45 is below this platform's threshold (65)",
   "59b91a401b": "skipped|importance 61 is below this platform's threshold (65)",
   "a3e1d941b8": "skipped|importance 55 is below this platform's threshold (65)",
@@ -15644,6 +15650,13 @@
    "title": "Ohio senator asks FBI to examine possible links between trucking fraud, cargo theft, and Medicaid billing",
    "action": "queued",
    "reason": "importance 67 (threshold 65), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-02T16:21:30.424667+00:00",
+   "story_id": "c4bf8dde4b",
+   "title": "BMW pays $24M to settle US claim of tariff fraud",
+   "action": "posted",
+   "reason": "importance 72 (threshold 65), Cross-Border, trade publication; waited 60 min in queue"
   }
  ],
  "visibility": {
