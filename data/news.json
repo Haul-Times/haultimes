@@ -68,7 +68,7 @@
   "summary": "",
   "why": "",
   "category": "drivers",
-  "region": "",
+  "region": "Canada",
   "importance": 45,
   "source": "UL Lawyers",
   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QdGtvM0RaQzNNV0lMODJYdTBCWjdFQzcxRlE2OENtQWlRazBpenZ2UE1tRXBsRVpWTEVBdWlocWxCdUpEWEdRRXZQelJ1VGRqaGFUWWhiRHdKejJMMUg1N2p2dkRGVE1kb1E0VldVMlU?oc=5",
@@ -85,23 +85,57 @@
   "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": true,
-  "sum_tries": 1,
+  "sum_pending": false,
+  "sum_tries": 2,
   "pub_url": "https://www.ullaw.ca/news/brampton-trucker-sarnia-cocaine-trial",
   "source_note": "ok · 1586 words",
-  "sum_done": false,
+  "sum_done": true,
   "sum_status": "withheld",
   "source_fp": "015fc7d6832ce1b3",
   "source_scope": "full_article",
-  "sum_at": "2026-12-02T02:21:09.071991+00:00",
-  "sum_version": 1,
+  "sum_at": "2026-12-02T02:41:06.808334+00:00",
+  "sum_version": 2,
   "sum_model": "claude-haiku-5-5",
-  "sum_evidence": [],
-  "sum_problems": [
-   "your answer could not be read as complete JSON (max_tokens: ); answer with the JSON object only, keep evidence quotes short"
+  "sum_evidence": [
+   {
+    "sentence": "1",
+    "quote": "His trial opened Monday in a Sarnia courtroom"
+   },
+   {
+    "sentence": "2",
+    "quote": "52 kilograms of suspected cocaine worth about $1.3 million"
+   },
+   {
+    "sentence": "3",
+    "quote": "pleaded not guilty to both charges"
+   },
+   {
+    "sentence": "4",
+    "quote": "is hearing the case without a jury"
+   },
+   {
+    "sentence": "5",
+    "quote": "whether the driver knew he was bringing illegal drugs into Canada"
+   },
+   {
+    "sentence": "6",
+    "quote": "arrived at the crossing at about 3 a.m. on Dec. 5, 2023"
+   },
+   {
+    "sentence": "7",
+    "quote": "two cellphones and two trailer seals"
+   },
+   {
+    "sentence": "8",
+    "quote": "The charges have not been tested in court"
+   }
   ],
-  "ai_importance": 45,
-  "sum_v4": true
+  "sum_problems": [
+   "copies a 12-word run from the source: 'was arrested dec. 4, 2023, on the canadian side of the blue'"
+  ],
+  "ai_importance": 40,
+  "sum_v4": true,
+  "ai_category": "border"
  },
  {
   "id": "a3bc08e9e7",
@@ -46790,33 +46824,6 @@
   "ai": false,
   "lang": "en",
   "source_type": "official",
-  "status": "ok",
-  "reasons": [],
-  "labels": [],
-  "kind": "news",
-  "sum_pending": false
- },
- {
-  "id": "2201605067",
-  "slug": "ota-applauds-strong-results-from-2026-driver-inc-joint-enforcement-ini-2201605067",
-  "title": "OTA: Applauds Strong Results from 2026 Driver Inc. Joint Enforcement Initiative",
-  "orig_title": "OTA: Applauds Strong Results from 2026 Driver Inc. Joint Enforcement Initiative",
-  "summary": "",
-  "why": "",
-  "category": "regs",
-  "region": "",
-  "importance": 67,
-  "source": "Ontario Trucking Association",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNE1TNmE3SXkzUzB0c3RGa09UMl9aazJWOTdnMFpQdXk2UmpHU2MzM0lBNkMxSVFra1B1cUNIM1lULWpqMGNkMUp5ZWFFVjlSZjFsSU9pNkdOU0p5cWlyUk9jNFcydGs3S2tWQ090eklsNUxGWkxDaC1JOFdZZ29zek10YlVvUFg4MTQydlkzdjhfclR3SE9rdUxlQzBYUk0?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNE1TNmE3SXkzUzB0c3RGa09UMl9aazJWOTdnMFpQdXk2UmpHU2MzM0lBNkMxSVFra1B1cUNIM1lULWpqMGNkMUp5ZWFFVjlSZjFsSU9pNkdOU0p5cWlyUk9jNFcydGs3S2tWQ090eklsNUxGWkxDaC1JOFdZZ29zek10YlVvUFg4MTQydlkzdjhfclR3SE9rdUxlQzBYUk0",
-  "snippet": "OTA: Applauds Strong Results from 2026 Driver Inc. Joint Enforcement Initiative Ontario Trucking Association",
-  "published": "2026-11-02T02:39:49+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-30T06:31:10.808065+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
   "status": "ok",
   "reasons": [],
   "labels": [],
