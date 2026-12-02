@@ -24,7 +24,10 @@
   "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": true
+  "sum_pending": true,
+  "sum_tries": 1,
+  "pub_url": "https://wisevoter.com/world/ca/2026/12/02/western-canada-diesel-prices-fall-september-peak",
+  "source_note": "ok · 505 words"
  },
  {
   "id": "53cda74a51",
@@ -80,6 +83,33 @@
   "reasons": [],
   "labels": [],
   "kind": "news",
+  "sum_pending": true
+ },
+ {
+  "id": "6d0205dc9b",
+  "slug": "fatal-crash-involving-two-18-wheelers-on-us-59-in-cleveland-6d0205dc9b",
+  "title": "Fatal Crash Involving Two 18-Wheelers on US-59 in Cleveland",
+  "orig_title": "Fatal Crash Involving Two 18-Wheelers on US-59 in Cleveland",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 25,
+  "source": "The Wooley Law Firm",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSVlMd0tXVkoxbGpNZFRDMHZwNUR4SnljSVh3ZmU3UTVRTWV3amZMY1BGZl8xQkRKRW5keENRcEdQNkxYVTVWMU1ObWVKMF9NdlhsWGFTX2FEWm9pTC1oQzI1ZjBsRUkzUlBJTS11czJtRFlaaG5Idm5iOG1mMldqNm9nbHJfWVVIU29CaHI2ZE9aRXdo?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSVlMd0tXVkoxbGpNZFRDMHZwNUR4SnljSVh3ZmU3UTVRTWV3amZMY1BGZl8xQkRKRW5keENRcEdQNkxYVTVWMU1ObWVKMF9NdlhsWGFTX2FEWm9pTC1oQzI1ZjBsRUkzUlBJTS11czJtRFlaaG5Idm5iOG1mMldqNm9nbHJfWVVIU29CaHI2ZE9aRXdo",
+  "snippet": "Fatal Crash Involving Two 18-Wheelers on US-59 in Cleveland The Wooley Law Firm",
+  "published": "2026-12-02T21:35:02+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-02T22:31:10.451574+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "ok",
+  "reasons": [],
+  "labels": [],
+  "kind": "incident",
   "sum_pending": true
  },
  {
@@ -1703,6 +1733,35 @@
   "sum_pending": false
  },
  {
+  "id": "e038f9d104",
+  "slug": "ethiopia-escorts-300-kenyan-trucks-out-amid-clashes-e038f9d104",
+  "title": "Ethiopia Escorts 300 Kenyan Trucks Out Amid Clashes",
+  "orig_title": "Ethiopia Escorts 300 Kenyan Trucks Out Amid Clashes",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "Wisevoter",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT1c4TEN5THloLUYtRUZwb2N1RDdLdG1oSmdvZS1fdS1sdFVmZU43TFhMX2x3VHZlRllkSTZadWRjQ3pqUnktNkQwY0dJSTI2ZFpQclllOWJjSHFxWnRsLTdha2dTWWhULVFVNWtuZzBHc0FNQjNqNl9nYVlmekZxZUN3Mzg4OEJSMWk0aQ?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT1c4TEN5THloLUYtRUZwb2N1RDdLdG1oSmdvZS1fdS1sdFVmZU43TFhMX2x3VHZlRllkSTZadWRjQ3pqUnktNkQwY0dJSTI2ZFpQclllOWJjSHFxWnRsLTdha2dTWWhULVFVNWtuZzBHc0FNQjNqNl9nYVlmekZxZUN3Mzg4OEJSMWk0aQ",
+  "snippet": "Ethiopia Escorts 300 Kenyan Trucks Out Amid Clashes Wisevoter",
+  "published": "2026-12-02T16:29:13+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-02T22:31:10.451574+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "story about another country"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
   "id": "40ef3f0a8c",
   "slug": "waabi-autonomous-trucks-hauling-cement-for-ai-data-center-construction-40ef3f0a8c",
   "title": "Waabi autonomous trucks hauling cement for AI data center construction",
@@ -1822,6 +1881,35 @@
   "labels": [],
   "kind": "rejected",
   "sum_pending": false
+ },
+ {
+  "id": "ff6854663f",
+  "slug": "mid-west-truckers-association-announces-retirement-of-president-and-ce-ff6854663f",
+  "title": "Mid-West Truckers Association announces retirement of President and CEO Schaefer",
+  "orig_title": "Mid-West Truckers Association announces retirement of President and CEO Schaefer",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 35,
+  "source": "American Journal of Transportation",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRFFuNnVkMFAzUDNKczk4dGFDX2RBZ1FkN29EbWVDQVhsQUowZ090WTJ6Q2FnQTB1ZmRIMjZ6czhBX2laRXdmR19LeV9VTHZCLWJpemhLMXQycFo1Z1NhaklMTU5ERkszS3J5VElNZkQ3S0s2WUFnaG9aWkNUdTFHLVRFenFTRGdnc0Fic2FUS0tWLXVfalUxT0ZvekNDY0lvUVRsLV83S05YUQ?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRFFuNnVkMFAzUDNKczk4dGFDX2RBZ1FkN29EbWVDQVhsQUowZ090WTJ6Q2FnQTB1ZmRIMjZ6czhBX2laRXdmR19LeV9VTHZCLWJpemhLMXQycFo1Z1NhaklMTU5ERkszS3J5VElNZkQ3S0s2WUFnaG9aWkNUdTFHLVRFenFTRGdnc0Fic2FUS0tWLXVfalUxT0ZvekNDY0lvUVRsLV83S05YUQ",
+  "snippet": "Mid-West Truckers Association announces retirement of President and CEO Schaefer American Journal of Transportation",
+  "published": "2026-12-02T16:04:00+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-02T22:31:10.451574+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "ok",
+  "reasons": [],
+  "labels": [
+   "Company announcement"
+  ],
+  "kind": "announcement",
+  "sum_pending": true
  },
  {
   "id": "ac9b2d25e0",
@@ -4588,6 +4676,35 @@
   "sum_pending": false
  },
  {
+  "id": "2cfbbf6bcc",
+  "slug": "louisiana-men-s-basketball-looks-to-improve-shot-selection-2cfbbf6bcc",
+  "title": "Louisiana men’s basketball looks to improve shot selection",
+  "orig_title": "Louisiana men’s basketball looks to improve shot selection",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "KATC",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPREsyN2N1R1pzWGU0ZmxpbF9aWnZNZGFLYkN5bzhTay1xSlJZY3lpaDZuVTFRQ0xkYkZaUV85c2xqZjB6SHF0ZnZZNVpOTFluUFVaVDNUbE10d2VWZTFPMGJfdXJtcFQyRlVTM0VFenhBTGo5Y0pNV1c2NlNsdi1rdHZzS1Vlay1abG82M3pySWhzM0x2czdGcEY0X0NtaTRSNFBJYVRjUENtNFVsQ180ZFg4UXRrd9IBtgFBVV95cUxPREsyN2N1R1pzWGU0ZmxpbF9aWnZNZGFLYkN5bzhTay1xSlJZY3lpaDZuVTFRQ0xkYkZaUV85c2xqZjB6SHF0ZnZZNVpOTFluUFVaVDNUbE10d2VWZTFPMGJfdXJtcFQyRlVTM0VFenhBTGo5Y0pNV1c2NlNsdi1rdHZzS1Vlay1abG82M3pySWhzM0x2czdGcEY0X0NtaTRSNFBJYVRjUENtNFVsQ180ZFg4UXRrdw?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPREsyN2N1R1pzWGU0ZmxpbF9aWnZNZGFLYkN5bzhTay1xSlJZY3lpaDZuVTFRQ0xkYkZaUV85c2xqZjB6SHF0ZnZZNVpOTFluUFVaVDNUbE10d2VWZTFPMGJfdXJtcFQyRlVTM0VFenhBTGo5Y0pNV1c2NlNsdi1rdHZzS1Vlay1abG82M3pySWhzM0x2czdGcEY0X0NtaTRSNFBJYVRjUENtNFVsQ180ZFg4UXRrd9IBtgFBVV95cUxPREsyN2N1R1pzWGU0ZmxpbF9aWnZNZGFLYkN5bzhTay1xSlJZY3lpaDZuVTFRQ0xkYkZaUV85c2xqZjB6SHF0ZnZZNVpOTFluUFVaVDNUbE10d2VWZTFPMGJfdXJtcFQyRlVTM0VFenhBTGo5Y0pNV1c2NlNsdi1rdHZzS1Vlay1abG82M3pySWhzM0x2czdGcEY0X0NtaTRSNFBJYVRjUENtNFVsQ180ZFg4UXRrdw",
+  "snippet": "Louisiana men’s basketball looks to improve shot selection KATC",
+  "published": "2026-12-02T00:33:30+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-02T22:31:10.451574+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
   "id": "be5977b4e8",
   "slug": "more-truck-drivers-needed-in-wisconsin-as-number-of-shipments-grows-be5977b4e8",
   "title": "More truck drivers needed in Wisconsin as number of shipments grows",
@@ -4713,6 +4830,35 @@
   "ai_importance": 35,
   "pending_summary": "Heavy Duty Trucking published a how-to piece by John Martin, owner of Semi Truck Stereos, on replacing factory stereos in Class 8 trucks. He says many trucks built after about 2005 can take a plug-and-play stereo, while older trucks usually need a wiring adapter. For Kenworth NavPlus and Peterbilt SmartNav systems, he gives a rule of thumb: trucks from 2017 and older have first-generation units, and trucks from around 2018 onward have second-generation units. The volume knob position tells them apart. He says both units were discontinued in early 2025, so only remaining manufacturer stock is available. He advises checking steering wheel controls, sleeper controls and digital gauge function before approving a replacement, and notes that cut-and-splice installs add failure points.",
   "pending_why": ""
+ },
+ {
+  "id": "d7a2f79343",
+  "slug": "family-mourns-man-killed-in-deputy-involved-shooting-in-patterson-d7a2f79343",
+  "title": "Family mourns man killed in deputy-involved shooting in Patterson",
+  "orig_title": "Family mourns man killed in deputy-involved shooting in Patterson",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "KATC",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQLWljMTAzX1Awd2N0bEd3S1NNakl2bzZkWlFpZWJ1QW9naWpVOWk5bVlzVzVqTmhRWWF4RTVSaGVpcmFEamdVbnlKVFZYdXoyUTROcFFoaUJacW8wQ3dsTmJsMHR2MUVoZ19kbW8yNkJFdG5XekdmUW8yYktoaUtiamlWcUdiRDl6Zy1nX0JVUG1Bc2ZrZ0oxY0RjbmZZQkRPeXBTd0d5cVA2Ujk5NjRCZXJlRkgtc3VyVG5UeNIBvAFBVV95cUxQLWljMTAzX1Awd2N0bEd3S1NNakl2bzZkWlFpZWJ1QW9naWpVOWk5bVlzVzVqTmhRWWF4RTVSaGVpcmFEamdVbnlKVFZYdXoyUTROcFFoaUJacW8wQ3dsTmJsMHR2MUVoZ19kbW8yNkJFdG5XekdmUW8yYktoaUtiamlWcUdiRDl6Zy1nX0JVUG1Bc2ZrZ0oxY0RjbmZZQkRPeXBTd0d5cVA2Ujk5NjRCZXJlRkgtc3VyVG5UeA?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQLWljMTAzX1Awd2N0bEd3S1NNakl2bzZkWlFpZWJ1QW9naWpVOWk5bVlzVzVqTmhRWWF4RTVSaGVpcmFEamdVbnlKVFZYdXoyUTROcFFoaUJacW8wQ3dsTmJsMHR2MUVoZ19kbW8yNkJFdG5XekdmUW8yYktoaUtiamlWcUdiRDl6Zy1nX0JVUG1Bc2ZrZ0oxY0RjbmZZQkRPeXBTd0d5cVA2Ujk5NjRCZXJlRkgtc3VyVG5UeNIBvAFBVV95cUxQLWljMTAzX1Awd2N0bEd3S1NNakl2bzZkWlFpZWJ1QW9naWpVOWk5bVlzVzVqTmhRWWF4RTVSaGVpcmFEamdVbnlKVFZYdXoyUTROcFFoaUJacW8wQ3dsTmJsMHR2MUVoZ19kbW8yNkJFdG5XekdmUW8yYktoaUtiamlWcUdiRDl6Zy1nX0JVUG1Bc2ZrZ0oxY0RjbmZZQkRPeXBTd0d5cVA2Ujk5NjRCZXJlRkgtc3VyVG5UeA",
+  "snippet": "Family mourns man killed in deputy-involved shooting in Patterson KATC",
+  "published": "2026-12-01T23:29:11+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-02T22:31:10.451574+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
  },
  {
   "id": "aaa9ecdf45",
@@ -10400,7 +10546,7 @@
   "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": true,
+  "sum_pending": false,
   "sum_tries": 3,
   "pub_url": "https://www.thetrucker.com/trucking-news/business/nearly-900-mack-and-volvo-trucks-recalled-for-manufacturing-error",
   "source_note": "ok · 209 words"

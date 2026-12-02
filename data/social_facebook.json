@@ -7863,7 +7863,9 @@
   "54b0d4c970": "queued|importance 68 (threshold 65), Fuel, local/other outlet",
   "65313ceff2": "skipped|importance 61 is below this platform's threshold (65)",
   "832fc0c736": "skipped|importance 51 is below this platform's threshold (65)",
-  "6dd9141212": "skipped|importance 62 is below this platform's threshold (65)"
+  "6dd9141212": "skipped|importance 62 is below this platform's threshold (65)",
+  "ff6854663f": "skipped|minor item (announcement) or low-quality source",
+  "6d0205dc9b": "skipped|minor item (incident) or low-quality source"
  },
  "decisions": [
   {
@@ -16048,6 +16050,20 @@
    "title": "Diesel Prices Fall Across Western Canada",
    "action": "skipped",
    "reason": "importance 62 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-02T22:31:33.048160+00:00",
+   "story_id": "ff6854663f",
+   "title": "Mid-West Truckers Association announces retirement of President and CEO Schaefer",
+   "action": "skipped",
+   "reason": "minor item (announcement) or low-quality source"
+  },
+  {
+   "at": "2026-12-02T22:31:33.048160+00:00",
+   "story_id": "6d0205dc9b",
+   "title": "Fatal Crash Involving Two 18-Wheelers on US-59 in Cleveland",
+   "action": "skipped",
+   "reason": "minor item (incident) or low-quality source"
   }
  ],
  "visibility": {
