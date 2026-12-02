@@ -6085,7 +6085,15 @@
    "edited": false,
    "wait_summary": false,
    "last_attempt_at": "2026-12-02T17:11:28.520051+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122115415293544428"
+   "post_url": "https://www.facebook.com/1476615495528085_122115415293544428",
+   "fb_check": {
+    "is_published": true,
+    "is_hidden": false,
+    "privacy": "EVERYONE",
+    "permalink": "https://www.facebook.com/122100287007544428/posts/122115415293544428",
+    "created": "2026-12-02T17:11:28+0000",
+    "at": "2026-12-02T17:21:41.837304+00:00"
+   }
   },
   "c4bf8dde4b": {
    "story_id": "c4bf8dde4b",
@@ -7689,7 +7697,8 @@
   "a3e1d941b8": "skipped|importance 55 is below this platform's threshold (65)",
   "cf1ef15284": "skipped|importance 51 is below this platform's threshold (65)",
   "af18cca3c3": "skipped|importance 50 is below this platform's threshold (65)",
-  "dde5e93c03": "queued|importance 67 (threshold 65), Industry, trade publication"
+  "dde5e93c03": "queued|importance 67 (threshold 65), Industry, trade publication",
+  "4f0758a91c": "skipped|minor item (announcement) or low-quality source"
  },
  "decisions": [
   {
@@ -15678,16 +15687,23 @@
    "title": "New U.S. tariffs on China goods sets up another trans-Pacific shipping rush",
    "action": "posted",
    "reason": "importance 72 (threshold 65), Cross-Border, trade publication; waited 119 min in queue"
+  },
+  {
+   "at": "2026-12-02T17:21:41.837304+00:00",
+   "story_id": "4f0758a91c",
+   "title": "Geotab launches Geotab on the Road, a look at how commercial vehicles moved in 2026",
+   "action": "skipped",
+   "reason": "minor item (announcement) or low-quality source"
   }
  ],
  "visibility": {
-  "post": "1476615495528085_122115366939544428",
+  "post": "1476615495528085_122115415293544428",
   "is_published": true,
   "is_hidden": false,
   "privacy": "EVERYONE",
-  "permalink": "https://www.facebook.com/122100287007544428/posts/122115366939544428",
-  "created": "2026-12-02T16:21:30+0000",
-  "at": "2026-12-02T16:31:31.219029+00:00"
+  "permalink": "https://www.facebook.com/122100287007544428/posts/122115415293544428",
+  "created": "2026-12-02T17:11:28+0000",
+  "at": "2026-12-02T17:21:41.837304+00:00"
  },
  "promo_i": 4
 }
