@@ -32,6 +32,35 @@
   "dup_of": "163489e3cb"
  },
  {
+  "id": "c1c698dccb",
+  "slug": "oil-prices-increase-after-biggest-gain-in-2-months-c1c698dccb",
+  "title": "Oil prices increase after biggest gain in 2 months",
+  "orig_title": "Oil prices increase after biggest gain in 2 months",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 30,
+  "source": "Transport Topics",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ibXFGUU1UUzNNWVVITFY0U3RneXZGanNGd1pFalBKUWltUV9FMmRSZUMtenpyYkpWRnJjLWo5M1NOSE1hRTA0amZNX1pYWmhuS1ZQNEJBSGNLeUlyWE1EeGlMbmZsZw?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ibXFGUU1UUzNNWVVITFY0U3RneXZGanNGd1pFalBKUWltUV9FMmRSZUMtenpyYkpWRnJjLWo5M1NOSE1hRTA0amZNX1pYWmhuS1ZQNEJBSGNLeUlyWE1EeGlMbmZsZw",
+  "snippet": "Oil prices increase after biggest gain in 2 months Transport Topics",
+  "published": "2026-12-02T13:23:45+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-02T13:51:06.898080+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "review",
+  "reasons": [
+   "trade-press story with no clear trucking keyword"
+  ],
+  "labels": [],
+  "kind": "review",
+  "sum_pending": false
+ },
+ {
   "id": "b89431d997",
   "slug": "freightwaves-b89431d997",
   "title": "- FreightWaves",
@@ -2735,24 +2764,24 @@
   "pub_url": "https://www.newsbreak.com/cdllife-2245284/5041199907725-screenshot-of-apparent-tesla-semi-charging-receipt-has-people-wondering-if-electric-semis-may-be-worth-it",
   "source_note": "ok · 358 words",
   "sum_done": true,
-  "sum_status": "withheld",
+  "sum_status": "review",
   "source_fp": "73c11d8bf1ca8790",
   "source_scope": "full_article",
-  "sum_at": "2026-12-02T13:41:07.109491+00:00",
-  "sum_version": 1,
+  "sum_at": "2026-12-02T13:51:06.898080+00:00",
+  "sum_version": 2,
   "sum_model": "claude-haiku-5-5",
   "sum_evidence": [
    {
     "sentence": "1",
-    "quote": "an image apparently showing the cost of charging a Tesla semi truck"
+    "quote": "apparent Tesla charging receipt from the Illinois location"
    },
    {
     "sentence": "2",
-    "quote": "a total of $161.58 to charge fully"
+    "quote": "a rate of 22 cents per kWh, making for a total of $161.58 to charge fully"
    },
    {
     "sentence": "3",
-    "quote": "Tesla says that its Megachargers can charge their semis up to 60% capacity in 30 minutes"
+    "quote": "can charge their semis up to 60% capacity in 30 minutes"
    },
    {
     "sentence": "4",
@@ -2761,18 +2790,17 @@
    {
     "sentence": "5",
     "quote": "This does not factor in the time it takes to charge the battery"
-   },
-   {
-    "sentence": "6",
-    "quote": "delivered 50 electric semi trucks to an Illinois-based trucking company"
    }
   ],
   "sum_problems": [
-   "summary longer than 160 words",
-   "name 'Using' is not in the source"
+   "The charging receipt is described as apparent and is an unverified social media screenshot.",
+   "Per-mile cost figures are the publisher's own calculation using assumed range and rates, not verified operating data."
   ],
   "ai_category": "equip",
-  "ai_importance": 40
+  "ai_importance": 40,
+  "sum_v3": true,
+  "pending_summary": "A screenshot of an apparent Tesla Semi charging receipt from a Megacharger in Hodgkins, Illinois, was posted on X and has prompted online debate about whether electric semis can pay off. The image, taken from a TikTok video by a driver, shows a rate of 22 cents per kWh and a total of $161.58 to charge fully. Tesla says its Megachargers can bring a semi to 60% in 30 minutes, and that its trucks get between 325 and 500 miles per charge, depending on model and load. Using a 400-mile range and the 22-cent rate, the article calculates electric operating cost at over 40 cents a mile, compared with over 80 cents a mile for diesel at current prices. The calculation leaves out charging time and the effort of finding a Megacharger.",
+  "pending_why": ""
  },
  {
   "id": "38b8babda0",
@@ -15611,35 +15639,6 @@
   "sum_pending": false
  },
  {
-  "id": "79cffef6d2",
-  "slug": "textron-unloads-a-barely-profitable-industrial-business-79cffef6d2",
-  "title": "Textron Unloads a Barely Profitable Industrial Business",
-  "orig_title": "Textron Unloads a Barely Profitable Industrial Business",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "The Globe and Mail",
-  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOUlqbHhCcVRnaGxLZFVsejlJUGgwVDF4dzhZRWlzWnBlQ3hUVmRpRkNXX1lnM0cyNFdKYTBOQUo4d1c5VG5pZnBKMzZaMTFORVBmN1oxQXhVSEQzV2pLVjFTalJsMFBHYWpPRGg2dlo3M0JTRGtsYWdQQ2l6REdiWEJZVW4wV2FiMk9SaDZBMUkyc0pxSHRLTF9Vd21NaTRNT0R6M3NIUVp1cmozZDFnN2VJYVlxNllnc1M3dENjMVl3VDMya1JhR3E0MnpBX2pLVW56b2hXRQ?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOUlqbHhCcVRnaGxLZFVsejlJUGgwVDF4dzhZRWlzWnBlQ3hUVmRpRkNXX1lnM0cyNFdKYTBOQUo4d1c5VG5pZnBKMzZaMTFORVBmN1oxQXhVSEQzV2pLVjFTalJsMFBHYWpPRGg2dlo3M0JTRGtsYWdQQ2l6REdiWEJZVW4wV2FiMk9SaDZBMUkyc0pxSHRLTF9Vd21NaTRNT0R6M3NIUVp1cmozZDFnN2VJYVlxNllnc1M3dENjMVl3VDMya1JhR3E0MnpBX2pLVW56b2hXRQ",
-  "snippet": "Textron Unloads a Barely Profitable Industrial Business The Globe and Mail",
-  "published": "2026-11-28T13:28:48+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-28T13:41:09.125364+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
- },
- {
   "id": "4f98e00a69",
   "slug": "inside-a-police-operation-cracking-down-on-train-robberies-4f98e00a69",
   "title": "Inside a police operation cracking down on train robberies",
@@ -16277,35 +16276,6 @@
   "source_note": "publisher refused (403)",
   "sum_done": true,
   "sum_status": "no source text (publisher refused (403))"
- },
- {
-  "id": "7e98212b66",
-  "slug": "iran-s-medicine-crisi-patients-trapped-by-shortages-and-rising-prices-7e98212b66",
-  "title": "Iran’s Medicine Crisi: Patients Trapped by Shortages and Rising Prices",
-  "orig_title": "Iran’s Medicine Crisi: Patients Trapped by Shortages and Rising Prices",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "Iran Focus",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMDZVTnluZkw4WEs5a0dBM19EQVlJd3R5ZG43SmVXVXlWYUI4b1U3Z3UtRVlrTmlVVm9zekVhMTduUGptd1huQ2FVWG5sdHIxbnRmLS0taW1sdDBzMlhCU1JpakJma3k4SVlFQ3hzdW90OXJvdUdtQ19jbVZ2dlgzZ19XY2F0TnhmYTNFX1k0b2I5bWpOQlVzam9GdV9iNjlUdVBtZGM2RjbSAa4BQVVfeXFMUGhyVGpqZm55VE9YN0ZwN3BVVmxpd00ybWp1U3JfZkRtc3Fyb1FPVlJ6WmFSMm5ENmZ4TmFJSGw2ZTFqUG5wdEVGVVk1OVhHQVVCVHFJRTFGV25aNDJtYzhsWmR6TXB5dmJubHBjbUU5cWxnYnJjVDRuenFrWEdna19DVVRoLU9IUi1qYlFPS2dVODJ6cEMteGxfVGR3OXZtQ2hVSUlsbWxIcjNXNjlB?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMDZVTnluZkw4WEs5a0dBM19EQVlJd3R5ZG43SmVXVXlWYUI4b1U3Z3UtRVlrTmlVVm9zekVhMTduUGptd1huQ2FVWG5sdHIxbnRmLS0taW1sdDBzMlhCU1JpakJma3k4SVlFQ3hzdW90OXJvdUdtQ19jbVZ2dlgzZ19XY2F0TnhmYTNFX1k0b2I5bWpOQlVzam9GdV9iNjlUdVBtZGM2RjbSAa4BQVVfeXFMUGhyVGpqZm55VE9YN0ZwN3BVVmxpd00ybWp1U3JfZkRtc3Fyb1FPVlJ6WmFSMm5ENmZ4TmFJSGw2ZTFqUG5wdEVGVVk1OVhHQVVCVHFJRTFGV25aNDJtYzhsWmR6TXB5dmJubHBjbUU5cWxnYnJjVDRuenFrWEdna19DVVRoLU9IUi1qYlFPS2dVODJ6cEMteGxfVGR3OXZtQ2hVSUlsbWxIcjNXNjlB",
-  "snippet": "Iran’s Medicine Crisi: Patients Trapped by Shortages and Rising Prices Iran Focus",
-  "published": "2026-11-27T20:37:17+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-28T13:51:04.358761+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "story about another country"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
  },
  {
   "id": "f02d045295",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T13:41:06.943151+00:00",
+ "updated": "2026-12-02T13:51:06.770870+00:00",
  "hour_now": 8,
  "have_us": true,
  "have_ca": true,
@@ -58,7 +58,7 @@
      16,
      15,
      16,
-     4,
+     3,
      4,
      10,
      12,
@@ -77,7 +77,7 @@
     ]
    },
    "best_south": "Usually fastest around 9 AM",
-   "best_north": "Usually fastest around 9 AM"
+   "best_north": "Usually fastest around 8 AM"
   },
   {
    "id": "blue-water",
@@ -95,7 +95,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-02 07:15 EST"
+    "updated": "2026-12-02 08:44 EST"
    },
    "usual": {
     "south": [
@@ -235,17 +235,17 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 41,
+    "wait": 36,
     "fast_wait": null,
     "lanes": "4",
     "status": "delay",
-    "updated": "At 8:27 am EST",
+    "updated": "At 8:37 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 15,
-    "status": "15 minutes",
-    "updated": "2026-12-02 08:20 EST"
+    "wait": 3,
+    "status": "3 minutes",
+    "updated": "2026-12-02 08:40 EST"
    },
    "usual": {
     "south": [
@@ -257,7 +257,7 @@
      0,
      2,
      6,
-     21,
+     22,
      12,
      6,
      3,
@@ -314,13 +314,13 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 8:27 am EST",
+    "updated": "At 8:37 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 5,
-    "status": "5 minutes",
-    "updated": "2026-12-02 08:20 EST"
+    "wait": 9,
+    "status": "9 minutes",
+    "updated": "2026-12-02 08:40 EST"
    },
    "usual": {
     "south": [
@@ -332,7 +332,7 @@
      2,
      3,
      2,
-     6,
+     5,
      0,
      0,
      2,
@@ -358,7 +358,7 @@
      2,
      4,
      3,
-     3,
+     4,
      6,
      4,
      5,
@@ -389,7 +389,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "08:33:34",
+    "updated": "08:43:34",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -695,7 +695,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-02 08:15 EST"
+    "updated": "2026-12-02 07:15 EST"
    },
    "usual": {
     "south": [
@@ -707,7 +707,7 @@
      0,
      0,
      0,
-     5,
+     6,
      0,
      0,
      0,
@@ -764,7 +764,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "08:33:34",
+    "updated": "08:43:34",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -914,7 +914,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 6:00 am EST",
+    "updated": "At 8:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "08:33:34",
+    "updated": "08:43:34",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1282,13 +1282,13 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "05:33:34",
+    "updated": "05:43:34",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": 5,
     "status": "5 minutes",
-    "updated": "2026-12-02 06:20 PDT"
+    "updated": "2026-12-02 06:40 PDT"
    },
    "usual": {
     "south": [
@@ -1363,7 +1363,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-02 06:20 PDT"
+    "updated": "2026-12-02 06:40 PDT"
    },
    "usual": {
     "south": [
@@ -1498,7 +1498,7 @@
     "status": "No Delay"
    },
    {
-    "name": "Lacolle: Route 221",
+    "name": "Lacolle: Route 223",
     "wait": 0,
     "status": "No Delay"
    },
