@@ -6170,6 +6170,34 @@
     "created": "2026-12-02T18:01:24+0000",
     "at": "2026-12-02T18:11:32.296621+00:00"
    }
+  },
+  "e66a6a2e73": {
+   "story_id": "e66a6a2e73",
+   "title": "TEN acquires seven Great Western Trailer service locations",
+   "url_key": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVzlzS1FvQmc5ZUp2bjMzUWtxSjM5a2EwanhMV1RKUXc1R1RjS1pwQTEtTkdWd3QteVZvRmtlZzkyZl82OFZUQXB5UWZlTmhxaE1QcTRFNHU4NXA1cm1Uamh4MjEyQnF4VUhsOWR3MHVtWkp5QUMzQzdKUXNVbTdlUU5LLS03cDZ0ZzNidGxSZ1ZqLW9SdVB5UkhyWnR1Sk1tUm03endfcDNLdw",
+   "category": "equip",
+   "source": "Truck News",
+   "dest": "https://haultimes.com/story/ten-acquires-seven-great-western-trailer-service-locations-e66a6a2e73/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=e66a6a2e73",
+   "caption": "TEN acquires seven Great Western Trailer service locations.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckingEquipment #TruckingBusiness #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-02T18:21:33.692272+00:00",
+   "published": "2026-12-02T18:11:59+00:00",
+   "score": 67,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "TEN acquires seven Great Western Trailer service locations | HaulTimes",
+    "og:description": "Reported by Truck News. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/914223df23.png",
+    "og:url": "https://haultimes.com/story/ten-acquires-seven-great-western-trailer-service-locations-e66a6a2e73/"
+   },
+   "reason": "importance 67 (threshold 65), Equipment, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -7714,7 +7742,8 @@
   "dde5e93c03": "posted|importance 67 (threshold 65), Industry, trade publication; waited 129 min in queue",
   "4f0758a91c": "skipped|minor item (announcement) or low-quality source",
   "d97264111c": "skipped|importance 50 is below this platform's threshold (65)",
-  "3db1dd542f": "skipped|minor item (announcement) or low-quality source"
+  "3db1dd542f": "skipped|minor item (announcement) or low-quality source",
+  "e66a6a2e73": "queued|importance 67 (threshold 65), Equipment, trade publication"
  },
  "decisions": [
   {
@@ -15731,6 +15760,13 @@
    "title": "Ohio senator asks FBI to examine possible links between trucking fraud, cargo theft, and Medicaid billing",
    "action": "posted",
    "reason": "importance 67 (threshold 65), Industry, trade publication; waited 129 min in queue"
+  },
+  {
+   "at": "2026-12-02T18:21:33.692272+00:00",
+   "story_id": "e66a6a2e73",
+   "title": "TEN acquires seven Great Western Trailer service locations",
+   "action": "queued",
+   "reason": "importance 67 (threshold 65), Equipment, trade publication"
   }
  ],
  "visibility": {
