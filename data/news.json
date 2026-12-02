@@ -85,7 +85,10 @@
   "reasons": [],
   "labels": [],
   "kind": "feature",
-  "sum_pending": true
+  "sum_pending": true,
+  "sum_tries": 1,
+  "pub_url": "https://www.thetrucker.com/trucking-news/the-nation/fmcsa-announces-2026-road-safety-student-art-contest-winners",
+  "source_note": "ok · 458 words"
  },
  {
   "id": "5a3c25d2eb",
@@ -951,7 +954,12 @@
    "Company announcement"
   ],
   "kind": "announcement",
-  "sum_pending": true
+  "sum_pending": false,
+  "sum_tries": 1,
+  "pub_url": "https://www.freightwaves.com/news/avianca-cargo-names-replacement-ceo-for-departed-diego-elias",
+  "source_note": "paywalled: excerpt only · 10 words",
+  "sum_done": true,
+  "sum_status": "excerpt too short to summarize"
  },
  {
   "id": "e66a6a2e73",
@@ -1276,7 +1284,7 @@
   "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": true,
+  "sum_pending": false,
   "sum_tries": 3,
   "pub_url": "https://www.citybuzz.co/2026/12/02/federal-pilot-programs-could-extend-truck-drivers-workdays-to-17-hours-by-2027/",
   "source_note": "ok · 422 words"
@@ -18521,35 +18529,6 @@
   "status": "rejected",
   "reasons": [
    "story about another country"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
- },
- {
-  "id": "ee877151be",
-  "slug": "why-alta-equipment-group-stock-surged-46-4-this-week-ee877151be",
-  "title": "Why Alta Equipment Group Stock Surged 46.4% This Week",
-  "orig_title": "Why Alta Equipment Group Stock Surged 46.4% This Week",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "The Globe and Mail",
-  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQzU0WFd2dlhQQzJ6bFJyZzBjMFowYi1PU0RwN0t1UGhveDdnOHpoTldXaUhhZlViaDN2cFBRcW9CT2YwY2dWQXFoVFRILUgybHJ6WEdIakozZDBKclFWOVBQZUJEeTBXZ1pUbFZIbXJrS0xaaDZsS1pnSHNQVzUyNVY4V0xQR05uOHFQeUM0cHpGYmR3bkNPeVpQMGp3NF83X05rZHUxZjJqTmpVNFY3N09wQ3NjenVKUlF6cjdqamFKZnlpMENHS3plVHNkOGQ4YzlPZA?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQzU0WFd2dlhQQzJ6bFJyZzBjMFowYi1PU0RwN0t1UGhveDdnOHpoTldXaUhhZlViaDN2cFBRcW9CT2YwY2dWQXFoVFRILUgybHJ6WEdIakozZDBKclFWOVBQZUJEeTBXZ1pUbFZIbXJrS0xaaDZsS1pnSHNQVzUyNVY4V0xQR05uOHFQeUM0cHpGYmR3bkNPeVpQMGp3NF83X05rZHUxZjJqTmpVNFY3N09wQ3NjenVKUlF6cjdqamFKZnlpMENHS3plVHNkOGQ4YzlPZA",
-  "snippet": "Why Alta Equipment Group Stock Surged 46.4% This Week The Globe and Mail",
-  "published": "2026-11-28T20:26:23+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-28T20:51:07.818434+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "not about commercial trucking"
   ],
   "labels": [],
   "kind": "rejected",
