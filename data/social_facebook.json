@@ -7862,7 +7862,8 @@
   "3ec59985ea": "skipped|importance 50 is below this platform's threshold (65)",
   "54b0d4c970": "queued|importance 68 (threshold 65), Fuel, local/other outlet",
   "65313ceff2": "skipped|importance 61 is below this platform's threshold (65)",
-  "832fc0c736": "skipped|importance 51 is below this platform's threshold (65)"
+  "832fc0c736": "skipped|importance 51 is below this platform's threshold (65)",
+  "6dd9141212": "skipped|importance 62 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -16040,6 +16041,13 @@
    "title": "Five California truck drivers said they were punished for reporting dangerous working conditions; a jury",
    "action": "skipped",
    "reason": "importance 51 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-02T22:21:38.891194+00:00",
+   "story_id": "6dd9141212",
+   "title": "Diesel Prices Fall Across Western Canada",
+   "action": "skipped",
+   "reason": "importance 62 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
