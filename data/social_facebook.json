@@ -5981,7 +5981,15 @@
    "edited": false,
    "wait_summary": false,
    "last_attempt_at": "2026-12-02T15:01:48.824862+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122115346353544428"
+   "post_url": "https://www.facebook.com/1476615495528085_122115346353544428",
+   "fb_check": {
+    "is_published": true,
+    "is_hidden": false,
+    "privacy": "EVERYONE",
+    "permalink": "https://www.facebook.com/122100287007544428/posts/122115346353544428",
+    "created": "2026-12-02T15:01:49+0000",
+    "at": "2026-12-02T15:11:34.222574+00:00"
+   }
   },
   "ebee326f79": {
    "story_id": "ebee326f79",
@@ -6007,6 +6015,62 @@
     "og:url": "https://haultimes.com/story/oregon-texas-sideline-63-trucks-as-safety-enforcement-intensifies-ebee326f79/"
    },
    "reason": "importance 67 (threshold 65), Regulations, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "d8a045a00e": {
+   "story_id": "d8a045a00e",
+   "title": "Diesel Price SHOCK: Futures Soar 16 Cents Amid Market Chaos",
+   "url_key": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQN3lSektWb2ozeFNubUJRb0tzWUdYSWdEaTJrMlBsMmdYSFRfbkNIc3JYMTdIT3c3N185WDR5eWplZDlON3FpVUtPRUlyQW5FUEs1Q01GZ3ZmMUdpQkVrdG9TMWN1YVRjTHY0LWFueGNFWndsSHZXTGUyQzlVaXdWS2g2U1NqaHl0THBGSlZWelZlY2lyUm9v",
+   "category": "fuel",
+   "source": "FreightWaves",
+   "dest": "https://haultimes.com/story/diesel-price-shock-futures-soar-16-cents-amid-market-chaos-d8a045a00e/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=d8a045a00e",
+   "caption": "Diesel Price SHOCK: Futures Soar 16 Cents Amid Market Chaos.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #Diesel #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-02T15:11:34.222574+00:00",
+   "published": "2026-12-02T14:19:46+00:00",
+   "score": 87,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Diesel Price SHOCK: Futures Soar 16 Cents Amid Market Chaos | HaulTimes",
+    "og:description": "Reported by FreightWaves. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/47e6171613.png",
+    "og:url": "https://haultimes.com/story/diesel-price-shock-futures-soar-16-cents-amid-market-chaos-d8a045a00e/"
+   },
+   "reason": "importance 87 (threshold 65), Fuel, trade publication",
+   "breaking": "breaking: importance 87, reported by a trade publication of record",
+   "edited": false,
+   "wait_summary": false
+  },
+  "25c6de98d6": {
+   "story_id": "25c6de98d6",
+   "title": "New U.S. tariffs on China goods sets up another trans-Pacific shipping rush",
+   "url_key": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONGRzOGVTS3lldnNVRFpFYTl0cWJRM08tMXBMdUVGVmY1Z0NqaHZacjVONURjeWNkMEl1dUdrRHR4V2dEQnMyelhrUF91TkdaLWZxbTliQ2wxa0ZWZHl6RmtiQ1oydEdxa01xckFyR0lrQlJBVk5ONHlPcDh2V2V1M0YyaWFHSnIxZUlrM29PdkRjOEpzbkhlWEhYZ3dxNDY1eFpNWlUzcWtiZFoy",
+   "category": "border",
+   "source": "FreightWaves",
+   "dest": "https://haultimes.com/story/new-u-s-tariffs-on-china-goods-sets-up-another-trans-pacific-shipping-25c6de98d6/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=25c6de98d6",
+   "caption": "New U.S. tariffs on China goods sets up another trans-Pacific shipping rush.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #CrossBorder #Tariffs #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-02T15:11:34.222574+00:00",
+   "published": "2026-12-02T14:58:14+00:00",
+   "score": 72,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "New U.S. tariffs on China goods sets up another trans-Pacific shipping rush | HaulTimes",
+    "og:description": "Reported by FreightWaves. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/9da0f7c1e1.png",
+    "og:url": "https://haultimes.com/story/new-u-s-tariffs-on-china-goods-sets-up-another-trans-pacific-shipping-25c6de98d6/"
+   },
+   "reason": "importance 72 (threshold 65), Cross-Border, trade publication",
    "breaking": null,
    "edited": false,
    "wait_summary": false
@@ -7522,7 +7586,9 @@
   "c6fa0fe720": "posted|importance 73 (threshold 65), Rates & Market, trade publication; waited 10 min in queue",
   "a6fcd6b61e": "skipped|minor item (news) or low-quality source",
   "ebee326f79": "queued|importance 67 (threshold 65), Regulations, trade publication",
-  "69a490eb8b": "skipped|minor item (press_release) or low-quality source"
+  "69a490eb8b": "skipped|minor item (press_release) or low-quality source",
+  "d8a045a00e": "queued|importance 87 (threshold 65), Fuel, trade publication",
+  "25c6de98d6": "queued|importance 72 (threshold 65), Cross-Border, trade publication"
  },
  "decisions": [
   {
@@ -15427,16 +15493,30 @@
    "title": "Freight Spot Rates: Why Diesel’s Drop Isn’t Lowering Costs",
    "action": "posted",
    "reason": "importance 73 (threshold 65), Rates & Market, trade publication; waited 10 min in queue"
+  },
+  {
+   "at": "2026-12-02T15:11:34.222574+00:00",
+   "story_id": "d8a045a00e",
+   "title": "Diesel Price SHOCK: Futures Soar 16 Cents Amid Market Chaos",
+   "action": "queued",
+   "reason": "importance 87 (threshold 65), Fuel, trade publication"
+  },
+  {
+   "at": "2026-12-02T15:11:34.222574+00:00",
+   "story_id": "25c6de98d6",
+   "title": "New U.S. tariffs on China goods sets up another trans-Pacific shipping rush",
+   "action": "queued",
+   "reason": "importance 72 (threshold 65), Cross-Border, trade publication"
   }
  ],
  "visibility": {
-  "post": "1476615495528085_122115307989544428",
+  "post": "1476615495528085_122115346353544428",
   "is_published": true,
   "is_hidden": false,
   "privacy": "EVERYONE",
-  "permalink": "https://www.facebook.com/122100287007544428/posts/122115307989544428",
-  "created": "2026-12-02T12:31:29+0000",
-  "at": "2026-12-02T12:41:32.684005+00:00"
+  "permalink": "https://www.facebook.com/122100287007544428/posts/122115346353544428",
+  "created": "2026-12-02T15:01:49+0000",
+  "at": "2026-12-02T15:11:34.222574+00:00"
  },
  "promo_i": 4
 }
