@@ -7763,7 +7763,11 @@
   "e4a30dca2e": "skipped|importance 55 is below this platform's threshold (65)",
   "73e454ad3d": "skipped|minor item (news) or low-quality source",
   "2b75533dc9": "skipped|importance 50 is below this platform's threshold (65)",
-  "7f94b9ca77": "skipped|importance 61 is below this platform's threshold (65)"
+  "7f94b9ca77": "skipped|importance 61 is below this platform's threshold (65)",
+  "5ae9a9aed5": "skipped|importance 61 is below this platform's threshold (65)",
+  "d19c7e1c66": "skipped|importance 61 is below this platform's threshold (65)",
+  "af96afff1d": "skipped|importance 55 is below this platform's threshold (65)",
+  "897d03e45e": "skipped|importance 50 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -15836,6 +15840,34 @@
    "title": "High water, high fuel costs: Truckers face another emergency",
    "action": "skipped",
    "reason": "importance 61 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-02T19:11:39.962127+00:00",
+   "story_id": "5ae9a9aed5",
+   "title": "Flexe Spot Warehousing Index Now Live on FreightWaves SONAR",
+   "action": "skipped",
+   "reason": "importance 61 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-02T19:11:39.962127+00:00",
+   "story_id": "d19c7e1c66",
+   "title": "Unpacking whether intermodal gains can sustain beyond 'a rising tide'",
+   "action": "skipped",
+   "reason": "importance 61 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-02T19:11:39.962127+00:00",
+   "story_id": "af96afff1d",
+   "title": "The freight rebaselining: Why this recovery isn't a boom",
+   "action": "skipped",
+   "reason": "importance 55 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-02T19:11:39.962127+00:00",
+   "story_id": "897d03e45e",
+   "title": "AI in the workplace: How trucking companies can protect themselves from emerging cyberthreats",
+   "action": "skipped",
+   "reason": "importance 50 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
