@@ -7699,7 +7699,8 @@
   "af18cca3c3": "skipped|importance 50 is below this platform's threshold (65)",
   "dde5e93c03": "queued|importance 67 (threshold 65), Industry, trade publication",
   "4f0758a91c": "skipped|minor item (announcement) or low-quality source",
-  "d97264111c": "skipped|importance 50 is below this platform's threshold (65)"
+  "d97264111c": "skipped|importance 50 is below this platform's threshold (65)",
+  "3db1dd542f": "skipped|minor item (announcement) or low-quality source"
  },
  "decisions": [
   {
@@ -15702,6 +15703,13 @@
    "title": "U.S. Customs Sets 2027 Anti-Terrorism Rules for Foreign Importers",
    "action": "skipped",
    "reason": "importance 50 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-02T17:51:33.077667+00:00",
+   "story_id": "3db1dd542f",
+   "title": "Cold chain logistics adds 120,000-square-foot refrigerated warehouse at Port of Wilmington, NC",
+   "action": "skipped",
+   "reason": "minor item (announcement) or low-quality source"
   }
  ],
  "visibility": {
