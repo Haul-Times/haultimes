@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T03:11:04.337790+00:00",
+ "updated": "2026-12-02T03:21:10.759147+00:00",
  "hour_now": 22,
  "have_us": true,
  "have_ca": true,
@@ -72,7 +72,7 @@
      15,
      14,
      13,
-     6,
+     9,
      0
     ]
    },
@@ -239,7 +239,7 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 9:57 pm EST",
+    "updated": "At 10:07 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 9:57 pm EST",
+    "updated": "At 10:07 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -687,9 +687,9 @@
    "south": {
     "wait": 0,
     "fast_wait": null,
-    "lanes": "2",
+    "lanes": "1",
     "status": "no delay",
-    "updated": "At 7:00 pm EST",
+    "updated": "At 11:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "22:02:42",
+    "updated": "22:12:43",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1096,7 +1096,7 @@
      3,
      12,
      18,
-     11,
+     10,
      13
     ],
     "north": [
@@ -1239,7 +1239,7 @@
      25,
      30,
      19,
-     20,
+     21,
      8
     ],
     "north": [
@@ -1357,7 +1357,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "19:02:42",
+    "updated": "19:12:43",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1519,8 +1519,8 @@
    },
    {
     "name": "Gordie Howe International Bridge",
-    "wait": 10,
-    "status": "10 minutes"
+    "wait": 0,
+    "status": "No Delay"
    },
    {
     "name": "Aldergrove",
