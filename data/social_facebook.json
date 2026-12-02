@@ -6047,7 +6047,15 @@
    "edited": false,
    "wait_summary": false,
    "last_attempt_at": "2026-12-02T15:31:41.011004+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122115356781544428"
+   "post_url": "https://www.facebook.com/1476615495528085_122115356781544428",
+   "fb_check": {
+    "is_published": true,
+    "is_hidden": false,
+    "privacy": "EVERYONE",
+    "permalink": "https://www.facebook.com/122100287007544428/posts/122115356781544428",
+    "created": "2026-12-02T15:31:41+0000",
+    "at": "2026-12-02T15:41:43.199615+00:00"
+   }
   },
   "25c6de98d6": {
    "story_id": "25c6de98d6",
@@ -7629,7 +7637,10 @@
   "25c6de98d6": "queued|importance 72 (threshold 65), Cross-Border, trade publication",
   "c4bf8dde4b": "queued|importance 72 (threshold 65), Cross-Border, trade publication",
   "a19da21cf9": "skipped|importance 45 is below this platform's threshold (65)",
-  "59b91a401b": "skipped|importance 61 is below this platform's threshold (65)"
+  "59b91a401b": "skipped|importance 61 is below this platform's threshold (65)",
+  "a3e1d941b8": "skipped|importance 55 is below this platform's threshold (65)",
+  "cf1ef15284": "skipped|importance 51 is below this platform's threshold (65)",
+  "af18cca3c3": "skipped|importance 50 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -15576,16 +15587,37 @@
    "title": "Diesel Price SHOCK: Futures Soar 16 Cents Amid Market Chaos",
    "action": "posted",
    "reason": "breaking: importance 87, reported by a trade publication of record; waited 20 min in queue"
+  },
+  {
+   "at": "2026-12-02T15:41:43.199615+00:00",
+   "story_id": "a3e1d941b8",
+   "title": "NACFE: Fleets Hit Record 7.96 MPG in Linehaul",
+   "action": "skipped",
+   "reason": "importance 55 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-02T15:41:43.199615+00:00",
+   "story_id": "cf1ef15284",
+   "title": "Trucking Congestion Costs Hit $128.2 Billion",
+   "action": "skipped",
+   "reason": "importance 51 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-02T15:41:43.199615+00:00",
+   "story_id": "af18cca3c3",
+   "title": "Simplifying heavy vehicle tax compliance: How Consulics is making Form 2290 E filing more accessible for the trucking industry",
+   "action": "skipped",
+   "reason": "importance 50 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
-  "post": "1476615495528085_122115346353544428",
+  "post": "1476615495528085_122115356781544428",
   "is_published": true,
   "is_hidden": false,
   "privacy": "EVERYONE",
-  "permalink": "https://www.facebook.com/122100287007544428/posts/122115346353544428",
-  "created": "2026-12-02T15:01:49+0000",
-  "at": "2026-12-02T15:11:34.222574+00:00"
+  "permalink": "https://www.facebook.com/122100287007544428/posts/122115356781544428",
+  "created": "2026-12-02T15:31:41+0000",
+  "at": "2026-12-02T15:41:43.199615+00:00"
  },
  "promo_i": 4
 }
