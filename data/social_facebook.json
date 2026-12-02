@@ -6236,6 +6236,34 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "8c336e2c1a": {
+   "story_id": "8c336e2c1a",
+   "title": "The $250K Freight Fraud Nightmare Exposed",
+   "url_key": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jUkEtOXhaM1pUVUVnRXlhamlWX1NRLTNMOGswUDI3Uk5HVEFtU1JPdEtJaERtM2RRbUZ0QmVyemVqbVhXcWc1bEF4Nlg5TkotVDJFZHhIU19YZXhqamxObEZhcXJ5YkxHLVdzV25xVDBqRlFDYnNuelYtUTVmbmM",
+   "category": "other",
+   "source": "FreightWaves",
+   "dest": "https://haultimes.com/story/the-250k-freight-fraud-nightmare-exposed-8c336e2c1a/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=8c336e2c1a",
+   "caption": "The $250K Freight Fraud Nightmare Exposed.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #Freight #FreightFraud #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-02T20:11:30.967839+00:00",
+   "published": "2026-12-02T19:58:04+00:00",
+   "score": 67,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "The $250K Freight Fraud Nightmare Exposed | HaulTimes",
+    "og:description": "Reported by FreightWaves. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/967fc7e08a.png",
+    "og:url": "https://haultimes.com/story/the-250k-freight-fraud-nightmare-exposed-8c336e2c1a/"
+   },
+   "reason": "importance 67 (threshold 65), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -7796,7 +7824,9 @@
   "d19c7e1c66": "skipped|importance 61 is below this platform's threshold (65)",
   "af96afff1d": "skipped|importance 55 is below this platform's threshold (65)",
   "897d03e45e": "skipped|importance 50 is below this platform's threshold (65)",
-  "0dc0cc0f4e": "queued|importance 67 (threshold 65), Cross-Border, established outlet"
+  "0dc0cc0f4e": "queued|importance 67 (threshold 65), Cross-Border, established outlet",
+  "8c336e2c1a": "queued|importance 67 (threshold 65), Industry, trade publication",
+  "7e6155c410": "skipped|importance 55 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -15904,6 +15934,20 @@
    "title": "Canada mulling 'interim arrangement' as return to CUSMA 'may not be possible,' chief negotiator says",
    "action": "queued",
    "reason": "importance 67 (threshold 65), Cross-Border, established outlet"
+  },
+  {
+   "at": "2026-12-02T20:11:30.967839+00:00",
+   "story_id": "8c336e2c1a",
+   "title": "The $250K Freight Fraud Nightmare Exposed",
+   "action": "queued",
+   "reason": "importance 67 (threshold 65), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-02T20:11:30.967839+00:00",
+   "story_id": "7e6155c410",
+   "title": "Applications open for 2027 Samsara-THRC scholarships",
+   "action": "skipped",
+   "reason": "importance 55 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
