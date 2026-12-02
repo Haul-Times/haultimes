@@ -170,7 +170,7 @@
   "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": true,
+  "sum_pending": false,
   "sum_tries": 3
  },
  {
@@ -258,9 +258,38 @@
   "labels": [],
   "kind": "news",
   "sum_pending": true,
-  "sum_tries": 2,
+  "sum_tries": 3,
   "pub_url": "https://www.thetrucker.com/trucking-news/business/ai-in-the-workplace-how-trucking-companies-can-protect-themselves-from-emerging-cyberthreats",
   "source_note": "ok · 1086 words"
+ },
+ {
+  "id": "8badb7292c",
+  "slug": "as-government-reels-from-cyberattack-defence-minister-calls-for-strate-8badb7292c",
+  "title": "As government reels from cyberattack, defence minister calls for 'strategic resilience'",
+  "orig_title": "As government reels from cyberattack, defence minister calls for 'strategic resilience'",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "CBC",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GaEJPY2FQR0FpTnlGcEdVVnFPbVhHbW1ROUVNUFloR1ZkSU9RYWlaWEhKamVXdkVOWXRES3liY196ckYyLXRzZTJFelk1UmlERURpVVk5dThFZw?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GaEJPY2FQR0FpTnlGcEdVVnFPbVhHbW1ROUVNUFloR1ZkSU9RYWlaWEhKamVXdkVOWXRES3liY196ckYyLXRzZTJFelk1UmlERURpVVk5dThFZw",
+  "snippet": "As government reels from cyberattack, defence minister calls for 'strategic resilience' CBC",
+  "published": "2026-12-02T19:01:37+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-02T20:01:12.457645+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
  },
  {
   "id": "5ae9a9aed5",
@@ -18560,35 +18589,6 @@
   "status": "rejected",
   "reasons": [
    "stock commentary, no trucking development"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
- },
- {
-  "id": "b58e75fe04",
-  "slug": "one-for-the-road-truckers-take-family-along-as-giant-portraits-b58e75fe04",
-  "title": "One for the road: Truckers take family along as giant portraits",
-  "orig_title": "One for the road: Truckers take family along as giant portraits",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "Mumbai Mirror",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaGxtUF94V19uNFM1cF92ckJmNlBkcDM5QmJyVlR0U09zQzNsZFpoVmtKR2FqQmVIQ2NaZldYMzg2RlZMU19UT1k2d0p0ejVwMFAwXzlhNjBXbThzaUt2cDJGakdfZGpMLV9XZGFKS2YzdE5aek1tcjJpcEh4M296M2xZazFqYzViQXdGTERIazBxcWt6TFQtN1k5aUsxRlRBTTh3TGhhU1k?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaGxtUF94V19uNFM1cF92ckJmNlBkcDM5QmJyVlR0U09zQzNsZFpoVmtKR2FqQmVIQ2NaZldYMzg2RlZMU19UT1k2d0p0ejVwMFAwXzlhNjBXbThzaUt2cDJGakdfZGpMLV9XZGFKS2YzdE5aek1tcjJpcEh4M296M2xZazFqYzViQXdGTERIazBxcWt6TFQtN1k5aUsxRlRBTTh3TGhhU1k",
-  "snippet": "One for the road: Truckers take family along as giant portraits Mumbai Mirror",
-  "published": "2026-11-27T22:39:46+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-28T20:01:03.308398+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "non-North American source"
   ],
   "labels": [],
   "kind": "rejected",
