@@ -7365,7 +7365,8 @@
   "be5977b4e8": "skipped|importance 45 is below this platform's threshold (65)",
   "6819f5771e": "skipped|importance 45 is below this platform's threshold (65)",
   "b828a60942": "skipped|importance 45 is below this platform's threshold (65)",
-  "66d237457f": "skipped|minor item (announcement) or low-quality source"
+  "66d237457f": "skipped|minor item (announcement) or low-quality source",
+  "11b084b853": "skipped|importance 45 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -15172,6 +15173,13 @@
    "title": "Bonds to buy RXO ready to roll at C.H. Robinson; ratings agencies check in",
    "action": "expired",
    "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-02T10:22:02.412453+00:00",
+   "story_id": "11b084b853",
+   "title": "Parents of Kansas Girl Scouts seek sanctions against trucking firm",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
