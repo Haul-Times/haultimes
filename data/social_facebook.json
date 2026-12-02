@@ -5952,6 +5952,34 @@
     "created": "2026-12-02T12:31:29+0000",
     "at": "2026-12-02T12:41:32.684005+00:00"
    }
+  },
+  "c6fa0fe720": {
+   "story_id": "c6fa0fe720",
+   "title": "Freight Spot Rates: Why Diesel’s Drop Isn’t Lowering Costs",
+   "url_key": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYzRydG1xTjlQYngwMER3UzNyQVVpclZGWXFWd0prOTh1TXk3R0ttd0FPVHdvQ2RGUXJrSXBDUzVVRTd0bHowb2RVSEhJajNlemVmZHJTTmRKMzQ1TXRyOXlPb2lzV2h5QmtQOFd4a2stMUlzbG13bUpPeVNtYjhZQzdOODlsbGV1UWEtSjZEVTRDWDg",
+   "category": "rates",
+   "source": "FreightWaves",
+   "dest": "https://haultimes.com/story/freight-spot-rates-why-diesel-s-drop-isn-t-lowering-costs-c6fa0fe720/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=c6fa0fe720",
+   "caption": "Freight Spot Rates: Why Diesel’s Drop Isn’t Lowering Costs.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #Freight #Diesel #FreightRates #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-02T14:51:29.546815+00:00",
+   "published": "2026-12-02T14:10:19+00:00",
+   "score": 73,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Freight Spot Rates: Why Diesel’s Drop Isn’t Lowering Costs | HaulTimes",
+    "og:description": "Reported by FreightWaves. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/e33c7f5b11.png",
+    "og:url": "https://haultimes.com/story/freight-spot-rates-why-diesel-s-drop-isn-t-lowering-costs-c6fa0fe720/"
+   },
+   "reason": "importance 73 (threshold 65), Rates & Market, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -7456,7 +7484,9 @@
   "c9d07a0df7": "skipped|importance 55 is below this platform's threshold (65)",
   "c438bc1deb": "skipped|minor item (press_release) or low-quality source",
   "9ec7edd317": "skipped|importance 60 is below this platform's threshold (65)",
-  "f8ee612d8f": "skipped|importance 55 is below this platform's threshold (65)"
+  "f8ee612d8f": "skipped|importance 55 is below this platform's threshold (65)",
+  "c6fa0fe720": "queued|importance 73 (threshold 65), Rates & Market, trade publication",
+  "a6fcd6b61e": "skipped|minor item (news) or low-quality source"
  },
  "decisions": [
   {
@@ -15326,6 +15356,20 @@
    "title": "Trucking Announcements: Leadership changes at FST, Truck-Lite, Utility Trailer, Cargobull and Wellington",
    "action": "skipped",
    "reason": "importance 55 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-02T14:51:29.546815+00:00",
+   "story_id": "c6fa0fe720",
+   "title": "Freight Spot Rates: Why Diesel’s Drop Isn’t Lowering Costs",
+   "action": "queued",
+   "reason": "importance 73 (threshold 65), Rates & Market, trade publication"
+  },
+  {
+   "at": "2026-12-02T14:51:29.546815+00:00",
+   "story_id": "a6fcd6b61e",
+   "title": "Trucking Finance: Is Industry Health FINALLY Returning?",
+   "action": "skipped",
+   "reason": "minor item (news) or low-quality source"
   }
  ],
  "visibility": {
