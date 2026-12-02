@@ -7362,7 +7362,8 @@
   "f5f06b8327": "skipped|importance 56 is below this platform's threshold (65)",
   "2bf7db1602": "skipped|minor item (announcement) or low-quality source",
   "4afeb1cb0a": "skipped|importance 55 is below this platform's threshold (65)",
-  "be5977b4e8": "skipped|importance 45 is below this platform's threshold (65)"
+  "be5977b4e8": "skipped|importance 45 is below this platform's threshold (65)",
+  "6819f5771e": "skipped|importance 45 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -15139,6 +15140,13 @@
    "at": "2026-12-02T01:01:28.974084+00:00",
    "story_id": "be5977b4e8",
    "title": "More truck drivers needed in Wisconsin as number of shipments grows",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-02T02:22:01.269774+00:00",
+   "story_id": "6819f5771e",
+   "title": "Brampton Trucker's Sarnia Drug Trial: What Truck Drivers Should Know",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (65)"
   }
