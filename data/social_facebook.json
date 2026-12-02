@@ -5857,7 +5857,7 @@
    "source": "FreightWaves",
    "dest": "https://haultimes.com/story/bonds-to-buy-rxo-ready-to-roll-at-c-h-robinson-ratings-agencies-check-ef0dc47c09/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=ef0dc47c09",
    "caption": "Bonds to buy RXO ready to roll at C.H. Robinson; ratings agencies check in.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #TruckingBusiness #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-01T22:01:32.060136+00:00",
    "published": "2026-12-01T21:45:46+00:00",
    "score": 67,
@@ -7354,7 +7354,7 @@
   "3a7ebbe05e": "skipped|minor item (incident) or low-quality source",
   "84a5ea9e7d": "skipped|minor item (announcement) or low-quality source",
   "17fd1b0232": "skipped|importance 62 is below this platform's threshold (65)",
-  "ef0dc47c09": "queued|importance 67 (threshold 65), Industry, trade publication",
+  "ef0dc47c09": "expired|stale before a slot opened (published 12h ago)",
   "026f60fcb2": "skipped|importance 55 is below this platform's threshold (65)",
   "6daf1195f4": "skipped|importance 51 is below this platform's threshold (65)",
   "163489e3cb": "skipped|minor item (announcement) or low-quality source",
@@ -15165,6 +15165,13 @@
    "title": "Top 250 HHG fleet names new leader",
    "action": "skipped",
    "reason": "minor item (announcement) or low-quality source"
+  },
+  {
+   "at": "2026-12-02T09:51:20.543862+00:00",
+   "story_id": "ef0dc47c09",
+   "title": "Bonds to buy RXO ready to roll at C.H. Robinson; ratings agencies check in",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
   }
  ],
  "visibility": {
