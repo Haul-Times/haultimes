@@ -7865,7 +7865,8 @@
   "832fc0c736": "skipped|importance 51 is below this platform's threshold (65)",
   "6dd9141212": "skipped|importance 62 is below this platform's threshold (65)",
   "ff6854663f": "skipped|minor item (announcement) or low-quality source",
-  "6d0205dc9b": "skipped|minor item (incident) or low-quality source"
+  "6d0205dc9b": "skipped|minor item (incident) or low-quality source",
+  "b0ae44bc40": "skipped|importance 50 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -16064,6 +16065,13 @@
    "title": "Fatal Crash Involving Two 18-Wheelers on US-59 in Cleveland",
    "action": "skipped",
    "reason": "minor item (incident) or low-quality source"
+  },
+  {
+   "at": "2026-12-02T22:41:33.445183+00:00",
+   "story_id": "b0ae44bc40",
+   "title": "Spikes in diesel plague the trucking industry",
+   "action": "skipped",
+   "reason": "importance 50 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
