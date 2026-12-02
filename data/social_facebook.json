@@ -7743,7 +7743,9 @@
   "4f0758a91c": "skipped|minor item (announcement) or low-quality source",
   "d97264111c": "skipped|importance 50 is below this platform's threshold (65)",
   "3db1dd542f": "skipped|minor item (announcement) or low-quality source",
-  "e66a6a2e73": "queued|importance 67 (threshold 65), Equipment, trade publication"
+  "e66a6a2e73": "queued|importance 67 (threshold 65), Equipment, trade publication",
+  "988012a64c": "skipped|importance 50 is below this platform's threshold (65)",
+  "4acd73a15c": "skipped|minor item (announcement) or low-quality source"
  },
  "decisions": [
   {
@@ -15767,6 +15769,20 @@
    "title": "TEN acquires seven Great Western Trailer service locations",
    "action": "queued",
    "reason": "importance 67 (threshold 65), Equipment, trade publication"
+  },
+  {
+   "at": "2026-12-02T18:31:29.548929+00:00",
+   "story_id": "988012a64c",
+   "title": "U.S. Trucking Finances Stabilize as Small Fleets Navigate Cash Squeeze",
+   "action": "skipped",
+   "reason": "importance 50 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-02T18:31:29.548929+00:00",
+   "story_id": "4acd73a15c",
+   "title": "Avianca Cargo names replacement CEO for departed Diego Elias",
+   "action": "skipped",
+   "reason": "minor item (announcement) or low-quality source"
   }
  ],
  "visibility": {

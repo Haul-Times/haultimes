@@ -1,5 +1,34 @@
 [
  {
+  "id": "4acd73a15c",
+  "slug": "avianca-cargo-names-replacement-ceo-for-departed-diego-elias-4acd73a15c",
+  "title": "Avianca Cargo names replacement CEO for departed Diego Elias",
+  "orig_title": "Avianca Cargo names replacement CEO for departed Diego Elias",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 45,
+  "source": "FreightWaves",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQM01XU3FEbkNCNjhsWWd2azdHeUs2bFd0eVRSTTlkN2tSbnBxMXdxeFloTi10T1p0MlN4RVpNOW95aEFkZ2R4eWRDWW9UWFg0RnVqLWpzd2JFV0ItZFBhb1Frd1dvQk9IcVNhaElVTHg0SDUtOEpsNVVVUnVRRWdkSk81OUtWQUNKTnpxUWZpNzh1ejBVYXJpSURR?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQM01XU3FEbkNCNjhsWWd2azdHeUs2bFd0eVRSTTlkN2tSbnBxMXdxeFloTi10T1p0MlN4RVpNOW95aEFkZ2R4eWRDWW9UWFg0RnVqLWpzd2JFV0ItZFBhb1Frd1dvQk9IcVNhaElVTHg0SDUtOEpsNVVVUnVRRWdkSk81OUtWQUNKTnpxUWZpNzh1ejBVYXJpSURR",
+  "snippet": "Avianca Cargo names replacement CEO for departed Diego Elias FreightWaves",
+  "published": "2026-12-02T18:15:01+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-02T18:31:05.721412+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "ok",
+  "reasons": [],
+  "labels": [
+   "Company announcement"
+  ],
+  "kind": "announcement",
+  "sum_pending": true
+ },
+ {
   "id": "e66a6a2e73",
   "slug": "ten-acquires-seven-great-western-trailer-service-locations-e66a6a2e73",
   "title": "TEN acquires seven Great Western Trailer service locations",
@@ -449,6 +478,36 @@
   "labels": [],
   "kind": "review",
   "sum_pending": false
+ },
+ {
+  "id": "988012a64c",
+  "slug": "u-s-trucking-finances-stabilize-as-small-fleets-navigate-cash-squeeze-988012a64c",
+  "title": "U.S. Trucking Finances Stabilize as Small Fleets Navigate Cash Squeeze",
+  "orig_title": "U.S. Trucking Finances Stabilize as Small Fleets Navigate Cash Squeeze",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 50,
+  "source": "Dosya Haber",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcjJQN2JRZnlza2tnekJCMmo1QjhjTnJCUm9JUVRrcmVKbDBFLThSc1cwVWNfRTZXUVpkMDNJQXdUTU5uLWk2T2FXenBmSHhKWnNWV29iWE5tLXBtVnZNNHZsUGVucVB4Tzd3S0llQkpQeV96UFlkMnh5Wjc4ZEFPRHJZZjNOTFhveFRFM0JLOUpLNDRpMDZVYVQyQkVKekZwcUVZVTdQNEFGOGs2RHVyUXJ3?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcjJQN2JRZnlza2tnekJCMmo1QjhjTnJCUm9JUVRrcmVKbDBFLThSc1cwVWNfRTZXUVpkMDNJQXdUTU5uLWk2T2FXenBmSHhKWnNWV29iWE5tLXBtVnZNNHZsUGVucVB4Tzd3S0llQkpQeV96UFlkMnh5Wjc4ZEFPRHJZZjNOTFhveFRFM0JLOUpLNDRpMDZVYVQyQkVKekZwcUVZVTdQNEFGOGs2RHVyUXJ3",
+  "snippet": "U.S. Trucking Finances Stabilize as Small Fleets Navigate Cash Squeeze Dosya Haber",
+  "published": "2026-12-02T15:47:25+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-02T18:31:05.721412+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "ok",
+  "reasons": [],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": true,
+  "sum_tries": 1,
+  "pub_url": "https://dosyahaber.com/post/u-s-trucking-finances-stabilize-as-small-fleets-navigate-cash-squeeze-17537384589904",
+  "source_note": "ok · 277 words"
  },
  {
   "id": "dde5e93c03",
@@ -10824,8 +10883,10 @@
   "ai": false,
   "lang": "en",
   "source_type": "reporting",
-  "status": "ok",
-  "reasons": [],
+  "status": "duplicate",
+  "reasons": [
+   "same story as: Tractor-trailer driver charged after wheels come off on Highway 417, injuring motorist"
+  ],
   "labels": [],
   "kind": "news",
   "sum_pending": false,
@@ -10863,7 +10924,8 @@
   ],
   "sum_problems": [],
   "ai_category": "other",
-  "ai_importance": 20
+  "ai_importance": 20,
+  "dup_of": "bac9944455"
  },
  {
   "id": "c889ba1eae",
