@@ -7364,7 +7364,8 @@
   "4afeb1cb0a": "skipped|importance 55 is below this platform's threshold (65)",
   "be5977b4e8": "skipped|importance 45 is below this platform's threshold (65)",
   "6819f5771e": "skipped|importance 45 is below this platform's threshold (65)",
-  "b828a60942": "skipped|importance 45 is below this platform's threshold (65)"
+  "b828a60942": "skipped|importance 45 is below this platform's threshold (65)",
+  "66d237457f": "skipped|minor item (announcement) or low-quality source"
  },
  "decisions": [
   {
@@ -15157,6 +15158,13 @@
    "title": "North-central Wisconsin students continue to enter trucking as CDL holders decline",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-02T06:41:24.774014+00:00",
+   "story_id": "66d237457f",
+   "title": "Top 250 HHG fleet names new leader",
+   "action": "skipped",
+   "reason": "minor item (announcement) or low-quality source"
   }
  ],
  "visibility": {
