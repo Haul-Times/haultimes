@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T13:01:06.005991+00:00",
+ "updated": "2026-12-02T13:11:05.982580+00:00",
  "hour_now": 8,
  "have_us": true,
  "have_ca": true,
@@ -18,9 +18,9 @@
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 50,
-    "status": "50 minutes",
-    "updated": "2026-12-01 16:37 EST"
+    "wait": 0,
+    "status": "No Delay",
+    "updated": "2026-12-02 07:59 EST"
    },
    "usual": {
     "south": [
@@ -58,7 +58,7 @@
      16,
      15,
      16,
-     5,
+     4,
      4,
      10,
      12,
@@ -164,7 +164,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 7:00 am EST",
+    "updated": "At 8:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -235,17 +235,17 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 31,
+    "wait": 39,
     "fast_wait": null,
     "lanes": "4",
     "status": "delay",
-    "updated": "At 7:47 am EST",
+    "updated": "At 7:57 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 6,
-    "status": "6 minutes",
-    "updated": "2026-12-02 07:40 EST"
+    "wait": 9,
+    "status": "9 minutes",
+    "updated": "2026-12-02 08:00 EST"
    },
    "usual": {
     "south": [
@@ -257,7 +257,7 @@
      0,
      2,
      6,
-     15,
+     17,
      12,
      6,
      3,
@@ -314,13 +314,13 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 7:47 am EST",
+    "updated": "At 7:57 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 0,
-    "status": "No Delay",
-    "updated": "2026-12-02 07:40 EST"
+    "wait": 1,
+    "status": "1 minute",
+    "updated": "2026-12-02 08:00 EST"
    },
    "usual": {
     "south": [
@@ -389,7 +389,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "07:53:31",
+    "updated": "08:03:32",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -685,11 +685,11 @@
    "ports": "Champlain, NY ↔ Lacolle, QC",
    "region": "qc",
    "south": {
-    "wait": null,
-    "fast_wait": null,
-    "lanes": "",
-    "status": "Lanes Closed",
-    "updated": "07:53:32",
+    "wait": 20,
+    "fast_wait": 0,
+    "lanes": "1",
+    "status": "delay",
+    "updated": "At 8:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -707,7 +707,7 @@
      0,
      0,
      0,
-     0,
+     1,
      0,
      0,
      0,
@@ -764,7 +764,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "07:53:32",
+    "updated": "08:03:32",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "07:53:32",
+    "updated": "08:03:32",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1060,11 +1060,11 @@
    "ports": "Pembina, ND ↔ Emerson, MB",
    "region": "pra",
    "south": {
-    "wait": 14,
+    "wait": 10,
     "fast_wait": null,
     "lanes": "1",
     "status": "delay",
-    "updated": "At 6:00 am CST",
+    "updated": "At 7:00 am CST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1282,13 +1282,13 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "04:53:31",
+    "updated": "05:03:32",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 5,
-    "status": "5 minutes",
-    "updated": "2026-12-02 05:40 PDT"
+    "wait": 10,
+    "status": "10 minutes",
+    "updated": "2026-12-02 06:00 PDT"
    },
    "usual": {
     "south": [
@@ -1363,7 +1363,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-02 05:40 PDT"
+    "updated": "2026-12-02 06:00 PDT"
    },
    "usual": {
     "south": [
@@ -1519,8 +1519,8 @@
    },
    {
     "name": "Gordie Howe International Bridge",
-    "wait": 0,
-    "status": "No Delay"
+    "wait": 10,
+    "status": "10 minutes"
    },
    {
     "name": "Douglas",
