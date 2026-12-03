@@ -6405,14 +6405,14 @@
    "source": "Truck News",
    "dest": "https://haultimes.com/story/capacity-constraints-continue-to-tighten-us-for-hire-trucking-market-a-54dc9685d9/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=54dc9685d9",
    "caption": "Capacity constraints continue to tighten US for-hire trucking market: ACT.\n\nReported by Truck News. The link has the details and the original article.\n\n#Trucking #Freight #FreightMarket #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-03T12:41:39.752456+00:00",
    "published": "2026-12-03T12:35:25+00:00",
    "score": 72,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122115752883544428",
+   "posted_at": "2026-12-03T13:21:29.885237+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "Capacity constraints continue to tighten US for-hire trucking market: ACT | HaulTimes",
@@ -6423,7 +6423,9 @@
    "reason": "importance 72 (threshold 65), Rates & Market, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-03T13:21:29.885237+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122115752883544428"
   }
  },
  "paused": null,
@@ -7012,6 +7014,10 @@
   {
    "at": "2026-12-03T12:31:32.315372+00:00",
    "msg": "posted 3f0ef04e3f"
+  },
+  {
+   "at": "2026-12-03T13:21:29.885237+00:00",
+   "msg": "posted 54dc9685d9"
   }
  ],
  "decided": {
@@ -8018,7 +8024,7 @@
   "bacf854121": "skipped|importance 45 is below this platform's threshold (65)",
   "3ff148dd1c": "skipped|minor item (event) or low-quality source",
   "3f0ef04e3f": "posted|importance 66 (threshold 65), Industry, trade publication; waited 10 min in queue",
-  "54dc9685d9": "queued|importance 72 (threshold 65), Rates & Market, trade publication",
+  "54dc9685d9": "posted|importance 72 (threshold 65), Rates & Market, trade publication; waited 39 min in queue",
   "3c13d43bd2": "skipped|importance 60 is below this platform's threshold (65)",
   "9ad11856b2": "skipped|importance 55 is below this platform's threshold (65)",
   "ae9fb1e59a": "skipped|importance 51 is below this platform's threshold (65)",
@@ -16397,6 +16403,13 @@
    "title": "Why safer trucking fleets pay less per truck for insurance",
    "action": "skipped",
    "reason": "importance 55 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-03T13:21:29.885237+00:00",
+   "story_id": "54dc9685d9",
+   "title": "Capacity constraints continue to tighten US for-hire trucking market: ACT",
+   "action": "posted",
+   "reason": "importance 72 (threshold 65), Rates & Market, trade publication; waited 39 min in queue"
   }
  ],
  "visibility": {
