@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T05:31:04.989195+00:00",
+ "updated": "2026-12-03T05:41:05.236825+00:00",
  "hour_now": 0,
  "have_us": true,
  "have_ca": true,
@@ -24,7 +24,7 @@
    },
    "usual": {
     "south": [
-     25,
+     26,
      13,
      2,
      10,
@@ -239,7 +239,7 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 0:17 am EST",
+    "updated": "At 0:27 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -249,7 +249,7 @@
    },
    "usual": {
     "south": [
-     6,
+     5,
      3,
      2,
      8,
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 0:17 am EST",
+    "updated": "At 0:27 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -350,7 +350,7 @@
      0
     ],
     "north": [
-     19,
+     18,
      14,
      2,
      2,
@@ -389,7 +389,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "00:30:04",
+    "updated": "00:40:04",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -689,7 +689,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "00:30:04",
+    "updated": "00:40:05",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -764,7 +764,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "00:30:04",
+    "updated": "00:40:05",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -835,11 +835,11 @@
    "ports": "Derby Line, VT ↔ Stanstead, QC",
    "region": "qc",
    "south": {
-    "wait": null,
+    "wait": 0,
     "fast_wait": null,
-    "lanes": "",
-    "status": "Update Pending",
-    "updated": "00:30:04",
+    "lanes": "1",
+    "status": "no delay",
+    "updated": "At 8:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -914,7 +914,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "00:30:04",
+    "updated": "00:40:05",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "00:30:04",
+    "updated": "00:40:04",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1213,7 +1213,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-02 22:15 MDT"
+    "updated": "2026-12-02 23:25 MDT"
    },
    "usual": {
     "south": [
@@ -1482,8 +1482,8 @@
    },
    {
     "name": "Norton",
-    "wait": null,
-    "status": "Update Pending"
+    "wait": 0,
+    "status": "no delay"
    }
   ],
   "north": [
