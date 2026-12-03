@@ -6387,7 +6387,43 @@
    "edited": false,
    "wait_summary": false,
    "last_attempt_at": "2026-12-03T12:31:32.315372+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122115721359544428"
+   "post_url": "https://www.facebook.com/1476615495528085_122115721359544428",
+   "fb_check": {
+    "is_published": true,
+    "is_hidden": false,
+    "privacy": "EVERYONE",
+    "permalink": "https://www.facebook.com/122100287007544428/posts/122115721359544428",
+    "created": "2026-12-03T12:31:32+0000",
+    "at": "2026-12-03T12:41:39.752456+00:00"
+   }
+  },
+  "54dc9685d9": {
+   "story_id": "54dc9685d9",
+   "title": "Capacity constraints continue to tighten US for-hire trucking market: ACT",
+   "url_key": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORDlYTHBzTE0tQzdiXzRUSnlTTEI0LWY4d09sMDhxRTRMTE9pdlg4bU5DSC1zeEpDOWM4WVRBUlZkNzVTTHVvaFdpYWp5dHc1Sy14dFN6cGRkN3JwMjgtbjJFcXBrbmoyUnBxSEkzNXlWZEZJNDByWVpReWFjTGpjUzA0NnM3QlR0MjdKLUg3QmJROHp5MHFjaXR2Ry1SQm9yUC1nMUhLZVdYb0U1TVpUQ0NHTkQ0dEQ2V3pLckt0NTlNZVRBZlRIUUdn",
+   "category": "rates",
+   "source": "Truck News",
+   "dest": "https://haultimes.com/story/capacity-constraints-continue-to-tighten-us-for-hire-trucking-market-a-54dc9685d9/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=54dc9685d9",
+   "caption": "Capacity constraints continue to tighten US for-hire trucking market: ACT.\n\nReported by Truck News. The link has the details and the original article.\n\n#Trucking #Freight #FreightMarket #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-03T12:41:39.752456+00:00",
+   "published": "2026-12-03T12:35:25+00:00",
+   "score": 72,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Capacity constraints continue to tighten US for-hire trucking market: ACT | HaulTimes",
+    "og:description": "Reported by Truck News. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/0919a53d6a.png",
+    "og:url": "https://haultimes.com/story/capacity-constraints-continue-to-tighten-us-for-hire-trucking-market-a-54dc9685d9/"
+   },
+   "reason": "importance 72 (threshold 65), Rates & Market, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -7981,7 +8017,11 @@
   "979684d1ad": "skipped|importance 57 is below this platform's threshold (65)",
   "bacf854121": "skipped|importance 45 is below this platform's threshold (65)",
   "3ff148dd1c": "skipped|minor item (event) or low-quality source",
-  "3f0ef04e3f": "posted|importance 66 (threshold 65), Industry, trade publication; waited 10 min in queue"
+  "3f0ef04e3f": "posted|importance 66 (threshold 65), Industry, trade publication; waited 10 min in queue",
+  "54dc9685d9": "queued|importance 72 (threshold 65), Rates & Market, trade publication",
+  "3c13d43bd2": "skipped|importance 60 is below this platform's threshold (65)",
+  "9ad11856b2": "skipped|importance 55 is below this platform's threshold (65)",
+  "ae9fb1e59a": "skipped|importance 51 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -16313,16 +16353,44 @@
    "title": "CTOA survey finds seven in 10 carriers struggling to turn a profit",
    "action": "posted",
    "reason": "importance 66 (threshold 65), Industry, trade publication; waited 10 min in queue"
+  },
+  {
+   "at": "2026-12-03T12:41:39.752456+00:00",
+   "story_id": "54dc9685d9",
+   "title": "Capacity constraints continue to tighten US for-hire trucking market: ACT",
+   "action": "queued",
+   "reason": "importance 72 (threshold 65), Rates & Market, trade publication"
+  },
+  {
+   "at": "2026-12-03T12:41:39.752456+00:00",
+   "story_id": "3c13d43bd2",
+   "title": "Free AI tool compares truck driver jobs across carriers",
+   "action": "skipped",
+   "reason": "importance 60 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-03T12:41:39.752456+00:00",
+   "story_id": "9ad11856b2",
+   "title": "Optym pairs AI agents with its optimization engine as it pushes into truckload",
+   "action": "skipped",
+   "reason": "importance 55 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-03T12:41:39.752456+00:00",
+   "story_id": "ae9fb1e59a",
+   "title": "Verizon Connect: Our data shows work trucks making up to 5% fewer stops. That's a good sign",
+   "action": "skipped",
+   "reason": "importance 51 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
-  "post": "1476615495528085_122115698295544428",
+  "post": "1476615495528085_122115721359544428",
   "is_published": true,
   "is_hidden": false,
   "privacy": "EVERYONE",
-  "permalink": "https://www.facebook.com/122100287007544428/posts/122115698295544428",
-  "created": "2026-12-03T11:01:36+0000",
-  "at": "2026-12-03T11:13:54.800061+00:00"
+  "permalink": "https://www.facebook.com/122100287007544428/posts/122115721359544428",
+  "created": "2026-12-03T12:31:32+0000",
+  "at": "2026-12-03T12:41:39.752456+00:00"
  },
  "promo_i": 4
 }
