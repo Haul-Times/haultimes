@@ -1,5 +1,34 @@
 [
  {
+  "id": "9528f4fdd8",
+  "slug": "u-s-canada-freight-conditions-tighten-as-u-s-mexico-market-improves-ac-9528f4fdd8",
+  "title": "U.S.-Canada Freight Conditions Tighten as U.S.-Mexico Market Improves, According to TRAFFIX' December NAX Index",
+  "orig_title": "U.S.-Canada Freight Conditions Tighten as U.S.-Mexico Market Improves, According to TRAFFIX' December NAX Index",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "The Des Moines Register",
+  "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNNFFJTDgwNVkwSW9BemRaRDBrMllUNUs5LVRSUm16RVBqcU5vU241TjkzVV9aQlU4RUZYOHd5dG1NLWJmUGZ5d2g2YVdJZHAtcEhITTRZS2RaSTN2UVhoSVlrSDJTd19SODdMUFdHOHFjQ3JUckhRSVNOR1JrenkxR2NzRHJtRHo5UWZ3Mnk3Tk1vU2RzWmNmYXVhSm1BQXVrUDZNcHRVZ0tOVEdrb09OWmNfNHl4dWpRU2g5MllKU0xLZVBWckYtM3NUNGRBbHRiMWZZRElzTHVfRjRlRnB6ZHVLdUNJel81SzVOTzNHUWRld2JQSFkwTUQtNFoyQQ?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNNFFJTDgwNVkwSW9BemRaRDBrMllUNUs5LVRSUm16RVBqcU5vU241TjkzVV9aQlU4RUZYOHd5dG1NLWJmUGZ5d2g2YVdJZHAtcEhITTRZS2RaSTN2UVhoSVlrSDJTd19SODdMUFdHOHFjQ3JUckhRSVNOR1JrenkxR2NzRHJtRHo5UWZ3Mnk3Tk1vU2RzWmNmYXVhSm1BQXVrUDZNcHRVZ0tOVEdrb09OWmNfNHl4dWpRU2g5MllKU0xLZVBWckYtM3NUNGRBbHRiMWZZRElzTHVfRjRlRnB6ZHVLdUNJel81SzVOTzNHUWRld2JQSFkwTUQtNFoyQQ",
+  "snippet": "U.S.-Canada Freight Conditions Tighten as U.S.-Mexico Market Improves, According to TRAFFIX' December NAX Index The Des Moines Register",
+  "published": "2026-12-03T15:20:36+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-03T15:31:10.936957+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
   "id": "340e9118b5",
   "slug": "old-dominion-freight-line-adds-specialized-time-sensitive-freight-serv-340e9118b5",
   "title": "Old Dominion Freight Line adds specialized time-sensitive freight service",
@@ -56,7 +85,10 @@
   "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": true
+  "sum_pending": true,
+  "sum_tries": 1,
+  "pub_url": "https://thefilmverdict.com/mexican-director-david-pablos-on-truckers-love-and-sex/",
+  "source_note": "ok · 640 words"
  },
  {
   "id": "58396407c0",
@@ -87,6 +119,35 @@
   "kind": "news",
   "sum_pending": false,
   "dup_of": "dde5e93c03"
+ },
+ {
+  "id": "ed8f5b7c11",
+  "slug": "hyundai-opens-2-billion-ev-plant-in-tougher-global-market-ed8f5b7c11",
+  "title": "Hyundai opens $2 billion EV plant in tougher global market",
+  "orig_title": "Hyundai opens $2 billion EV plant in tougher global market",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 30,
+  "source": "Transport Topics",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaYW4yY3lMMUkxWjZyRmRnNlgzUmh1WHBmNzN1Zk4yQmhZZEU3WFpQWHRIc194b0ZNcUo3blNORXJPd2pUbmJ2UEF3SDlIS2xENnVMeFFrTS1tWmp1dVVuMmZsbW05S1lt?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaYW4yY3lMMUkxWjZyRmRnNlgzUmh1WHBmNzN1Zk4yQmhZZEU3WFpQWHRIc194b0ZNcUo3blNORXJPd2pUbmJ2UEF3SDlIS2xENnVMeFFrTS1tWmp1dVVuMmZsbW05S1lt",
+  "snippet": "Hyundai opens $2 billion EV plant in tougher global market Transport Topics",
+  "published": "2026-12-03T14:57:08+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-03T15:31:10.936957+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "review",
+  "reasons": [
+   "trade-press story with no clear trucking keyword"
+  ],
+  "labels": [],
+  "kind": "review",
+  "sum_pending": false
  },
  {
   "id": "793098297b",
