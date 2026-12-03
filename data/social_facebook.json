@@ -6651,14 +6651,14 @@
    "source": "FreightWaves",
    "dest": "https://haultimes.com/story/cdl-arrests-top-5-100-as-feds-ramp-up-trucking-enforcement-4e38132a1b/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=4e38132a1b",
    "caption": "CDL arrests top 5,100 as feds ramp up trucking enforcement.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-03T17:42:03.598335+00:00",
    "published": "2026-12-03T17:24:20+00:00",
    "score": 67,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122115839997544428",
+   "posted_at": "2026-12-03T19:21:27.608275+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "CDL arrests top 5,100 as feds ramp up trucking enforcement | HaulTimes",
@@ -6669,7 +6669,9 @@
    "reason": "importance 67 (threshold 65), Industry, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-03T19:21:27.608275+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122115839997544428"
   },
   "51c757d19b": {
    "story_id": "51c757d19b",
@@ -7310,6 +7312,10 @@
   {
    "at": "2026-12-03T18:32:33.912439+00:00",
    "msg": "posted 47c8434f2a"
+  },
+  {
+   "at": "2026-12-03T19:21:27.608275+00:00",
+   "msg": "posted 4e38132a1b"
   }
  ],
  "decided": {
@@ -8345,7 +8351,7 @@
   "1cb558b191": "queued|importance 67 (threshold 65), Regulations, trade publication",
   "e0a78d2058": "queued|importance 67 (threshold 65), Cross-Border, trade publication",
   "47c8434f2a": "posted|importance 67 (threshold 65), Regulations, trade publication; waited 60 min in queue",
-  "4e38132a1b": "queued|importance 67 (threshold 65), Industry, trade publication",
+  "4e38132a1b": "posted|importance 67 (threshold 65), Industry, trade publication; waited 99 min in queue",
   "55099a7992": "skipped|minor item (incident) or low-quality source",
   "69ae344974": "skipped|importance 57 is below this platform's threshold (65)",
   "5b65c38d3c": "skipped|minor item (crime) or low-quality source",
@@ -16978,6 +16984,13 @@
    "title": "Uber Freight forecasts 12.5% jump in truckload contract rates in 2027",
    "action": "queued",
    "reason": "importance 73 (threshold 65), Rates & Market, trade publication"
+  },
+  {
+   "at": "2026-12-03T19:21:27.608275+00:00",
+   "story_id": "4e38132a1b",
+   "title": "CDL arrests top 5,100 as feds ramp up trucking enforcement",
+   "action": "posted",
+   "reason": "importance 67 (threshold 65), Industry, trade publication; waited 99 min in queue"
   }
  ],
  "visibility": {
