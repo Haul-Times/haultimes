@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T20:50:59.770903+00:00",
- "hour_now": 15,
+ "updated": "2026-12-03T21:01:05.266502+00:00",
+ "hour_now": 16,
  "have_us": true,
  "have_ca": true,
  "crossings": [
@@ -40,7 +40,7 @@
      2,
      12,
      11,
-     20,
+     19,
      19,
      22,
      14,
@@ -115,7 +115,7 @@
      8,
      8,
      7,
-     18,
+     17,
      11,
      3,
      0,
@@ -235,11 +235,11 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 28,
+    "wait": 32,
     "fast_wait": null,
     "lanes": "4",
     "status": "delay",
-    "updated": "At 3:37 pm EST",
+    "updated": "At 3:47 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -265,7 +265,7 @@
      6,
      6,
      10,
-     6,
+     8,
      11,
      5,
      9,
@@ -291,7 +291,7 @@
      7,
      5,
      6,
-     2,
+     3,
      4,
      8,
      8,
@@ -310,11 +310,11 @@
    "ports": "Lewiston, NY ↔ Queenston, ON",
    "region": "on-ny",
    "south": {
-    "wait": 10,
+    "wait": 0,
     "fast_wait": null,
     "lanes": "2",
-    "status": "delay",
-    "updated": "At 3:37 pm EST",
+    "status": "no delay",
+    "updated": "At 3:47 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -340,7 +340,7 @@
      1,
      6,
      4,
-     1,
+     0,
      4,
      5,
      1,
@@ -415,7 +415,7 @@
      5,
      6,
      6,
-     3,
+     4,
      3,
      3,
      3,
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "15:46:39",
+    "updated": "15:56:40",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1233,7 +1233,7 @@
      7,
      7,
      7,
-     11,
+     10,
      11,
      18,
      7,
@@ -1259,7 +1259,7 @@
      0,
      0,
      10,
-     0,
+     1,
      0,
      0,
      1,
@@ -1334,7 +1334,7 @@
      9,
      5,
      10,
-     5,
+     6,
      6,
      8,
      12,
@@ -1345,7 +1345,7 @@
     ]
    },
    "best_south": "Usually fastest around 12 AM",
-   "best_north": "Usually fastest around 4 PM"
+   "best_north": "Usually fastest around 9 AM"
   },
   {
    "id": "sumas",

@@ -8398,7 +8398,9 @@
   "d50fd64136": "skipped|importance 56 is below this platform's threshold (65)",
   "4dc3fed8ac": "skipped|importance 45 is below this platform's threshold (65)",
   "0faf796450": "queued|importance 67 (threshold 65), Rates & Market, trade publication",
-  "56c9ba85b4": "skipped|importance 51 is below this platform's threshold (65)"
+  "56c9ba85b4": "skipped|importance 51 is below this platform's threshold (65)",
+  "0af0027050": "skipped|importance 55 is below this platform's threshold (65)",
+  "e7dea51719": "skipped|importance 45 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -17059,6 +17061,20 @@
    "title": "Trump Administration Targets Immigrant Truckers. What Crash Data Shows",
    "action": "skipped",
    "reason": "importance 51 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-03T21:01:29.104523+00:00",
+   "story_id": "0af0027050",
+   "title": "ATA brings Truck Parking Club’s 8,000 locations to fleets",
+   "action": "skipped",
+   "reason": "importance 55 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-03T21:01:29.104523+00:00",
+   "story_id": "e7dea51719",
+   "title": "DHS’ Mullin blames ‘sanctuary’ policies for 5K CDL-related arrests",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
