@@ -8037,7 +8037,9 @@
   "9ad11856b2": "skipped|importance 55 is below this platform's threshold (65)",
   "ae9fb1e59a": "skipped|importance 51 is below this platform's threshold (65)",
   "ec39215cf4": "skipped|importance 61 is below this platform's threshold (65)",
-  "8b694f227b": "skipped|importance 55 is below this platform's threshold (65)"
+  "8b694f227b": "skipped|importance 55 is below this platform's threshold (65)",
+  "9b88bdf9a4": "skipped|importance 55 is below this platform's threshold (65)",
+  "a5f7b5f40e": "skipped|minor item (announcement) or low-quality source"
  },
  "decisions": [
   {
@@ -16418,6 +16420,20 @@
    "title": "Capacity constraints continue to tighten US for-hire trucking market: ACT",
    "action": "posted",
    "reason": "importance 72 (threshold 65), Rates & Market, trade publication; waited 39 min in queue"
+  },
+  {
+   "at": "2026-12-03T13:41:35.858769+00:00",
+   "story_id": "9b88bdf9a4",
+   "title": "One-third of commercial vehicles fail Coquitlam, B.C., safety inspections",
+   "action": "skipped",
+   "reason": "importance 55 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-03T13:41:35.858769+00:00",
+   "story_id": "a5f7b5f40e",
+   "title": "Gemini Motor Transport adds 50 natural gas trucks to fleet",
+   "action": "skipped",
+   "reason": "minor item (announcement) or low-quality source"
   }
  ],
  "visibility": {
