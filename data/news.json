@@ -807,7 +807,7 @@
   "summary": "",
   "why": "",
   "category": "other",
-  "region": "",
+  "region": "US",
   "importance": 25,
   "source": "The Wooley Law Firm",
   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSVlMd0tXVkoxbGpNZFRDMHZwNUR4SnljSVh3ZmU3UTVRTWV3amZMY1BGZl8xQkRKRW5keENRcEdQNkxYVTVWMU1ObWVKMF9NdlhsWGFTX2FEWm9pTC1oQzI1ZjBsRUkzUlBJTS11czJtRFlaaG5Idm5iOG1mMldqNm9nbHJfWVVIU29CaHI2ZE9aRXdo?oc=5",
@@ -824,7 +824,43 @@
   "reasons": [],
   "labels": [],
   "kind": "incident",
-  "sum_pending": true
+  "sum_pending": false,
+  "sum_tries": 1,
+  "pub_url": "https://www.wooleylaw.com/news/fatal-crash-involving-two-18-wheelers-shuts-down-northbound",
+  "source_note": "ok · 3425 words",
+  "sum_done": true,
+  "sum_status": "review",
+  "source_fp": "c729fc9e62aec4ec",
+  "source_scope": "full_article",
+  "sum_at": "2026-12-03T00:21:03.573947+00:00",
+  "sum_version": 1,
+  "sum_model": "claude-haiku-5-5",
+  "sum_evidence": [
+   {
+    "sentence": "1",
+    "quote": "A major fatal collision involving two 18-wheelers"
+   },
+   {
+    "sentence": "2",
+    "quote": "all northbound US-59 traffic beginning at FM 2090 was diverted onto the frontage road"
+   },
+   {
+    "sentence": "3",
+    "quote": "At least one fatality was reported"
+   },
+   {
+    "sentence": "4",
+    "quote": "the circumstances leading to the collision have not been confirmed"
+   }
+  ],
+  "sum_problems": [
+   "Source is a law firm marketing page that also includes unrelated school bus and FedEx hazmat stories; the summary covers only the Cleveland truck crash.",
+   "Details are attributed to Bluebonnet News reporting, which was not provided; the summary relies only on the law firm's restatement."
+  ],
+  "ai_category": "other",
+  "ai_importance": 45,
+  "pending_summary": "A deadly crash between two tractor-trailers closed northbound US-59 near the Washington Street exit in Cleveland, Texas, on Wednesday morning, December 2, 2026. Traffic was diverted onto the frontage road starting at FM 2090.\n\nAt least one person was killed. The identities of those involved, the number of other injuries, and the cause of the collision have not been confirmed.",
+  "pending_why": ""
  },
  {
   "id": "4f5e085ff0",
@@ -2968,10 +3004,10 @@
   "slug": "mid-west-truckers-association-announces-retirement-of-president-and-ce-ff6854663f",
   "title": "Mid-West Truckers Association announces retirement of President and CEO Schaefer",
   "orig_title": "Mid-West Truckers Association announces retirement of President and CEO Schaefer",
-  "summary": "",
+  "summary": "Mid-West Truckers Association announced that Don Schaefer, its president and CEO, will leave full-time work on December 31, 2026. The board has named Matt Wells, currently vice-president, to succeed him as president and CEO on that date.\n\nSchaefer joined the association in 1992 as lead lobbyist and became president and CEO in 2002. The association, which says it represents more than 4,500 companies, reports that membership doubled during his tenure and that its footprint grew to members in 26 states and Canada. The release also credits the growth of the Mid-West Truck & Trailer Show and the association's self-funded workers compensation program.",
   "why": "",
   "category": "other",
-  "region": "",
+  "region": "US",
   "importance": 35,
   "source": "American Journal of Transportation",
   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRFFuNnVkMFAzUDNKczk4dGFDX2RBZ1FkN29EbWVDQVhsQUowZ090WTJ6Q2FnQTB1ZmRIMjZ6czhBX2laRXdmR19LeV9VTHZCLWJpemhLMXQycFo1Z1NhaklMTU5ERkszS3J5VElNZkQ3S0s2WUFnaG9aWkNUdTFHLVRFenFTRGdnc0Fic2FUS0tWLXVfalUxT0ZvekNDY0lvUVRsLV83S05YUQ?oc=5",
@@ -2990,7 +3026,38 @@
    "Company announcement"
   ],
   "kind": "announcement",
-  "sum_pending": true
+  "sum_pending": false,
+  "sum_tries": 1,
+  "pub_url": "https://www.ajot.com/news/mid-west-truckers-association-announces-retirement-of-president-and-ceo-schaefer",
+  "source_note": "ok · 367 words",
+  "sum_done": true,
+  "sum_status": "published",
+  "source_fp": "39eea4c187231daa",
+  "source_scope": "full_article",
+  "sum_at": "2026-12-03T00:21:03.573947+00:00",
+  "sum_version": 1,
+  "sum_model": "claude-haiku-5-5",
+  "sum_evidence": [
+   {
+    "sentence": "1",
+    "quote": "will retire from full-time duty on December 31, 2026"
+   },
+   {
+    "sentence": "2",
+    "quote": "The Board of Directors has appointed Matt Wells, currently Vice-President"
+   },
+   {
+    "sentence": "3",
+    "quote": "joined MTA as lead lobbyist in 1992 and assumed the President & CEO position in 2002"
+   },
+   {
+    "sentence": "4",
+    "quote": "grew the Mid-West Truck & Trailer Show"
+   }
+  ],
+  "sum_problems": [],
+  "ai_category": "other",
+  "ai_importance": 20
  },
  {
   "id": "ac9b2d25e0",
@@ -5044,6 +5111,35 @@
   "status": "rejected",
   "reasons": [
    "ocean/air freight with no North American trucking link"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
+  "id": "e9a5f2d7a0",
+  "slug": "china-introduces-new-export-controls-for-advanced-robotics-e9a5f2d7a0",
+  "title": "China Introduces New Export Controls for Advanced Robotics",
+  "orig_title": "China Introduces New Export Controls for Advanced Robotics",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "SupplyChainBrain",
+  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOS29IV3BQS0dxSjM1QVZ2T0JhU29yMnhsQnF3WFBvcGlHbDlqUG1hX0hyam9lSWhkSDRPcktoLUZWU0pobmdueXN6UlY4MmlzYXhxM1g1WGNFeUxOaGNpMzRQR1ZtUmRDbXV6UG44LWo1UTZ2MGF4XzFMTF9pNkE2QUttbklQLXNZR0JENm1zYzlXRmxiUllyd3JXZ0ktbXQ5R1NfMjItX21LN3lkcnZlVHJ1VmkyZGdjMXQyQkM3LUtpRWpVSm5ocDFvOG9vWDFLdlVfbU1PRkFJQjA?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOS29IV3BQS0dxSjM1QVZ2T0JhU29yMnhsQnF3WFBvcGlHbDlqUG1hX0hyam9lSWhkSDRPcktoLUZWU0pobmdueXN6UlY4MmlzYXhxM1g1WGNFeUxOaGNpMzRQR1ZtUmRDbXV6UG44LWo1UTZ2MGF4XzFMTF9pNkE2QUttbklQLXNZR0JENm1zYzlXRmxiUllyd3JXZ0ktbXQ5R1NfMjItX21LN3lkcnZlVHJ1VmkyZGdjMXQyQkM3LUtpRWpVSm5ocDFvOG9vWDFLdlVfbU1PRkFJQjA",
+  "snippet": "China Introduces New Export Controls for Advanced Robotics SupplyChainBrain",
+  "published": "2026-12-02T08:27:26+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-03T00:21:03.573947+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "story about another country"
   ],
   "labels": [],
   "kind": "rejected",
@@ -10952,6 +11048,35 @@
   "source_note": "publisher refused (403)",
   "sum_done": true,
   "sum_status": "no source text (publisher refused (403))"
+ },
+ {
+  "id": "f3d860453b",
+  "slug": "2027-inventory-planning-five-priorities-for-a-smooth-season-f3d860453b",
+  "title": "2027 Inventory Planning: Five Priorities for a Smooth Season",
+  "orig_title": "2027 Inventory Planning: Five Priorities for a Smooth Season",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "Pool and Spa News -",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM3dUZ0l5c1ZVRHpmNEVoSGJmZ0dHQjBRbzRPUnk5b2pmTEVicExPeTFBeVFuOXpuQzJPZ1hJT1YzRGVxUzIxNEw0SUJXZjg2bWVpaFMzVk9LSGRRNVF0cWxuWjNNQVIzS1ZsTmFEVldBVGRQUjIzUGFOem9LQUNmYmhBQTVpdGlyWWtNNF9naXo1MlVranUtaHhHeU8?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM3dUZ0l5c1ZVRHpmNEVoSGJmZ0dHQjBRbzRPUnk5b2pmTEVicExPeTFBeVFuOXpuQzJPZ1hJT1YzRGVxUzIxNEw0SUJXZjg2bWVpaFMzVk9LSGRRNVF0cWxuWjNNQVIzS1ZsTmFEVldBVGRQUjIzUGFOem9LQUNmYmhBQTVpdGlyWWtNNF9naXo1MlVranUtaHhHeU8",
+  "snippet": "2027 Inventory Planning: Five Priorities for a Smooth Season Pool and Spa News -",
+  "published": "2026-12-01T08:00:00+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-03T00:21:03.573947+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
  },
  {
   "id": "d77e1bb7af",
@@ -20832,35 +20957,6 @@
   "status": "rejected",
   "reasons": [
    "stock commentary, no trucking development"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
- },
- {
-  "id": "f166c9b9c0",
-  "slug": "orcas-wellness-check-f166c9b9c0",
-  "title": "Orcas Wellness Check",
-  "orig_title": "Orcas Wellness Check",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "The Grand Junction Daily Sentinel",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcEpDdldodGdxTVJzMkY3TFg2YUtnUHVQU05wUGtiUW5SLUFIX0ZyRXFLN2Y4Mm9KTl9mWkNLWHUwT05iVWdqUkozUU9ab1lEWF9JcllwSThpOWZOS0RuUlFWZ1I2UEMwamNuMzc4LTBXVnVTcDdweVNnd0JaVUJ2TzJmdnYwTnJ5OHV1Q1NTa1IzYjFZVVVobjdYcXlXYjNzemNCa0Fn?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcEpDdldodGdxTVJzMkY3TFg2YUtnUHVQU05wUGtiUW5SLUFIX0ZyRXFLN2Y4Mm9KTl9mWkNLWHUwT05iVWdqUkozUU9ab1lEWF9JcllwSThpOWZOS0RuUlFWZ1I2UEMwamNuMzc4LTBXVnVTcDdweVNnd0JaVUJ2TzJmdnYwTnJ5OHV1Q1NTa1IzYjFZVVVobjdYcXlXYjNzemNCa0Fn",
-  "snippet": "Orcas Wellness Check The Grand Junction Daily Sentinel",
-  "published": "2026-11-27T21:54:18+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-29T00:11:14.488061+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "broken or publisher-only headline"
   ],
   "labels": [],
   "kind": "rejected",
