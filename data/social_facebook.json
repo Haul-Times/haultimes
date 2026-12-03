@@ -6301,7 +6301,7 @@
    "source": "Eye Radio",
    "dest": "https://haultimes.com/story/nimule-trucker-strike-is-a-security-issue-says-chamber-of-commerce-cha-f0d81903b3/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=f0d81903b3",
    "caption": "Nimule trucker strike is a security issue, says Chamber of Commerce Chair.\n\nReported by Eye Radio. The link has the details and the original article.\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "skipped",
    "created_at": "2026-12-02T23:21:30.997321+00:00",
    "published": "2026-12-02T16:53:50+00:00",
    "score": 65,
@@ -6328,7 +6328,7 @@
    "category": "regs",
    "source": "Heavy Duty Trucking",
    "dest": "https://haultimes.com/story/eld-tampering-associated-with-higher-crash-rates-and-out-of-service-ra-7e471086db/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=7e471086db",
-   "caption": "ELD Tampering Associated With Higher Crash Rates and Out of Service Rates.\n\nReported by Heavy Duty Trucking. The link has the details and the original article.\n\n#Trucking #ELD #TruckSafety #FreightRates #HaulTimes",
+   "caption": "ELD Tampering Associated With Higher Crash Rates and Out of Service Rates.\n\nA study by the Commercial Vehicle Safety Alliance, using U.S. Roadcheck inspection results from May 12-14, 2026, and two years of crash and inspection records, found that carriers cited for electronic logging device tampering had higher crash and out-of-service rates than carriers without such citations.\n\nReported by Heavy Duty Trucking. The link has the details and the original article.\n\n#Trucking #TruckDrivers #ELD #TruckSafety #HaulTimes",
    "status": "queued",
    "created_at": "2026-12-02T23:41:25.456384+00:00",
    "published": "2026-12-02T23:24:47+00:00",
@@ -6347,7 +6347,7 @@
    "reason": "importance 75 (threshold 65), Regulations, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": true
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -7925,7 +7925,7 @@
   "b0ae44bc40": "skipped|importance 50 is below this platform's threshold (65)",
   "05d9de245a": "skipped|importance 50 is below this platform's threshold (65)",
   "5d08260427": "skipped|minor item (announcement) or low-quality source",
-  "f0d81903b3": "queued|importance 65 (threshold 65), Drivers & Jobs, local/other outlet",
+  "f0d81903b3": "skipped|no longer on the site",
   "7e471086db": "queued|importance 75 (threshold 65), Regulations, trade publication"
  },
  "decisions": [
@@ -16160,6 +16160,13 @@
    "title": "ELD Tampering Associated With Higher Crash Rates and Out of Service Rates",
    "action": "queued",
    "reason": "importance 75 (threshold 65), Regulations, trade publication"
+  },
+  {
+   "at": "2026-12-03T00:02:42.659004+00:00",
+   "story_id": "f0d81903b3",
+   "title": "Nimule trucker strike is a security issue, says Chamber of Commerce Chair",
+   "action": "skipped",
+   "reason": "no longer on the site"
   }
  ],
  "visibility": {

@@ -63,10 +63,10 @@
   "slug": "eld-tampering-associated-with-higher-crash-rates-and-out-of-service-ra-7e471086db",
   "title": "ELD Tampering Associated With Higher Crash Rates and Out of Service Rates",
   "orig_title": "ELD Tampering Associated With Higher Crash Rates and Out of Service Rates",
-  "summary": "",
+  "summary": "A study by the Commercial Vehicle Safety Alliance, using U.S. Roadcheck inspection results from May 12-14, 2026, and two years of crash and inspection records, found that carriers cited for electronic logging device tampering had higher crash and out-of-service rates than carriers without such citations. The estimated crash rate for tampering carriers was 55.7% higher. Driver out-of-service rates were 7.31% for tampering carriers versus 3.42% for others, and vehicle out-of-service rates were 26.23% versus 20.41%. Researchers also estimated roughly 2.23 times the odds of a driver out-of-service violation and 39% higher odds of a vehicle one. CVSA cautioned that the results show an association and do not prove tampering caused the crashes.",
   "why": "",
   "category": "regs",
-  "region": "",
+  "region": "US",
   "importance": 75,
   "source": "Heavy Duty Trucking",
   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTjN2ck1DOUpFazBTaWVhQlczMThBR2FLd2JUSVkxMDRmMXJSZ2VzUHlDcDdQZ1FDVDFydVMzeWF3ZDJNMVUzc1lKblVZdGtNYjJoOGNuSVlITWkxNEF1VHVmc3lhZnVyeXA3VXZJQjV4dFBfcXZzcjhRS1l5Y3lta1M4eF9laFk5eVBDSWNNQ1I1c2hkbG5Ca3k3WjBSejRKTXRtbE5OQXhsWDA?oc=5",
@@ -83,10 +83,42 @@
   "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": true,
-  "sum_tries": 2,
+  "sum_pending": false,
+  "sum_tries": 3,
   "pub_url": "https://www.truckinginfo.com/news/eld-tampering-associated-with-higher-crash-rates-and-out-of-service-rates",
-  "source_note": "ok · 613 words"
+  "source_note": "ok · 613 words",
+  "sum_done": true,
+  "sum_status": "published",
+  "source_fp": "cbc54306f748dc81",
+  "source_scope": "full_article",
+  "sum_at": "2026-12-03T00:01:07.852876+00:00",
+  "sum_version": 1,
+  "sum_model": "claude-haiku-5-5",
+  "sum_evidence": [
+   {
+    "sentence": "1",
+    "quote": "had significantly higher reportable crash rates"
+   },
+   {
+    "sentence": "2",
+    "quote": "estimated crash rate that was 55.7% higher"
+   },
+   {
+    "sentence": "3",
+    "quote": "The driver out-of-service rate was 7.31%"
+   },
+   {
+    "sentence": "4",
+    "quote": "approximately 2.23 times the odds"
+   },
+   {
+    "sentence": "5",
+    "quote": "does not prove that ELD tampering caused crashes"
+   }
+  ],
+  "sum_problems": [],
+  "ai_category": "regs",
+  "ai_importance": 75
  },
  {
   "id": "7643b9a8b1",
@@ -471,10 +503,10 @@
   "slug": "diesel-prices-fall-across-western-canada-6dd9141212",
   "title": "Diesel Prices Fall Across Western Canada",
   "orig_title": "Diesel Prices Fall Across Western Canada",
-  "summary": "",
+  "summary": "Diesel pump prices across Western Canada have come down by roughly 60 cents a litre from their September highs, according to Wisevoter. Trucking operators quoted in the piece say the drop offers little help, because maintenance and equipment payments are still rising faster than freight rates. In Metro Vancouver, Calgary, Edmonton and Saskatoon, diesel fell by 40 to 69 cents a litre between the September peaks and late November. Calgary's high was 260.5 cents a litre on September 18. The article says the decline depends on whether the Middle East conflict flares up again, and it does not settle that question.",
   "why": "",
   "category": "fuel",
-  "region": "",
+  "region": "Canada",
   "importance": 62,
   "source": "Wisevoter",
   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcXd4VWJmY05LX204ZTREYlNnOTlrU3VuOUctcmhueG1raVF6UkJyaEpadkhvcllyb1l6d2VSXy1IRFdpU1Q2VnFOd09FTTVleU5zTjUwSXRYeHRSTlRNQnZFQkhsdDBoWUVqY2I0U1psanVLZjg1TjZwOE44X2VseFUxc2M5YmJNS1dncllFb1hOOV9i?oc=5",
@@ -491,10 +523,42 @@
   "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": true,
-  "sum_tries": 2,
+  "sum_pending": false,
+  "sum_tries": 3,
   "pub_url": "https://wisevoter.com/world/ca/2026/12/02/western-canada-diesel-prices-fall-september-peak",
-  "source_note": "ok · 505 words"
+  "source_note": "ok · 505 words",
+  "sum_done": true,
+  "sum_status": "published",
+  "source_fp": "34e2632895e9f617",
+  "source_scope": "full_article",
+  "sum_at": "2026-12-03T00:01:07.852876+00:00",
+  "sum_version": 1,
+  "sum_model": "claude-haiku-5-5",
+  "sum_evidence": [
+   {
+    "sentence": "1",
+    "quote": "Diesel prices fell about 60 cents per litre across Western Canada"
+   },
+   {
+    "sentence": "2",
+    "quote": "trucking operators say the relief is limited"
+   },
+   {
+    "sentence": "3",
+    "quote": "fell between 40 and 69 cents per litre"
+   },
+   {
+    "sentence": "4",
+    "quote": "Calgary diesel prices reached their high of 260.5 cents per litre"
+   },
+   {
+    "sentence": "5",
+    "quote": "Whether the decline holds depends on whether the Middle East conflict reignites"
+   }
+  ],
+  "sum_problems": [],
+  "ai_category": "fuel",
+  "ai_importance": 68
  },
  {
   "id": "53cda74a51",
@@ -530,10 +594,10 @@
   "slug": "five-california-truck-drivers-said-they-were-punished-for-reporting-da-832fc0c736",
   "title": "Five California truck drivers said they were punished for reporting dangerous working conditions; a jury",
   "orig_title": "Five California truck drivers said they were punished for reporting dangerous working conditions; a jury",
-  "summary": "",
+  "summary": "A California jury awarded five former workers more than $52 million from Sysco. The workers, primarily truck drivers and yard personnel, said that complaints about safety, food handling and working conditions were followed by harassment, discipline and job losses.",
   "why": "",
   "category": "drivers",
-  "region": "",
+  "region": "US",
   "importance": 51,
   "source": "The Times of India",
   "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPLUozemEwN1JyQWxUeUFtNk15TFA3d0NTZ0ZFOVRvNUw0d2xjUGJmVHNQNXhnWG1TdXFQaEhLSlBJMFhUVVk5Y2dEelpjaXo4cTdvZG1IS0RFMGREdDBjRzEtaHQ1bVFBbmoxQ0RRSjFqQTRNT1ZjNV9UenVkVGQ5OG8zbWYtdlBXemJuRWFEQ0pieVhwTzZuTnRqWWR4eXVPVW5rT1hZSDVvc1lNU25ha0NBNTVCWlQ3Mzlxbl9nNEtOTlZEYTFDbmd6Q2Jmc3hCT2tsSDlDS1l0R1ZVREpkdjVGMlowczZic2RoaEZEY3dVckJjeEpQMGdGa0c0Y2FpOEltd0Q0VUFiNTFZV3JfdnlkSTNhSjdueFJLYXhQNFY1dDF4VkpSNGM4cDJDVGpJVEdta0o5ZDlIZnVPRi1LN1RjdDhpLTJiZzBPejc2c3U0SUpGWDNzT0pvdV9Qay02TkRka09TOXlzWU02bkU0dTVFVXXSAfoCQVVfeXFMTTV0eXlRaHVsa2FzR1NJNUdSY1ZIY3RqeTUtcFNCSHJLbG1xNjl6T3JzRzM3UUpMYUc1bDlmSmZ6SGNQRDkwZ3Z0empsWmpjQmZzQVlYSkxSY0lGTnlpZEhhQ1lVTkl3cFNTYk1UeVZpckpjRHVtem4xbTJHT2RldXN0bnBVSVJKcUtaUF9velRHeWpSZGdBbWNYUWljQVJCZjNGZld1UjhBT0t2WmhCbnIxbG5Ob3VmYV9yMmFYSzRaT0Nya2pmYTk2VW9VNERKT1dPVVlod1NVaWdJYVo4c1k0WXgwQlZDMEZ4ejZUWnBNeFAta2VzSHE0ZmF3WjJ6b3Z1a1ZqdmRlb2FfUzdCSXd0NDdCczh6dTFyLTZSbzZsY3lDcUthYzYyaXpEN1M1X2lEbjhjaHVTUnd0OFRDdjNmcG8yRXZQVG5nTHRQYW9YZ0hnSWw5TXJwckwtaFdtczJDc09pWEJHZW1sYndPWW5LOU5VOUtKOWVn?oc=5",
@@ -550,7 +614,30 @@
   "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": true
+  "sum_pending": false,
+  "sum_tries": 1,
+  "pub_url": "https://timesofindia.indiatimes.com/world/us/five-california-truck-drivers-said-they-were-punished-for-reporting-dangerous-working-conditions-a-jury-has-ordered-food-giant-sysco-to-pay-52-million-in-compensation-and-punitive-damages/articleshow/136360893.cms",
+  "source_note": "excerpt only · 62 words",
+  "sum_done": true,
+  "sum_status": "published",
+  "source_fp": "525f00e0b0338d1c",
+  "source_scope": "excerpt",
+  "sum_at": "2026-12-03T00:01:07.852876+00:00",
+  "sum_version": 1,
+  "sum_model": "claude-haiku-5-5",
+  "sum_evidence": [
+   {
+    "sentence": "1",
+    "quote": "A California jury has ordered food distribution giant Sysco to pay"
+   },
+   {
+    "sentence": "2",
+    "quote": "said their complaints about safety practices"
+   }
+  ],
+  "sum_problems": [],
+  "ai_category": "drivers",
+  "ai_importance": 55
  },
  {
   "id": "0f4124e44f",
@@ -2345,7 +2432,7 @@
   "summary": "",
   "why": "",
   "category": "drivers",
-  "region": "",
+  "region": "Other",
   "importance": 65,
   "source": "Eye Radio",
   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMFdnd2p5Z1FZRE1KOWNKU2dEUXJ0TTJ1MFhGZWxKNVQ5X2JJRng3YlV4b3lob191dFpESmxPeGtRaUxidm5iLWlUc3NMaXB0QmtNQ01DLXpKNjRaQzdsTFdkQlVsdzBkd253RmZ2WFBNWktpem43Mm4xa3lPdVZvazhTbUVMZGc5MkNrRFduemFza1A0RGotSmpB0gGfAUFVX3lxTE9OYjZHVndtU1NFSzk3ZEx5SVoyMHZmT0hfcmY4OGl2Y1pybXg5YmJWTExCM3dJdDh0STlEY3dYdDlsck94dUJhV09oM09fV2E1ODVqbTZkSnJab0swXzhDSlZBMjROc0JIVzJOekY3T1V6eUY0aFlOSDI5aGJvSngzWXc0c041cExPVGFsSHlPYk5KRGdyWVQxWXVaTTlJQQ?oc=5",
@@ -2358,14 +2445,28 @@
   "ai": false,
   "lang": "en",
   "source_type": "reporting",
-  "status": "ok",
-  "reasons": [],
+  "status": "rejected",
+  "reasons": [
+   "Claude judged it off-topic"
+  ],
   "labels": [],
   "kind": "news",
-  "sum_pending": true,
-  "sum_tries": 2,
+  "sum_pending": false,
+  "sum_tries": 3,
   "pub_url": "https://eyeradio.org/nimule-trucker-strike-is-a-security-issue-says-chamber-of-commerce-chair/",
-  "source_note": "ok · 295 words"
+  "source_note": "ok · 295 words",
+  "sum_done": true,
+  "sum_status": "irrelevant",
+  "source_fp": "27824d4e7cd00a20",
+  "source_scope": "full_article",
+  "sum_at": "2026-12-03T00:01:07.852876+00:00",
+  "sum_version": 1,
+  "sum_model": "claude-haiku-5-5",
+  "sum_evidence": [],
+  "sum_problems": [],
+  "ai_category": "other",
+  "ai_importance": 3,
+  "ai_relevant": false
  },
  {
   "id": "2f5ed81442",
