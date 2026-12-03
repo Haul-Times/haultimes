@@ -8039,7 +8039,8 @@
   "ec39215cf4": "skipped|importance 61 is below this platform's threshold (65)",
   "8b694f227b": "skipped|importance 55 is below this platform's threshold (65)",
   "9b88bdf9a4": "skipped|importance 55 is below this platform's threshold (65)",
-  "a5f7b5f40e": "skipped|minor item (announcement) or low-quality source"
+  "a5f7b5f40e": "skipped|minor item (announcement) or low-quality source",
+  "3d194ef5f2": "skipped|importance 55 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -16434,6 +16435,13 @@
    "title": "Gemini Motor Transport adds 50 natural gas trucks to fleet",
    "action": "skipped",
    "reason": "minor item (announcement) or low-quality source"
+  },
+  {
+   "at": "2026-12-03T14:01:26.723765+00:00",
+   "story_id": "3d194ef5f2",
+   "title": "Women in Transportation: What women bring to the table",
+   "action": "skipped",
+   "reason": "importance 55 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
