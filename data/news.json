@@ -301,6 +301,36 @@
   "sum_pending": false
  },
  {
+  "id": "23c13ef8df",
+  "slug": "31-000-illegal-non-domiciled-cdls-canceled-5k-drivers-arrested-dot-dhs-23c13ef8df",
+  "title": "'31,000 illegal non-domiciled CDLs' canceled, 5K drivers arrested: DOT, DHS",
+  "orig_title": "'31,000 illegal non-domiciled CDLs' canceled, 5K drivers arrested: DOT, DHS",
+  "summary": "",
+  "why": "",
+  "category": "regs",
+  "region": "",
+  "importance": 55,
+  "source": "www.overdriveonline.com",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTUR0aVpweE45elEzVEo2OVRpenhtRnJ2M01UMjhNaU5DY1NCcGdxcGh2bEpDbUFyNmFzcXJwMndNU056elMtOTVSWFR0OUxacnN0RWtRTjc5S0psMzY1dFk5NTBYV01nTlNsVW5qdUZ5RTZuWG8tUFhCTEtrOGdnT0k3Qkxicy1WN2Y2cFJUeWVUU0dvN1BLRGxCYTN4X0lBblRBR256UnBTT2l0UW83ODVIQXpLTm5oNjZ3?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTUR0aVpweE45elEzVEo2OVRpenhtRnJ2M01UMjhNaU5DY1NCcGdxcGh2bEpDbUFyNmFzcXJwMndNU056elMtOTVSWFR0OUxacnN0RWtRTjc5S0psMzY1dFk5NTBYV01nTlNsVW5qdUZ5RTZuWG8tUFhCTEtrOGdnT0k3Qkxicy1WN2Y2cFJUeWVUU0dvN1BLRGxCYTN4X0lBblRBR256UnBTT2l0UW83ODVIQXpLTm5oNjZ3",
+  "snippet": "'31,000 illegal non-domiciled CDLs' canceled, 5K drivers arrested: DOT, DHS www.overdriveonline.com",
+  "published": "2026-12-03T19:53:23+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-03T21:11:05.428024+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "duplicate",
+  "reasons": [
+   "same story as: DHS & DOT Remove 5,188 Illegal CDLs in Trucking Safety Crackdown"
+  ],
+  "labels": [],
+  "kind": "crime",
+  "sum_pending": false,
+  "dup_of": "4e38132a1b"
+ },
+ {
   "id": "603647f986",
   "slug": "why-mexico-s-port-delays-show-up-on-the-bill-after-the-ship-docks-603647f986",
   "title": "Why Mexico's port delays show up on the bill after the ship docks",
@@ -2201,7 +2231,7 @@
   "labels": [],
   "kind": "news",
   "sum_pending": true,
-  "sum_tries": 1,
+  "sum_tries": 2,
   "pub_url": "https://www.newsnationnow.com/us-news/immigration/dhs-sanctuary-cdl-arrests/amp/",
   "source_note": "ok · 769 words"
  },
