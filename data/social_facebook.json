@@ -8402,7 +8402,8 @@
   "0af0027050": "skipped|importance 55 is below this platform's threshold (65)",
   "e7dea51719": "skipped|importance 45 is below this platform's threshold (65)",
   "c24eaa40f4": "skipped|importance 45 is below this platform's threshold (65)",
-  "9a89b710a8": "skipped|importance 55 is below this platform's threshold (65)"
+  "9a89b710a8": "skipped|importance 55 is below this platform's threshold (65)",
+  "7cb844e793": "skipped|importance 55 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -17089,6 +17090,13 @@
    "at": "2026-12-03T21:41:38.541871+00:00",
    "story_id": "9a89b710a8",
    "title": "Feds link alleged tractor-trailer drug network to record New England meth seizure",
+   "action": "skipped",
+   "reason": "importance 55 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-03T21:51:37.883707+00:00",
+   "story_id": "7cb844e793",
+   "title": "The Changing Economics of Heavy-Duty Fleet Ownership",
    "action": "skipped",
    "reason": "importance 55 is below this platform's threshold (65)"
   }
