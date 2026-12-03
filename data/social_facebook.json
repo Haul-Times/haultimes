@@ -8097,7 +8097,8 @@
   "7d6de2d27f": "skipped|importance 45 is below this platform's threshold (65)",
   "15eb06b536": "skipped|importance 55 is below this platform's threshold (65)",
   "f65b7a216e": "skipped|minor item (announcement) or low-quality source",
-  "bc1582e046": "skipped|importance 57 is below this platform's threshold (65)"
+  "bc1582e046": "skipped|importance 57 is below this platform's threshold (65)",
+  "3568ed958c": "skipped|importance 50 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -16583,6 +16584,13 @@
    "title": "Despite Slight Drop in Q3, Cargo Theft Triples at Truck Stops",
    "action": "skipped",
    "reason": "importance 57 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-03T16:01:33.677430+00:00",
+   "story_id": "3568ed958c",
+   "title": "Downturn sheds light on fraud stalking the trucking industry, experts say",
+   "action": "skipped",
+   "reason": "importance 50 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
