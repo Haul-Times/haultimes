@@ -6443,14 +6443,14 @@
    "source": "FreightWaves",
    "dest": "https://haultimes.com/story/us-rail-freight-climbs-6-6-in-latest-week-as-intermodal-surges-10-1d157cf0c8/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=1d157cf0c8",
    "caption": "US rail freight climbs 6.6% in latest week as intermodal surges 10%.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #Logistics #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-03T14:41:26.014710+00:00",
    "published": "2026-12-03T14:27:31+00:00",
    "score": 66,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122115776307544428",
+   "posted_at": "2026-12-03T15:01:40.691048+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "US rail freight climbs 6.6% in latest week as intermodal surges 10% | HaulTimes",
@@ -6461,7 +6461,9 @@
    "reason": "importance 66 (threshold 65), Industry, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-03T15:01:40.691048+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122115776307544428"
   }
  },
  "paused": null,
@@ -7054,6 +7056,10 @@
   {
    "at": "2026-12-03T13:21:29.885237+00:00",
    "msg": "posted 54dc9685d9"
+  },
+  {
+   "at": "2026-12-03T15:01:40.691048+00:00",
+   "msg": "posted 1d157cf0c8"
   }
  ],
  "decided": {
@@ -8070,10 +8076,12 @@
   "a5f7b5f40e": "skipped|minor item (announcement) or low-quality source",
   "3d194ef5f2": "skipped|importance 55 is below this platform's threshold (65)",
   "9478261328": "skipped|importance 55 is below this platform's threshold (65)",
-  "1d157cf0c8": "queued|importance 66 (threshold 65), Industry, trade publication",
+  "1d157cf0c8": "posted|importance 66 (threshold 65), Industry, trade publication; waited 20 min in queue",
   "7d28586a34": "skipped|importance 62 is below this platform's threshold (65)",
   "053d41d45d": "skipped|importance 55 is below this platform's threshold (65)",
-  "b47e29a45b": "skipped|importance 50 is below this platform's threshold (65)"
+  "b47e29a45b": "skipped|importance 50 is below this platform's threshold (65)",
+  "793098297b": "skipped|importance 45 is below this platform's threshold (65)",
+  "6bf7e9c6fa": "skipped|minor item (announcement) or low-quality source"
  },
  "decisions": [
   {
@@ -16510,6 +16518,27 @@
    "title": "Silver Elephant Commences Trucking of 1,232 Tonnes to Toll Mill; Fourth Silver Concentrate Sale Expected in December 2026",
    "action": "skipped",
    "reason": "importance 50 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-03T15:01:40.691048+00:00",
+   "story_id": "793098297b",
+   "title": "CATL and Octopus Want Trucking Fleets to Stop Buying Batteries",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-03T15:01:40.691048+00:00",
+   "story_id": "6bf7e9c6fa",
+   "title": "ATA offers 6-recommendation roadmap to curb ELD fraud",
+   "action": "skipped",
+   "reason": "minor item (announcement) or low-quality source"
+  },
+  {
+   "at": "2026-12-03T15:01:40.691048+00:00",
+   "story_id": "1d157cf0c8",
+   "title": "US rail freight climbs 6.6% in latest week as intermodal surges 10%",
+   "action": "posted",
+   "reason": "importance 66 (threshold 65), Industry, trade publication; waited 20 min in queue"
   }
  ],
  "visibility": {
