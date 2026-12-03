@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T08:01:04.968977+00:00",
+ "updated": "2026-12-03T08:11:02.679909+00:00",
  "hour_now": 3,
  "have_us": true,
  "have_ca": true,
@@ -27,7 +27,7 @@
      26,
      25,
      21,
-     13,
+     16,
      16,
      15,
      6,
@@ -235,24 +235,24 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 10,
+    "wait": 0,
     "fast_wait": null,
     "lanes": "4",
-    "status": "delay",
-    "updated": "At 2:47 am EST",
+    "status": "no delay",
+    "updated": "At 2:57 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 3,
-    "status": "3 minutes",
-    "updated": "2026-12-03 02:40 EST"
+    "wait": 14,
+    "status": "14 minutes",
+    "updated": "2026-12-03 03:00 EST"
    },
    "usual": {
     "south": [
      5,
      2,
      2,
-     8,
+     7,
      5,
      2,
      4,
@@ -278,7 +278,7 @@
      8,
      6,
      3,
-     7,
+     8,
      3,
      4,
      3,
@@ -314,13 +314,13 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 2:47 am EST",
+    "updated": "At 2:57 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 15,
-    "status": "15 minutes",
-    "updated": "2026-12-03 02:40 EST"
+    "wait": 8,
+    "status": "8 minutes",
+    "updated": "2026-12-03 03:00 EST"
    },
    "usual": {
     "south": [
@@ -389,7 +389,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "02:55:19",
+    "updated": "03:05:21",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -689,7 +689,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "02:55:19",
+    "updated": "03:05:21",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,13 +989,13 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "02:55:19",
+    "updated": "03:05:21",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": null,
     "status": "Not Applicable",
-    "updated": "2026-12-03 03:15 AST"
+    "updated": "2026-12-03 04:01 AST"
    },
    "usual": {
     "south": [
@@ -1064,7 +1064,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 1:00 am CST",
+    "updated": "At 2:00 am CST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1213,7 +1213,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-03 01:15 MDT"
+    "updated": "2026-12-03 02:02 MDT"
    },
    "usual": {
     "south": [
@@ -1278,17 +1278,17 @@
    "ports": "Blaine, WA ↔ Surrey, BC",
    "region": "bc",
    "south": {
-    "wait": 0,
+    "wait": null,
     "fast_wait": null,
-    "lanes": "1",
-    "status": "no delay",
-    "updated": "At 11:00 pm PST",
+    "lanes": "",
+    "status": "Update Pending",
+    "updated": "00:05:21",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 10,
-    "status": "10 minutes",
-    "updated": "2026-12-03 00:40 PDT"
+    "wait": 5,
+    "status": "5 minutes",
+    "updated": "2026-12-03 01:00 PDT"
    },
    "usual": {
     "south": [
@@ -1353,17 +1353,17 @@
    "ports": "Sumas, WA ↔ Abbotsford, BC",
    "region": "bc",
    "south": {
-    "wait": 0,
+    "wait": null,
     "fast_wait": null,
-    "lanes": "1",
-    "status": "no delay",
-    "updated": "At 7:00 am PST",
+    "lanes": "",
+    "status": "Update Pending",
+    "updated": "00:05:21",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-03 00:40 PDT"
+    "updated": "2026-12-03 01:00 PDT"
    },
    "usual": {
     "south": [
@@ -1428,7 +1428,7 @@
    {
     "name": "Blaine Peace Arch",
     "wait": null,
-    "status": "N/A"
+    "status": "Update Pending"
    },
    {
     "name": "Blaine Point Roberts",
@@ -1472,8 +1472,8 @@
    },
    {
     "name": "Lynden",
-    "wait": 0,
-    "status": "no delay"
+    "wait": null,
+    "status": "Update Pending"
    },
    {
     "name": "Madawaska",
