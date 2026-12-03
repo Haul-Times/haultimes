@@ -8322,7 +8322,8 @@
   "69ae344974": "skipped|importance 57 is below this platform's threshold (65)",
   "5b65c38d3c": "skipped|minor item (crime) or low-quality source",
   "f0818f1e17": "skipped|importance 45 is below this platform's threshold (65)",
-  "0a2fd54e84": "skipped|importance 61 is below this platform's threshold (65)"
+  "0a2fd54e84": "skipped|importance 61 is below this platform's threshold (65)",
+  "6e10348a55": "skipped|importance 55 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -16934,6 +16935,13 @@
    "title": "White Paper: Q4 2026 Freight Brokerage Rate Report",
    "action": "skipped",
    "reason": "importance 61 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-03T18:51:35.734205+00:00",
+   "story_id": "6e10348a55",
+   "title": "Closing the Gap Between Yard and Transportation",
+   "action": "skipped",
+   "reason": "importance 55 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
