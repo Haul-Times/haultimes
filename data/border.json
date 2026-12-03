@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T11:31:04.391119+00:00",
+ "updated": "2026-12-03T11:41:07.112908+00:00",
  "hour_now": 6,
  "have_us": true,
  "have_ca": true,
@@ -235,11 +235,11 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 12,
+    "wait": 11,
     "fast_wait": null,
     "lanes": "4",
     "status": "delay",
-    "updated": "At 6:17 am EST",
+    "updated": "At 6:27 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -310,11 +310,11 @@
    "ports": "Lewiston, NY ↔ Queenston, ON",
    "region": "on-ny",
    "south": {
-    "wait": 10,
+    "wait": 0,
     "fast_wait": null,
     "lanes": "2",
-    "status": "delay",
-    "updated": "At 6:17 am EST",
+    "status": "no delay",
+    "updated": "At 6:27 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -330,7 +330,7 @@
      0,
      0,
      1,
-     4,
+     3,
      0,
      3,
      0,
@@ -405,7 +405,7 @@
      4,
      5,
      6,
-     6,
+     7,
      6,
      5,
      5,
@@ -689,7 +689,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "06:25:39",
+    "updated": "06:40:42",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "06:25:39",
+    "updated": "06:40:42",
     "hours": "24 hrs/day"
    },
    "north": {
