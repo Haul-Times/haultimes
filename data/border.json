@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T18:11:07.314314+00:00",
+ "updated": "2026-12-03T18:21:03.848465+00:00",
  "hour_now": 13,
  "have_us": true,
  "have_ca": true,
@@ -12,9 +12,9 @@
    "south": {
     "wait": 0,
     "fast_wait": 5,
-    "lanes": "5",
+    "lanes": "3",
     "status": "no delay",
-    "updated": "At Noon EST",
+    "updated": "At 1:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -63,7 +63,7 @@
      7,
      8,
      13,
-     5,
+     7,
      0,
      0,
      0,
@@ -112,7 +112,7 @@
      2,
      2,
      9,
-     10,
+     9,
      13,
      11,
      18,
@@ -235,11 +235,11 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 22,
+    "wait": 26,
     "fast_wait": null,
     "lanes": "4",
     "status": "delay",
-    "updated": "At 1:00 pm EST",
+    "updated": "At 1:07 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -262,7 +262,7 @@
      3,
      4,
      3,
-     2,
+     4,
      0,
      0,
      6,
@@ -288,7 +288,7 @@
      7,
      10,
      12,
-     5,
+     6,
      2,
      4,
      2,
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 1:00 pm EST",
+    "updated": "At 1:07 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -695,7 +695,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-03 11:15 EST"
+    "updated": "2026-12-03 12:15 EST"
    },
    "usual": {
     "south": [
@@ -914,7 +914,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 11:00 am EST",
+    "updated": "At 1:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,13 +989,13 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "13:06:27",
+    "updated": "13:16:28",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": null,
     "status": "Not Applicable",
-    "updated": "2026-12-03 12:56 AST"
+    "updated": "2026-12-03 14:06 AST"
    },
    "usual": {
     "south": [
@@ -1064,7 +1064,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 10:00 am CST",
+    "updated": "At Noon CST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1278,11 +1278,11 @@
    "ports": "Blaine, WA ↔ Surrey, BC",
    "region": "bc",
    "south": {
-    "wait": 20,
+    "wait": 0,
     "fast_wait": null,
     "lanes": "3",
-    "status": "delay",
-    "updated": "At 9:00 am PST",
+    "status": "no delay",
+    "updated": "At 10:00 am PST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1305,7 +1305,7 @@
      7,
      0,
      5,
-     3,
+     2,
      0,
      0,
      0,
@@ -1498,7 +1498,7 @@
     "status": "No Delay"
    },
    {
-    "name": "Lacolle: Route 223",
+    "name": "Lacolle: Route 221",
     "wait": 0,
     "status": "No Delay"
    },
