@@ -6613,14 +6613,14 @@
    "source": "Commercial Carrier Journal",
    "dest": "https://haultimes.com/story/dhs-dot-remove-5-188-illegal-cdls-in-trucking-safety-crackdown-47c8434f2a/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=47c8434f2a",
    "caption": "DHS & DOT Remove 5,188 Illegal CDLs in Trucking Safety Crackdown.\n\nReported by Commercial Carrier Journal. The link has the details and the original article.\n\n#Trucking #TruckSafety #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-03T17:31:39.268513+00:00",
    "published": "2026-12-03T17:28:33+00:00",
    "score": 67,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122115828987544428",
+   "posted_at": "2026-12-03T18:32:33.912439+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "DHS & DOT Remove 5,188 Illegal CDLs in Trucking Safety Crackdown | HaulTimes",
@@ -6631,7 +6631,9 @@
    "reason": "importance 67 (threshold 65), Regulations, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-03T18:32:33.912439+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122115828987544428"
   },
   "4e38132a1b": {
    "story_id": "4e38132a1b",
@@ -7268,6 +7270,10 @@
   {
    "at": "2026-12-03T17:42:03.598335+00:00",
    "msg": "posted adb8f89721"
+  },
+  {
+   "at": "2026-12-03T18:32:33.912439+00:00",
+   "msg": "posted 47c8434f2a"
   }
  ],
  "decided": {
@@ -8302,11 +8308,12 @@
   "adb8f89721": "posted|importance 70 (threshold 65), Industry, established outlet; waited 60 min in queue",
   "1cb558b191": "queued|importance 67 (threshold 65), Regulations, trade publication",
   "e0a78d2058": "queued|importance 67 (threshold 65), Cross-Border, trade publication",
-  "47c8434f2a": "queued|importance 67 (threshold 65), Regulations, trade publication",
+  "47c8434f2a": "posted|importance 67 (threshold 65), Regulations, trade publication; waited 60 min in queue",
   "4e38132a1b": "queued|importance 67 (threshold 65), Industry, trade publication",
   "55099a7992": "skipped|minor item (incident) or low-quality source",
   "69ae344974": "skipped|importance 57 is below this platform's threshold (65)",
-  "5b65c38d3c": "skipped|minor item (crime) or low-quality source"
+  "5b65c38d3c": "skipped|minor item (crime) or low-quality source",
+  "f0818f1e17": "skipped|importance 45 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -16897,6 +16904,20 @@
    "title": "Feds Announce Five Thousand Illegal Truckers Arrested, Thousands More Protected by Sanctuary States",
    "action": "skipped",
    "reason": "minor item (crime) or low-quality source"
+  },
+  {
+   "at": "2026-12-03T18:32:33.912439+00:00",
+   "story_id": "f0818f1e17",
+   "title": "ICE Arrests Over 5,000 Illegal CDL Holders",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-03T18:32:33.912439+00:00",
+   "story_id": "47c8434f2a",
+   "title": "DHS & DOT Remove 5,188 Illegal CDLs in Trucking Safety Crackdown",
+   "action": "posted",
+   "reason": "importance 67 (threshold 65), Regulations, trade publication; waited 60 min in queue"
   }
  ],
  "visibility": {
