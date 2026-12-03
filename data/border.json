@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T20:11:22.995176+00:00",
+ "updated": "2026-12-03T20:21:04.543943+00:00",
  "hour_now": 15,
  "have_us": true,
  "have_ca": true,
@@ -10,11 +10,11 @@
    "ports": "Detroit, MI ↔ Windsor, ON",
    "region": "on-mi",
    "south": {
-    "wait": 35,
-    "fast_wait": 35,
-    "lanes": "8",
-    "status": "delay",
-    "updated": "At 2:00 pm EST",
+    "wait": 0,
+    "fast_wait": 0,
+    "lanes": "7",
+    "status": "no delay",
+    "updated": "At 3:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -39,7 +39,7 @@
      6,
      2,
      12,
-     15,
+     14,
      20,
      19,
      22,
@@ -235,11 +235,11 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 29,
+    "wait": 24,
     "fast_wait": null,
     "lanes": "4",
     "status": "delay",
-    "updated": "At 2:57 pm EST",
+    "updated": "At 3:07 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -264,7 +264,7 @@
      3,
      6,
      6,
-     3,
+     4,
      6,
      11,
      5,
@@ -310,11 +310,11 @@
    "ports": "Lewiston, NY ↔ Queenston, ON",
    "region": "on-ny",
    "south": {
-    "wait": 19,
+    "wait": 10,
     "fast_wait": null,
     "lanes": "2",
     "status": "delay",
-    "updated": "At 2:57 pm EST",
+    "updated": "At 3:07 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -339,7 +339,7 @@
      1,
      1,
      6,
-     2,
+     3,
      1,
      4,
      5,
@@ -914,7 +914,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 2:00 pm EST",
+    "updated": "At 3:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "15:01:36",
+    "updated": "15:16:38",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1089,7 +1089,7 @@
      8,
      8,
      7,
-     8,
+     7,
      1,
      0,
      0,
@@ -1258,7 +1258,7 @@
      0,
      0,
      0,
-     4,
+     6,
      0,
      0,
      0,
@@ -1457,7 +1457,7 @@
    },
    {
     "name": "Detroit Gordie Howe International Bridge",
-    "wait": 10,
+    "wait": 15,
     "status": "delay"
    },
    {
@@ -1519,8 +1519,8 @@
    },
    {
     "name": "Windsor and Detroit Tunnel",
-    "wait": 0,
-    "status": "No Delay"
+    "wait": 5,
+    "status": "5 minutes"
    },
    {
     "name": "Gordie Howe International Bridge",
