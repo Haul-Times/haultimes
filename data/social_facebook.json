@@ -8464,7 +8464,8 @@
   "9c931d6cbd": "skipped|importance 45 is below this platform's threshold (65)",
   "b0d6216678": "skipped|importance 45 is below this platform's threshold (65)",
   "ec1a5cff84": "skipped|importance 45 is below this platform's threshold (65)",
-  "c9870dc4e3": "queued|importance 67 (threshold 65), Regulations, trade publication"
+  "c9870dc4e3": "queued|importance 67 (threshold 65), Regulations, trade publication",
+  "2797c19973": "skipped|minor item (incident) or low-quality source"
  },
  "decisions": [
   {
@@ -17195,6 +17196,13 @@
    "title": "Content Authored By FMCSA Complaint Center",
    "action": "queued",
    "reason": "importance 67 (threshold 65), Regulations, trade publication"
+  },
+  {
+   "at": "2026-12-03T23:51:34.418949+00:00",
+   "story_id": "2797c19973",
+   "title": "Jackknifed 18-Wheeler Crash on I-30 in Fate, Texas",
+   "action": "skipped",
+   "reason": "minor item (incident) or low-quality source"
   }
  ],
  "visibility": {
