@@ -7,7 +7,7 @@
   "summary": "",
   "why": "",
   "category": "border",
-  "region": "",
+  "region": "Canada",
   "importance": 57,
   "source": "UL Lawyers",
   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3akloY2NSM1U1WVhtSFRCQmVfSF9ZN2IwTUxwajlodC1McVBmVHAxS2FOWXlNSm4zWHFOWk9BMnN6Nk13YXNWcEktTE5WUGhQclMzbVphVWZaUjZscWJ3cE5CZzVwRVM3?oc=5",
@@ -32,14 +32,46 @@
   "sum_status": "withheld",
   "source_fp": "a6d7f4ef1a3d9725",
   "source_scope": "full_article",
-  "sum_at": "2026-12-03T03:51:03.566557+00:00",
-  "sum_version": 1,
+  "sum_at": "2026-12-03T04:01:05.601126+00:00",
+  "sum_version": 2,
   "sum_model": "claude-haiku-5-5",
-  "sum_evidence": [],
-  "sum_problems": [
-   "your answer could not be read as complete JSON (max_tokens: ); answer with the JSON object only, keep evidence quotes short"
+  "sum_evidence": [
+   {
+    "sentence": "1",
+    "quote": "A judge-alone trial is underway in Sarnia"
+   },
+   {
+    "sentence": "2",
+    "quote": "found two cardboard boxes tucked among skids of plastic buckets and lids"
+   },
+   {
+    "sentence": "3",
+    "quote": "charged with two offences: importing cocaine"
+   },
+   {
+    "sentence": "4",
+    "quote": "denied bail and has spent three years in the Sarnia Jail"
+   },
+   {
+    "sentence": "5",
+    "quote": "whether the driver knew he was bringing illegal drugs into Canada"
+   },
+   {
+    "sentence": "6",
+    "quote": "staring off into space and looked as though he had been crying"
+   },
+   {
+    "sentence": "7",
+    "quote": "No verdict has been reported"
+   }
   ],
-  "ai_importance": 57
+  "sum_problems": [
+   "summary longer than 160 words",
+   "copies a 12-word run from the source: 'the driver, then 27 and living in brampton on a work permit,'"
+  ],
+  "ai_importance": 35,
+  "sum_v4": true,
+  "ai_category": "border"
  },
  {
   "id": "1801658269",
@@ -2698,6 +2730,35 @@
   "source_note": "paywalled: excerpt only · 15 words",
   "sum_done": true,
   "sum_status": "excerpt too short to summarize"
+ },
+ {
+  "id": "52a18f3bd4",
+  "slug": "indiana-troopers-take-more-than-1-300-commercial-trucks-and-drivers-ou-52a18f3bd4",
+  "title": "Indiana troopers take more than 1,300 commercial trucks and drivers out-of-service in a month",
+  "orig_title": "Indiana troopers take more than 1,300 commercial trucks and drivers out-of-service in a month",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "NewsBreak: Local News & Alerts",
+  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZFU1LWtiRzh1RWZGaW9SX250STlSa2xsbUNzWXVMV2hlMkc5Q2pjWEhvbl9DNEk3dVFyX0t4czV2eFg1aU1reVBtTDRSa2h1eGhxRm91Z1c2bjVJMktvYVRJMl83RUhKZ3JaUXVQVnVPY0kyMWZlSzIyd2hzUm5GdkVVMlNHdU1mZEVCeWVUU3hwVk9pNW1ZMWozN1M4MURYaW5pN2NIVk5ISVlMTW0tdVhMaHJVVnplNVRXWlR6OHViVlE2TVBfR2lNaTZndVJWWWRsUUstTGZxN3JqRVNicFNCdw?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZFU1LWtiRzh1RWZGaW9SX250STlSa2xsbUNzWXVMV2hlMkc5Q2pjWEhvbl9DNEk3dVFyX0t4czV2eFg1aU1reVBtTDRSa2h1eGhxRm91Z1c2bjVJMktvYVRJMl83RUhKZ3JaUXVQVnVPY0kyMWZlSzIyd2hzUm5GdkVVMlNHdU1mZEVCeWVUU3hwVk9pNW1ZMWozN1M4MURYaW5pN2NIVk5ISVlMTW0tdVhMaHJVVnplNVRXWlR6OHViVlE2TVBfR2lNaTZndVJWWWRsUUstTGZxN3JqRVNicFNCdw",
+  "snippet": "Indiana troopers take more than 1,300 commercial trucks and drivers out-of-service in a month NewsBreak: Local News & Alerts",
+  "published": "2026-12-02T17:34:49+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-03T04:01:05.601126+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "story about another country"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
  },
  {
   "id": "af96afff1d",
@@ -12253,6 +12314,33 @@
   ],
   "labels": [],
   "kind": "rejected",
+  "sum_pending": false
+ },
+ {
+  "id": "55f71ae982",
+  "slug": "truckstop-spot-market-nov-30-55f71ae982",
+  "title": "truckstop spot market nov 30",
+  "orig_title": "truckstop spot market nov 30",
+  "summary": "",
+  "why": "",
+  "category": "rates",
+  "region": "",
+  "importance": 55,
+  "source": "Truck News",
+  "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdno0bldnZklDMUEtcDRLbFFyazhOTTFOanE1SGR5UnQ2TWQzR3dBMklIZjBCOVpPbUpBdF91LVdqcEZMdW92RGpmR0dHTjBnN0pLckhVVnoxRlhQY2lwQVNNYW9YY1N0TGtUbWV4MWRQUnZuZjg3RVoyczk3emlMTUlrbmpReHhmTHBheGlMd0ZnM2poMkFUdXFpTi1MemdkVjBNWVN1enFab1RYTGVjZVowd2hBZ0hYWDNwdUdRSllnUURzRXppRnNPaF9zb2M2SlNma3A4XzR0enZSNWFPWGRENkVCSGJuZ1BtNkVn?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdno0bldnZklDMUEtcDRLbFFyazhOTTFOanE1SGR5UnQ2TWQzR3dBMklIZjBCOVpPbUpBdF91LVdqcEZMdW92RGpmR0dHTjBnN0pLckhVVnoxRlhQY2lwQVNNYW9YY1N0TGtUbWV4MWRQUnZuZjg3RVoyczk3emlMTUlrbmpReHhmTHBheGlMd0ZnM2poMkFUdXFpTi1MemdkVjBNWVN1enFab1RYTGVjZVowd2hBZ0hYWDNwdUdRSllnUURzRXppRnNPaF9zb2M2SlNma3A4XzR0enZSNWFPWGRENkVCSGJuZ1BtNkVn",
+  "snippet": "truckstop spot market nov 30 Truck News",
+  "published": "2026-12-01T03:06:55+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-03T04:01:05.601126+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "ok",
+  "reasons": [],
+  "labels": [],
+  "kind": "news",
   "sum_pending": false
  },
  {
