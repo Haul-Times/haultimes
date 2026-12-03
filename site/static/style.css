@@ -559,3 +559,11 @@ table.mk-tight .src-in { font-size: 12px; color: var(--faint); }
 
 /* Anything marked hidden stays hidden, whatever layout rule it has (topic filters, Show more) */
 [hidden] { display: none !important; }
+.follow-fb { margin: 24px 0; padding: 16px; background: var(--wash); border-left: 4px solid #FFB800; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.follow-fb p { margin: 0; flex: 1 1 260px; }
+.meta a.also { color: var(--amber-ink, #9A5B00); font-weight: 700; text-decoration: none; }
+.more-sources { margin: 24px 0; }
+.more-sources ul { list-style: none; padding: 0; margin: 0; }
+.more-sources li { padding: 10px 0; border-bottom: 1px solid #E3E6EA; }
+.more-sources li a { font-weight: 600; color: inherit; }
+.more-sources .meta { display: block; margin-top: 2px; }
