@@ -6539,7 +6539,15 @@
    "edited": false,
    "wait_summary": false,
    "last_attempt_at": "2026-12-03T17:42:03.598335+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122115817167544428"
+   "post_url": "https://www.facebook.com/1476615495528085_122115817167544428",
+   "fb_check": {
+    "is_published": true,
+    "is_hidden": false,
+    "privacy": "EVERYONE",
+    "permalink": "https://www.facebook.com/122100287007544428/posts/122115817167544428",
+    "created": "2026-12-03T17:42:03+0000",
+    "at": "2026-12-03T17:51:35.125272+00:00"
+   }
   },
   "1cb558b191": {
    "story_id": "1cb558b191",
@@ -8295,7 +8303,8 @@
   "1cb558b191": "queued|importance 67 (threshold 65), Regulations, trade publication",
   "e0a78d2058": "queued|importance 67 (threshold 65), Cross-Border, trade publication",
   "47c8434f2a": "queued|importance 67 (threshold 65), Regulations, trade publication",
-  "4e38132a1b": "queued|importance 67 (threshold 65), Industry, trade publication"
+  "4e38132a1b": "queued|importance 67 (threshold 65), Industry, trade publication",
+  "55099a7992": "skipped|minor item (incident) or low-quality source"
  },
  "decisions": [
   {
@@ -16865,16 +16874,23 @@
    "title": "FTR: Preliminary North American Class 8 net orders surge in November",
    "action": "posted",
    "reason": "importance 70 (threshold 65), Industry, established outlet; waited 60 min in queue"
+  },
+  {
+   "at": "2026-12-03T17:51:35.125272+00:00",
+   "story_id": "55099a7992",
+   "title": "Truckers warned to watch out for staged crash scheme on New York State Thruway",
+   "action": "skipped",
+   "reason": "minor item (incident) or low-quality source"
   }
  ],
  "visibility": {
-  "post": "1476615495528085_122115799563544428",
+  "post": "1476615495528085_122115817167544428",
   "is_published": true,
   "is_hidden": false,
   "privacy": "EVERYONE",
-  "permalink": "https://www.facebook.com/122100287007544428/posts/122115799563544428",
-  "created": "2026-12-03T16:51:43+0000",
-  "at": "2026-12-03T17:01:39.982418+00:00"
+  "permalink": "https://www.facebook.com/122100287007544428/posts/122115817167544428",
+  "created": "2026-12-03T17:42:03+0000",
+  "at": "2026-12-03T17:51:35.125272+00:00"
  },
  "promo_i": 4
 }
