@@ -170,7 +170,7 @@ FOREIGN = ["india", "indian", "pakistan", "bangladesh", "sri lanka", "nepal", "p
            "iran", "israel", "türkiye", "turkish", "ankara", "egypt", "brazil", "argentina", "chile", "peru", "colombia",
            "hgv", "lorry", "lorries", "haulage", "sebi", " nse", " bse", "tse:", ".ns)", "railways", " ioc ",
            "berjaya", "tasco", "mnre", "arai", "fy27", "fy28", "crore", "lakh", "rupee", "naxal", "bjd",
-           "lagos", "lastma", "abuja", "nairobi", "accra", "afienya", "johannesburg", "cairo", "karachi", "lahore",
+           "lagos", "lastma", "adamawa", "taraba", "kano", "port harcourt", " abn ", "abuja", "nairobi", "accra", "afienya", "johannesburg", "cairo", "karachi", "lahore",
            "islamabad", "delhi", "mumbai", "chennai", "kolkata", "bengaluru", "bangalore", "hyderabad",
            "dhaka", "colombo", "kathmandu", "jakarta", "kuala lumpur", "bangkok", "hanoi", "beijing",
            "shanghai", "shenzhen", "hong kong", "tokyo", "seoul", 
@@ -195,6 +195,13 @@ FOREIGN = ["india", "indian", "pakistan", "bangladesh", "sri lanka", "nepal", "p
 MUSIC = ["drive-by truckers", "drive by truckers", "driveby truckers", "concert", "tour dates", " album",
          "homecoming show", "setlist", "band ", "live music", "songwriter", "music hall", "revolution hall",
          "ryman", "festival lineup", "tickets on sale", "on tour"]
+# Films, TV, books and games about truckers are not trucking business news.
+ENTERTAINMENT = ["film director", "filmmaker", "film review", "film festival", " film ", "movie", "documentary",
+                 "tv series", "tv show", "netflix", "hulu", "box office", "premiere", "actor", "actress", "novel ",
+                 "book review", "love and sex", "video game", "pc release", "release window", "steam", "xbox",
+                 "playstation", "nintendo", "simulator game", "truck simulator", "ice road truckers", "reality show",
+                 "season finale", "episode"]
+
 CONSUMER = ["pickup", "pick-up", "f-150", "f150", "silverado", "sierra 1500", "ram 1500", "ram 2500", "tacoma",
             "tundra", "ranger raptor", "raptor r", "cybertruck", "rivian r1t", "lightning", "maverick hybrid",
             "colorado zr2", "gladiator", "hilux", "frontier", "ridgeline", "food truck", "monster truck",
@@ -402,6 +409,9 @@ def tokens(t):
             if len(w) > len(suf) + 3 and w.endswith(suf):
                 w = w[: -len(suf)]
                 break
+        else:
+            if len(w) == 4 and w.endswith("s") and not w.endswith("ss"):
+                w = w[:-1]  # CDLs -> cdl, ELDs -> eld
         out.append(w)
     return set(out)
 
@@ -486,6 +496,8 @@ def assess(title, source="", snippet=""):
     # 3. Music, sports, lifestyle, consumer vehicles
     if _has(t, MUSIC):
         return reject("music / entertainment")
+    if _has(t, ENTERTAINMENT):
+        return reject("film / TV / book / game, not trucking business news")
     if IDIOM.search(t) or (_has(t, FOOD_BANK) and "truckload" in t):
         return reject("'truckload' used as an expression, not freight news")
     if _has(t, CONSUMER) and not _has(t, ["fleet", "class 8", "commercial", "trucking", "semi"]):
@@ -665,6 +677,24 @@ def _strength(s):
     return (-source_tier(s.get("source")), bool(s.get("summary")), -_when(s).timestamp())
 
 
+def _numbers(title):
+    """Figures in a headline (5,188 / 5,100 / $22.5M), skipping years and small counts."""
+    out = []
+    for m in re.finditer(r"\d[\d,]*(?:\.\d+)?", title or ""):
+        try:
+            v = float(m.group(0).replace(",", ""))
+        except ValueError:
+            continue
+        if v >= 100 and not (1900 <= v <= 2100 and "," not in m.group(0)):
+            out.append(v)
+    return out
+
+
+def _same_figure(a, b):
+    """Both headlines report the same figure, give or take 5% (outlets round differently)."""
+    return any(abs(x - y) <= 0.05 * max(x, y) for x in a for y in b)
+
+
 def mark_duplicates(stories):
     """Among shown stories, hide extra copies of the same article or event.
 
@@ -678,15 +708,21 @@ def mark_duplicates(stories):
         s.pop("dup_of", None)
     df = {}
     toks = {}
+    nums = {}
     for s in live:
         toks[s["id"]] = tokens(s.get("orig_title") or s["title"])
+        nums[s["id"]] = _numbers(s.get("orig_title") or s["title"])
         for w in toks[s["id"]]:
             df[w] = df.get(w, 0) + 1
     rare_limit = max(3, len(live) // 40)
 
     order = sorted(live, key=_strength, reverse=True)
     kept = []
+    group_toks = {}  # kept story id -> words of every headline grouped under it
+    group_nums = {}
     for s in order:
+        group_toks[s["id"]] = set(toks[s["id"]])
+        group_nums[s["id"]] = list(nums[s["id"]])
         if s.get("pinned"):
             kept.append(s)
             continue
@@ -712,6 +748,9 @@ def mark_duplicates(stories):
                     dup = k
                 elif close and len(inter) >= 3 and len(rare) >= 2 and overlap >= 0.3:
                     dup = k
+                elif close and _same_figure(nums[s["id"]], group_nums[k["id"]]) and \
+                        len([w for w in a & group_toks[k["id"]] if not w.isdigit() and w not in GENERIC]) >= 2:
+                    dup = k  # one event reported with the same figure ("5,188 CDLs" / "top 5,100" / "over 5,000")
             if dup:
                 break
         if dup:
@@ -723,8 +762,31 @@ def mark_duplicates(stories):
                 kept.append(s)
             else:
                 s["status"], s["reasons"], s["dup_of"] = "duplicate", ["same story as: %s" % dup["title"][:90]], dup["id"]
+                group_toks[dup["id"]] |= a
+                group_nums[dup["id"]] += nums[s["id"]]
         else:
             kept.append(s)
+    # Second look, now that groups have more headlines: two kept stories reporting the same figure
+    # whose groups share two words are one event (order of arrival no longer matters).
+    final = []
+    for s in kept:
+        dup = None
+        if not s.get("pinned") and not s.get("followup_of"):
+            for k in final:
+                if abs((_when(s) - _when(k)).total_seconds()) <= 2 * 86400 \
+                        and _same_figure(group_nums[s["id"]], group_nums[k["id"]]) \
+                        and len([w for w in group_toks[s["id"]] & group_toks[k["id"]] if not w.isdigit() and w not in GENERIC]) >= 2:
+                    dup = k
+                    break
+        if dup:
+            s["status"], s["reasons"], s["dup_of"] = "duplicate", ["same story as: %s" % dup["title"][:90]], dup["id"]
+            for x in live:
+                if x.get("dup_of") == s["id"]:
+                    x["dup_of"] = dup["id"]
+            group_toks[dup["id"]] |= group_toks[s["id"]]
+            group_nums[dup["id"]] += group_nums[s["id"]]
+        else:
+            final.append(s)
 
 
 # ------------------------------------------------------------------ one call for everything

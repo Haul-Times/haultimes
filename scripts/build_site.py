@@ -162,9 +162,37 @@ def label(s):
     return "".join(' · <span class="tag">%s</span>' % E(x) for x in s.get("labels", []))
 
 
+ALSO = {}  # story id -> other outlets' reports of the same event (grouped by editorial.mark_duplicates)
+
+
+def also_names(s):
+    names = []
+    for x in ALSO.get(s["id"], []):
+        if x["source"] not in names and x["source"] != s["source"]:
+            names.append(x["source"])
+    return names
+
+
 def src(s):
     extra = ' <span class="lang">· En français</span>' if s.get("lang") == "fr" else ""
-    return E(s["source"]) + label(s) + extra
+    n = len(also_names(s))
+    more = (' · <a class="also" href="%s#more-sources">+%d more source%s</a>' % (story_url(s), n, "" if n == 1 else "s")) if n and has_page(s) else ""
+    return E(s["source"]) + label(s) + extra + more
+
+
+def more_sources(s):
+    """Other outlets' reports of the same event, listed on the main story's page."""
+    seen, items = set(), []
+    for x in sorted(ALSO.get(s["id"], []), key=when, reverse=True):
+        if x["source"] in seen or x["source"] == s["source"]:
+            continue
+        seen.add(x["source"])
+        items.append('<li><a href="%s" rel="nofollow noopener" target="_blank">%s</a> <span class="meta">%s · %s</span></li>' % (
+            E(x["link"]), E(x["title"]), E(x["source"]), time_tag(x)))
+    if not items:
+        return ""
+    return ('<section class="more-sources" id="more-sources" aria-label="More sources"><h2 class="sec-title">More sources on this story</h2>'
+            '<ul>%s</ul></section>' % "".join(items))
 
 
 def write(path, content):
@@ -296,13 +324,23 @@ def status_badge():
             '<span class="st-label">Status</span></span><span class="st-line">%s</span></div>') % (every, line)
 
 
+FB_PAGE = CFG.get("facebook_page_url") or "https://www.facebook.com/122100287007544428"
+
+
+def follow_box():
+    """Invitation to follow the HaulTimes Facebook Page, under every story."""
+    return ('<section class="follow-fb" aria-label="Follow HaulTimes"><p><strong>Get trucking news in your Facebook feed.</strong> '
+            'Follow HaulTimes for US and Canada freight news, diesel prices and border waits.</p>'
+            '<a class="btn amber" href="%s" target="_blank" rel="noopener">Follow HaulTimes on Facebook ›</a></section>' % E(FB_PAGE))
+
+
 def footer(scripts=""):
     return """<footer class="site"><div class="wrap">
 <span><strong style="color:#111418">{n}</strong> · Freight and trucking news for the US and Canada</span>
-<nav aria-label="Footer"><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></nav>
+<nav aria-label="Footer"><a href="{fb}" target="_blank" rel="noopener">Follow on Facebook</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></nav>
 </div></footer>
 <script src="/static/site.js?v={ver}" defer></script>{scripts}
-</body></html>""".format(n=E(CFG["site_name"]), scripts=scripts, ver=ASSET_VER)
+</body></html>""".format(n=E(CFG["site_name"]), scripts=scripts, ver=ASSET_VER, fb=E(FB_PAGE))
 
 
 def ad(box=False):
@@ -595,11 +633,13 @@ def build_story(s, stories):
 {share}
 {pic}
 {body_text}
+{more_src}
+{follow}
 {comments}</article>
 <aside>{strip}{rel}{ad}{signup}</aside></div></main>""".format(strip=market_strip(),
         sid=E(s["id"]), cu=cat_url(s["category"]), cl=E(cat_label(s["category"])), t=E(s["title"]), tm=time_tag(s) + pub_date(s),
         pub=pub, lab=label(s), out=out_url(s), geo=geo_tag(s), link=E(s["link"]), pic=pic(s), body_text=body_text,
-        comments=comments, ad=ad(True), signup=signup(), share=share_bar(s),
+        comments=comments, ad=ad(True), signup=signup(), share=share_bar(s), follow=follow_box(), more_src=more_sources(s),
         rel=('<section><h2 class="sec-title">More %s</h2><ol class="ranked">%s</ol></section>' % (
             E(cat_label(s["category"])), "".join('<li><a href="%s">%s</a></li>' % (story_url(x), E(x["title"])) for x in related))) if related else "")
     desc = s["summary"] if has_summary(s) else "Reported by %s. Read the original article and more US and Canada trucking news on HaulTimes." % s["source"]
@@ -861,6 +901,11 @@ def main():
     if stored and "status" not in stored[0]:
         editorial.reprocess(stored, NOW)  # data saved by an older version of fetch_news.py
     stories = editorial.eligible(stored)  # homepage, topic pages, story pages and feeds all use this list
+    shown = {s["id"] for s in stories}
+    ALSO.clear()
+    for x in stored:
+        if x.get("status") == "duplicate" and x.get("dup_of") in shown and x.get("title") and x.get("link"):
+            ALSO.setdefault(x["dup_of"], []).append(x)
     if not CFG.get("show_why", False):
         for s in stories:
             s["why"] = ""  # "Why it matters" switched off: summaries only

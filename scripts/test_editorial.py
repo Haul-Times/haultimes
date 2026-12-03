@@ -224,6 +224,25 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(st["t09"]["status"], "ok")          # different stories that share a word
         self.assertEqual(st["t10"]["status"], "ok")
 
+    def test_one_event_with_same_figure_is_grouped(self):
+        stories = [rec(1, "ICE Arrests Over 5,000 Illegal CDL Holders", "Wisevoter", 3),
+                   rec(2, "DHS & DOT Remove 5,188 Illegal CDLs in Trucking Safety Crackdown", "Commercial Carrier Journal", 4),
+                   rec(3, "CDL arrests top 5,100 as feds ramp up trucking enforcement", "FreightWaves", 2),
+                   rec(4, "Importers risk $5,000 per late ISF as customs enforcement tightens", "FreightWaves", 3)]
+        ed.reprocess(stories, NOW)
+        st = {s["id"]: s for s in stories}
+        main = [s for s in stories if s["status"] == "ok" and s["id"] != "t04"]
+        self.assertEqual(len(main), 1, "three reports of one event -> one story")
+        self.assertTrue(all(st[i].get("dup_of") == main[0]["id"] for i in ("t01", "t02", "t03") if i != main[0]["id"]))
+        self.assertEqual(st["t04"]["status"], "ok", "same figure, different story")
+
+    def test_entertainment_rejected(self):
+        for t in ("Mexican Director David Pablos on Truckers, Love and Sex",
+                  "Ice Road Truckers - Deadliest Roads - Series 2 - Episode 10",
+                  "Road Truckers: New Beginning PC Release Window Set for Q1 2027"):
+            self.assertEqual(verdict(t)["status"], "rejected", t)
+        self.assertEqual(verdict("Western Star films 49X logger in Daimler vocational push", "FreightWaves")["status"], "ok")
+
     def test_followup_with_new_development_is_kept(self):
         stories = [rec(1, "FMCSA proposes English proficiency rule for truck drivers", "FreightWaves", 40),
                    rec(2, "FMCSA English proficiency rule for truck drivers now final", "FreightWaves", 2)]
