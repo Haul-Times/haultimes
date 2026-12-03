@@ -8432,7 +8432,8 @@
   "c24eaa40f4": "skipped|importance 45 is below this platform's threshold (65)",
   "9a89b710a8": "skipped|importance 55 is below this platform's threshold (65)",
   "7cb844e793": "skipped|importance 55 is below this platform's threshold (65)",
-  "884d0139ba": "queued|importance 72 (threshold 65), Regulations, trade publication"
+  "884d0139ba": "queued|importance 72 (threshold 65), Regulations, trade publication",
+  "9c931d6cbd": "skipped|importance 45 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -17135,6 +17136,13 @@
    "title": "Federal crackdown has removed 5,200 undocumented truckers",
    "action": "queued",
    "reason": "importance 72 (threshold 65), Regulations, trade publication"
+  },
+  {
+   "at": "2026-12-03T22:21:34.325500+00:00",
+   "story_id": "9c931d6cbd",
+   "title": "Demand From Large Customers Across Industries Fuels Samsara Growth",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (65)"
   }
  ],
  "visibility": {

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T22:11:06.362709+00:00",
+ "updated": "2026-12-03T22:21:10.325026+00:00",
  "hour_now": 17,
  "have_us": true,
  "have_ca": true,
@@ -67,7 +67,7 @@
      4,
      0,
      3,
-     2,
+     3,
      0,
      6,
      5,
@@ -85,11 +85,11 @@
    "ports": "Port Huron, MI ↔ Sarnia, ON",
    "region": "on-mi",
    "south": {
-    "wait": 0,
+    "wait": 15,
     "fast_wait": 0,
-    "lanes": "3",
-    "status": "no delay",
-    "updated": "At 4:00 pm EST",
+    "lanes": "2",
+    "status": "delay",
+    "updated": "At 5:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -235,11 +235,11 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 21,
+    "wait": 15,
     "fast_wait": null,
     "lanes": "4",
     "status": "delay",
-    "updated": "At 5:00 pm EST",
+    "updated": "At 5:07 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 5:00 pm EST",
+    "updated": "At 5:07 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -341,7 +341,7 @@
      6,
      4,
      0,
-     4,
+     3,
      5,
      1,
      5,
@@ -395,7 +395,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-03 15:15 EST"
+    "updated": "2026-12-03 17:09 EST"
    },
    "usual": {
     "south": [
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "17:06:45",
+    "updated": "17:16:46",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1234,7 +1234,7 @@
      7,
      7,
      7,
-     10,
+     9,
      18,
      7,
      5,
@@ -1335,7 +1335,7 @@
      5,
      10,
      15,
-     9,
+     10,
      8,
      12,
      7,
