@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T06:11:04.003040+00:00",
+ "updated": "2026-12-03T06:21:10.133279+00:00",
  "hour_now": 1,
  "have_us": true,
  "have_ca": true,
@@ -10,11 +10,11 @@
    "ports": "Detroit, MI ↔ Windsor, ON",
    "region": "on-mi",
    "south": {
-    "wait": 35,
+    "wait": 60,
     "fast_wait": null,
     "lanes": "3",
     "status": "delay",
-    "updated": "At Midnight EST",
+    "updated": "At 1:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -25,7 +25,7 @@
    "usual": {
     "south": [
      26,
-     16,
+     19,
      2,
      10,
      16,
@@ -51,7 +51,7 @@
     ],
     "north": [
      17,
-     18,
+     17,
      18,
      11,
      4,
@@ -239,7 +239,7 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 1:00 am EST",
+    "updated": "At 1:07 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -276,7 +276,7 @@
     ],
     "north": [
      8,
-     7,
+     6,
      3,
      7,
      3,
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 1:00 am EST",
+    "updated": "At 1:07 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -351,7 +351,7 @@
     ],
     "north": [
      17,
-     12,
+     11,
      2,
      2,
      2,
@@ -389,7 +389,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "01:10:06",
+    "updated": "01:20:07",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -614,7 +614,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "00:10:07",
+    "updated": "00:20:07",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -689,7 +689,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "01:10:07",
+    "updated": "01:20:07",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -764,7 +764,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "01:10:07",
+    "updated": "01:20:07",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -910,11 +910,11 @@
    "ports": "Houlton, ME ↔ Woodstock, NB",
    "region": "atl",
    "south": {
-    "wait": null,
+    "wait": 0,
     "fast_wait": null,
-    "lanes": "",
-    "status": "Update Pending",
-    "updated": "01:10:07",
+    "lanes": "1",
+    "status": "no delay",
+    "updated": "At 1:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "01:10:06",
+    "updated": "01:20:07",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1064,7 +1064,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "00:10:07",
+    "updated": "00:20:07",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1282,7 +1282,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 9:00 pm PST",
+    "updated": "At 10:00 pm PST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1457,8 +1457,8 @@
    },
    {
     "name": "Detroit Gordie Howe International Bridge",
-    "wait": 10,
-    "status": "delay"
+    "wait": 0,
+    "status": "no delay"
    },
    {
     "name": "Detroit Windsor Tunnel",
