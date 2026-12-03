@@ -6481,14 +6481,14 @@
    "source": "Truck News",
    "dest": "https://haultimes.com/story/court-upholds-truck-driver-s-work-permit-refusal-over-english-proficie-a792aa90d4/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=a792aa90d4",
    "caption": "Court upholds truck driver’s work permit refusal over English proficiency.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckDrivers #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-03T16:41:26.338909+00:00",
    "published": "2026-12-03T16:30:09+00:00",
    "score": 75,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122115799563544428",
+   "posted_at": "2026-12-03T16:51:43.565643+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "Court upholds truck driver’s work permit refusal over English proficiency | HaulTimes",
@@ -6499,7 +6499,9 @@
    "reason": "importance 75 (threshold 65), Regulations, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-03T16:51:43.565643+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122115799563544428"
   },
   "adb8f89721": {
    "story_id": "adb8f89721",
@@ -6525,6 +6527,34 @@
     "og:url": "https://haultimes.com/story/ftr-preliminary-north-american-class-8-net-orders-surge-in-november-adb8f89721/"
    },
    "reason": "importance 70 (threshold 65), Industry, established outlet",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": true
+  },
+  "1cb558b191": {
+   "story_id": "1cb558b191",
+   "title": "FMCSA’s broker transparency rule clears OMB",
+   "url_key": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMGpxVHFfTzQzQldxaTVLdlpibXhVdHlaY1RLV3JHNHhVcU9UT0VXSFhTdkxjbDl0cl9jckhmYktQcVMzYWZCZmtSTnBpNVBHYll4V3lfNnRqcFFqeU5odW1RdGdJREJNa2NSLTF0a195VWVJb2dKMEVRYUxhODNLX3k3TmM4Q1ZYSndxZDE4LVlUVlNCeXd2Mnc0ZjdLd1ltcHc0eVBn",
+   "category": "regs",
+   "source": "Overdrive Magazine",
+   "dest": "https://haultimes.com/story/fmcsa-s-broker-transparency-rule-clears-omb-1cb558b191/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=1cb558b191",
+   "caption": "FMCSA’s broker transparency rule clears OMB.\n\nReported by Overdrive Magazine. The link has the details and the original article.\n\n#Trucking #FMCSA #FreightBrokers #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-03T16:51:43.565643+00:00",
+   "published": "2026-12-03T16:41:15+00:00",
+   "score": 67,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "FMCSA’s broker transparency rule clears OMB | HaulTimes",
+    "og:description": "Reported by Overdrive Magazine. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/a2e55c95c5.png",
+    "og:url": "https://haultimes.com/story/fmcsa-s-broker-transparency-rule-clears-omb-1cb558b191/"
+   },
+   "reason": "importance 67 (threshold 65), Regulations, trade publication",
    "breaking": null,
    "edited": false,
    "wait_summary": true
@@ -7128,6 +7158,10 @@
   {
    "at": "2026-12-03T15:31:45.500368+00:00",
    "msg": "credentials OK: connected to HaulTimes"
+  },
+  {
+   "at": "2026-12-03T16:51:43.565643+00:00",
+   "msg": "posted a792aa90d4"
   }
  ],
  "decided": {
@@ -8158,8 +8192,9 @@
   "f9a49036d1": "skipped|importance 55 is below this platform's threshold (65)",
   "587df9fe5b": "skipped|importance 45 is below this platform's threshold (65)",
   "fa8b289d1b": "skipped|importance 45 is below this platform's threshold (65)",
-  "a792aa90d4": "queued|importance 75 (threshold 65), Regulations, trade publication",
-  "adb8f89721": "queued|importance 70 (threshold 65), Industry, established outlet"
+  "a792aa90d4": "posted|importance 75 (threshold 65), Regulations, trade publication; waited 10 min in queue",
+  "adb8f89721": "queued|importance 70 (threshold 65), Industry, established outlet",
+  "1cb558b191": "queued|importance 67 (threshold 65), Regulations, trade publication"
  },
  "decisions": [
   {
@@ -16687,6 +16722,20 @@
    "title": "FTR: Preliminary North American Class 8 net orders surge in November",
    "action": "queued",
    "reason": "importance 70 (threshold 65), Industry, established outlet"
+  },
+  {
+   "at": "2026-12-03T16:51:43.565643+00:00",
+   "story_id": "1cb558b191",
+   "title": "FMCSA’s broker transparency rule clears OMB",
+   "action": "queued",
+   "reason": "importance 67 (threshold 65), Regulations, trade publication"
+  },
+  {
+   "at": "2026-12-03T16:51:43.565643+00:00",
+   "story_id": "a792aa90d4",
+   "title": "Court upholds truck driver’s work permit refusal over English proficiency",
+   "action": "posted",
+   "reason": "importance 75 (threshold 65), Regulations, trade publication; waited 10 min in queue"
   }
  ],
  "visibility": {
