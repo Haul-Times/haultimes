@@ -1290,8 +1290,8 @@
     }
    }
   },
-  "last_attempt_at": "2026-12-03T14:01:25.719300+00:00",
-  "last_error": null,
+  "last_attempt_at": "2026-12-03T20:01:36.228831+00:00",
+  "last_error": "USDA AgTransport: TimeoutError: The read operation timed out",
   "source_url": "https://agtransport.usda.gov/d/acar-e3r8"
  },
  "ontario_diesel": {
