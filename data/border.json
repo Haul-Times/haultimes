@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T01:11:06.068153+00:00",
+ "updated": "2026-12-03T01:21:05.209270+00:00",
  "hour_now": 20,
  "have_us": true,
  "have_ca": true,
@@ -44,7 +44,7 @@
      13,
      15,
      11,
-     7,
+     8,
      3,
      7,
      6
@@ -70,7 +70,7 @@
      10,
      22,
      26,
-     35,
+     34,
      30,
      25,
      21
@@ -164,7 +164,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 9:00 pm EST",
+    "updated": "At 10:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -235,11 +235,11 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 0,
+    "wait": 11,
     "fast_wait": null,
     "lanes": "4",
-    "status": "no delay",
-    "updated": "At 8:00 pm EST",
+    "status": "delay",
+    "updated": "At 8:07 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -269,7 +269,7 @@
      1,
      1,
      2,
-     4,
+     5,
      7,
      17,
      8
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 8:00 pm EST",
+    "updated": "At 8:07 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -370,7 +370,7 @@
      4,
      8,
      22,
-     27,
+     25,
      27,
      26,
      23
@@ -445,7 +445,7 @@
      0,
      0,
      3,
-     4,
+     3,
      0,
      0,
      0
@@ -686,10 +686,10 @@
    "region": "qc",
    "south": {
     "wait": 0,
-    "fast_wait": 0,
-    "lanes": "2",
+    "fast_wait": null,
+    "lanes": "1",
     "status": "no delay",
-    "updated": "At 6:00 pm EST",
+    "updated": "At 10:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "20:09:40",
+    "updated": "20:19:40",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1237,7 +1237,7 @@
      2,
      6,
      14,
-     20,
+     19,
      29,
      25,
      7
@@ -1263,7 +1263,7 @@
      2,
      3,
      0,
-     2,
+     4,
      0,
      0,
      0
