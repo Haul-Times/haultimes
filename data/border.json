@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T03:11:05.496446+00:00",
+ "updated": "2026-12-03T03:21:08.332195+00:00",
  "hour_now": 22,
  "have_us": true,
  "have_ca": true,
@@ -20,7 +20,7 @@
    "north": {
     "wait": 25,
     "status": "25 minutes",
-    "updated": "2026-12-02 21:35 EST"
+    "updated": "2026-12-02 22:12 EST"
    },
    "usual": {
     "south": [
@@ -235,11 +235,11 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 30,
+    "wait": 27,
     "fast_wait": null,
     "lanes": "4",
     "status": "delay",
-    "updated": "At 9:57 pm EST",
+    "updated": "At 10:07 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 9:57 pm EST",
+    "updated": "At 10:07 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -372,7 +372,7 @@
      22,
      22,
      19,
-     23,
+     21,
      23
     ]
    },
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "22:04:52",
+    "updated": "22:14:52",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1060,11 +1060,11 @@
    "ports": "Pembina, ND ↔ Emerson, MB",
    "region": "pra",
    "south": {
-    "wait": 24,
+    "wait": 0,
     "fast_wait": null,
-    "lanes": "1",
-    "status": "delay",
-    "updated": "At 8:00 pm CST",
+    "lanes": "2",
+    "status": "no delay",
+    "updated": "At 9:00 pm CST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1239,7 +1239,7 @@
      14,
      16,
      25,
-     23,
+     21,
      7
     ],
     "north": [
