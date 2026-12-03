@@ -6245,7 +6245,7 @@
    "source": "FreightWaves",
    "dest": "https://haultimes.com/story/the-250k-freight-fraud-nightmare-exposed-8c336e2c1a/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=8c336e2c1a",
    "caption": "The $250K Freight Fraud Nightmare Exposed.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #Freight #FreightFraud #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-02T20:11:30.967839+00:00",
    "published": "2026-12-02T19:58:04+00:00",
    "score": 67,
@@ -7909,7 +7909,7 @@
   "af96afff1d": "skipped|importance 55 is below this platform's threshold (65)",
   "897d03e45e": "skipped|importance 50 is below this platform's threshold (65)",
   "0dc0cc0f4e": "expired|stale before a slot opened (published 12h ago)",
-  "8c336e2c1a": "queued|importance 67 (threshold 65), Industry, trade publication",
+  "8c336e2c1a": "expired|stale before a slot opened (published 12h ago)",
   "7e6155c410": "skipped|importance 55 is below this platform's threshold (65)",
   "997e9102cc": "skipped|importance 57 is below this platform's threshold (65)",
   "f3c68d677d": "skipped|minor item (feature) or low-quality source",
@@ -16211,6 +16211,13 @@
    "at": "2026-12-03T07:21:38.490105+00:00",
    "story_id": "0dc0cc0f4e",
    "title": "Canada mulling 'interim arrangement' as return to CUSMA 'may not be possible,' chief negotiator says",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-03T08:01:26.815972+00:00",
+   "story_id": "8c336e2c1a",
+   "title": "The $250K Freight Fraud Nightmare Exposed",
    "action": "expired",
    "reason": "stale before a slot opened (published 12h ago)"
   }
