@@ -1,5 +1,34 @@
 [
  {
+  "id": "e129984271",
+  "slug": "kenneth-faulkner-obituary-2026-olean-ny-olean-times-herald-e129984271",
+  "title": "Kenneth Faulkner Obituary (2026) - Olean, NY - Olean Times Herald",
+  "orig_title": "Kenneth Faulkner Obituary (2026) - Olean, NY - Olean Times Herald",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "Legacy",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUE4xTnRtOG05VDR4b0I4bFJxMDBROHctbThkVHdwTXItQmN5cFQyRmNXdUZlY3Ewa05qYWFBZTdfYWp6a2JybXFGR2ltcTdhOHJjdXJJNDEtZWVCQVFMNExhWkRkRjBnUXoxY0sybE5wbUNhVjJIV2tGdjFTT01LeGlFZkFISVVaazZhSkg2Q01LVmpLbWJLNHJOdFo?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUE4xTnRtOG05VDR4b0I4bFJxMDBROHctbThkVHdwTXItQmN5cFQyRmNXdUZlY3Ewa05qYWFBZTdfYWp6a2JybXFGR2ltcTdhOHJjdXJJNDEtZWVCQVFMNExhWkRkRjBnUXoxY0sybE5wbUNhVjJIV2tGdjFTT01LeGlFZkFISVVaazZhSkg2Q01LVmpLbWJLNHJOdFo",
+  "snippet": "Kenneth Faulkner Obituary (2026) - Olean, NY - Olean Times Herald Legacy",
+  "published": "2026-12-03T00:03:02+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-03T00:11:02.744479+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
   "id": "aaf35c1233",
   "slug": "ohio-turnpike-lists-387-trucking-firms-over-unpaid-tolls-aaf35c1233",
   "title": "Ohio Turnpike Lists 387 Trucking Firms Over Unpaid Tolls",
@@ -332,7 +361,7 @@
   "summary": "",
   "why": "",
   "category": "rates",
-  "region": "",
+  "region": "US",
   "importance": 45,
   "source": "Heavy Duty Trucking",
   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSVhqN1VlOU1Ca0tmcjhYTUlBcFpSSHBMV04xUkpPaDJYN05GNlJnVEdQSEtRMFRFaVo1bDlQZWRLeEJNZzRJSnFaTDU1Ym95Q29KZ21oUkQyeEk3b3F4Wk94MXpIT3UydnZWZnJWS18wWklJSzlDNXFBM3JfcFduanZhQi1nVkVQelVfOTQxNVg1WS1LcWFVdTROczVRdnZvV1lfNVJwZl9KNnFXTmdWWQ?oc=5",
@@ -351,7 +380,47 @@
    "Company announcement"
   ],
   "kind": "announcement",
-  "sum_pending": true
+  "sum_pending": false,
+  "sum_tries": 1,
+  "pub_url": "https://www.truckinginfo.com/news/old-dominion-freight-line-launches-service-for-demanding-time-sensitive-loads",
+  "source_note": "ok · 485 words",
+  "sum_done": true,
+  "sum_status": "review",
+  "source_fp": "b839d08114ac9081",
+  "source_scope": "full_article",
+  "sum_at": "2026-12-03T00:11:02.744479+00:00",
+  "sum_version": 1,
+  "sum_model": "claude-haiku-5-5",
+  "sum_evidence": [
+   {
+    "sentence": "1",
+    "quote": "launched OD Critical, expanding its service offerings beyond the traditional LTL mode"
+   },
+   {
+    "sentence": "2",
+    "quote": "same-day, weekend, and after-hours delivery solutions"
+   },
+   {
+    "sentence": "3",
+    "quote": "From sprinter vans, box trucks, flatbeds, and refrigerated units"
+   },
+   {
+    "sentence": "4",
+    "quote": "continuous real-time GPS monitoring, environmental monitoring, and secured overnight parking"
+   },
+   {
+    "sentence": "5",
+    "quote": "A dual-driver option is also available"
+   }
+  ],
+  "sum_problems": [
+   "Source does not state the carrier's country; region set to US based on the company name and should be confirmed.",
+   "Source text includes unrelated sidebar headlines, which were ignored."
+  ],
+  "ai_category": "other",
+  "ai_importance": 45,
+  "pending_summary": "Old Dominion Freight Line has launched OD Critical, a service that extends its offerings beyond its traditional LTL mode. The service provides same-day, weekend and after-hours delivery, along with specialized handling for high-value freight, temperature-sensitive cargo, hazardous materials and oversized machinery. Customers can move cargo ranging from sprinter vans and box trucks to flatbeds, refrigerated units, full truckloads and air freight through one coordinated service. Monitoring features include real-time GPS tracking, environmental monitoring, secured overnight parking and live video checks on high-value or sensitive loads. A dual-driver option is also available to keep freight moving toward deadlines.",
+  "pending_why": ""
  },
  {
   "id": "0adc8a9c47",
@@ -408,7 +477,11 @@
   "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": true
+  "sum_pending": false,
+  "sum_tries": 1,
+  "source_note": "publisher refused (403)",
+  "sum_done": true,
+  "sum_status": "no source text (publisher refused (403))"
  },
  {
   "id": "9a989fb31e",
@@ -685,6 +758,35 @@
   "published": "2026-12-02T21:37:47+00:00",
   "date_known": true,
   "first_seen": "2026-12-02T23:21:04.929246+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
+  "id": "30e9886c4a",
+  "slug": "conservatives-desperate-for-brantford-byelection-win-after-string-of-d-30e9886c4a",
+  "title": "Conservatives desperate for Brantford byelection win after string of defeats",
+  "orig_title": "Conservatives desperate for Brantford byelection win after string of defeats",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "CBC",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yV09jN0pnREg2eDYzRFljM3I1WGZiSmswcDJHQ0toZ3F2TE9ybGRFa1paQnktLVMyYkdCOEZfbFg0Mld3eXZmckhteUFtYkthbWt3ODJGaDVxZw?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yV09jN0pnREg2eDYzRFljM3I1WGZiSmswcDJHQ0toZ3F2TE9ybGRFa1paQnktLVMyYkdCOEZfbFg0Mld3eXZmckhteUFtYkthbWt3ODJGaDVxZw",
+  "snippet": "Conservatives desperate for Brantford byelection win after string of defeats CBC",
+  "published": "2026-12-02T21:36:44+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-03T00:11:02.744479+00:00",
   "image": "",
   "ai": false,
   "lang": "en",
@@ -1649,10 +1751,10 @@
   "slug": "spikes-in-diesel-plague-the-trucking-industry-b0ae44bc40",
   "title": "Spikes in diesel plague the trucking industry",
   "orig_title": "Spikes in diesel plague the trucking industry",
-  "summary": "",
+  "summary": "Diesel prices in Wisconsin hit an all-time high of $6.61 in September, according to AAA, and were near $6 a gallon in November, up from $3.78 a year earlier. Trucking companies and the businesses that depend on them are feeling the increase, which comes on top of a freight recession that has pushed rates down, according to Dan Johnson, president of the Wisconsin Motor Carriers Association. Johnson said smaller carriers are hit hardest, while Ben Reynolds of Reynolds Transfer and Storage said contracts determine whether fuel costs can be passed to customers, often with a lag. Local buyers are already seeing the effect: Madison Sourdough's invoices now include delivery fees averaging about $12, and Brennan's Market pays a $6 fee per truck delivery. Johnson said the only near-term fix is lower diesel prices.",
   "why": "",
   "category": "other",
-  "region": "",
+  "region": "US",
   "importance": 50,
   "source": "In Business Madison",
   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9SaUExbmhObHc0N05qSW15eENyTldiMEtRYVR3dW4zR3RDRW9jeEw4SEhkUWxSNWc4cDZtZTl0OHo4WmREcGtLLWdLbGo2ZndfbnlKLQ?oc=5",
@@ -1669,7 +1771,42 @@
   "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": true
+  "sum_pending": false,
+  "sum_tries": 1,
+  "pub_url": "https://ibmadison.com/fueling-frustration/",
+  "source_note": "ok · 1456 words",
+  "sum_done": true,
+  "sum_status": "published",
+  "source_fp": "e1eb2d4d246df281",
+  "source_scope": "full_article",
+  "sum_at": "2026-12-03T00:11:02.744479+00:00",
+  "sum_version": 1,
+  "sum_model": "claude-haiku-5-5",
+  "sum_evidence": [
+   {
+    "sentence": "1",
+    "quote": "diesel prices hitting an all-time high of $6.61 in Wisconsin in September according to AAA"
+   },
+   {
+    "sentence": "2",
+    "quote": "freight recession"
+   },
+   {
+    "sentence": "3",
+    "quote": "depending on the contract we have with the customer"
+   },
+   {
+    "sentence": "4",
+    "quote": "the average for the bakery is around a $12 delivery fee"
+   },
+   {
+    "sentence": "5",
+    "quote": "We need to see those diesel prices come down."
+   }
+  ],
+  "sum_problems": [],
+  "ai_category": "fuel",
+  "ai_importance": 70
  },
  {
   "id": "8badb7292c",
@@ -10810,7 +10947,11 @@
   "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": true
+  "sum_pending": false,
+  "sum_tries": 1,
+  "source_note": "publisher refused (403)",
+  "sum_done": true,
+  "sum_status": "no source text (publisher refused (403))"
  },
  {
   "id": "d77e1bb7af",
