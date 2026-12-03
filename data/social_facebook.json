@@ -8366,7 +8366,8 @@
   "f0818f1e17": "skipped|importance 45 is below this platform's threshold (65)",
   "0a2fd54e84": "skipped|importance 61 is below this platform's threshold (65)",
   "6e10348a55": "skipped|importance 55 is below this platform's threshold (65)",
-  "51c757d19b": "queued|importance 73 (threshold 65), Rates & Market, trade publication"
+  "51c757d19b": "queued|importance 73 (threshold 65), Rates & Market, trade publication",
+  "d50fd64136": "skipped|importance 56 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -16999,6 +17000,13 @@
    "title": "CDL arrests top 5,100 as feds ramp up trucking enforcement",
    "action": "posted",
    "reason": "importance 67 (threshold 65), Industry, trade publication; waited 99 min in queue"
+  },
+  {
+   "at": "2026-12-03T19:44:38.899040+00:00",
+   "story_id": "d50fd64136",
+   "title": "UPS CEO Says Early Holiday Package Volumes At or Above Retailer Forecasts",
+   "action": "skipped",
+   "reason": "importance 56 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
