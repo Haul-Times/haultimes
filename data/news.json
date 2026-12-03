@@ -289,7 +289,7 @@
   "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": true,
+  "sum_pending": false,
   "sum_tries": 3,
   "pub_url": "https://iecn.com/rialto-state-finding-ab-98-warehouse-truck-route-deadline/",
   "source_note": "ok · 685 words"
@@ -24927,35 +24927,6 @@
   "source_note": "robots.txt disallows",
   "sum_done": true,
   "sum_status": "no source text (robots.txt disallows)"
- },
- {
-  "id": "68084c4d94",
-  "slug": "iran-s-supreme-court-upholds-death-sentence-against-33-year-old-blogge-68084c4d94",
-  "title": "Iran’s Supreme Court upholds death sentence against 33-year-old blogger",
-  "orig_title": "Iran’s Supreme Court upholds death sentence against 33-year-old blogger",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "Iran International",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9wS1Y1Qm4xdnN4NEpDRUE1U0kwUWd4eWJuZEhEU1BvZS01UWpWQzV0c1RPTGxpNkcyaGhNOXg3OXpqYTctejRCVlFRSDFMaGd5X2c?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9wS1Y1Qm4xdnN4NEpDRUE1U0kwUWd4eWJuZEhEU1BvZS01UWpWQzV0c1RPTGxpNkcyaGhNOXg3OXpqYTctejRCVlFRSDFMaGd5X2c",
-  "snippet": "Iran’s Supreme Court upholds death sentence against 33-year-old blogger Iran International",
-  "published": "2026-11-29T13:47:43+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-29T23:31:07.453877+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "story about another country"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
  },
  {
   "id": "5b376cf570",
