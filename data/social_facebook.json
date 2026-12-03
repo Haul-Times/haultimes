@@ -8400,7 +8400,8 @@
   "0faf796450": "queued|importance 67 (threshold 65), Rates & Market, trade publication",
   "56c9ba85b4": "skipped|importance 51 is below this platform's threshold (65)",
   "0af0027050": "skipped|importance 55 is below this platform's threshold (65)",
-  "e7dea51719": "skipped|importance 45 is below this platform's threshold (65)"
+  "e7dea51719": "skipped|importance 45 is below this platform's threshold (65)",
+  "c24eaa40f4": "skipped|importance 45 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -17073,6 +17074,13 @@
    "at": "2026-12-03T21:01:29.104523+00:00",
    "story_id": "e7dea51719",
    "title": "DHS’ Mullin blames ‘sanctuary’ policies for 5K CDL-related arrests",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-03T21:21:31.402480+00:00",
+   "story_id": "c24eaa40f4",
+   "title": "Media Release & Vision: NSW SES FLEET EXPANSION AND WAREHOUSE UPGRADES ENHANCE ASSET AND EQUIPMENT DEPLOYABILITY – News Hub",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (65)"
   }
