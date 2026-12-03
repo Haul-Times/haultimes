@@ -8096,7 +8096,8 @@
   "6bf7e9c6fa": "skipped|minor item (announcement) or low-quality source",
   "7d6de2d27f": "skipped|importance 45 is below this platform's threshold (65)",
   "15eb06b536": "skipped|importance 55 is below this platform's threshold (65)",
-  "f65b7a216e": "skipped|minor item (announcement) or low-quality source"
+  "f65b7a216e": "skipped|minor item (announcement) or low-quality source",
+  "bc1582e046": "skipped|importance 57 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -16575,6 +16576,13 @@
    "title": "Truck Centers expands mobile truck repair services to Champaign, Ill.",
    "action": "skipped",
    "reason": "minor item (announcement) or low-quality source"
+  },
+  {
+   "at": "2026-12-03T15:51:32.117373+00:00",
+   "story_id": "bc1582e046",
+   "title": "Despite Slight Drop in Q3, Cargo Theft Triples at Truck Stops",
+   "action": "skipped",
+   "reason": "importance 57 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
