@@ -6358,6 +6358,34 @@
     "created": "2026-12-03T11:01:36+0000",
     "at": "2026-12-03T11:13:54.800061+00:00"
    }
+  },
+  "3f0ef04e3f": {
+   "story_id": "3f0ef04e3f",
+   "title": "CTOA survey finds seven in 10 carriers struggling to turn a profit",
+   "url_key": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaldGdXZYWndlV1Q1aTBGaW5fV01pU3d3Rk56dktDeHU5RC01NDI2Yk5wa0p6ZnlBZUptOERCX3p6cm1tMmFRcVNTVGR3V2x1d21xdTRaOEk1dURIcFVBTzlPSDl4ZDRVTENLWlVyVnNseGR2RHJQdHQtZm9uTXVVWXBXZl9DcjFzNXl5MHUtQXA4TnpFeDNCaDFSUmZ4MHVaaEctUFlJUVZnd1ZLR1l6ZWRBdk11SHh5S2lkcFRoeFJ1dw",
+   "category": "other",
+   "source": "Truck News",
+   "dest": "https://haultimes.com/story/ctoa-survey-finds-seven-in-10-carriers-struggling-to-turn-a-profit-3f0ef04e3f/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=3f0ef04e3f",
+   "caption": "CTOA survey finds seven in 10 carriers struggling to turn a profit.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-03T12:21:30.434168+00:00",
+   "published": "2026-12-03T12:15:07+00:00",
+   "score": 66,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "CTOA survey finds seven in 10 carriers struggling to turn a profit | HaulTimes",
+    "og:description": "Reported by Truck News. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/cd297dfd20.png",
+    "og:url": "https://haultimes.com/story/ctoa-survey-finds-seven-in-10-carriers-struggling-to-turn-a-profit-3f0ef04e3f/"
+   },
+   "reason": "importance 66 (threshold 65), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -7946,7 +7974,8 @@
   "58179dfb11": "skipped|minor item (news) or low-quality source",
   "979684d1ad": "skipped|importance 57 is below this platform's threshold (65)",
   "bacf854121": "skipped|importance 45 is below this platform's threshold (65)",
-  "3ff148dd1c": "skipped|minor item (event) or low-quality source"
+  "3ff148dd1c": "skipped|minor item (event) or low-quality source",
+  "3f0ef04e3f": "queued|importance 66 (threshold 65), Industry, trade publication"
  },
  "decisions": [
   {
@@ -16264,6 +16293,13 @@
    "title": "ELD Tampering Associated With Higher Crash Rates and Out of Service Rates",
    "action": "posted",
    "reason": "importance 75 (threshold 65), Regulations, trade publication; waited 680 min in queue"
+  },
+  {
+   "at": "2026-12-03T12:21:30.434168+00:00",
+   "story_id": "3f0ef04e3f",
+   "title": "CTOA survey finds seven in 10 carriers struggling to turn a profit",
+   "action": "queued",
+   "reason": "importance 66 (threshold 65), Industry, trade publication"
   }
  ],
  "visibility": {
