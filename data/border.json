@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T17:01:11.394772+00:00",
+ "updated": "2026-12-03T17:11:08.998268+00:00",
  "hour_now": 12,
  "have_us": true,
  "have_ca": true,
@@ -18,9 +18,9 @@
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 20,
-    "status": "20 minutes",
-    "updated": "2026-12-03 10:55 EST"
+    "wait": 35,
+    "status": "35 minutes",
+    "updated": "2026-12-03 12:03 EST"
    },
    "usual": {
     "south": [
@@ -62,7 +62,7 @@
      6,
      7,
      8,
-     6,
+     8,
      0,
      0,
      0,
@@ -111,7 +111,7 @@
      0,
      2,
      2,
-     12,
+     11,
      11,
      13,
      11,
@@ -137,7 +137,7 @@
      2,
      2,
      2,
-     0,
+     1,
      0,
      0,
      0,
@@ -164,7 +164,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 11:00 am EST",
+    "updated": "At Noon EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -239,13 +239,13 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "delay",
-    "updated": "At 11:47 am EST",
+    "updated": "At Noon EST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 27,
-    "status": "27 minutes",
-    "updated": "2026-12-03 11:40 EST"
+    "wait": 15,
+    "status": "15 minutes",
+    "updated": "2026-12-03 12:00 EST"
    },
    "usual": {
     "south": [
@@ -261,7 +261,7 @@
      13,
      3,
      4,
-     2,
+     3,
      0,
      0,
      0,
@@ -287,7 +287,7 @@
      5,
      7,
      10,
-     11,
+     12,
      4,
      2,
      4,
@@ -314,13 +314,13 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 11:47 am EST",
+    "updated": "At Noon EST",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": 7,
     "status": "7 minutes",
-    "updated": "2026-12-03 11:40 EST"
+    "updated": "2026-12-03 12:00 EST"
    },
    "usual": {
     "south": [
@@ -614,7 +614,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 9:00 am CST",
+    "updated": "At Noon CST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -695,7 +695,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-03 11:15 EST"
+    "updated": "2026-12-03 10:15 EST"
    },
    "usual": {
     "south": [
@@ -839,7 +839,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 11:00 am EST",
+    "updated": "At Noon EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,13 +989,13 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "11:56:20",
+    "updated": "12:06:21",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": null,
     "status": "Not Applicable",
-    "updated": "2026-12-03 12:15 AST"
+    "updated": "2026-12-03 12:56 AST"
    },
    "usual": {
     "south": [
@@ -1086,7 +1086,7 @@
      7,
      6,
      13,
-     11,
+     10,
      12,
      12,
      9,
@@ -1229,7 +1229,7 @@
      0,
      7,
      7,
-     10,
+     9,
      11,
      11,
      10,
@@ -1278,17 +1278,17 @@
    "ports": "Blaine, WA ↔ Surrey, BC",
    "region": "bc",
    "south": {
-    "wait": 0,
+    "wait": 20,
     "fast_wait": null,
     "lanes": "3",
-    "status": "no delay",
-    "updated": "At 8:00 am PST",
+    "status": "delay",
+    "updated": "At 9:00 am PST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 15,
-    "status": "15 minutes",
-    "updated": "2026-12-03 09:40 PDT"
+    "wait": 5,
+    "status": "5 minutes",
+    "updated": "2026-12-03 10:00 PDT"
    },
    "usual": {
     "south": [
@@ -1304,7 +1304,7 @@
      14,
      7,
      0,
-     0,
+     1,
      0,
      0,
      0,
@@ -1363,7 +1363,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-03 09:40 PDT"
+    "updated": "2026-12-03 10:00 PDT"
    },
    "usual": {
     "south": [
@@ -1498,7 +1498,7 @@
     "status": "No Delay"
    },
    {
-    "name": "Lacolle: Route 223",
+    "name": "Lacolle: Route 221",
     "wait": 0,
     "status": "No Delay"
    },
