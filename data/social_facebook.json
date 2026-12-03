@@ -8089,7 +8089,8 @@
   "053d41d45d": "skipped|importance 55 is below this platform's threshold (65)",
   "b47e29a45b": "skipped|importance 50 is below this platform's threshold (65)",
   "793098297b": "skipped|importance 45 is below this platform's threshold (65)",
-  "6bf7e9c6fa": "skipped|minor item (announcement) or low-quality source"
+  "6bf7e9c6fa": "skipped|minor item (announcement) or low-quality source",
+  "7d6de2d27f": "skipped|importance 45 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -16547,6 +16548,13 @@
    "title": "US rail freight climbs 6.6% in latest week as intermodal surges 10%",
    "action": "posted",
    "reason": "importance 66 (threshold 65), Industry, trade publication; waited 20 min in queue"
+  },
+  {
+   "at": "2026-12-03T15:21:29.937639+00:00",
+   "story_id": "7d6de2d27f",
+   "title": "Mexican Director David Pablos on Truckers, Love and Sex",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
