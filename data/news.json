@@ -12320,8 +12320,10 @@
   "ai": false,
   "lang": "en",
   "source_type": "reporting",
-  "status": "ok",
-  "reasons": [],
+  "status": "duplicate",
+  "reasons": [
+   "same story as: FMCSA Mulls Latest Rearview Mirror Exemption for Video Camera System"
+  ],
   "labels": [],
   "kind": "news",
   "sum_pending": false,
@@ -12362,7 +12364,8 @@
   ],
   "ai_importance": 45,
   "sum_v4": true,
-  "ai_category": "regs"
+  "ai_category": "regs",
+  "dup_of": "1ff84f416d"
  },
  {
   "id": "b9ad67d80f",
@@ -13010,6 +13013,33 @@
   ],
   "labels": [],
   "kind": "rejected",
+  "sum_pending": false
+ },
+ {
+  "id": "1ff84f416d",
+  "slug": "fmcsa-mulls-latest-rearview-mirror-exemption-for-video-camera-system-1ff84f416d",
+  "title": "FMCSA Mulls Latest Rearview Mirror Exemption for Video Camera System",
+  "orig_title": "FMCSA Mulls Latest Rearview Mirror Exemption for Video Camera System",
+  "summary": "",
+  "why": "",
+  "category": "regs",
+  "region": "",
+  "importance": 57,
+  "source": "School Transportation News",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMUJTdXZBVEJCVG40dmk5UEFlek9mRUd4UDV1c2doMTlvWS0xTkFVa1UwR1FRbzM1YmtyZ1lZWlUzOWlNMjRkQXliUG9tR0pFYXJmQzh2cHJkeVhRUHhTeFVfbHIyOXpONUstM1UzcHdrRkJWX1VBYmJpYTFyM2NXb2xXcHhtalEwOGxVeXNSR2V4WlZ1cnRIQnNrb1E?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMUJTdXZBVEJCVG40dmk5UEFlek9mRUd4UDV1c2doMTlvWS0xTkFVa1UwR1FRbzM1YmtyZ1lZWlUzOWlNMjRkQXliUG9tR0pFYXJmQzh2cHJkeVhRUHhTeFVfbHIyOXpONUstM1UzcHdrRkJWX1VBYmJpYTFyM2NXb2xXcHhtalEwOGxVeXNSR2V4WlZ1cnRIQnNrb1E",
+  "snippet": "FMCSA Mulls Latest Rearview Mirror Exemption for Video Camera System School Transportation News",
+  "published": "2026-11-30T22:24:32+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-03T02:01:03.370656+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "ok",
+  "reasons": [],
+  "labels": [],
+  "kind": "news",
   "sum_pending": false
  },
  {
