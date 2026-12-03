@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T08:51:07.812702+00:00",
- "hour_now": 3,
+ "updated": "2026-12-03T09:01:07.424983+00:00",
+ "hour_now": 4,
  "have_us": true,
  "have_ca": true,
  "crossings": [
@@ -28,7 +28,7 @@
      25,
      21,
      29,
-     16,
+     20,
      15,
      6,
      4,
@@ -54,7 +54,7 @@
      14,
      12,
      8,
-     4,
+     3,
      0,
      0,
      4,
@@ -239,7 +239,7 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 3:37 am EST",
+    "updated": "At 3:47 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -253,7 +253,7 @@
      2,
      2,
      6,
-     5,
+     4,
      2,
      4,
      4,
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 3:37 am EST",
+    "updated": "At 3:47 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -354,7 +354,7 @@
      10,
      4,
      6,
-     2,
+     3,
      4,
      6,
      3,
@@ -403,7 +403,7 @@
      null,
      null,
      4,
-     0,
+     1,
      3,
      5,
      6,
@@ -539,7 +539,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 3:00 am EST",
+    "updated": "At 5:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -689,7 +689,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "03:50:25",
+    "updated": "03:55:26",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "03:50:25",
+    "updated": "03:55:26",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1078,7 +1078,7 @@
      0,
      0,
      0,
-     null,
+     0,
      null,
      null,
      0,
