@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T05:51:07.404750+00:00",
- "hour_now": 0,
+ "updated": "2026-12-03T06:01:07.437026+00:00",
+ "hour_now": 1,
  "have_us": true,
  "have_ca": true,
  "crossings": [
@@ -18,14 +18,14 @@
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 5,
-    "status": "5 minutes",
-    "updated": "2026-12-02 23:59 EST"
+    "wait": 0,
+    "status": "No Delay",
+    "updated": "2026-12-03 00:47 EST"
    },
    "usual": {
     "south": [
      26,
-     13,
+     15,
      2,
      10,
      16,
@@ -51,7 +51,7 @@
     ],
     "north": [
      17,
-     21,
+     20,
      18,
      11,
      4,
@@ -164,7 +164,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At Midnight EST",
+    "updated": "At 1:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -239,7 +239,7 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 0:37 am EST",
+    "updated": "At 0:47 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 0:37 am EST",
+    "updated": "At 0:47 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -325,7 +325,7 @@
    "usual": {
     "south": [
      2,
-     6,
+     5,
      0,
      0,
      0,
@@ -351,7 +351,7 @@
     ],
     "north": [
      17,
-     14,
+     13,
      2,
      2,
      2,
@@ -389,7 +389,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "00:50:05",
+    "updated": "01:00:06",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -610,11 +610,11 @@
    "ports": "International Falls, MN ↔ Fort Frances, ON",
    "region": "on-mn",
    "south": {
-    "wait": 0,
+    "wait": null,
     "fast_wait": null,
-    "lanes": "1",
-    "status": "no delay",
-    "updated": "At 10:00 pm CST",
+    "lanes": "",
+    "status": "Update Pending",
+    "updated": "00:00:07",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -689,7 +689,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "00:50:05",
+    "updated": "01:00:06",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -764,7 +764,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "00:50:05",
+    "updated": "01:00:07",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -914,7 +914,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "00:50:05",
+    "updated": "01:00:07",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "00:50:05",
+    "updated": "01:00:06",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1060,11 +1060,11 @@
    "ports": "Pembina, ND ↔ Emerson, MB",
    "region": "pra",
    "south": {
-    "wait": 0,
+    "wait": null,
     "fast_wait": null,
-    "lanes": "1",
-    "status": "no delay",
-    "updated": "At 11:00 pm CST",
+    "lanes": "",
+    "status": "Update Pending",
+    "updated": "00:00:07",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1467,8 +1467,8 @@
    },
    {
     "name": "Jackman",
-    "wait": null,
-    "status": "Update Pending"
+    "wait": 0,
+    "status": "no delay"
    },
    {
     "name": "Lynden",
