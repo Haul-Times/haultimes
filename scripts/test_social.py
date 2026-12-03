@@ -71,6 +71,10 @@ class FakePlatform:
         self.existing[message] = pid
         return pid, "https://www.facebook.com/" + pid
 
+    def post_photo(self, message, png):
+        self.photos = getattr(self, "photos", []) + [(message, png)]
+        return self.post(message)
+
     def find(self, message, since):
         self.finds += 1
         pid = self.existing.get(message)
@@ -649,6 +653,35 @@ class FacebookTags(unittest.TestCase):
 
     def test_x_keeps_two(self):
         self.assertLessEqual(len(so.hashtags(story(1, "14 Arrested in $22.5M SoCal Cargo Theft Case"))), 2)
+
+
+class PhotoPosts(Base):
+    def test_every_second_story_post_is_a_picture_with_the_link_in_the_caption(self):
+        summ = "FMCSA finalized the rule on Tuesday. It takes effect in 60 days. Carriers must comply."
+        for s in self.stories:
+            s["summary"] = summ
+        fb = FakePlatform()
+        c = cfg(mode="live", min_gap_minutes=1)
+        self.run_live(fb, c)
+        self.run_live(fb, c, now=NOW + timedelta(minutes=5))
+        self.assertEqual(len(fb.photos), 1, "first post is a picture, second a link post")
+        msg, png = fb.photos[0]
+        self.assertTrue(png.startswith(b"\x89PNG"))
+        self.assertIn("Full story and the original article: https://", msg)
+        self.assertNotIn("The link has the details", msg)
+        self.assertIsNotNone(fb.posts[1][1], "second post carries the link card")
+        first = [r for r in self.st["items"].values() if r.get("format") == "photo"]
+        self.assertEqual(len(first), 1)
+
+    def test_no_summary_means_link_post(self):
+        fb = FakePlatform()
+        self.run_live(fb)
+        self.assertFalse(getattr(fb, "photos", []))
+
+    def test_photo_caption_keeps_hashtags_last(self):
+        c = so.photo_caption("Head.\n\nReported by X. The link has the details and the original article.\n\n#Trucking #HaulTimes", "https://h/s")
+        self.assertTrue(c.endswith("#Trucking #HaulTimes"))
+        self.assertIn("Full story and the original article: https://h/s", c)
 
 
 class FacebookBlock(Base):

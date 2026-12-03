@@ -53,11 +53,11 @@ DEFAULTS = {
     "facebook": {"mode": "dry_run", "min_gap_minutes": 90, "hours": [7, 21], "min_score": 70,
                  "max_age_hours": 12, "topic_gap_hours": 4, "breaking_score": 85, "breaking_max_age_hours": 3,
                  "breaking_min_gap_minutes": 10, "house_posts": True, "promo_every_days": 3,
-                 "border_alert_minutes": 90, "settle_minutes": 10, "max_per_day": 0},
+                 "border_alert_minutes": 90, "settle_minutes": 10, "max_per_day": 0, "photo_every": 2},
     "x": {"mode": "dry_run", "min_gap_minutes": 30, "hours": [6, 22], "min_score": 60,
           "max_age_hours": 8, "topic_gap_hours": 0, "breaking_score": 85, "breaking_max_age_hours": 3,
                  "breaking_min_gap_minutes": 10, "house_posts": False, "promo_every_days": 3,
-                 "border_alert_minutes": 90, "settle_minutes": 10, "max_per_day": 0},
+                 "border_alert_minutes": 90, "settle_minutes": 10, "max_per_day": 0, "photo_every": 0},
 }
 MAX_ATTEMPTS = 5
 
@@ -264,7 +264,7 @@ def facebook_caption(s, override=None):
     if s.get("summary"):
         # The opening sentences of the checked website summary, whole sentences only, about 45 words at most.
         # Nothing new is written for Facebook, so the caption carries only facts already checked against the source.
-        for sent in re.split(r"(?<=[.!?])\s+", s["summary"].replace("\n\n", " ").strip()):
+        for sent in split_sentences(s["summary"]):
             if body and words(" ".join(body + [sent])) > 45:
                 break
             body.append(sent)
@@ -884,6 +884,37 @@ def http_request(method, url, data=None, headers=None, json_body=None, timeout=2
         return e.code, dict(e.headers or {}), parsed
 
 
+def multipart(fields, files):
+    """Body and content type for a multipart/form-data upload. files: {name: (filename, bytes, type)}."""
+    boundary = "----haultimes" + secrets.token_hex(12)
+    out = []
+    for k, v in fields.items():
+        out.append(('--%s\r\nContent-Disposition: form-data; name="%s"\r\n\r\n' % (boundary, k)).encode() + str(v).encode() + b"\r\n")
+    for k, (fn, data, ctype) in files.items():
+        out.append(('--%s\r\nContent-Disposition: form-data; name="%s"; filename="%s"\r\nContent-Type: %s\r\n\r\n'
+                    % (boundary, k, fn, ctype)).encode() + data + b"\r\n")
+    out.append(("--%s--\r\n" % boundary).encode())
+    return b"".join(out), "multipart/form-data; boundary=" + boundary
+
+
+def http_raw(method, url, body, headers, timeout=120):
+    """Like http_request, for a ready-made body (uploads)."""
+    headers = dict(headers)
+    headers.setdefault("User-Agent", "HaulTimes/1.0")
+    req = urllib.request.Request(url, data=body, headers=headers, method=method)
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            raw = r.read()
+            return r.status, dict(r.headers), (json.loads(raw) if raw else {})
+    except urllib.error.HTTPError as e:
+        raw = e.read()
+        try:
+            parsed = json.loads(raw) if raw else {}
+        except ValueError:
+            parsed = {"raw": raw[:300].decode("utf-8", "replace")}
+        return e.code, dict(e.headers or {}), parsed
+
+
 class FacebookClient:
     """Posts to the Page feed with a Page access token (Graph API v25.0)."""
 
@@ -919,6 +950,22 @@ class FacebookClient:
         if not body.get("id"):
             raise Uncertain("Facebook returned no post id")
         return body["id"], "https://www.facebook.com/%s" % body["id"]
+
+    def post_photo(self, message, png, raw=http_raw):
+        """A photo post: the picture with the caption (the link is written in the caption)."""
+        body, ctype = multipart({"message": message, "published": "true", "access_token": self.token},
+                                {"source": ("haultimes.png", png, "image/png")})
+        try:
+            status, headers, resp = raw("POST", "%s/%s/photos" % (GRAPH, self.page_id), body, {"Content-Type": ctype})
+        except (socket.timeout, TimeoutError) as e:
+            raise Uncertain("Facebook timed out: %s" % type(e).__name__)
+        except urllib.error.URLError as e:
+            raise Temporary("Facebook unreachable: %s" % e.reason)
+        resp = self._check(status, headers, resp, sent=True)
+        pid = resp.get("post_id") or resp.get("id")
+        if not pid:
+            raise Uncertain("Facebook returned no post id")
+        return pid, "https://www.facebook.com/%s" % pid
 
     def check(self):
         """Read-only: is this the Page's own token? (/me answers as the Page only for a Page token.)
@@ -1064,6 +1111,71 @@ def token_fingerprint(secret_values):
 
 # ------------------------------------------------------------------ one platform, one run
 
+_ABBR = re.compile(r"(\b(?:[A-Z]\.){1,3}|\b(?:Mr|Mrs|Ms|Dr|St|Inc|Co|Corp|Ltd|Jr|Sr|No|vs|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sept?|Oct|Nov|Dec)\.)$")
+
+
+def split_sentences(text):
+    """Sentences, without breaking after U.S., Inc., Jan. and similar."""
+    out = []
+    for part in re.split(r"(?<=[.!?])\s+", (text or "").replace("\n\n", " ").strip()):
+        if out and _ABBR.search(out[-1]):
+            out[-1] += " " + part
+        elif part:
+            out.append(part)
+    return out
+
+
+def summary_sentences(s, max_words=45):
+    """Opening whole sentences of the checked summary (the same text the caption uses)."""
+    out = []
+    for sent in split_sentences(s.get("summary")):
+        if out and words(" ".join(out + [sent])) > max_words:
+            break
+        out.append(sent)
+    return out if words(" ".join(out)) <= 60 else []
+
+
+def photo_for(platform, cfg, st, r, stories):
+    """Every n-th story post on Facebook goes out as a tall picture (headline + checked summary) with the
+    link written in the caption; Facebook usually shows picture posts to more people than link posts.
+    Returns the PNG bytes, or None for a normal link post. Sets r["format"] and the caption to match."""
+    every = cfg.get("photo_every") or 0
+    if platform != "facebook" or not every or r.get("house"):
+        return None
+    s = next((x for x in stories if x.get("id") == r["story_id"]), None)
+    if not s or not s.get("summary"):
+        return None
+    if r.get("format") != "photo":
+        done = sum(1 for x in st["items"].values() if x.get("posted_at") and not x.get("house") and x.get("status") == "posted")
+        if done % every:
+            return None
+    try:
+        import cards
+        img = cards.photo_card({"kicker": CATEGORIES.get(s.get("category"), CATEGORIES["other"])[0], "headline": s["title"],
+                                "sentences": summary_sentences(s), "source": publisher(s)})
+        png = cards.png_bytes(img)
+    except Exception as e:  # a missing font or library must never stop posting: fall back to a link post
+        print("photo card failed:", r["story_id"], e)
+        r.pop("format", None)
+        return None
+    r["format"] = "photo"
+    r["caption"] = photo_caption(r["caption"], r["dest"].split("?")[0])  # short, readable link in the text
+    return png
+
+
+def photo_caption(caption, dest):
+    """Link-post caption -> picture-post caption: the link goes where 'The link has the details' was."""
+    if dest in caption:
+        return caption
+    line = "Full story and the original article: %s" % dest
+    if "The link has the details and the original article." in caption:
+        return caption.replace("The link has the details and the original article.", line)
+    parts = caption.rsplit("\n\n", 1)
+    if len(parts) == 2 and parts[1].startswith("#"):
+        return parts[0] + "\n\n" + line + "\n\n" + parts[1]
+    return caption + "\n\n" + line
+
+
 def find_existing(platform, client, r, st):
     return client.find(r["caption"], r["created_at"]) if platform == "facebook" else client.find(r["story_id"], st)
 
@@ -1168,10 +1280,13 @@ def run_platform(platform, stories, cfg, st, now, site_dir, client=None, secret_
                 return "live: confirmed earlier post %s" % r["story_id"]
         except (Temporary, RateLimited, Uncertain, Permanent, AuthError):
             pass
+    png = photo_for(platform, cfg, st, r, stories) if platform == "facebook" else None
     r["status"], r["attempts"], r["last_attempt_at"], r["posted_at"] = "posting", r["attempts"] + 1, now.isoformat(), now.isoformat()
     save()  # record the attempt before calling the platform
     try:
-        if platform == "facebook":
+        if png:
+            pid, purl = client.post_photo(r["caption"], png)
+        elif platform == "facebook":
             pid, purl = client.post(r["caption"], r["dest"])
         else:
             pid, purl = client.post(r["caption"])
@@ -1349,6 +1464,11 @@ def main(argv):
         build_editor_page(settings, states, now, SITE, traffic)
     except Exception as e:
         print("editor page failed:", type(e).__name__, e)
+    try:  # daily "Top 3" Reel (once each morning; see social.json "reels")
+        import reels
+        reels.main([])
+    except Exception as e:
+        print("reels skipped:", type(e).__name__, scrub(str(e), [os.environ.get("FB_PAGE_TOKEN", "")]))
     return 0
 
 

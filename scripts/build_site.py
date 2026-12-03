@@ -228,6 +228,7 @@ def head(title, desc, path, image=None, extra=""):
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{t}</title>
 <meta name="description" content="{d}">
+<meta name="robots" content="max-image-preview:large">
 <link rel="canonical" href="{u}">
 <meta property="og:site_name" content="{n}">
 <meta property="og:title" content="{t}">

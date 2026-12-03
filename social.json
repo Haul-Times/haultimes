@@ -16,7 +16,8 @@
     "house_posts": true,
     "promo_every_days": 3,
     "border_alert_minutes": 90,
-    "max_per_day": 8
+    "max_per_day": 8,
+    "photo_every": 2
   },
   "x": {
     "mode": "off",
@@ -60,5 +61,12 @@
         "a1b2c3d4e5": "Your own caption text. The HaulTimes link is added automatically."
       }
     }
+  },
+  "reels": {
+    "_help": "Daily 'Top 3 trucking stories' video Reel on the Facebook Page. facebook: live or off. Posted once a day between after_hour and until_hour (Eastern). Needs at least min_stories strong stories from the last 24 hours.",
+    "facebook": "live",
+    "after_hour": 7,
+    "until_hour": 12,
+    "min_stories": 3
   }
 }
