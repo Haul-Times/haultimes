@@ -8099,7 +8099,9 @@
   "f65b7a216e": "skipped|minor item (announcement) or low-quality source",
   "bc1582e046": "skipped|importance 57 is below this platform's threshold (65)",
   "3568ed958c": "skipped|importance 50 is below this platform's threshold (65)",
-  "f9a49036d1": "skipped|importance 55 is below this platform's threshold (65)"
+  "f9a49036d1": "skipped|importance 55 is below this platform's threshold (65)",
+  "587df9fe5b": "skipped|importance 45 is below this platform's threshold (65)",
+  "fa8b289d1b": "skipped|importance 45 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -16599,6 +16601,20 @@
    "title": "Old Dominion extends positive LTL tonnage streak to 3 months",
    "action": "skipped",
    "reason": "importance 55 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-03T16:31:31.557807+00:00",
+   "story_id": "587df9fe5b",
+   "title": "Daimler Truck stock: Torello orders 300 Actros L trucks",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-03T16:31:31.557807+00:00",
+   "story_id": "fa8b289d1b",
+   "title": "Truck Drivers Shut Adamawa Highway Over Alleged Police Assault",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
