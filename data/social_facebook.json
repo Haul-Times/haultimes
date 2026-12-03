@@ -6594,6 +6594,34 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "47c8434f2a": {
+   "story_id": "47c8434f2a",
+   "title": "DHS & DOT Remove 5,188 Illegal CDLs in Trucking Safety Crackdown",
+   "url_key": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSFEwV2huM2gyUkpTX2RnNlpUXzY4b3JaaUtCVndhLUJBVjNHZUNCeFpLX05ITFNQMG9DSUJfQ0J0X2J2Zm9RMFR5SWRlb09IVlNDNERLd2hjLWJFeWl6R1BQMzNVajF1MldVWS1reFFuWlFhaDZjZWpsVzBNSzZYVjVQYkFsN0gzR1V6amc4eXN1WC1fS2w0TmM4S0ZVdnRjZERmNDVqcWpKd1pnaUN0eXVoYy0zRlN5eHJkbzFudEI1N3lKLUg3ajdqS2tJSXpY",
+   "category": "regs",
+   "source": "Commercial Carrier Journal",
+   "dest": "https://haultimes.com/story/dhs-dot-remove-5-188-illegal-cdls-in-trucking-safety-crackdown-47c8434f2a/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=47c8434f2a",
+   "caption": "DHS & DOT Remove 5,188 Illegal CDLs in Trucking Safety Crackdown.\n\nReported by Commercial Carrier Journal. The link has the details and the original article.\n\n#Trucking #TruckSafety #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-03T17:31:39.268513+00:00",
+   "published": "2026-12-03T17:28:33+00:00",
+   "score": 67,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "DHS & DOT Remove 5,188 Illegal CDLs in Trucking Safety Crackdown | HaulTimes",
+    "og:description": "Reported by Commercial Carrier Journal. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/669dd14370.png",
+    "og:url": "https://haultimes.com/story/dhs-dot-remove-5-188-illegal-cdls-in-trucking-safety-crackdown-47c8434f2a/"
+   },
+   "reason": "importance 67 (threshold 65), Regulations, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -8231,7 +8259,8 @@
   "a792aa90d4": "posted|importance 75 (threshold 65), Regulations, trade publication; waited 10 min in queue",
   "adb8f89721": "queued|importance 70 (threshold 65), Industry, established outlet",
   "1cb558b191": "queued|importance 67 (threshold 65), Regulations, trade publication",
-  "e0a78d2058": "queued|importance 67 (threshold 65), Cross-Border, trade publication"
+  "e0a78d2058": "queued|importance 67 (threshold 65), Cross-Border, trade publication",
+  "47c8434f2a": "queued|importance 67 (threshold 65), Regulations, trade publication"
  },
  "decisions": [
   {
@@ -16780,6 +16809,13 @@
    "title": "Trump’s expired tariffs face lawsuit for $31B in refunds",
    "action": "queued",
    "reason": "importance 67 (threshold 65), Cross-Border, trade publication"
+  },
+  {
+   "at": "2026-12-03T17:31:39.268513+00:00",
+   "story_id": "47c8434f2a",
+   "title": "DHS & DOT Remove 5,188 Illegal CDLs in Trucking Safety Crackdown",
+   "action": "queued",
+   "reason": "importance 67 (threshold 65), Regulations, trade publication"
   }
  ],
  "visibility": {
