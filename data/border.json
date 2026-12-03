@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T09:11:10.621858+00:00",
+ "updated": "2026-12-03T09:21:05.278393+00:00",
  "hour_now": 4,
  "have_us": true,
  "have_ca": true,
@@ -10,11 +10,11 @@
    "ports": "Detroit, MI ↔ Windsor, ON",
    "region": "on-mi",
    "south": {
-    "wait": 75,
+    "wait": 55,
     "fast_wait": null,
     "lanes": "3",
     "status": "delay",
-    "updated": "At 3:00 am EST",
+    "updated": "At 4:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -28,7 +28,7 @@
      25,
      21,
      29,
-     24,
+     26,
      15,
      6,
      4,
@@ -239,7 +239,7 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 3:57 am EST",
+    "updated": "At 4:07 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 3:57 am EST",
+    "updated": "At 4:07 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -354,7 +354,7 @@
      10,
      4,
      6,
-     4,
+     6,
      4,
      6,
      3,
@@ -403,7 +403,7 @@
      null,
      null,
      4,
-     2,
+     3,
      3,
      5,
      6,
@@ -451,7 +451,7 @@
      0
     ]
    },
-   "best_south": "Usually fastest around 4 AM",
+   "best_south": "Usually fastest around 10 PM",
    "best_north": "Usually fastest around 12 AM"
   },
   {
@@ -539,7 +539,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 5:00 am EST",
+    "updated": "At 6:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -614,7 +614,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 4:00 am CST",
+    "updated": "At 5:00 am CST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -689,7 +689,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "04:05:27",
+    "updated": "04:20:29",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -764,7 +764,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 2:00 am EST",
+    "updated": "At 4:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -914,7 +914,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 1:00 am EST",
+    "updated": "At 4:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "04:05:27",
+    "updated": "04:20:29",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1207,7 +1207,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 1:00 am MST",
+    "updated": "At 2:00 am MST",
     "hours": "24 hrs/day"
    },
    "north": {

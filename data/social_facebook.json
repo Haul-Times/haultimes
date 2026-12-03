@@ -6273,7 +6273,7 @@
    "source": "Vancouver Sun",
    "dest": "https://haultimes.com/story/falling-diesel-prices-add-up-to-small-break-for-western-canadian-truck-54b0d4c970/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=54b0d4c970",
    "caption": "Falling diesel prices add up to small break for Western Canadian truckers.\n\nReported by Vancouver Sun. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #Diesel #TruckDrivers #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-02T21:41:36.155101+00:00",
    "published": "2026-12-02T21:17:54+00:00",
    "score": 68,
@@ -7916,7 +7916,7 @@
   "cf0d36009a": "skipped|importance 55 is below this platform's threshold (65)",
   "d89b345a34": "skipped|importance 55 is below this platform's threshold (65)",
   "3ec59985ea": "skipped|importance 50 is below this platform's threshold (65)",
-  "54b0d4c970": "queued|importance 68 (threshold 65), Fuel, local/other outlet",
+  "54b0d4c970": "expired|stale before a slot opened (published 12h ago)",
   "65313ceff2": "skipped|importance 61 is below this platform's threshold (65)",
   "832fc0c736": "skipped|importance 51 is below this platform's threshold (65)",
   "6dd9141212": "skipped|importance 62 is below this platform's threshold (65)",
@@ -16218,6 +16218,13 @@
    "at": "2026-12-03T08:01:26.815972+00:00",
    "story_id": "8c336e2c1a",
    "title": "The $250K Freight Fraud Nightmare Exposed",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-03T09:21:27.948931+00:00",
+   "story_id": "54b0d4c970",
+   "title": "Falling diesel prices add up to small break for Western Canadian truckers",
    "action": "expired",
    "reason": "stale before a slot opened (published 12h ago)"
   }
