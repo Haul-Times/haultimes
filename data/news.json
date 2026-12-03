@@ -319,7 +319,11 @@
   "reasons": [],
   "labels": [],
   "kind": "crime",
-  "sum_pending": true
+  "sum_pending": false,
+  "sum_tries": 1,
+  "source_note": "publisher refused (429)",
+  "sum_done": true,
+  "sum_status": "no source text (publisher refused (429))"
  },
  {
   "id": "f0fc7f7924",
@@ -404,7 +408,10 @@
   "reasons": [],
   "labels": [],
   "kind": "incident",
-  "sum_pending": true
+  "sum_pending": true,
+  "sum_tries": 1,
+  "pub_url": "https://cdllife.com/2026/truckers-warned-to-watch-out-for-staged-crash-scheme-on-new-york-state-thruway/",
+  "source_note": "ok · 367 words"
  },
  {
   "id": "e7f4780745",
@@ -6450,7 +6457,7 @@
   "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": true,
+  "sum_pending": false,
   "sum_tries": 3,
   "pub_url": "https://www.newsbreak.com/cdllife-2245284/5043409547033-chp-cracks-down-on-commercial-box-truck-operating-without-usdot-number-or-motor-carrier-property-permit",
   "source_note": "ok · 201 words"
@@ -24299,35 +24306,6 @@
   "published": "2026-11-28T20:54:51+00:00",
   "date_known": true,
   "first_seen": "2026-11-29T22:21:06.089975+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "story about another country"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
- },
- {
-  "id": "587030240d",
-  "slug": "iran-s-gas-exports-to-turkey-and-the-shutdown-of-factories-in-iran-587030240d",
-  "title": "Iran's Gas Exports to Turkey and the Shutdown of Factories in Iran",
-  "orig_title": "Iran's Gas Exports to Turkey and the Shutdown of Factories in Iran",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "Iran Focus",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMnAzZjZMTUQ5ZjlZZ05pSGUxVEhtdkE3WkJ6YXZzYjlGSWo3MUYtd29GOWhVTW5COWRONTFPYmo2cklOeUJBLXhQZXl5WF9qN050ZDJXMGlHemhGMnhMeDNIMThiYjNUX0VUaElNU0ZYZkdfdXhKRkFyNGNjSHB0dHN3Y3h1eHJCY0hVeFJKU0JVUkkzLVBNcEdHYkQxZ0hQQ2N6NtIBqgFBVV95cUxQdzR4ajRWcFdSQV8xUFFXZVJOdGY4SThoMVNXUHZzWTJMNlZsZWJxWncwbFFvZU5uZkJvS1ViSUhxdHpQQ0M4WW5SVFVFMW55RUNNcmFjU2pVYXJXaXF6TE0xeGFJMVVGTWdudzZ0M0Vmazg4bk5tYTFwT0w5eEpCdi0yRUhqdnRLWkVUaC1PNnI4YzRwZEVBaHJEbUZLMkpHRGYyMXBWUlRVUQ?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMnAzZjZMTUQ5ZjlZZ05pSGUxVEhtdkE3WkJ6YXZzYjlGSWo3MUYtd29GOWhVTW5COWRONTFPYmo2cklOeUJBLXhQZXl5WF9qN050ZDJXMGlHemhGMnhMeDNIMThiYjNUX0VUaElNU0ZYZkdfdXhKRkFyNGNjSHB0dHN3Y3h1eHJCY0hVeFJKU0JVUkkzLVBNcEdHYkQxZ0hQQ2N6NtIBqgFBVV95cUxQdzR4ajRWcFdSQV8xUFFXZVJOdGY4SThoMVNXUHZzWTJMNlZsZWJxWncwbFFvZU5uZkJvS1ViSUhxdHpQQ0M4WW5SVFVFMW55RUNNcmFjU2pVYXJXaXF6TE0xeGFJMVVGTWdudzZ0M0Vmazg4bk5tYTFwT0w5eEpCdi0yRUhqdnRLWkVUaC1PNnI4YzRwZEVBaHJEbUZLMkpHRGYyMXBWUlRVUQ",
-  "snippet": "Iran's Gas Exports to Turkey and the Shutdown of Factories in Iran Iran Focus",
-  "published": "2026-11-28T20:49:13+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-29T19:31:08.573930+00:00",
   "image": "",
   "ai": false,
   "lang": "en",
