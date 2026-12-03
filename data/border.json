@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T08:31:14.737327+00:00",
+ "updated": "2026-12-03T08:41:03.474014+00:00",
  "hour_now": 3,
  "have_us": true,
  "have_ca": true,
@@ -27,7 +27,7 @@
      26,
      25,
      21,
-     23,
+     26,
      16,
      15,
      6,
@@ -53,7 +53,7 @@
      17,
      14,
      12,
-     9,
+     8,
      4,
      0,
      0,
@@ -239,7 +239,7 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 3:17 am EST",
+    "updated": "At 3:27 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -278,7 +278,7 @@
      8,
      6,
      3,
-     8,
+     7,
      3,
      4,
      3,
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 3:17 am EST",
+    "updated": "At 3:27 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -353,7 +353,7 @@
      17,
      10,
      4,
-     4,
+     5,
      2,
      4,
      6,
@@ -402,7 +402,7 @@
      0,
      null,
      null,
-     2,
+     3,
      0,
      3,
      5,
@@ -689,7 +689,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "03:30:24",
+    "updated": "03:40:24",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "03:30:24",
+    "updated": "03:40:24",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1278,11 +1278,11 @@
    "ports": "Blaine, WA ↔ Surrey, BC",
    "region": "bc",
    "south": {
-    "wait": null,
+    "wait": 0,
     "fast_wait": null,
-    "lanes": "",
-    "status": "Update Pending",
-    "updated": "00:30:24",
+    "lanes": "1",
+    "status": "no delay",
+    "updated": "At 1:00 am PST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1428,7 +1428,7 @@
    {
     "name": "Blaine Peace Arch",
     "wait": null,
-    "status": "Update Pending"
+    "status": "N/A"
    },
    {
     "name": "Blaine Point Roberts",
