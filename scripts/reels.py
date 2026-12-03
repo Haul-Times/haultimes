@@ -1,5 +1,5 @@
 """
-Daily "Top 3 trucking stories" Reel for the HaulTimes Facebook Page.
+Daily Freight Briefing Reel for the HaulTimes Facebook Page.
 
 Once per Eastern day, inside the morning window set in social.json ("reels"), this picks the
 three most important stories of the last 24 hours, draws a short animated video (cards.py,
@@ -100,7 +100,7 @@ def make_video(stories, label, path):
 
 def caption(stories, now):
     d = now.astimezone(so.EASTERN)
-    lines = ["Top %d trucking stories today, %s %d:" % (len(stories), d.strftime("%b"), d.day), ""]
+    lines = ["Daily Freight Briefing, %s %d: the key developments for carriers, brokers and shippers." % (d.strftime("%b"), d.day), ""]
     for i, s in enumerate(stories, 1):
         lines.append("%d. %s (%s)" % (i, so.headline(s).rstrip("."), so.publisher(s)))
     lines += ["", "Full stories and the original reporting: haultimes.com", "", "#Trucking #TruckingNews #FreightNews #HaulTimes"]

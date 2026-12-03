@@ -63,7 +63,7 @@
     }
   },
   "reels": {
-    "_help": "Daily 'Top 3 trucking stories' video Reel on the Facebook Page. facebook: live or off. Posted once a day between after_hour and until_hour (Eastern). Needs at least min_stories strong stories from the last 24 hours.",
+    "_help": "Daily Freight Briefing video Reel (the day's top 3 stories) on the Facebook Page. facebook: live or off. Posted once a day between after_hour and until_hour (Eastern). Needs at least min_stories strong stories from the last 24 hours.",
     "facebook": "live",
     "after_hour": 7,
     "until_hour": 12,

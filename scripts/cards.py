@@ -267,7 +267,7 @@ def png_bytes(img):
 RW, RH = 1080, 1920
 
 
-def reel_layers(stories, date_label, title="TOP 3 TRUCKING STORIES"):
+def reel_layers(stories, date_label, title="DAILY FREIGHT BRIEFING"):
     """Pieces of the daily Reel: background with logo and title, one block per story, the end card.
     stories: [{"headline", "source"}] (up to 3)."""
     P = 72
