@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T05:01:08.743031+00:00",
+ "updated": "2026-12-03T05:11:04.836324+00:00",
  "hour_now": 0,
  "have_us": true,
  "have_ca": true,
@@ -10,21 +10,21 @@
    "ports": "Detroit, MI ↔ Windsor, ON",
    "region": "on-mi",
    "south": {
-    "wait": null,
+    "wait": 35,
     "fast_wait": null,
-    "lanes": "",
-    "status": "Update Pending",
-    "updated": "00:00:02",
+    "lanes": "3",
+    "status": "delay",
+    "updated": "At Midnight EST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 15,
-    "status": "15 minutes",
-    "updated": "2026-12-02 23:29 EST"
+    "wait": 5,
+    "status": "5 minutes",
+    "updated": "2026-12-02 23:59 EST"
    },
    "usual": {
     "south": [
-     23,
+     24,
      13,
      2,
      10,
@@ -50,7 +50,7 @@
      4
     ],
     "north": [
-     21,
+     20,
      21,
      18,
      11,
@@ -89,7 +89,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "00:00:02",
+    "updated": "00:10:02",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -125,7 +125,7 @@
      0
     ],
     "north": [
-     10,
+     9,
      8,
      0,
      0,
@@ -164,7 +164,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "00:00:02",
+    "updated": "00:10:02",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -235,21 +235,21 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": null,
+    "wait": 0,
     "fast_wait": null,
-    "lanes": "",
-    "status": "Update Pending",
-    "updated": "00:00:01",
+    "lanes": "4",
+    "status": "no delay",
+    "updated": "At Midnight EST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 8,
-    "status": "8 minutes",
-    "updated": "2026-12-02 23:40 EST"
+    "wait": 3,
+    "status": "3 minutes",
+    "updated": "2026-12-03 00:00 EST"
    },
    "usual": {
     "south": [
-     3,
+     2,
      3,
      2,
      8,
@@ -310,17 +310,17 @@
    "ports": "Lewiston, NY ↔ Queenston, ON",
    "region": "on-ny",
    "south": {
-    "wait": null,
+    "wait": 0,
     "fast_wait": null,
-    "lanes": "",
-    "status": "Update Pending",
-    "updated": "00:00:01",
+    "lanes": "2",
+    "status": "no delay",
+    "updated": "At Midnight EST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 16,
-    "status": "16 minutes",
-    "updated": "2026-12-02 23:40 EST"
+    "wait": 12,
+    "status": "12 minutes",
+    "updated": "2026-12-03 00:00 EST"
    },
    "usual": {
     "south": [
@@ -350,7 +350,7 @@
      0
     ],
     "north": [
-     21,
+     20,
      14,
      2,
      2,
@@ -389,7 +389,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "00:00:01",
+    "updated": "00:10:02",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -464,7 +464,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "00:00:02",
+    "updated": "00:10:02",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -539,7 +539,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "00:00:02",
+    "updated": "00:10:02",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -689,7 +689,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "00:00:01",
+    "updated": "00:10:02",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -764,7 +764,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "00:00:02",
+    "updated": "00:10:02",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -839,7 +839,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "00:00:01",
+    "updated": "00:10:02",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -914,7 +914,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "00:00:02",
+    "updated": "00:10:02",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "00:00:01",
+    "updated": "00:10:02",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1064,7 +1064,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 10:00 pm CST",
+    "updated": "At 11:00 pm CST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1207,7 +1207,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 9:00 pm MST",
+    "updated": "At 10:00 pm MST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1288,7 +1288,7 @@
    "north": {
     "wait": 5,
     "status": "5 minutes",
-    "updated": "2026-12-02 21:40 PDT"
+    "updated": "2026-12-02 22:00 PDT"
    },
    "usual": {
     "south": [
@@ -1363,7 +1363,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-02 21:40 PDT"
+    "updated": "2026-12-02 22:00 PDT"
    },
    "usual": {
     "south": [
@@ -1438,7 +1438,7 @@
    {
     "name": "Buffalo/Niagara Falls Rainbow Bridge",
     "wait": null,
-    "status": "Update Pending"
+    "status": "N/A"
    },
    {
     "name": "Buffalo/Niagara Falls Whirlpool Bridge",
@@ -1457,13 +1457,13 @@
    },
    {
     "name": "Detroit Gordie Howe International Bridge",
-    "wait": null,
-    "status": "Update Pending"
+    "wait": 10,
+    "status": "delay"
    },
    {
     "name": "Detroit Windsor Tunnel",
     "wait": null,
-    "status": "Update Pending"
+    "status": "Lanes Closed"
    },
    {
     "name": "Jackman",
