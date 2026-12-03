@@ -7926,7 +7926,8 @@
   "05d9de245a": "skipped|importance 50 is below this platform's threshold (65)",
   "5d08260427": "skipped|minor item (announcement) or low-quality source",
   "f0d81903b3": "skipped|no longer on the site",
-  "7e471086db": "queued|importance 75 (threshold 65), Regulations, trade publication"
+  "7e471086db": "queued|importance 75 (threshold 65), Regulations, trade publication",
+  "4d78b542cc": "skipped|minor item (incident) or low-quality source"
  },
  "decisions": [
   {
@@ -16167,6 +16168,13 @@
    "title": "Nimule trucker strike is a security issue, says Chamber of Commerce Chair",
    "action": "skipped",
    "reason": "no longer on the site"
+  },
+  {
+   "at": "2026-12-03T00:41:36.098446+00:00",
+   "story_id": "4d78b542cc",
+   "title": "Punjab-Origin Truck Driver Faces Charges in Fatal Highway Collision in Canada",
+   "action": "skipped",
+   "reason": "minor item (incident) or low-quality source"
   }
  ],
  "visibility": {
