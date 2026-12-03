@@ -8094,7 +8094,9 @@
   "b47e29a45b": "skipped|importance 50 is below this platform's threshold (65)",
   "793098297b": "skipped|importance 45 is below this platform's threshold (65)",
   "6bf7e9c6fa": "skipped|minor item (announcement) or low-quality source",
-  "7d6de2d27f": "skipped|importance 45 is below this platform's threshold (65)"
+  "7d6de2d27f": "skipped|importance 45 is below this platform's threshold (65)",
+  "15eb06b536": "skipped|importance 55 is below this platform's threshold (65)",
+  "f65b7a216e": "skipped|minor item (announcement) or low-quality source"
  },
  "decisions": [
   {
@@ -16559,6 +16561,20 @@
    "title": "Mexican Director David Pablos on Truckers, Love and Sex",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-03T15:41:43.689272+00:00",
+   "story_id": "15eb06b536",
+   "title": "Trucking, rail and intermodal groups back permitting reform bill awaiting Trump signature",
+   "action": "skipped",
+   "reason": "importance 55 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-03T15:41:43.689272+00:00",
+   "story_id": "f65b7a216e",
+   "title": "Truck Centers expands mobile truck repair services to Champaign, Ill.",
+   "action": "skipped",
+   "reason": "minor item (announcement) or low-quality source"
   }
  ],
  "visibility": {

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:31:10.748475+00:00",
+ "updated": "2026-12-03T15:41:14.285432+00:00",
  "hour_now": 10,
  "have_us": true,
  "have_ca": true,
@@ -60,7 +60,7 @@
      3,
      5,
      6,
-     5,
+     6,
      2,
      5,
      0,
@@ -235,11 +235,11 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 15,
+    "wait": 0,
     "fast_wait": null,
     "lanes": "4",
-    "status": "delay",
-    "updated": "At 10:17 am EST",
+    "status": "no delay",
+    "updated": "At 10:37 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 10:17 am EST",
+    "updated": "At 10:37 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -409,7 +409,7 @@
      7,
      7,
      7,
-     6,
+     7,
      5,
      3,
      3,
@@ -689,7 +689,7 @@
     "fast_wait": 0,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 10:00 am EST",
+    "updated": "At 11:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -764,7 +764,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 7:00 am EST",
+    "updated": "At 10:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -839,7 +839,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 9:00 am EST",
+    "updated": "At 10:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "10:21:04",
+    "updated": "10:41:10",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1227,7 +1227,7 @@
      0,
      0,
      0,
-     6,
+     7,
      10,
      11,
      11,
@@ -1278,11 +1278,11 @@
    "ports": "Blaine, WA ↔ Surrey, BC",
    "region": "bc",
    "south": {
-    "wait": 30,
+    "wait": 0,
     "fast_wait": null,
-    "lanes": "2",
-    "status": "delay",
-    "updated": "At 6:00 am PST",
+    "lanes": "3",
+    "status": "no delay",
+    "updated": "At 7:00 am PST",
     "hours": "24 hrs/day"
    },
    "north": {
