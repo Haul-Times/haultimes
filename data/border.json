@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T06:31:11.038216+00:00",
+ "updated": "2026-12-03T06:41:08.556145+00:00",
  "hour_now": 1,
  "have_us": true,
  "have_ca": true,
@@ -25,7 +25,7 @@
    "usual": {
     "south": [
      26,
-     21,
+     23,
      2,
      10,
      16,
@@ -51,7 +51,7 @@
     ],
     "north": [
      17,
-     16,
+     15,
      18,
      11,
      4,
@@ -126,7 +126,7 @@
     ],
     "north": [
      7,
-     7,
+     6,
      0,
      0,
      0,
@@ -164,7 +164,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 1:00 am EST",
+    "updated": "At 2:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -239,7 +239,7 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 1:17 am EST",
+    "updated": "At 1:27 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 1:17 am EST",
+    "updated": "At 1:27 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -351,7 +351,7 @@
     ],
     "north": [
      17,
-     11,
+     10,
      2,
      2,
      2,
@@ -389,7 +389,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "01:25:08",
+    "updated": "01:35:08",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -614,7 +614,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 1:00 am CST",
+    "updated": "At 2:00 am CST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -689,7 +689,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "01:25:08",
+    "updated": "01:35:08",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -764,7 +764,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "01:25:08",
+    "updated": "01:35:08",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "01:25:08",
+    "updated": "01:35:08",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1477,8 +1477,8 @@
    },
    {
     "name": "Madawaska",
-    "wait": null,
-    "status": "Update Pending"
+    "wait": 0,
+    "status": "no delay"
    },
    {
     "name": "Norton",
