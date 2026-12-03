@@ -8021,7 +8021,8 @@
   "54dc9685d9": "queued|importance 72 (threshold 65), Rates & Market, trade publication",
   "3c13d43bd2": "skipped|importance 60 is below this platform's threshold (65)",
   "9ad11856b2": "skipped|importance 55 is below this platform's threshold (65)",
-  "ae9fb1e59a": "skipped|importance 51 is below this platform's threshold (65)"
+  "ae9fb1e59a": "skipped|importance 51 is below this platform's threshold (65)",
+  "ec39215cf4": "skipped|importance 61 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -16381,6 +16382,13 @@
    "title": "Verizon Connect: Our data shows work trucks making up to 5% fewer stops. That's a good sign",
    "action": "skipped",
    "reason": "importance 51 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-03T12:51:59.578894+00:00",
+   "story_id": "ec39215cf4",
+   "title": "Ohio Turnpike recovers $1.1 million in unpaid trucking tolls",
+   "action": "skipped",
+   "reason": "importance 61 is below this platform's threshold (65)"
   }
  ],
  "visibility": {

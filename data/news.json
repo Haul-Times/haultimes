@@ -1,5 +1,65 @@
 [
  {
+  "id": "ec39215cf4",
+  "slug": "ohio-turnpike-recovers-1-1-million-in-unpaid-trucking-tolls-ec39215cf4",
+  "title": "Ohio Turnpike recovers $1.1 million in unpaid trucking tolls",
+  "orig_title": "Ohio Turnpike recovers $1.1 million in unpaid trucking tolls",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 61,
+  "source": "Truck News",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZVNwZDZCOTBDaXgydUlkVWNLRzNpSHNsQXVDNkxIOF9LLXFqYWZEanloLTlYYkNmYkRycEVyY2toUExzT2lOcF9YbGNuYmt5Q0dCTTQzY20yRVJyZ2ppVks0TlNPM3lQMlZSaWR6cUprSkhscnd0U0YzOWpZOW9lUF92ZU8wdHo2X3BobnhvdDFNQTN5SFdHRWZIUm5fUE5wckp4WWMwOS01WDlYUVR4Q3ZB?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZVNwZDZCOTBDaXgydUlkVWNLRzNpSHNsQXVDNkxIOF9LLXFqYWZEanloLTlYYkNmYkRycEVyY2toUExzT2lOcF9YbGNuYmt5Q0dCTTQzY20yRVJyZ2ppVks0TlNPM3lQMlZSaWR6cUprSkhscnd0U0YzOWpZOW9lUF92ZU8wdHo2X3BobnhvdDFNQTN5SFdHRWZIUm5fUE5wckp4WWMwOS01WDlYUVR4Q3ZB",
+  "snippet": "Ohio Turnpike recovers $1.1 million in unpaid trucking tolls Truck News",
+  "published": "2026-12-03T12:45:41+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-03T12:51:40.862712+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "ok",
+  "reasons": [],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": false,
+  "sum_tries": 1,
+  "source_note": "publisher refused (403)",
+  "sum_done": true,
+  "sum_status": "no source text (publisher refused (403))"
+ },
+ {
+  "id": "384af32537",
+  "slug": "aeye-reports-continued-growth-and-expanding-commercial-demand-384af32537",
+  "title": "AEye Reports Continued Growth and Expanding Commercial Demand",
+  "orig_title": "AEye Reports Continued Growth and Expanding Commercial Demand",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "The Globe and Mail",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdGNkWmRKMWtlV0ZJQWxLcHBFTkFyNDdaSjhZcDJPVnliM2RyYVlNaVNnTEh4RXNoU1VaSmkteEN0b0hPQ0lNb1J0S2RoaWxnRHh1ZXkzSmE0V3UtVjBDQ1RaZVBCRnFVSjc3RDJGWjF4cFlHSm9KOE9JZ2kxZGdkY2ZMNzdXbm1NMzlJNlRscFpySzQyT0ZsUkY4RWp5Vm95MHZ2NFM4LXBlUnluUUNGTUIzSmg1d3NqVjZFSDZBckhoaWc5Z2U3UzVZZlFzdjhHUWJ2eF8zWGYyZw?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdGNkWmRKMWtlV0ZJQWxLcHBFTkFyNDdaSjhZcDJPVnliM2RyYVlNaVNnTEh4RXNoU1VaSmkteEN0b0hPQ0lNb1J0S2RoaWxnRHh1ZXkzSmE0V3UtVjBDQ1RaZVBCRnFVSjc3RDJGWjF4cFlHSm9KOE9JZ2kxZGdkY2ZMNzdXbm1NMzlJNlRscFpySzQyT0ZsUkY4RWp5Vm95MHZ2NFM4LXBlUnluUUNGTUIzSmg1d3NqVjZFSDZBckhoaWc5Z2U3UzVZZlFzdjhHUWJ2eF8zWGYyZw",
+  "snippet": "AEye Reports Continued Growth and Expanding Commercial Demand The Globe and Mail",
+  "published": "2026-12-03T12:39:52+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-03T12:51:40.862712+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
   "id": "54dc9685d9",
   "slug": "capacity-constraints-continue-to-tighten-us-for-hire-trucking-market-a-54dc9685d9",
   "title": "Capacity constraints continue to tighten US for-hire trucking market: ACT",
@@ -295,12 +355,12 @@
   "source_type": "reporting",
   "status": "duplicate",
   "reasons": [
-   "same story as: Ohio Turnpike says 387 ‘rogue’ trucking companies owe nearly $6.6 million in unpaid tolls"
+   "same story as: Ohio Turnpike recovers $1.1 million in unpaid trucking tolls"
   ],
   "labels": [],
   "kind": "news",
   "sum_pending": false,
-  "dup_of": "f5f06b8327"
+  "dup_of": "ec39215cf4"
  },
  {
   "id": "b80521a866",
@@ -1041,12 +1101,12 @@
   "source_type": "reporting",
   "status": "duplicate",
   "reasons": [
-   "same story as: Ohio Turnpike says 387 ‘rogue’ trucking companies owe nearly $6.6 million in unpaid tolls"
+   "same story as: Ohio Turnpike recovers $1.1 million in unpaid trucking tolls"
   ],
   "labels": [],
   "kind": "news",
   "sum_pending": false,
-  "dup_of": "f5f06b8327"
+  "dup_of": "ec39215cf4"
  },
  {
   "id": "0054cab9a9",
@@ -1464,12 +1524,12 @@
   "source_type": "reporting",
   "status": "duplicate",
   "reasons": [
-   "same story as: Ohio Turnpike says 387 ‘rogue’ trucking companies owe nearly $6.6 million in unpaid tolls"
+   "same story as: Ohio Turnpike recovers $1.1 million in unpaid trucking tolls"
   ],
   "labels": [],
   "kind": "news",
   "sum_pending": false,
-  "dup_of": "f5f06b8327"
+  "dup_of": "ec39215cf4"
  },
  {
   "id": "3ff148dd1c",
@@ -1568,12 +1628,12 @@
   "source_type": "reporting",
   "status": "duplicate",
   "reasons": [
-   "same story as: Ohio Turnpike says 387 ‘rogue’ trucking companies owe nearly $6.6 million in unpaid tolls"
+   "same story as: Ohio Turnpike recovers $1.1 million in unpaid trucking tolls"
   ],
   "labels": [],
   "kind": "news",
   "sum_pending": false,
-  "dup_of": "f5f06b8327"
+  "dup_of": "ec39215cf4"
  },
  {
   "id": "59aa896c37",
@@ -2896,12 +2956,12 @@
   "source_type": "reporting",
   "status": "duplicate",
   "reasons": [
-   "same story as: Ohio Turnpike says 387 ‘rogue’ trucking companies owe nearly $6.6 million in unpaid tolls"
+   "same story as: Ohio Turnpike recovers $1.1 million in unpaid trucking tolls"
   ],
   "labels": [],
   "kind": "news",
   "sum_pending": false,
-  "dup_of": "f5f06b8327"
+  "dup_of": "ec39215cf4"
  },
  {
   "id": "0dc0cc0f4e",
@@ -7891,12 +7951,12 @@
   "source_type": "reporting",
   "status": "duplicate",
   "reasons": [
-   "same story as: Ohio Turnpike says 387 ‘rogue’ trucking companies owe nearly $6.6 million in unpaid tolls"
+   "same story as: Ohio Turnpike recovers $1.1 million in unpaid trucking tolls"
   ],
   "labels": [],
   "kind": "news",
   "sum_pending": false,
-  "dup_of": "f5f06b8327"
+  "dup_of": "ec39215cf4"
  },
  {
   "id": "f59efc297d",
@@ -8040,8 +8100,10 @@
   "ai": false,
   "lang": "en",
   "source_type": "reporting",
-  "status": "ok",
-  "reasons": [],
+  "status": "duplicate",
+  "reasons": [
+   "same story as: Ohio Turnpike recovers $1.1 million in unpaid trucking tolls"
+  ],
   "labels": [],
   "kind": "news",
   "sum_pending": false,
@@ -8079,7 +8141,8 @@
   ],
   "sum_problems": [],
   "ai_category": "other",
-  "ai_importance": 45
+  "ai_importance": 45,
+  "dup_of": "ec39215cf4"
  },
  {
   "id": "d5b3f68341",
@@ -8133,7 +8196,7 @@
   "source_type": "reporting",
   "status": "duplicate",
   "reasons": [
-   "same story as: Ohio Turnpike says 387 ‘rogue’ trucking companies owe nearly $6.6 million in unpaid tolls"
+   "same story as: Ohio Turnpike recovers $1.1 million in unpaid trucking tolls"
   ],
   "labels": [],
   "kind": "news",
@@ -8143,7 +8206,7 @@
   "source_note": "paywalled: excerpt only · 17 words",
   "sum_done": true,
   "sum_status": "excerpt too short to summarize",
-  "dup_of": "f5f06b8327"
+  "dup_of": "ec39215cf4"
  },
  {
   "id": "49fce89395",
