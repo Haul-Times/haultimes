@@ -8098,7 +8098,8 @@
   "15eb06b536": "skipped|importance 55 is below this platform's threshold (65)",
   "f65b7a216e": "skipped|minor item (announcement) or low-quality source",
   "bc1582e046": "skipped|importance 57 is below this platform's threshold (65)",
-  "3568ed958c": "skipped|importance 50 is below this platform's threshold (65)"
+  "3568ed958c": "skipped|importance 50 is below this platform's threshold (65)",
+  "f9a49036d1": "skipped|importance 55 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -16591,6 +16592,13 @@
    "title": "Downturn sheds light on fraud stalking the trucking industry, experts say",
    "action": "skipped",
    "reason": "importance 50 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-03T16:11:39.881753+00:00",
+   "story_id": "f9a49036d1",
+   "title": "Old Dominion extends positive LTL tonnage streak to 3 months",
+   "action": "skipped",
+   "reason": "importance 55 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
