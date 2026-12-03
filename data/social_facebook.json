@@ -6708,6 +6708,34 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "0faf796450": {
+   "story_id": "0faf796450",
+   "title": "Why Trucking Capacity Is Breaking Right Now",
+   "url_key": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNekd3WGxJSVNhWFA0VzVnejAtMHAwdGswcTlzd2JnNkFIS0VKRmN6UF9iSEVMbG03WlIycEVlMWZtYm5wdzhSZzdmcHYyVklZMGFkWkFyM1RWQ1YzTjZLS090c2RTWGhHR1ZEaE1pTjUxM2QwVFR5RmpyVDNrQ2tOazIwYw",
+   "category": "rates",
+   "source": "FreightWaves",
+   "dest": "https://haultimes.com/story/why-trucking-capacity-is-breaking-right-now-0faf796450/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=0faf796450",
+   "caption": "Why Trucking Capacity Is Breaking Right Now.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #Freight #FreightMarket #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-03T20:31:36.845270+00:00",
+   "published": "2026-12-03T20:18:05+00:00",
+   "score": 67,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Why Trucking Capacity Is Breaking Right Now | HaulTimes",
+    "og:description": "Reported by FreightWaves. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/988148d472.png",
+    "og:url": "https://haultimes.com/story/why-trucking-capacity-is-breaking-right-now-0faf796450/"
+   },
+   "reason": "importance 67 (threshold 65), Rates & Market, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -8368,7 +8396,9 @@
   "6e10348a55": "skipped|importance 55 is below this platform's threshold (65)",
   "51c757d19b": "queued|importance 73 (threshold 65), Rates & Market, trade publication",
   "d50fd64136": "skipped|importance 56 is below this platform's threshold (65)",
-  "4dc3fed8ac": "skipped|importance 45 is below this platform's threshold (65)"
+  "4dc3fed8ac": "skipped|importance 45 is below this platform's threshold (65)",
+  "0faf796450": "queued|importance 67 (threshold 65), Rates & Market, trade publication",
+  "56c9ba85b4": "skipped|importance 51 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -17015,6 +17045,20 @@
    "title": "Truck Centers Raise $100,000 for Truckers for Tots",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-03T20:31:36.845270+00:00",
+   "story_id": "0faf796450",
+   "title": "Why Trucking Capacity Is Breaking Right Now",
+   "action": "queued",
+   "reason": "importance 67 (threshold 65), Rates & Market, trade publication"
+  },
+  {
+   "at": "2026-12-03T20:31:36.845270+00:00",
+   "story_id": "56c9ba85b4",
+   "title": "Trump Administration Targets Immigrant Truckers. What Crash Data Shows",
+   "action": "skipped",
+   "reason": "importance 51 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
