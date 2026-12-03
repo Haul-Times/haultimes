@@ -8367,7 +8367,8 @@
   "0a2fd54e84": "skipped|importance 61 is below this platform's threshold (65)",
   "6e10348a55": "skipped|importance 55 is below this platform's threshold (65)",
   "51c757d19b": "queued|importance 73 (threshold 65), Rates & Market, trade publication",
-  "d50fd64136": "skipped|importance 56 is below this platform's threshold (65)"
+  "d50fd64136": "skipped|importance 56 is below this platform's threshold (65)",
+  "4dc3fed8ac": "skipped|importance 45 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -17007,6 +17008,13 @@
    "title": "UPS CEO Says Early Holiday Package Volumes At or Above Retailer Forecasts",
    "action": "skipped",
    "reason": "importance 56 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-03T20:11:44.525143+00:00",
+   "story_id": "4dc3fed8ac",
+   "title": "Truck Centers Raise $100,000 for Truckers for Tots",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
