@@ -1,5 +1,37 @@
 [
  {
+  "id": "a119d64616",
+  "slug": "ata-adds-truck-parking-club-as-corporate-partner-a119d64616",
+  "title": "ATA Adds Truck Parking Club as Corporate Partner",
+  "orig_title": "ATA Adds Truck Parking Club as Corporate Partner",
+  "summary": "",
+  "why": "",
+  "category": "drivers",
+  "region": "",
+  "importance": 35,
+  "source": "Wisevoter",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMWZyZlMzZnVtb3owanJ6dnQwZmkwaGZFWnA0NmZIYlRkRHRaVmZLNDhVcjdESHBXLUUwYlVhS0p6UERQMWQtNU05TFNtZ1NXX3VaTzlmRy03VXBwbU9VdmRkWTFZS2puUFAtZDFRVXloRUdCTU9QdmFHT24zU2pqb3pkZ195YjhZQ2g5a3ZRWmY?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMWZyZlMzZnVtb3owanJ6dnQwZmkwaGZFWnA0NmZIYlRkRHRaVmZLNDhVcjdESHBXLUUwYlVhS0p6UERQMWQtNU05TFNtZ1NXX3VaTzlmRy03VXBwbU9VdmRkWTFZS2puUFAtZDFRVXloRUdCTU9QdmFHT24zU2pqb3pkZ195YjhZQ2g5a3ZRWmY",
+  "snippet": "ATA Adds Truck Parking Club as Corporate Partner Wisevoter",
+  "published": "2026-12-03T21:19:58+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-03T21:31:13.931510+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "duplicate",
+  "reasons": [
+   "same story as: ATA brings Truck Parking Club’s 8,000 locations to fleets"
+  ],
+  "labels": [
+   "Company announcement"
+  ],
+  "kind": "announcement",
+  "sum_pending": false,
+  "dup_of": "0af0027050"
+ },
+ {
   "id": "c24eaa40f4",
   "slug": "media-release-vision-nsw-ses-fleet-expansion-and-warehouse-upgrades-en-c24eaa40f4",
   "title": "Media Release & Vision: NSW SES FLEET EXPANSION AND WAREHOUSE UPGRADES ENHANCE ASSET AND EQUIPMENT DEPLOYABILITY – News Hub",
@@ -24,7 +56,10 @@
   "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": true
+  "sum_pending": true,
+  "sum_tries": 1,
+  "pub_url": "https://newshub.medianet.com.au/2026/12/media-release-vision-nsw-ses-fleet-expansion-and-warehouse-upgrades-enhance-asset-and-equipment-deployability/185409/",
+  "source_note": "ok · 757 words"
  },
  {
   "id": "0af0027050",
@@ -414,6 +449,36 @@
   "labels": [],
   "kind": "rejected",
   "sum_pending": false
+ },
+ {
+  "id": "714f5218c5",
+  "slug": "old-dominion-s-mid-q4-ltl-operating-metrics-earns-upgrade-at-bofa-secu-714f5218c5",
+  "title": "Old Dominion's mid-Q4 LTL operating metrics earns upgrade at BofA Securities",
+  "orig_title": "Old Dominion's mid-Q4 LTL operating metrics earns upgrade at BofA Securities",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 45,
+  "source": "TradingView",
+  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdEl0Wk9wV1ZYOXJYWGJnSG5tWEJCREFtVHFqN0ZkeGxYQ0JMYVFlZE1FYWFaaG8ySDd2emdHeEhyY3l5eThPQ2hQbmFyNm1pNUV4Q084bXFORTVGVTRIOHpVYXhDZ3hHSFAweGRuaDBXVTZOZlZjak1sT1BhQ1pLSFVTNGRDbW15bnZHN2lEVzlra25nSXk3ZXpzdHdkc2wwd2JVNjU4aThZWXRya0tIZ3I3VFZJellITTZhVUxIRFJuemgyM1JXVTZreFVQWmQxYTZZcXF3?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdEl0Wk9wV1ZYOXJYWGJnSG5tWEJCREFtVHFqN0ZkeGxYQ0JMYVFlZE1FYWFaaG8ySDd2emdHeEhyY3l5eThPQ2hQbmFyNm1pNUV4Q084bXFORTVGVTRIOHpVYXhDZ3hHSFAweGRuaDBXVTZOZlZjak1sT1BhQ1pLSFVTNGRDbW15bnZHN2lEVzlra25nSXk3ZXpzdHdkc2wwd2JVNjU4aThZWXRya0tIZ3I3VFZJellITTZhVUxIRFJuemgyM1JXVTZreFVQWmQxYTZZcXF3",
+  "snippet": "Old Dominion's mid-Q4 LTL operating metrics earns upgrade at BofA Securities TradingView",
+  "published": "2026-12-03T19:09:12+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-03T21:31:13.931510+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "duplicate",
+  "reasons": [
+   "same story as: Old Dominion extends positive LTL tonnage streak to 3 months"
+  ],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": false,
+  "dup_of": "f9a49036d1"
  },
  {
   "id": "51c757d19b",
@@ -2257,7 +2322,7 @@
   "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": true,
+  "sum_pending": false,
   "sum_tries": 3,
   "pub_url": "https://www.newsnationnow.com/us-news/immigration/dhs-sanctuary-cdl-arrests/amp/",
   "source_note": "ok · 769 words"
