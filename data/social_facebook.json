@@ -6519,14 +6519,14 @@
    "source": "TheTrucker.com",
    "dest": "https://haultimes.com/story/ftr-preliminary-north-american-class-8-net-orders-surge-in-november-adb8f89721/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=adb8f89721",
    "caption": "FTR: Preliminary North American Class 8 net orders surge in November.\n\nReported by TheTrucker. The link has the details and the original article.\n\n#Trucking #TruckingEquipment #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-03T16:41:26.338909+00:00",
    "published": "2026-12-03T16:38:25+00:00",
    "score": 70,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122115817167544428",
+   "posted_at": "2026-12-03T17:42:03.598335+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "FTR: Preliminary North American Class 8 net orders surge in November | HaulTimes",
@@ -6537,7 +6537,9 @@
    "reason": "importance 70 (threshold 65), Industry, established outlet",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-03T17:42:03.598335+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122115817167544428"
   },
   "1cb558b191": {
    "story_id": "1cb558b191",
@@ -6619,6 +6621,34 @@
     "og:url": "https://haultimes.com/story/dhs-dot-remove-5-188-illegal-cdls-in-trucking-safety-crackdown-47c8434f2a/"
    },
    "reason": "importance 67 (threshold 65), Regulations, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "4e38132a1b": {
+   "story_id": "4e38132a1b",
+   "title": "CDL arrests top 5,100 as feds ramp up trucking enforcement",
+   "url_key": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOR3I0LXpQanZOUDhrQ2lNdlVkdDMyUzhJZktOTWctTVEtOVZuYTFmUmxOWC0yMlB0RWJqejF3d25sb3pmU25XZkhGS3lhTWw4YkpXeURCVm9JOUd3aDZTOWZyX1pQWE5HbUNQV0dzdTZfR0FKOXc3X2sxY2lqWnVKSjdwaE9LMjJ4NnU0MmdoMDllSDBrWlE",
+   "category": "other",
+   "source": "FreightWaves",
+   "dest": "https://haultimes.com/story/cdl-arrests-top-5-100-as-feds-ramp-up-trucking-enforcement-4e38132a1b/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=4e38132a1b",
+   "caption": "CDL arrests top 5,100 as feds ramp up trucking enforcement.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-03T17:42:03.598335+00:00",
+   "published": "2026-12-03T17:24:20+00:00",
+   "score": 67,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "CDL arrests top 5,100 as feds ramp up trucking enforcement | HaulTimes",
+    "og:description": "Reported by FreightWaves. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/15176cd724.png",
+    "og:url": "https://haultimes.com/story/cdl-arrests-top-5-100-as-feds-ramp-up-trucking-enforcement-4e38132a1b/"
+   },
+   "reason": "importance 67 (threshold 65), Industry, trade publication",
    "breaking": null,
    "edited": false,
    "wait_summary": false
@@ -7226,6 +7256,10 @@
   {
    "at": "2026-12-03T16:51:43.565643+00:00",
    "msg": "posted a792aa90d4"
+  },
+  {
+   "at": "2026-12-03T17:42:03.598335+00:00",
+   "msg": "posted adb8f89721"
   }
  ],
  "decided": {
@@ -8257,10 +8291,11 @@
   "587df9fe5b": "skipped|importance 45 is below this platform's threshold (65)",
   "fa8b289d1b": "skipped|importance 45 is below this platform's threshold (65)",
   "a792aa90d4": "posted|importance 75 (threshold 65), Regulations, trade publication; waited 10 min in queue",
-  "adb8f89721": "queued|importance 70 (threshold 65), Industry, established outlet",
+  "adb8f89721": "posted|importance 70 (threshold 65), Industry, established outlet; waited 60 min in queue",
   "1cb558b191": "queued|importance 67 (threshold 65), Regulations, trade publication",
   "e0a78d2058": "queued|importance 67 (threshold 65), Cross-Border, trade publication",
-  "47c8434f2a": "queued|importance 67 (threshold 65), Regulations, trade publication"
+  "47c8434f2a": "queued|importance 67 (threshold 65), Regulations, trade publication",
+  "4e38132a1b": "queued|importance 67 (threshold 65), Industry, trade publication"
  },
  "decisions": [
   {
@@ -16816,6 +16851,20 @@
    "title": "DHS & DOT Remove 5,188 Illegal CDLs in Trucking Safety Crackdown",
    "action": "queued",
    "reason": "importance 67 (threshold 65), Regulations, trade publication"
+  },
+  {
+   "at": "2026-12-03T17:42:03.598335+00:00",
+   "story_id": "4e38132a1b",
+   "title": "CDL arrests top 5,100 as feds ramp up trucking enforcement",
+   "action": "queued",
+   "reason": "importance 67 (threshold 65), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-03T17:42:03.598335+00:00",
+   "story_id": "adb8f89721",
+   "title": "FTR: Preliminary North American Class 8 net orders surge in November",
+   "action": "posted",
+   "reason": "importance 70 (threshold 65), Industry, established outlet; waited 60 min in queue"
   }
  ],
  "visibility": {
