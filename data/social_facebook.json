@@ -6472,6 +6472,62 @@
     "created": "2026-12-03T15:01:40+0000",
     "at": "2026-12-03T15:11:28.613812+00:00"
    }
+  },
+  "a792aa90d4": {
+   "story_id": "a792aa90d4",
+   "title": "Court upholds truck driver’s work permit refusal over English proficiency",
+   "url_key": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdlpicENtZXI1c3JzTm9qM0NHSFpOcWE4a1lvWGlWWDl0WWFKeDFWenRZUUUycW5KR3RHV1VFaUJiWC1uOW9OVmIxQXpyZUpiZk1hVXIxVVBVbVJpNnU3aGpZclNEYmdHVUZMSzhqVTFPcWx1dEFxRXRoUUNNYXBjTURCQllXUDVXeGl5QTBWcW5wbFhvNFdRWnFaWUNpRVFHNGplczlycENsQ0VzZEZ4ckd6azFhTzEtTVp2M0pIQ2NTc1FO",
+   "category": "regs",
+   "source": "Truck News",
+   "dest": "https://haultimes.com/story/court-upholds-truck-driver-s-work-permit-refusal-over-english-proficie-a792aa90d4/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=a792aa90d4",
+   "caption": "Court upholds truck driver’s work permit refusal over English proficiency.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckDrivers #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-03T16:41:26.338909+00:00",
+   "published": "2026-12-03T16:30:09+00:00",
+   "score": 75,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Court upholds truck driver’s work permit refusal over English proficiency | HaulTimes",
+    "og:description": "Reported by Truck News. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/c5fd7568ed.png",
+    "og:url": "https://haultimes.com/story/court-upholds-truck-driver-s-work-permit-refusal-over-english-proficie-a792aa90d4/"
+   },
+   "reason": "importance 75 (threshold 65), Regulations, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "adb8f89721": {
+   "story_id": "adb8f89721",
+   "title": "FTR: Preliminary North American Class 8 net orders surge in November",
+   "url_key": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPd0hldnA5dldjOER0dXNtRmtBTHR0ai1rR0tSa2tLeTBWdE40bWZyTHk4TUt5SUxSLVN0M0Fqa0tmaVBVMnpRNEJVSEpMM2dfR01jRk1xbU9XRUxzV2ZRLTl3TUV2c0VwTkc3LW1pY2lraXFwN3JMMXNYQ29LX2hfcjBuRFlLejE4bG0yVl9YU1JXOXFUYkdfRDVfSmV6N2I4NVFiREZLWFZBZDJxRkxIa1p3THBXTWIt",
+   "category": "other",
+   "source": "TheTrucker.com",
+   "dest": "https://haultimes.com/story/ftr-preliminary-north-american-class-8-net-orders-surge-in-november-adb8f89721/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=adb8f89721",
+   "caption": "FTR: Preliminary North American Class 8 net orders surge in November.\n\nReported by TheTrucker. The link has the details and the original article.\n\n#Trucking #TruckingEquipment #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-03T16:41:26.338909+00:00",
+   "published": "2026-12-03T16:38:25+00:00",
+   "score": 70,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "FTR: Preliminary North American Class 8 net orders surge in November | HaulTimes",
+    "og:description": "Reported by TheTrucker.com. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/2f0d2dd097.png",
+    "og:url": "https://haultimes.com/story/ftr-preliminary-north-american-class-8-net-orders-surge-in-november-adb8f89721/"
+   },
+   "reason": "importance 70 (threshold 65), Industry, established outlet",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": true
   }
  },
  "paused": null,
@@ -8101,7 +8157,9 @@
   "3568ed958c": "skipped|importance 50 is below this platform's threshold (65)",
   "f9a49036d1": "skipped|importance 55 is below this platform's threshold (65)",
   "587df9fe5b": "skipped|importance 45 is below this platform's threshold (65)",
-  "fa8b289d1b": "skipped|importance 45 is below this platform's threshold (65)"
+  "fa8b289d1b": "skipped|importance 45 is below this platform's threshold (65)",
+  "a792aa90d4": "queued|importance 75 (threshold 65), Regulations, trade publication",
+  "adb8f89721": "queued|importance 70 (threshold 65), Industry, established outlet"
  },
  "decisions": [
   {
@@ -16615,6 +16673,20 @@
    "title": "Truck Drivers Shut Adamawa Highway Over Alleged Police Assault",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-03T16:41:26.338909+00:00",
+   "story_id": "a792aa90d4",
+   "title": "Court upholds truck driver’s work permit refusal over English proficiency",
+   "action": "queued",
+   "reason": "importance 75 (threshold 65), Regulations, trade publication"
+  },
+  {
+   "at": "2026-12-03T16:41:26.338909+00:00",
+   "story_id": "adb8f89721",
+   "title": "FTR: Preliminary North American Class 8 net orders surge in November",
+   "action": "queued",
+   "reason": "importance 70 (threshold 65), Industry, established outlet"
   }
  ],
  "visibility": {
