@@ -8040,7 +8040,8 @@
   "8b694f227b": "skipped|importance 55 is below this platform's threshold (65)",
   "9b88bdf9a4": "skipped|importance 55 is below this platform's threshold (65)",
   "a5f7b5f40e": "skipped|minor item (announcement) or low-quality source",
-  "3d194ef5f2": "skipped|importance 55 is below this platform's threshold (65)"
+  "3d194ef5f2": "skipped|importance 55 is below this platform's threshold (65)",
+  "9478261328": "skipped|importance 55 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -16440,6 +16441,13 @@
    "at": "2026-12-03T14:01:26.723765+00:00",
    "story_id": "3d194ef5f2",
    "title": "Women in Transportation: What women bring to the table",
+   "action": "skipped",
+   "reason": "importance 55 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-03T14:21:33.281899+00:00",
+   "story_id": "9478261328",
+   "title": "UPS worker admitted stealing $46K in Pokémon cards, affidavit says",
    "action": "skipped",
    "reason": "importance 55 is below this platform's threshold (65)"
   }
