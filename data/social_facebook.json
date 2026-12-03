@@ -7928,7 +7928,8 @@
   "f0d81903b3": "skipped|no longer on the site",
   "7e471086db": "queued|importance 75 (threshold 65), Regulations, trade publication",
   "4d78b542cc": "skipped|minor item (incident) or low-quality source",
-  "31c7539dd8": "skipped|minor item (news) or low-quality source"
+  "31c7539dd8": "skipped|minor item (news) or low-quality source",
+  "58179dfb11": "skipped|minor item (news) or low-quality source"
  },
  "decisions": [
   {
@@ -16181,6 +16182,13 @@
    "at": "2026-12-03T00:51:28.417195+00:00",
    "story_id": "31c7539dd8",
    "title": "Do You Know Which DOT Rules Apply To Your Fleet?",
+   "action": "skipped",
+   "reason": "minor item (news) or low-quality source"
+  },
+  {
+   "at": "2026-12-03T02:21:53.093744+00:00",
+   "story_id": "58179dfb11",
+   "title": "Truck driver who lost two wheels on highway treats himself to a nap before calling police to turn himself in",
    "action": "skipped",
    "reason": "minor item (news) or low-quality source"
   }

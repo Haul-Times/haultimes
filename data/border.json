@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T02:11:12.786829+00:00",
+ "updated": "2026-12-03T02:21:15.463506+00:00",
  "hour_now": 21,
  "have_us": true,
  "have_ca": true,
@@ -71,7 +71,7 @@
      22,
      26,
      31,
-     29,
+     28,
      25,
      21
     ]
@@ -235,11 +235,11 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 32,
+    "wait": 45,
     "fast_wait": null,
     "lanes": "4",
     "status": "delay",
-    "updated": "At 9:00 pm EST",
+    "updated": "At 9:07 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -270,7 +270,7 @@
      1,
      2,
      7,
-     10,
+     12,
      17,
      8
     ],
@@ -296,7 +296,7 @@
      8,
      17,
      13,
-     11,
+     12,
      4,
      5
     ]
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 9:00 pm EST",
+    "updated": "At 9:07 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -371,7 +371,7 @@
      8,
      22,
      22,
-     24,
+     22,
      26,
      23
     ]
@@ -539,7 +539,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 7:00 pm EST",
+    "updated": "At 10:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -695,7 +695,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-02 19:15 EST"
+    "updated": "2026-12-02 21:14 EST"
    },
    "usual": {
     "south": [
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "21:09:46",
+    "updated": "21:19:47",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1095,7 +1095,7 @@
      3,
      2,
      0,
-     1,
+     3,
      0,
      0
     ],
@@ -1121,7 +1121,7 @@
      0,
      0,
      3,
-     6,
+     5,
      2,
      8
     ]
@@ -1211,9 +1211,9 @@
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 40,
-    "status": "40 minutes",
-    "updated": "2026-12-02 19:20 MDT"
+    "wait": 0,
+    "status": "No Delay",
+    "updated": "2026-12-02 20:09 MDT"
    },
    "usual": {
     "south": [
@@ -1238,7 +1238,7 @@
      6,
      14,
      16,
-     27,
+     26,
      25,
      7
     ],

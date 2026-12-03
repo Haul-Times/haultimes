@@ -3177,6 +3177,72 @@
   "sum_pending": false
  },
  {
+  "id": "58179dfb11",
+  "slug": "truck-driver-who-lost-two-wheels-on-highway-treats-himself-to-a-nap-be-58179dfb11",
+  "title": "Truck driver who lost two wheels on highway treats himself to a nap before calling police to turn himself in",
+  "orig_title": "Truck driver who lost two wheels on highway treats himself to a nap before calling police to turn himself in",
+  "summary": "A truck driver in Ottawa lost two wheels from his tractor-trailer on Highway 417 just before 6 a.m. on Tuesday, December 1, according to CTV News. One wheel crossed the median into westbound lanes and struck three vehicles, seriously injuring one driver, and six vehicles in total crashed. OPP Const. Michael Fathi said the 54-year-old driver pulled over briefly, then left, and later parked and napped before contacting police about seven hours after the incident. Ministry of Transportation inspectors found that two drive wheels had separated from the rear axle. The driver faces charges of failing to remain and operating an unsafe vehicle, and the company faces unspecified charges. No details on possible impairment have been released.",
+  "why": "",
+  "category": "other",
+  "region": "Canada",
+  "importance": 30,
+  "source": "NewsBreak: Local News & Alerts",
+  "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNSDhqS2t4Y0dwTXRlNGRYaW92ckM2d0hKYUI1czVULWxuR2dNS0R2VkVWV1IydXc1bkVNY0c4M3B0TTJ4LXo5SUY2bHJHVjR0eTVLaEk5cmdIV2l4OVlRTm9RZ05QVlZmQk9MOW92R2xwV0Fzd0xNSWtmQUZSZVNtTGhvNXNDSDBUcTR5TmFiMEZjQXZETzUtV2pzVno2cGZ6Mzkyc3l3YXd1TjlxTlRabVY2dmVpRk9TeFNCRU01Nm1wQjNDV0IweXZwZDQ2dm1hek9pRW4xVFNialBHMjVOX094SThDTmJVdjNack9tR1hwQzdnN0Vj?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNSDhqS2t4Y0dwTXRlNGRYaW92ckM2d0hKYUI1czVULWxuR2dNS0R2VkVWV1IydXc1bkVNY0c4M3B0TTJ4LXo5SUY2bHJHVjR0eTVLaEk5cmdIV2l4OVlRTm9RZ05QVlZmQk9MOW92R2xwV0Fzd0xNSWtmQUZSZVNtTGhvNXNDSDBUcTR5TmFiMEZjQXZETzUtV2pzVno2cGZ6Mzkyc3l3YXd1TjlxTlRabVY2dmVpRk9TeFNCRU01Nm1wQjNDV0IweXZwZDQ2dm1hek9pRW4xVFNialBHMjVOX094SThDTmJVdjNack9tR1hwQzdnN0Vj",
+  "snippet": "Truck driver who lost two wheels on highway treats himself to a nap before calling police to turn himself in NewsBreak: Local News & Alerts",
+  "published": "2026-12-02T16:16:37+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-03T02:21:15.704667+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "ok",
+  "reasons": [],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": false,
+  "sum_tries": 1,
+  "pub_url": "https://www.newsbreak.com/cdllife-2245284/5043315042778-truck-driver-who-lost-two-wheels-on-highway-treats-himself-to-a-nap-before-calling-police-to-turn-himself-in",
+  "source_note": "ok · 278 words",
+  "sum_done": true,
+  "sum_status": "published",
+  "source_fp": "9870c1d951aeba06",
+  "source_scope": "full_article",
+  "sum_at": "2026-12-03T02:21:15.704667+00:00",
+  "sum_version": 1,
+  "sum_model": "claude-haiku-5-5",
+  "sum_evidence": [
+   {
+    "sentence": "1",
+    "quote": "two wheels came off and crossed the center median"
+   },
+   {
+    "sentence": "2",
+    "quote": "struck three vehicles, causing injuries to one driver"
+   },
+   {
+    "sentence": "3",
+    "quote": "The 54-year-old unnamed truck driver then pulled over briefly"
+   },
+   {
+    "sentence": "4",
+    "quote": "two drive wheels had separated from the truck's rear axle"
+   },
+   {
+    "sentence": "5",
+    "quote": "The driver will be charged with failing to remain and operating an unsafe vehicle"
+   },
+   {
+    "sentence": "6",
+    "quote": "No further information, including any details on potential impairment"
+   }
+  ],
+  "sum_problems": [],
+  "ai_category": "equip",
+  "ai_importance": 70
+ },
+ {
   "id": "9975b82110",
   "slug": "cbsa-launches-new-operational-vessel-in-saint-john-new-brunswick-9975b82110",
   "title": "CBSA launches new operational vessel in Saint John, New Brunswick",
