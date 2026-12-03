@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T08:11:02.679909+00:00",
+ "updated": "2026-12-03T08:21:10.678480+00:00",
  "hour_now": 3,
  "have_us": true,
  "have_ca": true,
@@ -10,11 +10,11 @@
    "ports": "Detroit, MI ↔ Windsor, ON",
    "region": "on-mi",
    "south": {
-    "wait": 60,
+    "wait": 75,
     "fast_wait": null,
     "lanes": "3",
     "status": "delay",
-    "updated": "At 2:00 am EST",
+    "updated": "At 3:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -27,7 +27,7 @@
      26,
      25,
      21,
-     16,
+     20,
      16,
      15,
      6,
@@ -53,7 +53,7 @@
      17,
      14,
      12,
-     10,
+     9,
      4,
      0,
      0,
@@ -239,7 +239,7 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 2:57 am EST",
+    "updated": "At 3:07 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 2:57 am EST",
+    "updated": "At 3:07 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -385,11 +385,11 @@
    "ports": "Alexandria Bay, NY ↔ Lansdowne, ON",
    "region": "on-ny",
    "south": {
-    "wait": null,
+    "wait": 10,
     "fast_wait": null,
-    "lanes": "",
-    "status": "Update Pending",
-    "updated": "03:05:21",
+    "lanes": "1",
+    "status": "delay",
+    "updated": "At 5:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -402,7 +402,7 @@
      0,
      null,
      null,
-     0,
+     1,
      0,
      3,
      5,
@@ -451,7 +451,7 @@
      0
     ]
    },
-   "best_south": "Usually fastest around 3 AM",
+   "best_south": "Usually fastest around 4 AM",
    "best_north": "Usually fastest around 12 AM"
   },
   {
@@ -464,7 +464,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 4:00 am EST",
+    "updated": "At 5:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -614,7 +614,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 3:00 am CST",
+    "updated": "At 4:00 am CST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -689,7 +689,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "03:05:21",
+    "updated": "03:20:22",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "03:05:21",
+    "updated": "03:20:22",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1207,7 +1207,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At Midnight MST",
+    "updated": "At 1:00 am MST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1282,7 +1282,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "00:05:21",
+    "updated": "00:20:22",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1321,7 +1321,7 @@
      7,
      6,
      7,
-     10,
+     9,
      8,
      8,
      7,
@@ -1353,11 +1353,11 @@
    "ports": "Sumas, WA ↔ Abbotsford, BC",
    "region": "bc",
    "south": {
-    "wait": null,
+    "wait": 0,
     "fast_wait": null,
-    "lanes": "",
-    "status": "Update Pending",
-    "updated": "00:05:21",
+    "lanes": "1",
+    "status": "no delay",
+    "updated": "At 2:00 am PST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1457,8 +1457,8 @@
    },
    {
     "name": "Detroit Gordie Howe International Bridge",
-    "wait": 30,
-    "status": "delay"
+    "wait": 0,
+    "status": "no delay"
    },
    {
     "name": "Detroit Windsor Tunnel",
