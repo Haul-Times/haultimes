@@ -8070,7 +8070,10 @@
   "a5f7b5f40e": "skipped|minor item (announcement) or low-quality source",
   "3d194ef5f2": "skipped|importance 55 is below this platform's threshold (65)",
   "9478261328": "skipped|importance 55 is below this platform's threshold (65)",
-  "1d157cf0c8": "queued|importance 66 (threshold 65), Industry, trade publication"
+  "1d157cf0c8": "queued|importance 66 (threshold 65), Industry, trade publication",
+  "7d28586a34": "skipped|importance 62 is below this platform's threshold (65)",
+  "053d41d45d": "skipped|importance 55 is below this platform's threshold (65)",
+  "b47e29a45b": "skipped|importance 50 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -16486,6 +16489,27 @@
    "title": "US rail freight climbs 6.6% in latest week as intermodal surges 10%",
    "action": "queued",
    "reason": "importance 66 (threshold 65), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-03T14:51:25.275078+00:00",
+   "story_id": "7d28586a34",
+   "title": "FMCSA Removes 133 ELD Devices From Approved List as US Trucking Industry Faces New Pressure",
+   "action": "skipped",
+   "reason": "importance 62 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-03T14:51:25.275078+00:00",
+   "story_id": "053d41d45d",
+   "title": "Global shipping carbon tax in jeopardy as London talks stall",
+   "action": "skipped",
+   "reason": "importance 55 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-03T14:51:25.275078+00:00",
+   "story_id": "b47e29a45b",
+   "title": "Silver Elephant Commences Trucking of 1,232 Tonnes to Toll Mill; Fourth Silver Concentrate Sale Expected in December 2026",
+   "action": "skipped",
+   "reason": "importance 50 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
