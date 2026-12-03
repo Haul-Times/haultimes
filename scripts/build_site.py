@@ -72,6 +72,11 @@ def when(s):
     return datetime.fromisoformat(s["published"])
 
 
+def w8601(dt):
+    """W3C date-time for sitemaps, in UTC to the second (2026-12-03T19:40:00+00:00)."""
+    return dt.astimezone(timezone.utc).replace(microsecond=0).isoformat()
+
+
 def hours_old(s):
     return (NOW - when(s)).total_seconds() / 3600
 
@@ -807,11 +812,22 @@ def build_feeds(stories):
     for day, items in by_day.items():
         fb += sorted(items, key=lambda x: x["importance"], reverse=True)[:per_day]
     rss(sorted(fb, key=when, reverse=True), "facebook.xml", CFG["site_name"], social=True)
-    urls = ["/", "/border-wait-times/", "/freight-market/", "/about/", "/contact/", "/terms/"] + ["/topic/%s/" % v[1] for v in CATEGORIES.values()] + [story_url(s) for s in newest if has_page(s) and has_summary(s)]
+    # Sitemap with dates: pages that change all day carry the build time, story pages their publication time.
+    live = ["/", "/border-wait-times/", "/freight-market/"] + ["/topic/%s/" % v[1] for v in CATEGORIES.values()]
+    entries = [(u, NOW) for u in live] + [(u, None) for u in ["/about/", "/contact/", "/terms/"]]
+    entries += [(story_url(s), when(s)) for s in newest if has_page(s) and has_summary(s)]
     sm = '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">%s</urlset>' % "".join(
-        "<url><loc>%s</loc></url>" % E(BASE + u) for u in urls)
+        "<url><loc>%s</loc>%s</url>" % (E(BASE + u), ("<lastmod>%s</lastmod>" % w8601(d)) if d else "") for u, d in entries)
     write("/sitemap.xml", sm)
-    write("/robots.txt", "User-agent: *\nAllow: /\nDisallow: /editor/\nDisallow: /out/\nDisallow: /admin\nDisallow: /api/\nSitemap: %s/sitemap.xml\n" % BASE)
+    # Google News sitemap: indexable story pages from the last 2 days (Google's limit), newest first, at most 1,000.
+    recent = [s for s in newest if has_page(s) and has_summary(s) and 0 <= hours_old(s) <= 48][:1000]
+    nsm = ('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+           'xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">%s</urlset>') % "".join(
+        "<url><loc>%s</loc><news:news><news:publication><news:name>%s</news:name><news:language>en</news:language>"
+        "</news:publication><news:publication_date>%s</news:publication_date><news:title>%s</news:title></news:news></url>" % (
+            E(BASE + story_url(s)), E(CFG["site_name"]), w8601(when(s)), E(s["title"])) for s in recent)
+    write("/news-sitemap.xml", nsm)
+    write("/robots.txt", "User-agent: *\nAllow: /\nDisallow: /editor/\nDisallow: /out/\nDisallow: /admin\nDisallow: /api/\nSitemap: %s/sitemap.xml\nSitemap: %s/news-sitemap.xml\n" % (BASE, BASE))
 
 
 def build_editor(stored):
