@@ -1,5 +1,34 @@
 [
  {
+  "id": "f7c0b9eb72",
+  "slug": "processors-plan-cold-storage-and-shipping-for-volume-volatility-f7c0b9eb72",
+  "title": "Processors plan cold storage and shipping for volume volatility",
+  "orig_title": "Processors plan cold storage and shipping for volume volatility",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "The National Provisioner",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMG10dUxmR1hPT2pBUk1sQmtIeEJObnVqLVVESW1Jbi03bUtWclA5Y1RjZEZDWUlsb0lhRDJlTFdOUWxpQjhqaG0tMUdpckVXeTdzMmlrdnFXcnRpTVN0WlNEYXNGRTNkZURMc2tKQlJLQWtTSFFNNmlCeURLV295NlVUbUtiaVdkS2tKVDNkQzhCbktkUzZ6cnVkY3hid29BTDdRd2k5Z1BUd1BPRFppSkx6bw?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMG10dUxmR1hPT2pBUk1sQmtIeEJObnVqLVVESW1Jbi03bUtWclA5Y1RjZEZDWUlsb0lhRDJlTFdOUWxpQjhqaG0tMUdpckVXeTdzMmlrdnFXcnRpTVN0WlNEYXNGRTNkZURMc2tKQlJLQWtTSFFNNmlCeURLV295NlVUbUtiaVdkS2tKVDNkQzhCbktkUzZ6cnVkY3hid29BTDdRd2k5Z1BUd1BPRFppSkx6bw",
+  "snippet": "Processors plan cold storage and shipping for volume volatility The National Provisioner",
+  "published": "2026-12-03T16:04:23+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-03T16:21:06.235079+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
   "id": "f9a49036d1",
   "slug": "old-dominion-extends-positive-ltl-tonnage-streak-to-3-months-f9a49036d1",
   "title": "Old Dominion extends positive LTL tonnage streak to 3 months",
@@ -24,7 +53,12 @@
   "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": true
+  "sum_pending": false,
+  "sum_tries": 1,
+  "pub_url": "https://www.freightwaves.com/news/old-dominion-extends-positive-ltl-tonnage-streak-to-3-months",
+  "source_note": "paywalled: excerpt only · 23 words",
+  "sum_done": true,
+  "sum_status": "excerpt too short to summarize"
  },
  {
   "id": "66a9ec27e5",
@@ -142,7 +176,7 @@
   "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": true,
+  "sum_pending": false,
   "sum_tries": 3,
   "pub_url": "https://www.carriermanagement.com/news/2026/12/03/294535.htm",
   "source_note": "ok · 685 words"
@@ -174,7 +208,11 @@
    "Company announcement"
   ],
   "kind": "announcement",
-  "sum_pending": true
+  "sum_pending": false,
+  "sum_tries": 1,
+  "source_note": "publisher refused (403)",
+  "sum_done": true,
+  "sum_status": "no source text (publisher refused (403))"
  },
  {
   "id": "15eb06b536",
@@ -324,7 +362,7 @@
   "labels": [],
   "kind": "news",
   "sum_pending": true,
-  "sum_tries": 2,
+  "sum_tries": 3,
   "pub_url": "https://thefilmverdict.com/mexican-director-david-pablos-on-truckers-love-and-sex/",
   "source_note": "ok · 640 words"
  },
@@ -383,7 +421,12 @@
   "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": true
+  "sum_pending": false,
+  "sum_tries": 1,
+  "pub_url": "https://www.thepost.co.nz/business/361127624/downturn-sheds-light-fraud-stalking-trucking-industry-experts-say",
+  "source_note": "no usable text",
+  "sum_done": true,
+  "sum_status": "no source text (no usable text)"
  },
  {
   "id": "ed8f5b7c11",
@@ -5018,6 +5061,35 @@
   "published": "2026-12-02T17:05:33+00:00",
   "date_known": true,
   "first_seen": "2026-12-02T23:11:06.955739+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
+  "id": "a3e3e7e56b",
+  "slug": "what-s-next-for-whistl-at-not-fit-for-purpose-astley-warehouse-centre-a3e3e7e56b",
+  "title": "What’s next for Whistl at ‘not fit for purpose’ Astley warehouse centre?",
+  "orig_title": "What’s next for Whistl at ‘not fit for purpose’ Astley warehouse centre?",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "Leigh Journal",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPU2R3X1JjQ0FxR3lTbWtsR3pVY2JJb2pjVWxkd0F1RVY3ZXlzRVcxYi1jcFZsbjJZa2R0SzBFOHZ6YlZYUFdlQ0IzYWdFeDFleEl1LVo5N1JJTGlDd3JJREFMQWhHdjlsR19sbTdvSmxnZFdXNGRlbVptbElvVUUwTjdxTDJHaEI4LWZuR1Q0VkNxTHRMNFE?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPU2R3X1JjQ0FxR3lTbWtsR3pVY2JJb2pjVWxkd0F1RVY3ZXlzRVcxYi1jcFZsbjJZa2R0SzBFOHZ6YlZYUFdlQ0IzYWdFeDFleEl1LVo5N1JJTGlDd3JJREFMQWhHdjlsR19sbTdvSmxnZFdXNGRlbVptbElvVUUwTjdxTDJHaEI4LWZuR1Q0VkNxTHRMNFE",
+  "snippet": "What’s next for Whistl at ‘not fit for purpose’ Astley warehouse centre? Leigh Journal",
+  "published": "2026-12-02T16:56:20+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-03T16:21:06.235079+00:00",
   "image": "",
   "ai": false,
   "lang": "en",
