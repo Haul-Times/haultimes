@@ -5999,7 +5999,7 @@
    "source": "FreightWaves",
    "dest": "https://haultimes.com/story/oregon-texas-sideline-63-trucks-as-safety-enforcement-intensifies-ebee326f79/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=ebee326f79",
    "caption": "Oregon, Texas sideline 63 trucks as safety enforcement intensifies.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #TruckSafety #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-02T15:01:48.824862+00:00",
    "published": "2026-12-02T14:52:46+00:00",
    "score": 67,
@@ -7883,7 +7883,7 @@
   "f8ee612d8f": "skipped|importance 55 is below this platform's threshold (65)",
   "c6fa0fe720": "posted|importance 73 (threshold 65), Rates & Market, trade publication; waited 10 min in queue",
   "a6fcd6b61e": "skipped|minor item (news) or low-quality source",
-  "ebee326f79": "queued|importance 67 (threshold 65), Regulations, trade publication",
+  "ebee326f79": "expired|stale before a slot opened (published 12h ago)",
   "69a490eb8b": "skipped|minor item (press_release) or low-quality source",
   "d8a045a00e": "posted|breaking",
   "25c6de98d6": "posted|importance 72 (threshold 65), Cross-Border, trade publication; waited 119 min in queue",
@@ -16191,6 +16191,13 @@
    "title": "Truck driver who lost two wheels on highway treats himself to a nap before calling police to turn himself in",
    "action": "skipped",
    "reason": "minor item (news) or low-quality source"
+  },
+  {
+   "at": "2026-12-03T03:01:27.550602+00:00",
+   "story_id": "ebee326f79",
+   "title": "Oregon, Texas sideline 63 trucks as safety enforcement intensifies",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
   }
  ],
  "visibility": {
