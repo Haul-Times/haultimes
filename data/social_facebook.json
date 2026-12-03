@@ -6633,7 +6633,15 @@
    "edited": false,
    "wait_summary": false,
    "last_attempt_at": "2026-12-03T18:32:33.912439+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122115828987544428"
+   "post_url": "https://www.facebook.com/1476615495528085_122115828987544428",
+   "fb_check": {
+    "is_published": true,
+    "is_hidden": false,
+    "privacy": "EVERYONE",
+    "permalink": "https://www.facebook.com/122100287007544428/posts/122115828987544428",
+    "created": "2026-12-03T18:32:34+0000",
+    "at": "2026-12-03T18:41:44.703728+00:00"
+   }
   },
   "4e38132a1b": {
    "story_id": "4e38132a1b",
@@ -8313,7 +8321,8 @@
   "55099a7992": "skipped|minor item (incident) or low-quality source",
   "69ae344974": "skipped|importance 57 is below this platform's threshold (65)",
   "5b65c38d3c": "skipped|minor item (crime) or low-quality source",
-  "f0818f1e17": "skipped|importance 45 is below this platform's threshold (65)"
+  "f0818f1e17": "skipped|importance 45 is below this platform's threshold (65)",
+  "0a2fd54e84": "skipped|importance 61 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -16918,16 +16927,23 @@
    "title": "DHS & DOT Remove 5,188 Illegal CDLs in Trucking Safety Crackdown",
    "action": "posted",
    "reason": "importance 67 (threshold 65), Regulations, trade publication; waited 60 min in queue"
+  },
+  {
+   "at": "2026-12-03T18:41:44.703728+00:00",
+   "story_id": "0a2fd54e84",
+   "title": "White Paper: Q4 2026 Freight Brokerage Rate Report",
+   "action": "skipped",
+   "reason": "importance 61 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
-  "post": "1476615495528085_122115817167544428",
+  "post": "1476615495528085_122115828987544428",
   "is_published": true,
   "is_hidden": false,
   "privacy": "EVERYONE",
-  "permalink": "https://www.facebook.com/122100287007544428/posts/122115817167544428",
-  "created": "2026-12-03T17:42:03+0000",
-  "at": "2026-12-03T17:51:35.125272+00:00"
+  "permalink": "https://www.facebook.com/122100287007544428/posts/122115828987544428",
+  "created": "2026-12-03T18:32:34+0000",
+  "at": "2026-12-03T18:41:44.703728+00:00"
  },
  "promo_i": 4
 }
