@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T01:21:05.209270+00:00",
+ "updated": "2026-12-03T01:31:18.417396+00:00",
  "hour_now": 20,
  "have_us": true,
  "have_ca": true,
@@ -70,7 +70,7 @@
      10,
      22,
      26,
-     34,
+     33,
      30,
      25,
      21
@@ -95,7 +95,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-02 18:15 EST"
+    "updated": "2026-12-02 20:15 EST"
    },
    "usual": {
     "south": [
@@ -119,7 +119,7 @@
      6,
      2,
      3,
-     5,
+     6,
      4,
      1,
      0
@@ -145,7 +145,7 @@
      4,
      6,
      8,
-     6,
+     5,
      4,
      4,
      6
@@ -235,17 +235,17 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 11,
+    "wait": 14,
     "fast_wait": null,
     "lanes": "4",
     "status": "delay",
-    "updated": "At 8:07 pm EST",
+    "updated": "At 8:17 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 6,
-    "status": "6 minutes",
-    "updated": "2026-12-02 20:00 EST"
+    "wait": 23,
+    "status": "23 minutes",
+    "updated": "2026-12-02 20:20 EST"
    },
    "usual": {
     "south": [
@@ -314,13 +314,13 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 8:07 pm EST",
+    "updated": "At 8:17 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 4,
-    "status": "4 minutes",
-    "updated": "2026-12-02 20:00 EST"
+    "wait": 2,
+    "status": "2 minutes",
+    "updated": "2026-12-02 20:20 EST"
    },
    "usual": {
     "south": [
@@ -370,7 +370,7 @@
      4,
      8,
      22,
-     25,
+     24,
      27,
      26,
      23
@@ -389,7 +389,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 9:00 pm EST",
+    "updated": "At 10:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -464,13 +464,13 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 9:00 pm EST",
+    "updated": "At 10:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-02 18:17 EST"
+    "updated": "2026-12-02 20:15 EST"
    },
    "usual": {
     "south": [
@@ -545,7 +545,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-02 18:15 EST"
+    "updated": "2026-12-02 20:15 EST"
    },
    "usual": {
     "south": [
@@ -620,7 +620,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-02 18:15 CDT"
+    "updated": "2026-12-02 20:15 CDT"
    },
    "usual": {
     "south": [
@@ -770,7 +770,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-02 18:15 EST"
+    "updated": "2026-12-02 20:15 EST"
    },
    "usual": {
     "south": [
@@ -920,7 +920,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-02 19:15 AST"
+    "updated": "2026-12-02 21:15 AST"
    },
    "usual": {
     "south": [
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "20:19:40",
+    "updated": "20:29:41",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1120,7 +1120,7 @@
      0,
      0,
      0,
-     4,
+     3,
      7,
      2,
      8
@@ -1211,9 +1211,9 @@
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 30,
-    "status": "30 minutes",
-    "updated": "2026-12-02 18:56 MDT"
+    "wait": 40,
+    "status": "40 minutes",
+    "updated": "2026-12-02 19:20 MDT"
    },
    "usual": {
     "south": [
@@ -1237,7 +1237,7 @@
      2,
      6,
      14,
-     19,
+     18,
      29,
      25,
      7
@@ -1263,7 +1263,7 @@
      2,
      3,
      0,
-     4,
+     6,
      0,
      0,
      0
@@ -1288,7 +1288,7 @@
    "north": {
     "wait": 15,
     "status": "15 minutes",
-    "updated": "2026-12-02 18:00 PDT"
+    "updated": "2026-12-02 18:20 PDT"
    },
    "usual": {
     "south": [
@@ -1338,7 +1338,7 @@
      13,
      13,
      12,
-     9,
+     10,
      7,
      11,
      9
@@ -1363,7 +1363,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-02 18:00 PDT"
+    "updated": "2026-12-02 18:20 PDT"
    },
    "usual": {
     "south": [
@@ -1514,8 +1514,8 @@
    },
    {
     "name": "Windsor and Detroit Tunnel",
-    "wait": 5,
-    "status": "5 minutes"
+    "wait": 0,
+    "status": "No Delay"
    },
    {
     "name": "Gordie Howe International Bridge",
