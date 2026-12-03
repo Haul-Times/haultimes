@@ -7929,7 +7929,8 @@
   "7e471086db": "queued|importance 75 (threshold 65), Regulations, trade publication",
   "4d78b542cc": "skipped|minor item (incident) or low-quality source",
   "31c7539dd8": "skipped|minor item (news) or low-quality source",
-  "58179dfb11": "skipped|minor item (news) or low-quality source"
+  "58179dfb11": "skipped|minor item (news) or low-quality source",
+  "979684d1ad": "skipped|importance 57 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -16198,6 +16199,13 @@
    "title": "Oregon, Texas sideline 63 trucks as safety enforcement intensifies",
    "action": "expired",
    "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-03T03:51:48.225214+00:00",
+   "story_id": "979684d1ad",
+   "title": "Blue Water Bridge Cocaine Trial: Knowledge Is the Key Legal Issue",
+   "action": "skipped",
+   "reason": "importance 57 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
