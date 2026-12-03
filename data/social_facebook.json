@@ -6736,6 +6736,34 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "884d0139ba": {
+   "story_id": "884d0139ba",
+   "title": "Federal crackdown has removed 5,200 undocumented truckers",
+   "url_key": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OaHViN0FnT1lxc2thWDdHTVdzOW9FRGg3Sk9wcGVRMTFFTHRXeWdQajRER005NmVMcWgxdW44YmFzXzJaQ1NJdDlKLWJhUnZWWWdJRUNCd0w0WG9tYlBWT2RkTjBXZ2NzTk9IZk9iT0c",
+   "category": "regs",
+   "source": "Transport Topics",
+   "dest": "https://haultimes.com/story/federal-crackdown-has-removed-5-200-undocumented-truckers-884d0139ba/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=884d0139ba",
+   "caption": "Federal crackdown has removed 5,200 undocumented truckers.\n\nReported by Transport Topics. The link has the details and the original article.\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-03T22:01:29.458747+00:00",
+   "published": "2026-12-03T21:45:00+00:00",
+   "score": 72,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Federal crackdown has removed 5,200 undocumented truckers | HaulTimes",
+    "og:description": "Reported by Transport Topics. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/d0bc3946eb.png",
+    "og:url": "https://haultimes.com/story/federal-crackdown-has-removed-5-200-undocumented-truckers-884d0139ba/"
+   },
+   "reason": "importance 72 (threshold 65), Regulations, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -8403,7 +8431,8 @@
   "e7dea51719": "skipped|importance 45 is below this platform's threshold (65)",
   "c24eaa40f4": "skipped|importance 45 is below this platform's threshold (65)",
   "9a89b710a8": "skipped|importance 55 is below this platform's threshold (65)",
-  "7cb844e793": "skipped|importance 55 is below this platform's threshold (65)"
+  "7cb844e793": "skipped|importance 55 is below this platform's threshold (65)",
+  "884d0139ba": "queued|importance 72 (threshold 65), Regulations, trade publication"
  },
  "decisions": [
   {
@@ -17099,6 +17128,13 @@
    "title": "The Changing Economics of Heavy-Duty Fleet Ownership",
    "action": "skipped",
    "reason": "importance 55 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-03T22:01:29.458747+00:00",
+   "story_id": "884d0139ba",
+   "title": "Federal crackdown has removed 5,200 undocumented truckers",
+   "action": "queued",
+   "reason": "importance 72 (threshold 65), Regulations, trade publication"
   }
  ],
  "visibility": {
