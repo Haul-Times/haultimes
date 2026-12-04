@@ -1,5 +1,34 @@
 [
  {
+  "id": "95b18d33c7",
+  "slug": "ata-urges-congress-to-reject-pro-act-95b18d33c7",
+  "title": "ATA Urges Congress to Reject PRO Act",
+  "orig_title": "ATA Urges Congress to Reject PRO Act",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "Wisevoter",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOa1EwQ1R5cFdGQjdiaXBfeDNCWmNHX1B5Z1R5aXBhZmU4amc0WlhaRXVKQmQxX3ptdmtuTlJ1ZXZoTHhhVkc1OWtxUkpuRzhRSjgteVRxdG1hLU43Ri1kU1p5SVM5QS1Lb2NUMlZPSmluXzVDbk5CNk84YlAtVXh6WA?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOa1EwQ1R5cFdGQjdiaXBfeDNCWmNHX1B5Z1R5aXBhZmU4amc0WlhaRXVKQmQxX3ptdmtuTlJ1ZXZoTHhhVkc1OWtxUkpuRzhRSjgteVRxdG1hLU43Ri1kU1p5SVM5QS1Lb2NUMlZPSmluXzVDbk5CNk84YlAtVXh6WA",
+  "snippet": "ATA Urges Congress to Reject PRO Act Wisevoter",
+  "published": "2026-12-04T19:32:20+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-04T19:41:06.750612+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
   "id": "ff5bf5041b",
   "slug": "drivercheck-names-lumb-president-dunnett-becomes-ceo-ff5bf5041b",
   "title": "DriverCheck names Lumb president, Dunnett becomes CEO",
@@ -26,7 +55,11 @@
    "Company announcement"
   ],
   "kind": "announcement",
-  "sum_pending": true
+  "sum_pending": false,
+  "sum_tries": 1,
+  "source_note": "publisher refused (403)",
+  "sum_done": true,
+  "sum_status": "no source text (publisher refused (403))"
  },
  {
   "id": "683813f178",
@@ -57,6 +90,35 @@
   "kind": "news",
   "sum_pending": false,
   "dup_of": "4e38132a1b"
+ },
+ {
+  "id": "4df3deef16",
+  "slug": "amazon-prepares-to-launch-drone-delivery-in-australia-4df3deef16",
+  "title": "Amazon prepares to launch drone delivery in Australia",
+  "orig_title": "Amazon prepares to launch drone delivery in Australia",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "FreightWaves",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcUczNzBENUhDUkJVNDh4S2JGYk80T0tqcERjMXd2ekJ6MTB5Vy1wb243c1dkV3ppckRxclpOZkp5Yk9vaURVRTRSVGNrTDJJYmJRUGM3V21hYW9OSUQtX0VoT1VWVFRSbXFOcGxPeG5uUnFybThQNG9Oak9jSTEtd2NyRFdqM3lIRWljR3pybGc?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcUczNzBENUhDUkJVNDh4S2JGYk80T0tqcERjMXd2ekJ6MTB5Vy1wb243c1dkV3ppckRxclpOZkp5Yk9vaURVRTRSVGNrTDJJYmJRUGM3V21hYW9OSUQtX0VoT1VWVFRSbXFOcGxPeG5uUnFybThQNG9Oak9jSTEtd2NyRFdqM3lIRWljR3pybGc",
+  "snippet": "Amazon prepares to launch drone delivery in Australia FreightWaves",
+  "published": "2026-12-04T19:19:14+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-04T19:41:06.750612+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "story about another country"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
  },
  {
   "id": "818b1018d1",
@@ -17119,7 +17181,7 @@
   "labels": [],
   "kind": "news",
   "sum_pending": true,
-  "sum_tries": 2,
+  "sum_tries": 3,
   "pub_url": "https://www.issuewire.com/houston-dot-physicals-provides-85-dot-exams-for-cdl-drivers-in-houston-texas-1883554622077389",
   "source_note": "ok · 442 words"
  },
@@ -23029,6 +23091,35 @@
   "source_note": "excerpt only · 23 words",
   "sum_done": true,
   "sum_status": "excerpt too short to summarize"
+ },
+ {
+  "id": "b4b4ad3ad2",
+  "slug": "snow-in-the-north-unseasonably-mild-in-the-south-as-low-crosses-manito-b4b4ad3ad2",
+  "title": "Snow in the north, unseasonably mild in the south as low crosses Manitoba",
+  "orig_title": "Snow in the north, unseasonably mild in the south as low crosses Manitoba",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "CTV News",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUmRjdGxyQnA0UUxPWXc5aXF6bF9XLVN1UFhvUFh4bnZvd0tNZHdvUjYzZVF0RHE4YVIzUUVqcDZSNW0xWXNUZm85R1Ewc1l2YnEteEhXQzlnRXJpYXktM0tGZ0lYTVp3bFViOU1QcFZoOGVqQm45bEpWdFhad2wxTDNjSEdqSkdkb2IwYnY4VnlJcUdvM214X0FkSXdwM0YzWnpYcFRuMmxKRmtEbGUySnlkTQ?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUmRjdGxyQnA0UUxPWXc5aXF6bF9XLVN1UFhvUFh4bnZvd0tNZHdvUjYzZVF0RHE4YVIzUUVqcDZSNW0xWXNUZm85R1Ewc1l2YnEteEhXQzlnRXJpYXktM0tGZ0lYTVp3bFViOU1QcFZoOGVqQm45bEpWdFhad2wxTDNjSEdqSkdkb2IwYnY4VnlJcUdvM214X0FkSXdwM0YzWnpYcFRuMmxKRmtEbGUySnlkTQ",
+  "snippet": "Snow in the north, unseasonably mild in the south as low crosses Manitoba CTV News",
+  "published": "2026-12-02T18:49:45+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-04T19:41:06.750612+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
  },
  {
   "id": "9930750f2e",
@@ -30701,6 +30792,35 @@
   "source_note": "paywalled: excerpt only · 26 words",
   "sum_done": true,
   "sum_status": "excerpt too short to summarize"
+ },
+ {
+  "id": "75f7fa815c",
+  "slug": "london-woman-charged-with-arson-after-house-fire-75f7fa815c",
+  "title": "London woman charged with arson after house fire",
+  "orig_title": "London woman charged with arson after house fire",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "CTV News",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZVdGTmRFUDMyYm42X0FnNVNhR0JwOTIxV2VwdU5Eamw3RDYwZHVCaGh0NU9ET25ic3lNbF9GWnk5dGxHaGxhcTBMS3dTQ2YtaDNnbkRjSEtSbk9PYU1wSkx0MmJJV1NzSmxNdjJiQTFCRXJNcXNfeEFpVFdDZzhIRlNCd01KRUxfUmxTNUNSS2g?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZVdGTmRFUDMyYm42X0FnNVNhR0JwOTIxV2VwdU5Eamw3RDYwZHVCaGh0NU9ET25ic3lNbF9GWnk5dGxHaGxhcTBMS3dTQ2YtaDNnbkRjSEtSbk9PYU1wSkx0MmJJV1NzSmxNdjJiQTFCRXJNcXNfeEFpVFdDZzhIRlNCd01KRUxfUmxTNUNSS2g",
+  "snippet": "London woman charged with arson after house fire CTV News",
+  "published": "2026-12-01T21:21:52+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-04T19:41:06.750612+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
  },
  {
   "id": "dd9761604b",
