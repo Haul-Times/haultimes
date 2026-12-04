@@ -8465,7 +8465,8 @@
   "b0d6216678": "skipped|importance 45 is below this platform's threshold (65)",
   "ec1a5cff84": "skipped|importance 45 is below this platform's threshold (65)",
   "c9870dc4e3": "queued|importance 67 (threshold 65), Regulations, trade publication",
-  "2797c19973": "skipped|minor item (incident) or low-quality source"
+  "2797c19973": "skipped|minor item (incident) or low-quality source",
+  "0df5a205af": "skipped|importance 50 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -17203,6 +17204,13 @@
    "title": "Jackknifed 18-Wheeler Crash on I-30 in Fate, Texas",
    "action": "skipped",
    "reason": "minor item (incident) or low-quality source"
+  },
+  {
+   "at": "2026-12-04T00:21:57.817921+00:00",
+   "story_id": "0df5a205af",
+   "title": "Trucking company, prosecution push for $14K penalty in Saskatoon overpass case",
+   "action": "skipped",
+   "reason": "importance 50 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
