@@ -8491,7 +8491,8 @@
   "0df5a205af": "skipped|importance 50 is below this platform's threshold (65)",
   "0b74ed98b6": "skipped|minor item (feature) or low-quality source",
   "c9b3e38a4d": "skipped|minor item (incident) or low-quality source",
-  "border-peace-south-2026120321": "queued|HaulTimes update"
+  "border-peace-south-2026120321": "queued|HaulTimes update",
+  "8d7d3d64e5": "skipped|importance 55 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -17257,6 +17258,13 @@
    "title": "Long truck wait at the Peace Bridge (Buffalo, NY - Fort Erie, ON): about 1 hr 38 min for c",
    "action": "queued",
    "reason": "HaulTimes update: border"
+  },
+  {
+   "at": "2026-12-04T02:51:34.974064+00:00",
+   "story_id": "8d7d3d64e5",
+   "title": "Restored 1977 Peterbilt 352 an ode to a trucking father",
+   "action": "skipped",
+   "reason": "importance 55 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
