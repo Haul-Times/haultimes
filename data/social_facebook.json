@@ -7314,7 +7314,15 @@
    "edited": false,
    "wait_summary": false,
    "last_attempt_at": "2026-12-04T17:31:34.672561+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122116217337544428"
+   "post_url": "https://www.facebook.com/1476615495528085_122116217337544428",
+   "fb_check": {
+    "is_published": true,
+    "is_hidden": false,
+    "privacy": "EVERYONE",
+    "permalink": "https://www.facebook.com/122100287007544428/posts/122116217337544428",
+    "created": "2026-12-04T17:31:34+0000",
+    "at": "2026-12-04T17:41:28.628968+00:00"
+   }
   },
   "573f8df31a": {
    "story_id": "573f8df31a",
@@ -7368,6 +7376,34 @@
     "og:url": "https://haultimes.com/story/saskatchewan-proposes-stiff-penalties-for-illegal-highway-blockades-1e9a65e950/"
    },
    "reason": "importance 55 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "f11e782c22": {
+   "story_id": "f11e782c22",
+   "title": "Class 8 truck sales spike as pent-up demand finally uncoils",
+   "url_key": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNlI4SXNJeEswakJsc1NlZVdzZmhKV2p6ZTVfcFZiYm5zVzVVOGZXanE5ZVJZMEZwLWxxNEcydV8yb3dldmhCX2E1STZLWTk5Yjg5MXVaenZQT0hzenRjNnFXNkRTYmUyRlpMRGF5bFIzUnUyclVDOW1QSUlhZ01QZmxGc1dTU3N4dGZRUVU0TV9hdzhsRW9acmpSTEhoM1RrWjMxNU5YS29zVk9KT3JMZmJuZHJyaDRSd1Z0dGNOYw",
+   "category": "equip",
+   "source": "TradingView",
+   "dest": "https://haultimes.com/story/class-8-truck-sales-spike-as-pent-up-demand-finally-uncoils-f11e782c22/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=f11e782c22",
+   "caption": "Class 8 truck sales spike as pent-up demand finally uncoils.\n\nReported by TradingView. The link has the details and the original article.\n\n#Trucking #TruckingEquipment #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-04T17:41:28.628968+00:00",
+   "published": "2026-12-04T16:28:55+00:00",
+   "score": 65,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Class 8 truck sales spike as pent-up demand finally uncoils | HaulTimes",
+    "og:description": "Reported by TradingView. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/be3e3011b6.png",
+    "og:url": "https://haultimes.com/story/class-8-truck-sales-spike-as-pent-up-demand-finally-uncoils-f11e782c22/"
+   },
+   "reason": "importance 65 (threshold 55), Equipment, local/other outlet",
    "breaking": null,
    "edited": false,
    "wait_summary": false
@@ -9106,7 +9142,8 @@
   "eb290b1040": "skipped|importance 45 is below this platform's threshold (55)",
   "33019af2d4": "posted|importance 67 (threshold 55), Industry, trade publication; waited 49 min in queue",
   "573f8df31a": "queued|importance 55 (threshold 55), Industry, trade publication, follow-up with a new development",
-  "1e9a65e950": "queued|importance 55 (threshold 55), Industry, trade publication"
+  "1e9a65e950": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "f11e782c22": "queued|importance 65 (threshold 55), Equipment, local/other outlet"
  },
  "decisions": [
   {
@@ -18369,16 +18406,23 @@
    "title": "East Coast Warehouse acquires P. Judge trucking and Port Elizabeth warehouse assets",
    "action": "posted",
    "reason": "importance 67 (threshold 55), Industry, trade publication; waited 49 min in queue"
+  },
+  {
+   "at": "2026-12-04T17:41:28.628968+00:00",
+   "story_id": "f11e782c22",
+   "title": "Class 8 truck sales spike as pent-up demand finally uncoils",
+   "action": "queued",
+   "reason": "importance 65 (threshold 55), Equipment, local/other outlet"
   }
  ],
  "visibility": {
-  "post": "1476615495528085_122116197483544428",
+  "post": "1476615495528085_122116217337544428",
   "is_published": true,
   "is_hidden": false,
   "privacy": "EVERYONE",
-  "permalink": "https://www.facebook.com/122100287007544428/posts/122116197483544428",
-  "created": "2026-12-04T16:41:50+0000",
-  "at": "2026-12-04T16:51:28.142462+00:00"
+  "permalink": "https://www.facebook.com/122100287007544428/posts/122116217337544428",
+  "created": "2026-12-04T17:31:34+0000",
+  "at": "2026-12-04T17:41:28.628968+00:00"
  },
  "promo_i": 1
 }
