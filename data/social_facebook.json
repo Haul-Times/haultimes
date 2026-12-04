@@ -7436,14 +7436,14 @@
    "source": "FreightWaves",
    "dest": "https://haultimes.com/story/ata-warns-pro-act-threatens-trucking-s-independent-contractor-model-404d52458d/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=404d52458d",
    "caption": "ATA warns PRO Act threatens trucking’s independent contractor model.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-04T19:11:44.162058+00:00",
    "published": "2026-12-04T19:03:39+00:00",
    "score": 61,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122116253487544428",
+   "posted_at": "2026-12-04T20:01:26.497888+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "ATA warns PRO Act threatens trucking’s independent contractor model | HaulTimes",
@@ -7454,7 +7454,9 @@
    "reason": "importance 61 (threshold 55), Industry, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-04T20:01:26.497888+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122116253487544428"
   },
   "aba1422710": {
    "story_id": "aba1422710",
@@ -8127,6 +8129,10 @@
   {
    "at": "2026-12-04T19:11:44.162058+00:00",
    "msg": "posted 9f7187ac26"
+  },
+  {
+   "at": "2026-12-04T20:01:26.497888+00:00",
+   "msg": "posted 404d52458d"
   }
  ],
  "decided": {
@@ -9232,7 +9238,7 @@
   "5a2e43d40a": "skipped|importance 51 is below this platform's threshold (55)",
   "7b1df18e19": "skipped|importance 50 is below this platform's threshold (55)",
   "2c9712f017": "skipped|minor item (announcement) or low-quality source",
-  "404d52458d": "queued|importance 61 (threshold 55), Industry, trade publication",
+  "404d52458d": "posted|importance 61 (threshold 55), Industry, trade publication; waited 49 min in queue",
   "aba1422710": "queued|importance 61 (threshold 55), Industry, trade publication",
   "818b1018d1": "skipped|minor item (feature) or low-quality source",
   "ff5bf5041b": "skipped|minor item (announcement) or low-quality source"
@@ -18575,6 +18581,13 @@
    "title": "DriverCheck names Lumb president, Dunnett becomes CEO",
    "action": "skipped",
    "reason": "minor item (announcement) or low-quality source"
+  },
+  {
+   "at": "2026-12-04T20:01:26.497888+00:00",
+   "story_id": "404d52458d",
+   "title": "ATA warns PRO Act threatens trucking’s independent contractor model",
+   "action": "posted",
+   "reason": "importance 61 (threshold 55), Industry, trade publication; waited 49 min in queue"
   }
  ],
  "visibility": {
