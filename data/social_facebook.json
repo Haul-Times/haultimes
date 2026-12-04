@@ -6884,7 +6884,15 @@
    "edited": false,
    "wait_summary": false,
    "last_attempt_at": "2026-12-04T16:41:50.584119+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122116197483544428"
+   "post_url": "https://www.facebook.com/1476615495528085_122116197483544428",
+   "fb_check": {
+    "is_published": true,
+    "is_hidden": false,
+    "privacy": "EVERYONE",
+    "permalink": "https://www.facebook.com/122100287007544428/posts/122116197483544428",
+    "created": "2026-12-04T16:41:50+0000",
+    "at": "2026-12-04T16:51:28.142462+00:00"
+   }
   },
   "9f7187ac26": {
    "story_id": "9f7187ac26",
@@ -7302,6 +7310,34 @@
     "og:url": "https://haultimes.com/story/east-coast-warehouse-acquires-p-judge-trucking-and-port-elizabeth-ware-33019af2d4/"
    },
    "reason": "importance 67 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "573f8df31a": {
+   "story_id": "573f8df31a",
+   "title": "Talks end without deal on carbon rules for shipping",
+   "url_key": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RNVctbXY4Y1JBUjJWS3g5TUxKbHFTNEw4NTU5UUZkYlVaeU8xTEt2QlVOelhLdTVfcDlqU2RnZHhlX21rVU1BMk9qS3pOMExtMXJYZllaTlhmS2d1ZWtZY3JUZGpMeld6",
+   "category": "other",
+   "source": "Transport Topics",
+   "dest": "https://haultimes.com/story/talks-end-without-deal-on-carbon-rules-for-shipping-573f8df31a/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=573f8df31a",
+   "caption": "Talks end without deal on carbon rules for shipping.\n\nReported by Transport Topics. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-04T16:51:28.142462+00:00",
+   "published": "2026-12-04T16:26:27+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Talks end without deal on carbon rules for shipping | HaulTimes",
+    "og:description": "Reported by Transport Topics. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/talks-end-without-deal-on-carbon-rules-for-shipping-573f8df31a/"
+   },
+   "reason": "importance 55 (threshold 55), Industry, trade publication, follow-up with a new development",
    "breaking": null,
    "edited": false,
    "wait_summary": false
@@ -9034,7 +9070,8 @@
   "c9e2cebc0b": "queued|importance 55 (threshold 55), Regulations, trade publication",
   "ccf98b184b": "queued|importance 55 (threshold 55), Industry, trade publication",
   "eb290b1040": "skipped|importance 45 is below this platform's threshold (55)",
-  "33019af2d4": "queued|importance 67 (threshold 55), Industry, trade publication"
+  "33019af2d4": "queued|importance 67 (threshold 55), Industry, trade publication",
+  "573f8df31a": "queued|importance 55 (threshold 55), Industry, trade publication, follow-up with a new development"
  },
  "decisions": [
   {
@@ -18262,16 +18299,23 @@
    "title": "Mullen Group eyes record 2027, plans $125 million in capital investments",
    "action": "posted",
    "reason": "importance 61 (threshold 55), Industry, trade publication; waited 36 min in queue"
+  },
+  {
+   "at": "2026-12-04T16:51:28.142462+00:00",
+   "story_id": "573f8df31a",
+   "title": "Talks end without deal on carbon rules for shipping",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Industry, trade publication, follow-up with a new development"
   }
  ],
  "visibility": {
-  "post": "1476615495528085_122116183845544428",
+  "post": "1476615495528085_122116197483544428",
   "is_published": true,
   "is_hidden": false,
   "privacy": "EVERYONE",
-  "permalink": "https://www.facebook.com/122100287007544428/posts/122116183845544428",
-  "created": "2026-12-04T15:51:45+0000",
-  "at": "2026-12-04T15:56:45.191798+00:00"
+  "permalink": "https://www.facebook.com/122100287007544428/posts/122116197483544428",
+  "created": "2026-12-04T16:41:50+0000",
+  "at": "2026-12-04T16:51:28.142462+00:00"
  },
  "promo_i": 1
 }
