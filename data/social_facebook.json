@@ -9144,7 +9144,8 @@
   "573f8df31a": "queued|importance 55 (threshold 55), Industry, trade publication, follow-up with a new development",
   "1e9a65e950": "queued|importance 55 (threshold 55), Industry, trade publication",
   "f11e782c22": "queued|importance 65 (threshold 55), Equipment, local/other outlet",
-  "c57e57f58c": "skipped|importance 45 is below this platform's threshold (55)"
+  "c57e57f58c": "skipped|importance 45 is below this platform's threshold (55)",
+  "5a2e43d40a": "skipped|importance 51 is below this platform's threshold (55)"
  },
  "decisions": [
   {
@@ -18421,6 +18422,13 @@
    "title": "Trucker and daughter stop to help drivers in crash involving driver napping on interstate shoulder",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-04T18:01:40.119043+00:00",
+   "story_id": "5a2e43d40a",
+   "title": "Refrigerated Trucking Rates Jump 7.6% in November",
+   "action": "skipped",
+   "reason": "importance 51 is below this platform's threshold (55)"
   }
  ],
  "visibility": {
