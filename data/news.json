@@ -213,7 +213,7 @@
   "summary": "",
   "why": "",
   "category": "other",
-  "region": "",
+  "region": "US",
   "importance": 20,
   "source": "The Wooley Law Firm",
   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdU5fTk9oblU4eVp0WEw0aEVSVEo3MUNsNmZvb1dnaXpxbXJlb2VMazMyNG1qVkFkaVRrb21MR0dVMUZZRHV1NnpFQkRHY3hpeGZmZ25hVTlud3hJMFlHSWE0TzVoVzUxT1JrdkdVZ2w1UU9qQ25mMWlGN2Jpak1hVll0NnktZTRiUEg0b0stSF9kR0k?oc=5",
@@ -230,10 +230,40 @@
   "reasons": [],
   "labels": [],
   "kind": "incident",
-  "sum_pending": true,
-  "sum_tries": 1,
+  "sum_pending": false,
+  "sum_tries": 2,
   "pub_url": "https://www.wooleylaw.com/news/jackknifed-18-wheeler-crash-on-westbound-i-30-at-fm-551-in",
-  "source_note": "ok · 3516 words"
+  "source_note": "ok · 3516 words",
+  "sum_done": true,
+  "sum_status": "review",
+  "source_fp": "468fe83a1ba7f701",
+  "source_scope": "full_article",
+  "sum_at": "2026-12-04T00:01:14.108259+00:00",
+  "sum_version": 1,
+  "sum_model": "claude-haiku-5-5",
+  "sum_evidence": [
+   {
+    "sentence": "1",
+    "quote": "jackknifed 18-wheeler on westbound Interstate 30 at FM 551"
+   },
+   {
+    "sentence": "2",
+    "quote": "the right travel lane and right shoulder of westbound I-30 were closed"
+   },
+   {
+    "sentence": "3",
+    "quote": "whether anyone was injured have not been confirmed"
+   }
+  ],
+  "sum_problems": [
+   "Source is a law firm marketing page, not news reporting; most of its text is legal promotion and is excluded from the summary.",
+   "Source contains two other unrelated crash reports (Spur 408/Loop 12 in Dallas and a Parker County propane truck crash); only the Fate I-30 item is summarized.",
+   "Reported details are preliminary and unconfirmed."
+  ],
+  "ai_category": "other",
+  "ai_importance": 20,
+  "pending_summary": "A jackknifed 18-wheeler blocked part of westbound Interstate 30 at FM 551 in Fate, Rockwall County, Texas, on Thursday, December 3, 2026. The Wooley Law Firm, a Dallas personal injury firm, reported that the crash was reported at about 2:55 p.m. and that the right travel lane and right shoulder were closed afterward. The cause, whether other vehicles were involved, the trucking company's identity, and whether anyone was injured have not been confirmed.",
+  "pending_why": ""
  },
  {
   "id": "f3577f2378",
