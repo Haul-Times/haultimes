@@ -7294,14 +7294,14 @@
    "source": "Truck News",
    "dest": "https://haultimes.com/story/east-coast-warehouse-acquires-p-judge-trucking-and-port-elizabeth-ware-33019af2d4/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=33019af2d4",
    "caption": "East Coast Warehouse acquires P. Judge trucking and Port Elizabeth warehouse assets.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckingBusiness #Logistics #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-04T16:41:50.584119+00:00",
    "published": "2026-12-04T16:30:23+00:00",
    "score": 67,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122116217337544428",
+   "posted_at": "2026-12-04T17:31:34.672561+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "East Coast Warehouse acquires P. Judge trucking and Port Elizabeth warehouse assets | HaulTimes",
@@ -7312,7 +7312,9 @@
    "reason": "importance 67 (threshold 55), Industry, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-04T17:31:34.672561+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122116217337544428"
   },
   "573f8df31a": {
    "story_id": "573f8df31a",
@@ -7338,6 +7340,34 @@
     "og:url": "https://haultimes.com/story/talks-end-without-deal-on-carbon-rules-for-shipping-573f8df31a/"
    },
    "reason": "importance 55 (threshold 55), Industry, trade publication, follow-up with a new development",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "1e9a65e950": {
+   "story_id": "1e9a65e950",
+   "title": "Saskatchewan proposes stiff penalties for illegal highway blockades",
+   "url_key": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZXgzOE9ZdVRHTmpMdXQxN0Q1Yi02TFZMLWR1MUdpQjNoSFJMUkpmSE03TnAxdThDNF9tYUd3LUYtZXo2ajkxQlJoRi16TUJrdjFSeFJOU3oySm94X1lGSDNra0VNN00zQnp3NmV0TVZ1TEY3cUs2OVMwUUdFZUJrdnF4OHhvVXJXR1FyVHkxVWFrOVZwUUhJcFYyeUZTUWUya0pJdDNKMm96cFlzOTFKeVlTUUhxelJQM28xag",
+   "category": "other",
+   "source": "Truck News",
+   "dest": "https://haultimes.com/story/saskatchewan-proposes-stiff-penalties-for-illegal-highway-blockades-1e9a65e950/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=1e9a65e950",
+   "caption": "Saskatchewan proposes stiff penalties for illegal highway blockades.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-04T17:31:34.672561+00:00",
+   "published": "2026-12-04T17:20:23+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Saskatchewan proposes stiff penalties for illegal highway blockades | HaulTimes",
+    "og:description": "Reported by Truck News. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/saskatchewan-proposes-stiff-penalties-for-illegal-highway-blockades-1e9a65e950/"
+   },
+   "reason": "importance 55 (threshold 55), Industry, trade publication",
    "breaking": null,
    "edited": false,
    "wait_summary": false
@@ -7973,6 +8003,10 @@
   {
    "at": "2026-12-04T16:41:50.584119+00:00",
    "msg": "posted b12b1b0233"
+  },
+  {
+   "at": "2026-12-04T17:31:34.672561+00:00",
+   "msg": "posted 33019af2d4"
   }
  ],
  "decided": {
@@ -9070,8 +9104,9 @@
   "c9e2cebc0b": "queued|importance 55 (threshold 55), Regulations, trade publication",
   "ccf98b184b": "queued|importance 55 (threshold 55), Industry, trade publication",
   "eb290b1040": "skipped|importance 45 is below this platform's threshold (55)",
-  "33019af2d4": "queued|importance 67 (threshold 55), Industry, trade publication",
-  "573f8df31a": "queued|importance 55 (threshold 55), Industry, trade publication, follow-up with a new development"
+  "33019af2d4": "posted|importance 67 (threshold 55), Industry, trade publication; waited 49 min in queue",
+  "573f8df31a": "queued|importance 55 (threshold 55), Industry, trade publication, follow-up with a new development",
+  "1e9a65e950": "queued|importance 55 (threshold 55), Industry, trade publication"
  },
  "decisions": [
   {
@@ -18320,6 +18355,20 @@
    "title": "Agency Information Collection Activities; Renewal of an Approved Information Collection Request: Emergency Exemptions Under 49 CFR 390.25",
    "action": "expired",
    "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-04T17:31:34.672561+00:00",
+   "story_id": "1e9a65e950",
+   "title": "Saskatchewan proposes stiff penalties for illegal highway blockades",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-04T17:31:34.672561+00:00",
+   "story_id": "33019af2d4",
+   "title": "East Coast Warehouse acquires P. Judge trucking and Port Elizabeth warehouse assets",
+   "action": "posted",
+   "reason": "importance 67 (threshold 55), Industry, trade publication; waited 49 min in queue"
   }
  ],
  "visibility": {
