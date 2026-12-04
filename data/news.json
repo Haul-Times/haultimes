@@ -870,7 +870,7 @@
   "labels": [],
   "kind": "crime",
   "sum_pending": true,
-  "sum_tries": 2,
+  "sum_tries": 3,
   "pub_url": "https://www.newsbreak.com/cdllife-2245284/5048242051908-truck-driver-sentenced-to-federal-prison-for-felon-in-possession-of-firearm-meth",
   "source_note": "ok · 255 words"
  },
@@ -3847,6 +3847,35 @@
   "status": "rejected",
   "reasons": [
    "film / TV / book / game, not trucking business news"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
+  "id": "03917f8479",
+  "slug": "gulf-oil-exports-edge-down-in-november-as-ship-attacks-stay-near-recor-03917f8479",
+  "title": "Gulf Oil Exports Edge Down in November as Ship Attacks Stay Near Record High",
+  "orig_title": "Gulf Oil Exports Edge Down in November as Ship Attacks Stay Near Record High",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "SupplyChainBrain",
+  "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMGZFdWxyQlpZN0Q5dWR2VFNEbDdyUUx4a0VvMjA3dnZMRktTX18yYlQ1YVVwNV96YU9LSWpNR2tlYl9aSy1FT1JHU1NnaDBtYVpWclA2R3NuUVZoeFZfQlNGTFVYZXRYQXphZEY3NnJZeHFXaGw0UmdGZFhBdDB1X0tDSUhWampGYmYxZ0VDOG1vVWRMeC1qZGM1cmIxekR4YXRZUTN2TWRSYnp1ZGxfaFR1Q3dtUndma1lKSlJzOURNb1N3Rnk0ME9SVl9nWkJYQ1VLZHdoT25oUkx1UG9MdFl5QjBZY0lmUWtmbFd1YW5Rejl5SFE2WU5SWW42dw?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMGZFdWxyQlpZN0Q5dWR2VFNEbDdyUUx4a0VvMjA3dnZMRktTX18yYlQ1YVVwNV96YU9LSWpNR2tlYl9aSy1FT1JHU1NnaDBtYVpWclA2R3NuUVZoeFZfQlNGTFVYZXRYQXphZEY3NnJZeHFXaGw0UmdGZFhBdDB1X0tDSUhWampGYmYxZ0VDOG1vVWRMeC1qZGM1cmIxekR4YXRZUTN2TWRSYnp1ZGxfaFR1Q3dtUndma1lKSlJzOURNb1N3Rnk0ME9SVl9nWkJYQ1VLZHdoT25oUkx1UG9MdFl5QjBZY0lmUWtmbFd1YW5Rejl5SFE2WU5SWW42dw",
+  "snippet": "Gulf Oil Exports Edge Down in November as Ship Attacks Stay Near Record High SupplyChainBrain",
+  "published": "2026-12-04T09:13:18+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-04T22:41:06.787096+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "ocean/air freight with no North American trucking link"
   ],
   "labels": [],
   "kind": "rejected",
@@ -39425,35 +39454,6 @@
   "sum_pending": false
  },
  {
-  "id": "b08a1e3654",
-  "slug": "why-poach-me-exists-when-the-holiday-rush-arrives-the-workers-warehous-b08a1e3654",
-  "title": "Why Poach Me Exists: When the Holiday Rush Arrives, the Workers Warehouses Trust Are Already on the Floor Somewhere Else",
-  "orig_title": "Why Poach Me Exists: When the Holiday Rush Arrives, the Workers Warehouses Trust Are Already on the Floor Somewhere Else",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "The Daily Scrum News",
-  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPS0lFLTRaMGpGZTAwcTUtZTZmVHdsZERVZlcyQ3NWd3BneXZFZ2JKamVYVDhPV2J3R0ttWmtPT0hYOVcyWjhOS0plTFd1bmRBWnF4V0g1cGxoc2JZX0RzVWNaaGRnbEtvczNGZ2ZlQmlhWWEweXBRTXRTQUxrU3NGSUhmelRSRjBNNzJydkRaV2pUM0xBckJiUGN4Wld0V0g1UV9yc0s2N0FoVEhZVnpya0lVbXJVZkJCdUNmLVRnUkNIM3R0Z01MaTVjV0h4T1RzeXdCeXBhNEo3ZEpOdkIwNEgtclN2RF9n?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPS0lFLTRaMGpGZTAwcTUtZTZmVHdsZERVZlcyQ3NWd3BneXZFZ2JKamVYVDhPV2J3R0ttWmtPT0hYOVcyWjhOS0plTFd1bmRBWnF4V0g1cGxoc2JZX0RzVWNaaGRnbEtvczNGZ2ZlQmlhWWEweXBRTXRTQUxrU3NGSUhmelRSRjBNNzJydkRaV2pUM0xBckJiUGN4Wld0V0g1UV9yc0s2N0FoVEhZVnpya0lVbXJVZkJCdUNmLVRnUkNIM3R0Z01MaTVjV0h4T1RzeXdCeXBhNEo3ZEpOdkIwNEgtclN2RF9n",
-  "snippet": "Why Poach Me Exists: When the Holiday Rush Arrives, the Workers Warehouses Trust Are Already on the Floor Somewhere Else The Daily Scrum News",
-  "published": "2026-11-30T22:16:53+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-30T22:41:04.504925+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
- },
- {
   "id": "5f35c6f36b",
   "slug": "owner-op-idea-factory-trucker-of-the-year-exit-interviews-5f35c6f36b",
   "title": "Owner-op idea factory: Trucker of the Year exit interviews",
@@ -39688,35 +39688,6 @@
   "status": "rejected",
   "reasons": [
    "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
- },
- {
-  "id": "77be704582",
-  "slug": "horror-as-tesla-plunges-30ft-from-motorway-onto-street-77be704582",
-  "title": "Horror as Tesla plunges 30ft from motorway onto street",
-  "orig_title": "Horror as Tesla plunges 30ft from motorway onto street",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "Manchester Evening News",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZGJZNi1fcmlRSG83aWl6a2oyQ2pBTGRRQUdOdzdRRVpPTUJ0UFFNU1o4WUNDa3FYRjZRNjlzMDMwaWs3LW1OdWdWYzlrdEU4YkhkTFc1RFZTVlZ3cF9BRURKbkNzUF9uUllwZXU2QWJQVzA1YkZqRTBoWUFKc3ZYVjZHelF5bWtlTnpBRFg1V3ZNRW1aWkQ1eU1jRWRuTURHSEN3VmN6X3liRGZ3Q1pfMktnb9IBswFBVV95cUxQZGJZNi1fcmlRSG83aWl6a2oyQ2pBTGRRQUdOdzdRRVpPTUJ0UFFNU1o4WUNDa3FYRjZRNjlzMDMwaWs3LW1OdWdWYzlrdEU4YkhkTFc1RFZTVlZ3cF9BRURKbkNzUF9uUllwZXU2QWJQVzA1YkZqRTBoWUFKc3ZYVjZHelF5bWtlTnpBRFg1V3ZNRW1aWkQ1eU1jRWRuTURHSEN3VmN6X3liRGZ3Q1pfMktnbw?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZGJZNi1fcmlRSG83aWl6a2oyQ2pBTGRRQUdOdzdRRVpPTUJ0UFFNU1o4WUNDa3FYRjZRNjlzMDMwaWs3LW1OdWdWYzlrdEU4YkhkTFc1RFZTVlZ3cF9BRURKbkNzUF9uUllwZXU2QWJQVzA1YkZqRTBoWUFKc3ZYVjZHelF5bWtlTnpBRFg1V3ZNRW1aWkQ1eU1jRWRuTURHSEN3VmN6X3liRGZ3Q1pfMktnb9IBswFBVV95cUxQZGJZNi1fcmlRSG83aWl6a2oyQ2pBTGRRQUdOdzdRRVpPTUJ0UFFNU1o4WUNDa3FYRjZRNjlzMDMwaWs3LW1OdWdWYzlrdEU4YkhkTFc1RFZTVlZ3cF9BRURKbkNzUF9uUllwZXU2QWJQVzA1YkZqRTBoWUFKc3ZYVjZHelF5bWtlTnpBRFg1V3ZNRW1aWkQ1eU1jRWRuTURHSEN3VmN6X3liRGZ3Q1pfMktnbw",
-  "snippet": "Horror as Tesla plunges 30ft from motorway onto street Manchester Evening News",
-  "published": "2026-11-30T21:33:00+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-30T22:41:04.504925+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "non-North American source"
   ],
   "labels": [],
   "kind": "rejected",
