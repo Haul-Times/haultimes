@@ -54,7 +54,7 @@
   "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": true,
+  "sum_pending": false,
   "sum_tries": 3,
   "pub_url": "https://wisevoter.com/world/ca/2026/12/04/canada-national-carrier-database-chameleon-trucking",
   "source_note": "ok · 481 words"
@@ -724,7 +724,10 @@
   "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": true
+  "sum_pending": true,
+  "sum_tries": 1,
+  "pub_url": "https://www.wooleylaw.com/news/18-wheeler-falls-from-i-20-overpass-onto-fm-31-near",
+  "source_note": "ok · 3643 words"
  },
  {
   "id": "2b2584305e",
@@ -8565,6 +8568,35 @@
   "published": "2026-12-03T19:35:51+00:00",
   "date_known": true,
   "first_seen": "2026-12-04T03:11:15.471973+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
+  "id": "d65fc70236",
+  "slug": "canadians-call-headlight-glare-a-safety-issue-can-we-fix-it-d65fc70236",
+  "title": "Canadians call headlight glare a safety issue—can we fix it?",
+  "orig_title": "Canadians call headlight glare a safety issue—can we fix it?",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "Driving",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ0hUSlhsTExCeEM0djAtQkFyNEV0OHVRY3dOVGxpNW5STGdrcWhSUUJxOEJyTGxWazNnbk00YklETjhlV1E0SksxQjNYcGRVcG5BN3AwdXhrVmIwR3UxUlY5UGRBTWV1WWdmVVJIRkF2Q0NSbzlSWndpUEVsVF9tMS10ZE1aVXhKMzZTTWMyUXRXc2JxRGV0bEhn?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ0hUSlhsTExCeEM0djAtQkFyNEV0OHVRY3dOVGxpNW5STGdrcWhSUUJxOEJyTGxWazNnbk00YklETjhlV1E0SksxQjNYcGRVcG5BN3AwdXhrVmIwR3UxUlY5UGRBTWV1WWdmVVJIRkF2Q0NSbzlSWndpUEVsVF9tMS10ZE1aVXhKMzZTTWMyUXRXc2JxRGV0bEhn",
+  "snippet": "Canadians call headlight glare a safety issue—can we fix it? Driving",
+  "published": "2026-12-03T19:32:06+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-04T16:31:05.111143+00:00",
   "image": "",
   "ai": false,
   "lang": "en",
