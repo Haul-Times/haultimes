@@ -8492,7 +8492,8 @@
   "0b74ed98b6": "skipped|minor item (feature) or low-quality source",
   "c9b3e38a4d": "skipped|minor item (incident) or low-quality source",
   "border-peace-south-2026120321": "queued|HaulTimes update",
-  "8d7d3d64e5": "skipped|importance 55 is below this platform's threshold (65)"
+  "8d7d3d64e5": "skipped|importance 55 is below this platform's threshold (65)",
+  "05ad9272f5": "skipped|importance 45 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -17265,6 +17266,13 @@
    "title": "Restored 1977 Peterbilt 352 an ode to a trucking father",
    "action": "skipped",
    "reason": "importance 55 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-04T03:21:44.446526+00:00",
+   "story_id": "05ad9272f5",
+   "title": "Colorado law doesn't require truck drivers to know how to use tire chains",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
