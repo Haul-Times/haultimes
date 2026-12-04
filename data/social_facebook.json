@@ -8525,7 +8525,9 @@
   "ac043598ea": "skipped|importance 57 is below this platform's threshold (65)",
   "6f634b3986": "skipped|importance 51 is below this platform's threshold (65)",
   "61d7c88421": "skipped|importance 55 is below this platform's threshold (65)",
-  "fc99c9380e": "skipped|importance 55 is below this platform's threshold (65)"
+  "fc99c9380e": "skipped|importance 55 is below this platform's threshold (65)",
+  "b12b1b0233": "skipped|importance 61 is below this platform's threshold (65)",
+  "5219e4235a": "skipped|importance 55 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -17478,6 +17480,20 @@
    "at": "2026-12-04T14:51:29.674646+00:00",
    "story_id": "fc99c9380e",
    "title": "Class 8 Truck Orders Roar Back in November After Week Start to Order Season",
+   "action": "skipped",
+   "reason": "importance 55 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-04T15:11:37.918924+00:00",
+   "story_id": "b12b1b0233",
+   "title": "Mullen Group eyes record 2027, plans $125 million in capital investments",
+   "action": "skipped",
+   "reason": "importance 61 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-04T15:11:37.918924+00:00",
+   "story_id": "5219e4235a",
+   "title": "Bison’s Jeff Pries elected president of Toronto Transportation Club",
    "action": "skipped",
    "reason": "importance 55 is below this platform's threshold (65)"
   }
