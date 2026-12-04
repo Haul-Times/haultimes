@@ -6773,7 +6773,7 @@
    "source": "Transport Topics",
    "dest": "https://haultimes.com/story/content-authored-by-fmcsa-complaint-center-c9870dc4e3/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=c9870dc4e3",
    "caption": "Content Authored By FMCSA Complaint Center.\n\nReported by Transport Topics. The link has the details and the original article.\n\n#Trucking #FMCSA #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-03T23:41:36.172732+00:00",
    "published": "2026-12-03T22:56:38+00:00",
    "score": 67,
@@ -8500,7 +8500,7 @@
   "9c931d6cbd": "skipped|importance 45 is below this platform's threshold (65)",
   "b0d6216678": "skipped|importance 45 is below this platform's threshold (65)",
   "ec1a5cff84": "skipped|importance 45 is below this platform's threshold (65)",
-  "c9870dc4e3": "queued|importance 67 (threshold 65), Regulations, trade publication",
+  "c9870dc4e3": "expired|stale before a slot opened (published 12h ago)",
   "2797c19973": "skipped|minor item (incident) or low-quality source",
   "0df5a205af": "skipped|importance 50 is below this platform's threshold (65)",
   "0b74ed98b6": "skipped|minor item (feature) or low-quality source",
@@ -17383,6 +17383,13 @@
    "at": "2026-12-04T09:51:31.866355+00:00",
    "story_id": "884d0139ba",
    "title": "Federal crackdown has removed 5,200 undocumented truckers",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-04T11:01:46.073828+00:00",
+   "story_id": "c9870dc4e3",
+   "title": "Content Authored By FMCSA Complaint Center",
    "action": "expired",
    "reason": "stale before a slot opened (published 12h ago)"
   }
