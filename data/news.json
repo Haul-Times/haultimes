@@ -1013,41 +1013,49 @@
   "sum_status": "withheld",
   "source_fp": "edd6cdedcedd41f6",
   "source_scope": "full_article",
-  "sum_at": "2026-12-04T12:41:05.804059+00:00",
-  "sum_version": 1,
+  "sum_at": "2026-12-04T12:51:04.146712+00:00",
+  "sum_version": 2,
   "sum_model": "claude-haiku-5-5",
   "sum_evidence": [
    {
     "sentence": "1",
-    "quote": "The American company Humble Robotics has unveiled a new driverless truck"
+    "quote": "positioning it for short, repetitive routes between ports, warehouses"
    },
    {
     "sentence": "2",
-    "quote": "uses a combination of cameras, radar and lidar"
+    "quote": "monitor its surroundings through 360 degrees"
    },
    {
     "sentence": "3",
-    "quote": "the absence of a cab and a separate trailer reduces weight by around 20%"
+    "quote": "reduces weight by around 20% compared with a traditional tractor-trailer combination"
    },
    {
     "sentence": "4",
-    "quote": "The battery can be charged while the container is being loaded or unloaded."
+    "quote": "The battery can be charged while the container is being loaded or unloaded"
    },
    {
     "sentence": "5",
-    "quote": "transport between two warehouses approximately 3 kilometers apart"
+    "quote": "a route that could be repeated up to 40 times a day"
    },
    {
     "sentence": "6",
-    "quote": "points to 2027 as the start of customer trials"
+    "quote": "in November it raised another $51 million"
+   },
+   {
+    "sentence": "7",
+    "quote": "points to 2027 as the start of customer trials and 2028 for broader deployment"
+   },
+   {
+    "sentence": "8",
+    "quote": "no announced sales price and no specific timeline for serial deliveries"
    }
   ],
   "sum_problems": [
-   "name 'Without' is not in the source",
-   "copies a 12-word run from the source: '3 kilometers apart, a route that could be repeated up to 40'"
+   "summary longer than 160 words"
   ],
   "ai_category": "equip",
-  "ai_importance": 40
+  "ai_importance": 35,
+  "sum_v3": true
  },
  {
   "id": "a65b315ddd",
@@ -37290,35 +37298,6 @@
   "dup_of": "31e233eca1"
  },
  {
-  "id": "7cc7b03158",
-  "slug": "co-op-takes-delivery-of-bespoke-new-zero-emission-truck-from-daf-to-tr-7cc7b03158",
-  "title": "Co-op takes delivery of bespoke new zero emission truck from DAF to trial electric multi-drop convenience distribution",
-  "orig_title": "Co-op takes delivery of bespoke new zero emission truck from DAF to trial electric multi-drop convenience distribution",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "Retail Times",
-  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMWdHSWowd08weG81V2JDc3h4M0FUdXo3NUd0cTRtajRaM1djSjg4X0VTVEpMVk1FRHBFOUtoVmpqVHItS3F6SWhJVTc3Y216R2VzaXVTRTY0aU9LN0phTVhXZUF6ZzFwVXFQaElCdEdNakY2SzdZZnd3dkVHbHQ5RmRISTBxWVBFLUU4VzgxeHRWRmVfRGVlMW1tV21rQWFzRGI4YThGUHU4MjhxdVYxZFhoZUNQWktBRXJCdVQwU3NzVWI3SG02emNQeUhfZG1pX0cxZ2x6QmVoSkFqd0E?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMWdHSWowd08weG81V2JDc3h4M0FUdXo3NUd0cTRtajRaM1djSjg4X0VTVEpMVk1FRHBFOUtoVmpqVHItS3F6SWhJVTc3Y216R2VzaXVTRTY0aU9LN0phTVhXZUF6ZzFwVXFQaElCdEdNakY2SzdZZnd3dkVHbHQ5RmRISTBxWVBFLUU4VzgxeHRWRmVfRGVlMW1tV21rQWFzRGI4YThGUHU4MjhxdVYxZFhoZUNQWktBRXJCdVQwU3NzVWI3SG02emNQeUhfZG1pX0cxZ2x6QmVoSkFqd0E",
-  "snippet": "Co-op takes delivery of bespoke new zero emission truck from DAF to trial electric multi-drop convenience distribution Retail Times",
-  "published": "2026-11-30T12:44:28+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-30T12:51:02.952754+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
- },
- {
   "id": "cfa19bb08c",
   "slug": "saskabilities-hosts-inaugural-curl-for-camp-tournament-cfa19bb08c",
   "title": "SaskAbilities hosts inaugural ‘Curl for Camp’ tournament",
@@ -37468,35 +37447,6 @@
   "ai_category": "drivers",
   "ai_importance": 8,
   "ai_relevant": false
- },
- {
-  "id": "5653a340c6",
-  "slug": "supreme-court-title-ix-employment-5653a340c6",
-  "title": "Supreme Court Title IX Employment",
-  "orig_title": "Supreme Court Title IX Employment",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "The Grand Junction Daily Sentinel",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbnZQRDZrTG5lQUpDQVc0aC1NUGU3SjdfSlVURjBJQWllRWhjN0NPS25ScTNXWHlUYldHVlZJWDBzbVZLMUtCT3RwM0lzdXhmWEs3TVFhT295TWtMX2luTEVmS1FEWDB0OXc1eUxSWEpZaHdSeGZ3OG5yQ3hQZ0MyNEFrTGFwbWk5UG5FZ2dySHlNdml5OGlXMWVpMXUtQTcxaVBsWWRPS2tnOXJBYnl0M21ZVnlKeEU?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbnZQRDZrTG5lQUpDQVc0aC1NUGU3SjdfSlVURjBJQWllRWhjN0NPS25ScTNXWHlUYldHVlZJWDBzbVZLMUtCT3RwM0lzdXhmWEs3TVFhT295TWtMX2luTEVmS1FEWDB0OXc1eUxSWEpZaHdSeGZ3OG5yQ3hQZ0MyNEFrTGFwbWk5UG5FZ2dySHlNdml5OGlXMWVpMXUtQTcxaVBsWWRPS2tnOXJBYnl0M21ZVnlKeEU",
-  "snippet": "Supreme Court Title IX Employment The Grand Junction Daily Sentinel",
-  "published": "2026-11-30T12:01:26+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-30T12:51:02.952754+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
  },
  {
   "id": "91a5cdee20",
@@ -37862,35 +37812,6 @@
   "source_note": "publisher refused (403)",
   "sum_done": true,
   "sum_status": "no source text (publisher refused (403))"
- },
- {
-  "id": "f8e3e2ac6e",
-  "slug": "azande-king-calls-for-traditional-funeral-practices-bans-music-and-dan-f8e3e2ac6e",
-  "title": "Azande King calls for traditional funeral practices, bans music and dancing",
-  "orig_title": "Azande King calls for traditional funeral practices, bans music and dancing",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "Eye Radio",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPenFoRVZKdXJucFVFODVjNmRTalZqd1FXY29IZmhydk41QzdPbEZ3NXc5MnhyS1FVRlR5T3o1dGNMdksxSFdscGN2bjR6T0dMTm1IQ1VhVmZWNE8zUHlTZDk0ZXNGbEMzdkswa2RsWXpOYXgtZm5kamJqdXJIcko5RWV5cV9rMVZ0QThBcVMyd0Z6a3FKcnByRHYwVGTSAaIBQVVfeXFMUGpqV2lZdnZuSDZNd2Vta0hBdDA1NzJSNnVpNUMzZkdxT3hzanRjOWpFSzB1OUtTU1NaZEFYX0NCUnlQTU5lLVczSlFzVVdjMzhySTFpRUV1VXMwekhYRDR4c05LTkgyajhjSEYzT1V6WkNzTmRxMGJjWmI5SnhMVVA2dVJ5OGp5QnpQQm5OWDdQYVMwWlJ4VkxmQkx6LUJyMmNR?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPenFoRVZKdXJucFVFODVjNmRTalZqd1FXY29IZmhydk41QzdPbEZ3NXc5MnhyS1FVRlR5T3o1dGNMdksxSFdscGN2bjR6T0dMTm1IQ1VhVmZWNE8zUHlTZDk0ZXNGbEMzdkswa2RsWXpOYXgtZm5kamJqdXJIcko5RWV5cV9rMVZ0QThBcVMyd0Z6a3FKcnByRHYwVGTSAaIBQVVfeXFMUGpqV2lZdnZuSDZNd2Vta0hBdDA1NzJSNnVpNUMzZkdxT3hzanRjOWpFSzB1OUtTU1NaZEFYX0NCUnlQTU5lLVczSlFzVVdjMzhySTFpRUV1VXMwekhYRDR4c05LTkgyajhjSEYzT1V6WkNzTmRxMGJjWmI5SnhMVVA2dVJ5OGp5QnpQQm5OWDdQYVMwWlJ4VkxmQkx6LUJyMmNR",
-  "snippet": "Azande King calls for traditional funeral practices, bans music and dancing Eye Radio",
-  "published": "2026-11-30T09:42:23+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-30T12:51:02.952754+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
  },
  {
   "id": "8e1175d396",
