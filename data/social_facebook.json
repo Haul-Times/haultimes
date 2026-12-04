@@ -6864,14 +6864,14 @@
    "source": "Truck News",
    "dest": "https://haultimes.com/story/mullen-group-eyes-record-2027-plans-125-million-in-capital-investments-b12b1b0233/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=b12b1b0233",
    "caption": "Mullen Group eyes record 2027, plans $125 million in capital investments.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-04T16:04:59.543899+00:00",
    "published": "2026-12-04T15:05:57+00:00",
    "score": 61,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122116197483544428",
+   "posted_at": "2026-12-04T16:41:50.584119+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "Mullen Group eyes record 2027, plans $125 million in capital investments | HaulTimes",
@@ -6882,7 +6882,9 @@
    "reason": "importance 61 (threshold 55), Industry, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-04T16:41:50.584119+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122116197483544428"
   },
   "9f7187ac26": {
    "story_id": "9f7187ac26",
@@ -7272,6 +7274,34 @@
     "og:url": "https://haultimes.com/story/saia-s-november-tonnage-result-tempered-by-tough-prior-year-comp-ccf98b184b/"
    },
    "reason": "importance 55 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "33019af2d4": {
+   "story_id": "33019af2d4",
+   "title": "East Coast Warehouse acquires P. Judge trucking and Port Elizabeth warehouse assets",
+   "url_key": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSC16ak43RGxYOGp3ZllkMGhTUm14WjV2azZfZGhoeG54OTlRcDZ5UGY1Y3pWUXhneC1TbjhfelBIbTI3T29CR3FZNmp4eUJwNVRRUjhFMUJFZWRvSEpqYjBBZF92ZGg1akFlTEhGNFcxRHY4MHYwUmtNd1lZbXV6NWhIWXlheTRMSTlaQkNSRHpkSnRMUEFvZm8yQVpXY043dEZZdVM4M3kybnN1b3AzN1ZZRkJDNi04ZEY5Y2ZNT1VDb0ItQVp4S1RyUENKMlg2",
+   "category": "other",
+   "source": "Truck News",
+   "dest": "https://haultimes.com/story/east-coast-warehouse-acquires-p-judge-trucking-and-port-elizabeth-ware-33019af2d4/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=33019af2d4",
+   "caption": "East Coast Warehouse acquires P. Judge trucking and Port Elizabeth warehouse assets.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckingBusiness #Logistics #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-04T16:41:50.584119+00:00",
+   "published": "2026-12-04T16:30:23+00:00",
+   "score": 67,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "East Coast Warehouse acquires P. Judge trucking and Port Elizabeth warehouse assets | HaulTimes",
+    "og:description": "Reported by Truck News. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/8a4b351a6a.png",
+    "og:url": "https://haultimes.com/story/east-coast-warehouse-acquires-p-judge-trucking-and-port-elizabeth-ware-33019af2d4/"
+   },
+   "reason": "importance 67 (threshold 55), Industry, trade publication",
    "breaking": null,
    "edited": false,
    "wait_summary": false
@@ -7903,6 +7933,10 @@
   {
    "at": "2026-12-04T15:51:45.904706+00:00",
    "msg": "posted promo-20261204"
+  },
+  {
+   "at": "2026-12-04T16:41:50.584119+00:00",
+   "msg": "posted b12b1b0233"
   }
  ],
  "decided": {
@@ -8985,7 +9019,7 @@
   "6f634b3986": "skipped|importance 51 is below this platform's threshold (55)",
   "61d7c88421": "queued|importance 55 (threshold 55), Equipment, trade publication",
   "fc99c9380e": "queued|importance 55 (threshold 55), Equipment, trade publication",
-  "b12b1b0233": "queued|importance 61 (threshold 55), Industry, trade publication",
+  "b12b1b0233": "posted|importance 61 (threshold 55), Industry, trade publication; waited 36 min in queue",
   "5219e4235a": "queued|importance 55 (threshold 55), Industry, trade publication",
   "0fe69dad27": "merged|same event already posted",
   "9f7187ac26": "queued|importance 57 (threshold 55), Industry, local/other outlet",
@@ -8999,7 +9033,8 @@
   "4354acff9f": "skipped|importance 50 is below this platform's threshold (55)",
   "c9e2cebc0b": "queued|importance 55 (threshold 55), Regulations, trade publication",
   "ccf98b184b": "queued|importance 55 (threshold 55), Industry, trade publication",
-  "eb290b1040": "skipped|importance 45 is below this platform's threshold (55)"
+  "eb290b1040": "skipped|importance 45 is below this platform's threshold (55)",
+  "33019af2d4": "queued|importance 67 (threshold 55), Industry, trade publication"
  },
  "decisions": [
   {
@@ -18213,6 +18248,20 @@
    "title": "I-20 18-Wheeler Accident in Harrison County",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-04T16:41:50.584119+00:00",
+   "story_id": "33019af2d4",
+   "title": "East Coast Warehouse acquires P. Judge trucking and Port Elizabeth warehouse assets",
+   "action": "queued",
+   "reason": "importance 67 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-04T16:41:50.584119+00:00",
+   "story_id": "b12b1b0233",
+   "title": "Mullen Group eyes record 2027, plans $125 million in capital investments",
+   "action": "posted",
+   "reason": "importance 61 (threshold 55), Industry, trade publication; waited 36 min in queue"
   }
  ],
  "visibility": {

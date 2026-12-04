@@ -1,5 +1,36 @@
 [
  {
+  "id": "33019af2d4",
+  "slug": "east-coast-warehouse-acquires-p-judge-trucking-and-port-elizabeth-ware-33019af2d4",
+  "title": "East Coast Warehouse acquires P. Judge trucking and Port Elizabeth warehouse assets",
+  "orig_title": "East Coast Warehouse acquires P. Judge trucking and Port Elizabeth warehouse assets",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 67,
+  "source": "Truck News",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSC16ak43RGxYOGp3ZllkMGhTUm14WjV2azZfZGhoeG54OTlRcDZ5UGY1Y3pWUXhneC1TbjhfelBIbTI3T29CR3FZNmp4eUJwNVRRUjhFMUJFZWRvSEpqYjBBZF92ZGg1akFlTEhGNFcxRHY4MHYwUmtNd1lZbXV6NWhIWXlheTRMSTlaQkNSRHpkSnRMUEFvZm8yQVpXY043dEZZdVM4M3kybnN1b3AzN1ZZRkJDNi04ZEY5Y2ZNT1VDb0ItQVp4S1RyUENKMlg2?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSC16ak43RGxYOGp3ZllkMGhTUm14WjV2azZfZGhoeG54OTlRcDZ5UGY1Y3pWUXhneC1TbjhfelBIbTI3T29CR3FZNmp4eUJwNVRRUjhFMUJFZWRvSEpqYjBBZF92ZGg1akFlTEhGNFcxRHY4MHYwUmtNd1lZbXV6NWhIWXlheTRMSTlaQkNSRHpkSnRMUEFvZm8yQVpXY043dEZZdVM4M3kybnN1b3AzN1ZZRkJDNi04ZEY5Y2ZNT1VDb0ItQVp4S1RyUENKMlg2",
+  "snippet": "East Coast Warehouse acquires P. Judge trucking and Port Elizabeth warehouse assets Truck News",
+  "published": "2026-12-04T16:30:23+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-04T16:41:13.979214+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "ok",
+  "reasons": [],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": false,
+  "sum_tries": 1,
+  "source_note": "publisher refused (403)",
+  "sum_done": true,
+  "sum_status": "no source text (publisher refused (403))"
+ },
+ {
   "id": "caad26819a",
   "slug": "class-8-truck-orders-skyrocket-147-in-november-hit-four-year-high-caad26819a",
   "title": "Class 8 truck orders skyrocket 147% in November, hit four-year high",
@@ -725,7 +756,7 @@
   "labels": [],
   "kind": "news",
   "sum_pending": true,
-  "sum_tries": 1,
+  "sum_tries": 2,
   "pub_url": "https://www.wooleylaw.com/news/18-wheeler-falls-from-i-20-overpass-onto-fm-31-near",
   "source_note": "ok · 3643 words"
  },
@@ -5049,6 +5080,35 @@
   "published": "2026-12-03T23:01:51+00:00",
   "date_known": true,
   "first_seen": "2026-12-04T02:41:08.239553+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
+  "id": "0f7fe09627",
+  "slug": "nvidia-chips-reportedly-used-to-train-ai-for-iranian-military-satellit-0f7fe09627",
+  "title": "Nvidia Chips Reportedly Used to Train AI for Iranian Military Satellite",
+  "orig_title": "Nvidia Chips Reportedly Used to Train AI for Iranian Military Satellite",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "SupplyChainBrain",
+  "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNM3Q1TWZuWlNjc05wY2t6T0wwRWJzTm80OGU2Q0dycmZ2N2QxRnVGVzRyUHRCRGRPVjNlZE9vbmtwU3NEaWdabkNzRzdsckZ2MWNGRFJRXzdLZHBjVi05RURjOVhlSnFjZ2FmWERCNlVkTk44aU5UNEMtXzgtcXVSamc0UndyY29RQlJSTHBKdEZiREt2ZERBM0l2U1VGb1R5UWN6bDdmMXBxLVlqclcxejBmRllhS1ZRMTRjSjlpYUxZczFCTXh6dE1qZDRmNXIxWlhXUlVhU3AzS0YtUFNIcG9kS0pVZ0pnME8w?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNM3Q1TWZuWlNjc05wY2t6T0wwRWJzTm80OGU2Q0dycmZ2N2QxRnVGVzRyUHRCRGRPVjNlZE9vbmtwU3NEaWdabkNzRzdsckZ2MWNGRFJRXzdLZHBjVi05RURjOVhlSnFjZ2FmWERCNlVkTk44aU5UNEMtXzgtcXVSamc0UndyY29RQlJSTHBKdEZiREt2ZERBM0l2U1VGb1R5UWN6bDdmMXBxLVlqclcxejBmRllhS1ZRMTRjSjlpYUxZczFCTXh6dE1qZDRmNXIxWlhXUlVhU3AzS0YtUFNIcG9kS0pVZ0pnME8w",
+  "snippet": "Nvidia Chips Reportedly Used to Train AI for Iranian Military Satellite SupplyChainBrain",
+  "published": "2026-12-03T23:01:12+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-04T16:41:13.979214+00:00",
   "image": "",
   "ai": false,
   "lang": "en",
@@ -24385,14 +24445,11 @@
   "ai": false,
   "lang": "en",
   "source_type": "reporting",
-  "status": "duplicate",
-  "reasons": [
-   "same story as: East Coast Warehouse & Distribution Acquires Assets of P. Judge & Sons Trucking and Port E"
-  ],
+  "status": "ok",
+  "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": false,
-  "dup_of": "c438bc1deb"
+  "sum_pending": false
  },
  {
   "id": "3410f204e0",
@@ -25056,12 +25113,12 @@
   "source_type": "reporting",
   "status": "duplicate",
   "reasons": [
-   "same story as: East Coast Warehouse & Distribution Acquires Assets of P. Judge & Sons Trucking and Port E"
+   "same story as: East Coast Warehouse acquires P. Judge trucking and Port Elizabeth warehouse assets"
   ],
   "labels": [],
   "kind": "news",
   "sum_pending": false,
-  "dup_of": "c438bc1deb"
+  "dup_of": "33019af2d4"
  },
  {
   "id": "b4d19196e6",
@@ -25709,8 +25766,10 @@
   "ai": false,
   "lang": "en",
   "source_type": "reporting",
-  "status": "ok",
-  "reasons": [],
+  "status": "duplicate",
+  "reasons": [
+   "same story as: East Coast Warehouse acquires P. Judge trucking and Port Elizabeth warehouse assets"
+  ],
   "labels": [
    "Press release"
   ],
@@ -25719,7 +25778,8 @@
   "sum_tries": 1,
   "source_note": "publisher refused (403)",
   "sum_done": true,
-  "sum_status": "no source text (publisher refused (403))"
+  "sum_status": "no source text (publisher refused (403))",
+  "dup_of": "33019af2d4"
  },
  {
   "id": "9305a43ec8",
@@ -39747,64 +39807,6 @@
   ],
   "labels": [],
   "kind": "rejected",
-  "sum_pending": false
- },
- {
-  "id": "8d8875e945",
-  "slug": "us-authorities-crack-down-on-5-8b-fake-postal-label-problem-8d8875e945",
-  "title": "US authorities crack down on $5.8B fake postal label problem",
-  "orig_title": "US authorities crack down on $5.8B fake postal label problem",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 30,
-  "source": "FreightWaves",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMVV4bDlPRzRCQXd3cnF1YmppYlBJTFZHcmw5eC1Vd1JfeDRPUXJxT2NVeXlGalpOMTN5anhiS09GR0FHM0pvdFR1dDZEX3ZQUEtiYlRFYXZUamwtNS1QLUJrYnVuM3h6Qk9BSDlWMjA0NldjNXRZTHM4TmtzcHUxVm1GNzR1d2ZNdEZzam12UFI3M1hGNzE5Vw?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMVV4bDlPRzRCQXd3cnF1YmppYlBJTFZHcmw5eC1Vd1JfeDRPUXJxT2NVeXlGalpOMTN5anhiS09GR0FHM0pvdFR1dDZEX3ZQUEtiYlRFYXZUamwtNS1QLUJrYnVuM3h6Qk9BSDlWMjA0NldjNXRZTHM4TmtzcHUxVm1GNzR1d2ZNdEZzam12UFI3M1hGNzE5Vw",
-  "snippet": "US authorities crack down on $5.8B fake postal label problem FreightWaves",
-  "published": "2026-11-30T16:18:16+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-30T16:31:09.575491+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "review",
-  "reasons": [
-   "trade-press story with no clear trucking keyword"
-  ],
-  "labels": [],
-  "kind": "review",
-  "sum_pending": false
- },
- {
-  "id": "7923b4229b",
-  "slug": "cyber-monday-could-set-a-daily-online-spending-record-7923b4229b",
-  "title": "Cyber Monday could set a daily online spending record",
-  "orig_title": "Cyber Monday could set a daily online spending record",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 30,
-  "source": "Transport Topics",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZRjQ2eEhZU251bS1VaURmNmJiSjhBWE94elVwSW81WWRpN2FYNDlHZ3I4Q0ZxZVZMU3FqMXlsTUl3a21fU0N0WVVBNFZpWGpfb0p6S2RFWEtwRTRXQkQwQTN6Q0F1eTNXWDV6QXpB?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZRjQ2eEhZU251bS1VaURmNmJiSjhBWE94elVwSW81WWRpN2FYNDlHZ3I4Q0ZxZVZMU3FqMXlsTUl3a21fU0N0WVVBNFZpWGpfb0p6S2RFWEtwRTRXQkQwQTN6Q0F1eTNXWDV6QXpB",
-  "snippet": "Cyber Monday could set a daily online spending record Transport Topics",
-  "published": "2026-11-30T16:11:44+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-30T16:41:04.511617+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "review",
-  "reasons": [
-   "trade-press story with no clear trucking keyword"
-  ],
-  "labels": [],
-  "kind": "review",
   "sum_pending": false
  },
  {
