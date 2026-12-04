@@ -145,6 +145,71 @@
   "sum_pending": false
  },
  {
+  "id": "41600da87f",
+  "slug": "trump-tightens-rules-for-immigrant-truckers-5-188-arrested-10-000-scho-41600da87f",
+  "title": "Trump Tightens Rules for Immigrant Truckers: 5,188 Arrested, 10,000+ Schools Cut From Registry",
+  "orig_title": "Trump Tightens Rules for Immigrant Truckers: 5,188 Arrested, 10,000+ Schools Cut From Registry",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "US",
+  "importance": 25,
+  "source": "MundoNOW",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPektxN1N5czRxV3laUEdNUGpHMjNLbXdDUU1ydnB4MG5hOVVUUXI4ZWdJM09UREZid0x2OWhlOVN0VXdWUlZtNjNzZEFFMURlZ2QwTEU1d0lxOHp1WVJ0ZDA3eklEcHp0ZlBGVTZTR1RTRHE2YmlmTHZFbHJVWjg3YVFnOU9kV0E?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPektxN1N5czRxV3laUEdNUGpHMjNLbXdDUU1ydnB4MG5hOVVUUXI4ZWdJM09UREZid0x2OWhlOVN0VXdWUlZtNjNzZEFFMURlZ2QwTEU1d0lxOHp1WVJ0ZDA3eklEcHp0ZlBGVTZTR1RTRHE2YmlmTHZFbHJVWjg3YVFnOU9kV0E",
+  "snippet": "Trump Tightens Rules for Immigrant Truckers: 5,188 Arrested, 10,000+ Schools Cut From Registry MundoNOW",
+  "published": "2026-12-04T05:46:28+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-04T08:51:04.672605+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "ok",
+  "reasons": [],
+  "labels": [],
+  "kind": "crime",
+  "sum_pending": false,
+  "sum_tries": 1,
+  "pub_url": "https://www.mundonow.com/en/trump-tightens-rules-immigrant-truckers-cdl-arrests/",
+  "source_note": "ok · 601 words",
+  "sum_done": true,
+  "sum_status": "withheld",
+  "source_fp": "9a267c1381223e09",
+  "source_scope": "full_article",
+  "sum_at": "2026-12-04T08:51:04.672605+00:00",
+  "sum_version": 1,
+  "sum_model": "claude-haiku-5-5",
+  "sum_evidence": [
+   {
+    "sentence": "1",
+    "quote": "federal authorities have arrested 5,188 immigrants"
+   },
+   {
+    "sentence": "2",
+    "quote": "coordinated crackdown by the Department of Homeland Security (DHS)"
+   },
+   {
+    "sentence": "3",
+    "quote": "more than 10,000 training centers were removed from the federal registry"
+   },
+   {
+    "sentence": "4",
+    "quote": "revoked more than 30,000 licenses since April 2025"
+   },
+   {
+    "sentence": "5",
+    "quote": "restricts eligibility for non-domiciled CDLs to certain employment-related immigration statuses"
+   }
+  ],
+  "sum_problems": [
+   "copies a 12-word run from the source: 'is part of a coordinated crackdown by the department of homeland secur'"
+  ],
+  "ai_category": "drivers",
+  "ai_importance": 72,
+  "followup_of": "b0d6216678"
+ },
+ {
   "id": "8ffed1f0cc",
   "slug": "hours-of-service-konexial-inc-application-for-exemption-8ffed1f0cc",
   "title": "Hours of Service: Konexial, Inc.; Application for Exemption",
@@ -320,6 +385,35 @@
   "status": "rejected",
   "reasons": [
    "story about another country"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
+  "id": "6e0eefd459",
+  "slug": "charles-willett-obituary-1935-2026-dixon-il-sauk-valley-news-6e0eefd459",
+  "title": "Charles Willett Obituary (1935 - 2026) - Dixon, IL - Sauk Valley News",
+  "orig_title": "Charles Willett Obituary (1935 - 2026) - Dixon, IL - Sauk Valley News",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "Legacy obituary",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY0NmcS1tTFljRlo2aDlkS1FOLUhwdi1WMVY5UGg4aGlDQVNIanVNZHVaaEJkZ3JycmNmYU1NTXVQM3RkZGhHSVd4MVhhUGpoSEtlZE9XOGxtMkFydXJOS3pyOGJ4Ung1QWlsaG52azFia1c4Nm1wX295cHhVSGYwamtNWWxHbk9sbm1SQXFLZUZBS0U?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY0NmcS1tTFljRlo2aDlkS1FOLUhwdi1WMVY5UGg4aGlDQVNIanVNZHVaaEJkZ3JycmNmYU1NTXVQM3RkZGhHSVd4MVhhUGpoSEtlZE9XOGxtMkFydXJOS3pyOGJ4Ung1QWlsaG52azFia1c4Nm1wX295cHhVSGYwamtNWWxHbk9sbm1SQXFLZUZBS0U",
+  "snippet": "Charles Willett Obituary (1935 - 2026) - Dixon, IL - Sauk Valley News Legacy obituary",
+  "published": "2026-12-04T03:52:05+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-04T08:51:04.672605+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
   ],
   "labels": [],
   "kind": "rejected",
@@ -6140,6 +6234,35 @@
   "sum_pending": false
  },
  {
+  "id": "6930f994a5",
+  "slug": "17-year-old-boy-charged-in-murder-of-two-16-year-olds-in-scarborough-6930f994a5",
+  "title": "17-year-old boy charged in murder of two 16-year-olds in Scarborough",
+  "orig_title": "17-year-old boy charged in murder of two 16-year-olds in Scarborough",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "CTV News",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZkNvRzIxaUIwUkxLM2VGZDRZMjhUTFZQTUtaVVh1STNkOU5xUU1yVjFJUThHSVNROTVJZUVQTlJmeXFJZTBRRnBPRExBVG56SnVHSmo3TmFDZzJiaEU0WGozZnVxOTJ0Vno2N2hrUUhVY1F6U1BKVzYzNlhjdWRsRU1mSTlqMVdyalJaYkxqVnlsLTh6TUR6SUVmbHg2alczekpJOFNGSjVwUUox?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZkNvRzIxaUIwUkxLM2VGZDRZMjhUTFZQTUtaVVh1STNkOU5xUU1yVjFJUThHSVNROTVJZUVQTlJmeXFJZTBRRnBPRExBVG56SnVHSmo3TmFDZzJiaEU0WGozZnVxOTJ0Vno2N2hrUUhVY1F6U1BKVzYzNlhjdWRsRU1mSTlqMVdyalJaYkxqVnlsLTh6TUR6SUVmbHg2alczekpJOFNGSjVwUUox",
+  "snippet": "17-year-old boy charged in murder of two 16-year-olds in Scarborough CTV News",
+  "published": "2026-12-03T18:22:22+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-04T08:51:04.672605+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
   "id": "638c1e3cea",
   "slug": "content-authored-by-farnoush-amiri-638c1e3cea",
   "title": "Content Authored By Farnoush Amiri",
@@ -8448,6 +8571,35 @@
   "sum_pending": false
  },
  {
+  "id": "990f01ceb2",
+  "slug": "calgary-water-use-remains-below-target-for-4-full-weeks-990f01ceb2",
+  "title": "Calgary water use remains below target for 4 full weeks",
+  "orig_title": "Calgary water use remains below target for 4 full weeks",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "CTV News",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbG9RTkJ4RURMbE1veFpEVDBsRGsyQlowS25WejA4bk00RmNfcHFzakFFZnhBdzdNVlRQU0tVZmNwdWYyUUNJVDFnTlRmZ1NGY3cyY0xFUV9oejZFa0dBbnItSzJwdHBEQW5LTzZ0ZjNZZEVhV0lFRlM2aUFueEVxTng5bUMxUmxQSG5JdzR6NmNzcVF2eWRVZFNLaw?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbG9RTkJ4RURMbE1veFpEVDBsRGsyQlowS25WejA4bk00RmNfcHFzakFFZnhBdzdNVlRQU0tVZmNwdWYyUUNJVDFnTlRmZ1NGY3cyY0xFUV9oejZFa0dBbnItSzJwdHBEQW5LTzZ0ZjNZZEVhV0lFRlM2aUFueEVxTng5bUMxUmxQSG5JdzR6NmNzcVF2eWRVZFNLaw",
+  "snippet": "Calgary water use remains below target for 4 full weeks CTV News",
+  "published": "2026-12-03T15:43:12+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-04T08:51:04.672605+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
   "id": "75b60cf8e8",
   "slug": "kitchener-driver-accused-of-speeding-at-130-km-h-in-an-80-km-h-area-75b60cf8e8",
   "title": "Kitchener driver accused of speeding at 130 km/h in an 80 km/h area",
@@ -8927,6 +9079,35 @@
   "sum_tries": 3,
   "pub_url": "https://thefilmverdict.com/mexican-director-david-pablos-on-truckers-love-and-sex/",
   "source_note": "ok · 640 words"
+ },
+ {
+  "id": "7349b361cc",
+  "slug": "hold-and-secure-lifted-at-coronation-public-school-in-cambridge-7349b361cc",
+  "title": "Hold and secure lifted at Coronation Public School in Cambridge",
+  "orig_title": "Hold and secure lifted at Coronation Public School in Cambridge",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "CTV News",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY0VVdkt1S29qYTF2VTBpV21BSDBsc3lzWVdEcWYtMU5Pa2hEZzR3U01iaE0wdGRKMno0YnNwNEdlUW8wUHUyajM2bWpyUU4wUkxSdFZ3bUdqNkhabFlPdzJDdjcxek5RczRMZVlwYzJrOTJ0dnUxT0libkswTDEtUm9ERGlHSnZLWUFzYWFoV0RvTlduLVJZQlU5OG92UExvaTZwd01BTWc?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY0VVdkt1S29qYTF2VTBpV21BSDBsc3lzWVdEcWYtMU5Pa2hEZzR3U01iaE0wdGRKMno0YnNwNEdlUW8wUHUyajM2bWpyUU4wUkxSdFZ3bUdqNkhabFlPdzJDdjcxek5RczRMZVlwYzJrOTJ0dnUxT0libkswTDEtUm9ERGlHSnZLWUFzYWFoV0RvTlduLVJZQlU5OG92UExvaTZwd01BTWc",
+  "snippet": "Hold and secure lifted at Coronation Public School in Cambridge CTV News",
+  "published": "2026-12-03T15:08:58+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-04T08:51:04.672605+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
  },
  {
   "id": "58396407c0",

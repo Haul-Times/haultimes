@@ -8510,7 +8510,8 @@
   "05ad9272f5": "skipped|importance 45 is below this platform's threshold (65)",
   "73adff60fd": "skipped|importance 45 is below this platform's threshold (65)",
   "8ffed1f0cc": "skipped|importance 55 is below this platform's threshold (65)",
-  "f49f6e24fe": "skipped|importance 55 is below this platform's threshold (65)"
+  "f49f6e24fe": "skipped|importance 55 is below this platform's threshold (65)",
+  "41600da87f": "skipped|minor item (crime) or low-quality source"
  },
  "decisions": [
   {
@@ -17346,6 +17347,13 @@
    "title": "Why Trucking Capacity Is Breaking Right Now",
    "action": "expired",
    "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-04T08:51:57.473898+00:00",
+   "story_id": "41600da87f",
+   "title": "Trump Tightens Rules for Immigrant Truckers: 5,188 Arrested, 10,000+ Schools Cut From Registry",
+   "action": "skipped",
+   "reason": "minor item (crime) or low-quality source"
   }
  ],
  "visibility": {
