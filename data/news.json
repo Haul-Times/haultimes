@@ -846,7 +846,7 @@
   "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": true,
+  "sum_pending": false,
   "sum_tries": 3,
   "pub_url": "https://www.wooleylaw.com/news/18-wheeler-falls-from-i-20-overpass-onto-fm-31-near",
   "source_note": "ok · 3643 words"
@@ -3203,7 +3203,7 @@
   "labels": [],
   "kind": "incident",
   "sum_pending": true,
-  "sum_tries": 1,
+  "sum_tries": 2,
   "pub_url": "https://ritzherald.com/semi-truck-crashes-run-through-russell-nicolets-case-record/",
   "source_note": "ok · 768 words"
  },
@@ -17640,6 +17640,35 @@
   "sum_pending": false
  },
  {
+  "id": "931edda215",
+  "slug": "london-man-sentenced-in-stabbing-death-of-16-year-old-931edda215",
+  "title": "London man sentenced in stabbing death of 16-year-old",
+  "orig_title": "London man sentenced in stabbing death of 16-year-old",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "CTV News",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNczB1cll5ZTQ2TzRTX05NZm9qbnBjNldJUWt6QXRucHFxeVN6NjQ5OWYtMWNXSlBELXFxdTMxZ2FMOGRZNmwtYndycVlWM2k3Ym5DMnVhMjQ4RE1sSy02RTZ1UU0zZEY5Yi1wV3RKWFdYSzZPTkhFb0pvSjliUktCcmItb3Z3R29aZ1dGdFlxODY0OEJTTVVr?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNczB1cll5ZTQ2TzRTX05NZm9qbnBjNldJUWt6QXRucHFxeVN6NjQ5OWYtMWNXSlBELXFxdTMxZ2FMOGRZNmwtYndycVlWM2k3Ym5DMnVhMjQ4RE1sSy02RTZ1UU0zZEY5Yi1wV3RKWFdYSzZPTkhFb0pvSjliUktCcmItb3Z3R29aZ1dGdFlxODY0OEJTTVVr",
+  "snippet": "London man sentenced in stabbing death of 16-year-old CTV News",
+  "published": "2026-12-03T00:03:00+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-04T17:01:11.078858+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
   "id": "d672553f14",
   "slug": "manitoba-data-centre-planned-and-approved-to-up-capacity-bell-canada-s-d672553f14",
   "title": "Manitoba data centre ‘planned and approved’ to up capacity, Bell Canada says",
@@ -21656,6 +21685,35 @@
   "dup_of": "ec39215cf4"
  },
  {
+  "id": "76c85063d9",
+  "slug": "video-of-toronto-home-invasion-shows-men-kicking-down-door-filming-cri-76c85063d9",
+  "title": "Video of Toronto home invasion shows men kicking down door, filming crime",
+  "orig_title": "Video of Toronto home invasion shows men kicking down door, filming crime",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "CTV News",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNG1CaHJkRm8zZzFPTXo1NHRLWGN3QTRqOWQyeldwdFRIN1VZMGFJbUZCWWVJeTRkNnlNcHFvcjdEOXR0TGRWSnZKa29yRjUxZVJPUmNSVFZrSDdXMWpWbUVNYkRnZDh0dUNpNjFJakpaX0Z2cGtDY3hpenRoR0xsZlJyNmdLN2FWaWdHMGpFWk8zYXhCWkE4ODhOaWdUcVVSYS13UlQ1aVZJMWVZUVUtVWtR?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNG1CaHJkRm8zZzFPTXo1NHRLWGN3QTRqOWQyeldwdFRIN1VZMGFJbUZCWWVJeTRkNnlNcHFvcjdEOXR0TGRWSnZKa29yRjUxZVJPUmNSVFZrSDdXMWpWbUVNYkRnZDh0dUNpNjFJakpaX0Z2cGtDY3hpenRoR0xsZlJyNmdLN2FWaWdHMGpFWk8zYXhCWkE4ODhOaWdUcVVSYS13UlQ1aVZJMWVZUVUtVWtR",
+  "snippet": "Video of Toronto home invasion shows men kicking down door, filming crime CTV News",
+  "published": "2026-12-02T19:17:27+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-04T17:01:11.078858+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
   "id": "0dc0cc0f4e",
   "slug": "canada-mulling-interim-arrangement-as-return-to-cusma-may-not-be-possi-0dc0cc0f4e",
   "title": "Canada mulling 'interim arrangement' as return to CUSMA 'may not be possible,' chief negotiator says",
@@ -25081,6 +25139,35 @@
   "sum_pending": false
  },
  {
+  "id": "9ee4a8be30",
+  "slug": "boy-17-charged-with-armed-robbery-at-cannabis-store-9ee4a8be30",
+  "title": "Boy, 17, charged with armed robbery at cannabis store",
+  "orig_title": "Boy, 17, charged with armed robbery at cannabis store",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "CTV News",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOEMzbmVFRDdwdnVlTU5NcEhyQ2w4em9kZnplckxfeGQ1Vk9xXzNDUC1PWkJNRVBUVkdsWXpkTG9jTjVIWnRJRnE5NVhpT2haTTRzbmIyM0hCTDdfbUF3Ynl1bV9HUkphRll0VTJMZnVZbmZ5ZkFTcTZYRS1NZVRoLU9KTG9iS2UzVzNTS2J4T0FSN2xsWGhN?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOEMzbmVFRDdwdnVlTU5NcEhyQ2w4em9kZnplckxfeGQ1Vk9xXzNDUC1PWkJNRVBUVkdsWXpkTG9jTjVIWnRJRnE5NVhpT2haTTRzbmIyM0hCTDdfbUF3Ynl1bV9HUkphRll0VTJMZnVZbmZ5ZkFTcTZYRS1NZVRoLU9KTG9iS2UzVzNTS2J4T0FSN2xsWGhN",
+  "snippet": "Boy, 17, charged with armed robbery at cannabis store CTV News",
+  "published": "2026-12-02T15:08:54+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-04T17:01:11.078858+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
   "id": "71da0cd676",
   "slug": "senator-tables-bill-to-decriminalize-some-cases-of-hiv-non-disclosure-71da0cd676",
   "title": "Senator tables bill to decriminalize some cases of HIV non-disclosure",
@@ -26355,6 +26442,35 @@
   "status": "rejected",
   "reasons": [
    "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
+  "id": "576a55e977",
+  "slug": "flames-strike-in-36-seconds-close-road-trip-with-3-1-win-over-red-wing-576a55e977",
+  "title": "Flames strike in 36 seconds, close road trip with 3-1 win over Red Wings",
+  "orig_title": "Flames strike in 36 seconds, close road trip with 3-1 win over Red Wings",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "CTV News",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOEFWWHU1eGR6djJ3M3lVNTdJX0tQLUk5QkVPUkdxbEpiU3BlaThOSktIcGpkTkM3VjI4cEowczZmU0tHam9CSURCZGlVaVNvdGFZbHliYWZXczlZWUNyblRNQ3E4OUdRaEd2cjZZZDRtR25FdnkwdWdGMHhsRTFKNjVKRVRDNEo1MzdyVmJzRnIwdHRyTE9vbU81SF9fS2JPZ2xOUzBvd2Q0Tnl3UGdHcw?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOEFWWHU1eGR6djJ3M3lVNTdJX0tQLUk5QkVPUkdxbEpiU3BlaThOSktIcGpkTkM3VjI4cEowczZmU0tHam9CSURCZGlVaVNvdGFZbHliYWZXczlZWUNyblRNQ3E4OUdRaEd2cjZZZDRtR25FdnkwdWdGMHhsRTFKNjVKRVRDNEo1MzdyVmJzRnIwdHRyTE9vbU81SF9fS2JPZ2xOUzBvd2Q0Tnl3UGdHcw",
+  "snippet": "Flames strike in 36 seconds, close road trip with 3-1 win over Red Wings CTV News",
+  "published": "2026-12-02T12:19:46+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-04T17:01:11.078858+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "consumer vehicle / lifestyle story"
   ],
   "labels": [],
   "kind": "rejected",
@@ -39660,35 +39776,6 @@
   "ai_importance": 40
  },
  {
-  "id": "c073567606",
-  "slug": "cyber-monday-could-set-a-daily-online-spending-record-as-shoppers-try-c073567606",
-  "title": "Cyber Monday could set a daily online spending record as shoppers try to snag more discounts",
-  "orig_title": "Cyber Monday could set a daily online spending record as shoppers try to snag more discounts",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "Oregon Public Broadcasting - OPB",
-  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWmk2d0ZqS0RkNS1IQ2NWdEY5YmJ0V2lnZmt1N0owRGFwYlhsVWpEdnJnZzVrdmNJV21JandnTERwQXpaSklGRFpVNGhVNVJ4MC0wV3ZsajVqMnNGdENrTnpXcDE1LTRIbGlweng4YlVfeGFKcnp2WUV4TlR5MVV6UGR5elAwa0I4dnNhSW5iREF3c2JIOTVVY0IyelVYcGhBRk5YRVNCdFhaOEQ2QkRya2VjUE4yeC1YN3NvcjViWThpM2c3MmNlZHVuYzk?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWmk2d0ZqS0RkNS1IQ2NWdEY5YmJ0V2lnZmt1N0owRGFwYlhsVWpEdnJnZzVrdmNJV21JandnTERwQXpaSklGRFpVNGhVNVJ4MC0wV3ZsajVqMnNGdENrTnpXcDE1LTRIbGlweng4YlVfeGFKcnp2WUV4TlR5MVV6UGR5elAwa0I4dnNhSW5iREF3c2JIOTVVY0IyelVYcGhBRk5YRVNCdFhaOEQ2QkRya2VjUE4yeC1YN3NvcjViWThpM2c3MmNlZHVuYzk",
-  "snippet": "Cyber Monday could set a daily online spending record as shoppers try to snag more discounts Oregon Public Broadcasting - OPB",
-  "published": "2026-11-30T16:54:31+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-30T17:01:04.278965+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
- },
- {
   "id": "387658ad42",
   "slug": "gordie-howe-bridge-introduces-dedicated-fast-lane-for-trucks-387658ad42",
   "title": "Gordie Howe bridge introduces dedicated FAST lane for trucks",
@@ -40018,35 +40105,6 @@
   "source_note": "excerpt only · 28 words",
   "sum_done": true,
   "sum_status": "excerpt too short to summarize"
- },
- {
-  "id": "311d4b7c7f",
-  "slug": "five-baobab-trees-saved-from-export-replanted-in-nature-reserve-311d4b7c7f",
-  "title": "Five baobab trees saved from export replanted in nature reserve",
-  "orig_title": "Five baobab trees saved from export replanted in nature reserve",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "Africanews",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNi1nYnNQZFd0YWZWX25sUVJOYVdfS3lhclBfNWpZajNDOUE4R2o4S1hSM21WUE93UUd5RVNkUHhYUkozaDZmc2ZDMXRyLVJrUlJrclZoSG0wUGF2QmFwZ1pkSUQwYTl0eENzMzhrX2dWSnhFSWVXY0ZCeEFBd2RoZ2Z6QUoyZjNjZkgwWVdNa19mSVpuTUJZbW4xa2FlNXVHYktYWVVVV0VlQdIBqgFBVV95cUxPNi1nYnNQZFd0YWZWX25sUVJOYVdfS3lhclBfNWpZajNDOUE4R2o4S1hSM21WUE93UUd5RVNkUHhYUkozaDZmc2ZDMXRyLVJrUlJrclZoSG0wUGF2QmFwZ1pkSUQwYTl0eENzMzhrX2dWSnhFSWVXY0ZCeEFBd2RoZ2Z6QUoyZjNjZkgwWVdNa19mSVpuTUJZbW4xa2FlNXVHYktYWVVVV0VlQQ?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNi1nYnNQZFd0YWZWX25sUVJOYVdfS3lhclBfNWpZajNDOUE4R2o4S1hSM21WUE93UUd5RVNkUHhYUkozaDZmc2ZDMXRyLVJrUlJrclZoSG0wUGF2QmFwZ1pkSUQwYTl0eENzMzhrX2dWSnhFSWVXY0ZCeEFBd2RoZ2Z6QUoyZjNjZkgwWVdNa19mSVpuTUJZbW4xa2FlNXVHYktYWVVVV0VlQdIBqgFBVV95cUxPNi1nYnNQZFd0YWZWX25sUVJOYVdfS3lhclBfNWpZajNDOUE4R2o4S1hSM21WUE93UUd5RVNkUHhYUkozaDZmc2ZDMXRyLVJrUlJrclZoSG0wUGF2QmFwZ1pkSUQwYTl0eENzMzhrX2dWSnhFSWVXY0ZCeEFBd2RoZ2Z6QUoyZjNjZkgwWVdNa19mSVpuTUJZbW4xa2FlNXVHYktYWVVVV0VlQQ",
-  "snippet": "Five baobab trees saved from export replanted in nature reserve Africanews",
-  "published": "2026-11-30T15:39:48+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-30T16:51:06.388189+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
  },
  {
   "id": "bef0e73367",
@@ -40505,67 +40563,6 @@
   "source_note": "paywalled: excerpt only · 22 words",
   "sum_done": true,
   "sum_status": "excerpt too short to summarize"
- },
- {
-  "id": "e8ccf2c638",
-  "slug": "south-sudan-backs-families-of-slain-truckers-e8ccf2c638",
-  "title": "South Sudan Backs Families of Slain Truckers",
-  "orig_title": "South Sudan Backs Families of Slain Truckers",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "Other",
-  "importance": 45,
-  "source": "Wisevoter",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcUJYRXlFRk90U2pLNXVzSGZZLUdXYnluM21hczhGYm93c3E4VE1GM0NHZUszckhKWmdYbWtfeU1wWW1KTVVnMGdMcmFQd1VFYm5tMTBWeXFXOHJTQWI1V1dkdWtPNV81YWR4UmNVVWZBZ1JjNjZsaEE2Z0JxXzZzakV1SkdoWjVuanV4RDRYU0QzZw?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcUJYRXlFRk90U2pLNXVzSGZZLUdXYnluM21hczhGYm93c3E4VE1GM0NHZUszckhKWmdYbWtfeU1wWW1KTVVnMGdMcmFQd1VFYm5tMTBWeXFXOHJTQWI1V1dkdWtPNV81YWR4UmNVVWZBZ1JjNjZsaEE2Z0JxXzZzakV1SkdoWjVuanV4RDRYU0QzZw",
-  "snippet": "South Sudan Backs Families of Slain Truckers Wisevoter",
-  "published": "2026-11-30T12:18:34+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-30T16:51:06.388189+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "Claude judged it off-topic"
-  ],
-  "labels": [],
-  "kind": "news",
-  "sum_pending": false,
-  "sum_tries": 1,
-  "pub_url": "https://wisevoter.com/world/2026/11/30/south-sudan-supports-families-slain-truck-drivers",
-  "source_note": "ok · 350 words",
-  "sum_done": true,
-  "sum_status": "irrelevant",
-  "source_fp": "b91571d2a5e28aad",
-  "source_scope": "full_article",
-  "sum_at": "2026-11-30T16:51:06.388189+00:00",
-  "sum_version": 1,
-  "sum_model": "claude-haiku-5-5",
-  "sum_evidence": [
-   {
-    "sentence": "1",
-    "quote": "has agreed to financially support families"
-   },
-   {
-    "sentence": "2",
-    "quote": "called off a planned sit-down strike"
-   },
-   {
-    "sentence": "3",
-    "quote": "high-level crisis meeting aimed at averting"
-   },
-   {
-    "sentence": "4",
-    "quote": "does not provide counts of drivers killed"
-   }
-  ],
-  "sum_problems": [],
-  "ai_category": "drivers",
-  "ai_importance": 8,
-  "ai_relevant": false
  },
  {
   "id": "91a5cdee20",

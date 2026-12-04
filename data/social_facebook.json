@@ -7182,7 +7182,7 @@
    "source": "Federal Register (FMCSA)",
    "dest": "https://haultimes.com/story/hours-of-service-konexial-inc-application-for-exemption-8ffed1f0cc/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=8ffed1f0cc",
    "caption": "Hours of Service: Konexial, Inc.; Application for Exemption.\n\nReported by Federal Register (FMCSA). The link has the details and the original article.\n\n#Trucking #ELD #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-04T16:04:59.543899+00:00",
    "published": "2026-12-04T05:00:00+00:00",
    "score": 55,
@@ -7210,7 +7210,7 @@
    "source": "Federal Register (FMCSA)",
    "dest": "https://haultimes.com/story/agency-information-collection-activities-renewal-of-an-approved-inform-f49f6e24fe/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=f49f6e24fe",
    "caption": "Agency Information Collection Activities; Renewal of an Approved Information Collection Request: Emergency Exemptions Under 49 CFR 390.25.\n\nReported by Federal Register (FMCSA). The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-04T16:04:59.543899+00:00",
    "published": "2026-12-04T05:00:00+00:00",
    "score": 55,
@@ -9038,8 +9038,8 @@
   "8d7d3d64e5": "skipped|importance 55 is below this platform's threshold (65)",
   "05ad9272f5": "skipped|importance 45 is below this platform's threshold (65)",
   "73adff60fd": "skipped|importance 45 is below this platform's threshold (65)",
-  "8ffed1f0cc": "queued|importance 55 (threshold 55), Regulations, trade publication",
-  "f49f6e24fe": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "8ffed1f0cc": "expired|stale before a slot opened (published 12h ago)",
+  "f49f6e24fe": "expired|stale before a slot opened (published 12h ago)",
   "41600da87f": "skipped|minor item (crime) or low-quality source",
   "17b75cbf60": "skipped|importance 51 is below this platform's threshold (55)",
   "d38b7f0010": "skipped|importance 45 is below this platform's threshold (55)",
@@ -18306,6 +18306,20 @@
    "title": "Talks end without deal on carbon rules for shipping",
    "action": "queued",
    "reason": "importance 55 (threshold 55), Industry, trade publication, follow-up with a new development"
+  },
+  {
+   "at": "2026-12-04T17:01:43.272628+00:00",
+   "story_id": "8ffed1f0cc",
+   "title": "Hours of Service: Konexial, Inc.; Application for Exemption",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-04T17:01:43.272628+00:00",
+   "story_id": "f49f6e24fe",
+   "title": "Agency Information Collection Activities; Renewal of an Approved Information Collection Request: Emergency Exemptions Under 49 CFR 390.25",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
   }
  ],
  "visibility": {
