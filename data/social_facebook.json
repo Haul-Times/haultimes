@@ -7456,7 +7456,15 @@
    "edited": false,
    "wait_summary": false,
    "last_attempt_at": "2026-12-04T20:01:26.497888+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122116253487544428"
+   "post_url": "https://www.facebook.com/1476615495528085_122116253487544428",
+   "fb_check": {
+    "is_published": true,
+    "is_hidden": false,
+    "privacy": "EVERYONE",
+    "permalink": "https://www.facebook.com/122100287007544428/posts/122116253487544428",
+    "created": "2026-12-04T20:01:26+0000",
+    "at": "2026-12-04T20:11:37.886293+00:00"
+   }
   },
   "aba1422710": {
    "story_id": "aba1422710",
@@ -7485,6 +7493,34 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "45ee906234": {
+   "story_id": "45ee906234",
+   "title": "Federal Enforcement Sweep Removes Tens Of Thousands Of Commercial Truck Drivers From U.S. Highways",
+   "url_key": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNWIxNDdOdFVnaXVCQ3FEXzlqcndqbEp5SFg2ODdKTWhxeVNwWldvVURuRE52X2JFb2djRXpzcnBkX1U5R1dmUW5CX2cxLVJjMXFhdzdjMDJDMkdKclhvd3ZTUzZraGNWZ2tVVUZQSjZ2SnlVRkM2b3pkYUhIVjFsaHlwR2lXOTFySzh0R0VLUkE0dUhwWGRtOEpzT25yM0M5NEs3amRyMjlHaGhBTTVpUDVCT2NMWDFPV3FvdTgwTQ",
+   "category": "regs",
+   "source": "Tampa Free Press",
+   "dest": "https://haultimes.com/story/federal-enforcement-sweep-removes-tens-of-thousands-of-commercial-truc-45ee906234/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=45ee906234",
+   "caption": "Federal Enforcement Sweep Removes Tens Of Thousands Of Commercial Truck Drivers From U.S. Highways.\n\nReported by Tampa Free Press. The link has the details and the original article.\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-04T20:11:37.886293+00:00",
+   "published": "2026-12-04T20:01:01+00:00",
+   "score": 62,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Federal Enforcement Sweep Removes Tens Of Thousands Of Commercial Truck Drivers From U.S. Highways | HaulTimes",
+    "og:description": "Reported by Tampa Free Press. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/d039ed813f.png",
+    "og:url": "https://haultimes.com/story/federal-enforcement-sweep-removes-tens-of-thousands-of-commercial-truc-45ee906234/"
+   },
+   "reason": "importance 62 (threshold 55), Regulations, local/other outlet",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": true
   }
  },
  "paused": null,
@@ -9241,7 +9277,8 @@
   "404d52458d": "posted|importance 61 (threshold 55), Industry, trade publication; waited 49 min in queue",
   "aba1422710": "queued|importance 61 (threshold 55), Industry, trade publication",
   "818b1018d1": "skipped|minor item (feature) or low-quality source",
-  "ff5bf5041b": "skipped|minor item (announcement) or low-quality source"
+  "ff5bf5041b": "skipped|minor item (announcement) or low-quality source",
+  "45ee906234": "queued|importance 62 (threshold 55), Regulations, local/other outlet"
  },
  "decisions": [
   {
@@ -18588,16 +18625,23 @@
    "title": "ATA warns PRO Act threatens trucking’s independent contractor model",
    "action": "posted",
    "reason": "importance 61 (threshold 55), Industry, trade publication; waited 49 min in queue"
+  },
+  {
+   "at": "2026-12-04T20:11:37.886293+00:00",
+   "story_id": "45ee906234",
+   "title": "Federal Enforcement Sweep Removes Tens Of Thousands Of Commercial Truck Drivers From U.S. Highways",
+   "action": "queued",
+   "reason": "importance 62 (threshold 55), Regulations, local/other outlet"
   }
  ],
  "visibility": {
-  "post": "1476615495528085_122116242465544428",
+  "post": "1476615495528085_122116253487544428",
   "is_published": true,
   "is_hidden": false,
   "privacy": "EVERYONE",
-  "permalink": "https://www.facebook.com/122100287007544428/posts/122116242465544428",
-  "created": "2026-12-04T19:11:44+0000",
-  "at": "2026-12-04T19:21:37.337056+00:00"
+  "permalink": "https://www.facebook.com/122100287007544428/posts/122116253487544428",
+  "created": "2026-12-04T20:01:26+0000",
+  "at": "2026-12-04T20:11:37.886293+00:00"
  },
  "promo_i": 1
 }
