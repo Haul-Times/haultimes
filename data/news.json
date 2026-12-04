@@ -201,7 +201,7 @@
   "labels": [],
   "kind": "news",
   "sum_pending": true,
-  "sum_tries": 2,
+  "sum_tries": 3,
   "pub_url": "https://cantruck.ca/shrinking-capacity-not-stronger-freight-demand-driving-trucking-recovery/",
   "source_note": "ok · 472 words"
  },
@@ -1751,6 +1751,35 @@
   "source_note": "publisher refused (403)",
   "sum_done": true,
   "sum_status": "no source text (publisher refused (403))"
+ },
+ {
+  "id": "ff47768c60",
+  "slug": "two-insurance-mutuals-to-merge-widening-maritime-coverage-ff47768c60",
+  "title": "Two Insurance Mutuals to Merge, Widening Maritime Coverage",
+  "orig_title": "Two Insurance Mutuals to Merge, Widening Maritime Coverage",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "SupplyChainBrain",
+  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUXhlWlpDNEdJV1Q0dlhsZkxZdG1yTjgwSEc5em55WDRwVXhkVnl1dXhFUnNuRWVNdDBhY21VUHMtdHZ4UUQ3b2VmMXY0UFdWRGZlazlHbzNQNWwxTERCN2hPY2tyQ01kOHIyWTM4X2p6ZlI4XzI4aHFXNE5UT0g3eWhIcnoyR05DQmRoZmNsZUZrR3FaZzRoZUdERXpXMlV1eW5rbDB0MzVpbkszbkNNQmVzb1ZmTWIwQ3JSM3g3Z0ZqNVJ3dV9sOFc2MHBrRFB2NU5LNTZmSHU?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUXhlWlpDNEdJV1Q0dlhsZkxZdG1yTjgwSEc5em55WDRwVXhkVnl1dXhFUnNuRWVNdDBhY21VUHMtdHZ4UUQ3b2VmMXY0UFdWRGZlazlHbzNQNWwxTERCN2hPY2tyQ01kOHIyWTM4X2p6ZlI4XzI4aHFXNE5UT0g3eWhIcnoyR05DQmRoZmNsZUZrR3FaZzRoZUdERXpXMlV1eW5rbDB0MzVpbkszbkNNQmVzb1ZmTWIwQ3JSM3g3Z0ZqNVJ3dV9sOFc2MHBrRFB2NU5LNTZmSHU",
+  "snippet": "Two Insurance Mutuals to Merge, Widening Maritime Coverage SupplyChainBrain",
+  "published": "2026-12-04T14:54:14+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-04T21:41:05.327849+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
  },
  {
   "id": "fc99c9380e",
