@@ -8521,7 +8521,9 @@
   "cdecd34f4d": "skipped|importance 55 is below this platform's threshold (65)",
   "0d6c2c0f98": "skipped|importance 55 is below this platform's threshold (65)",
   "0fb28b7779": "skipped|importance 51 is below this platform's threshold (65)",
-  "ee043da6c9": "skipped|importance 45 is below this platform's threshold (65)"
+  "ee043da6c9": "skipped|importance 45 is below this platform's threshold (65)",
+  "ac043598ea": "skipped|importance 57 is below this platform's threshold (65)",
+  "6f634b3986": "skipped|importance 51 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -17448,6 +17450,20 @@
    "title": "Commercial truck drivers must carry chains in Colorado as winter weather season begins",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-04T14:11:54.376714+00:00",
+   "story_id": "ac043598ea",
+   "title": "How High-Value Cargo Theft Is Changing Broker Vetting",
+   "action": "skipped",
+   "reason": "importance 57 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-04T14:11:54.376714+00:00",
+   "story_id": "6f634b3986",
+   "title": "Ohio Turnpike debt lists show higher balances for more than 80% of matched trucking entries",
+   "action": "skipped",
+   "reason": "importance 51 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
