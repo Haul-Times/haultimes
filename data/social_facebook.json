@@ -8514,7 +8514,8 @@
   "41600da87f": "skipped|minor item (crime) or low-quality source",
   "17b75cbf60": "skipped|importance 51 is below this platform's threshold (65)",
   "d38b7f0010": "skipped|importance 45 is below this platform's threshold (65)",
-  "05826f738f": "skipped|importance 45 is below this platform's threshold (65)"
+  "05826f738f": "skipped|importance 45 is below this platform's threshold (65)",
+  "e07e959f95": "skipped|importance 50 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -17392,6 +17393,13 @@
    "title": "Content Authored By FMCSA Complaint Center",
    "action": "expired",
    "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-04T12:31:25.460216+00:00",
+   "story_id": "e07e959f95",
+   "title": "Kodiak AI Issues Statement on BUILD America 250 Act Bill Supporting Autonomous Trucks",
+   "action": "skipped",
+   "reason": "importance 50 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
