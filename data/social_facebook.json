@@ -9354,7 +9354,8 @@
   "862072da58": "queued|importance 67 (threshold 55), Rates & Market, trade publication",
   "efd9489db9": "skipped|importance 51 is below this platform's threshold (55)",
   "b51454d842": "skipped|importance 50 is below this platform's threshold (55)",
-  "f36d1b1f57": "queued|importance 55 (threshold 55), Industry, trade publication"
+  "f36d1b1f57": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "556857b6a8": "skipped|minor item (crime) or low-quality source"
  },
  "decisions": [
   {
@@ -18757,6 +18758,13 @@
    "title": "Trucking's common enemy: Inflated insurance, fuel unite owner-ops and fleets",
    "action": "queued",
    "reason": "importance 55 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-04T22:11:35.457217+00:00",
+   "story_id": "556857b6a8",
+   "title": "Truck driver sentenced to federal prison for felon in possession of firearm, meth",
+   "action": "skipped",
+   "reason": "minor item (crime) or low-quality source"
   }
  ],
  "visibility": {
