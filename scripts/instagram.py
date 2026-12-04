@@ -38,7 +38,7 @@ import common  # noqa: E402
 MEDIA_DIR = "ig"
 HOSTS = ["https://graph.facebook.com/v25.0", "https://graph.instagram.com/v25.0"]
 DEFAULTS = {"mode": "live", "max_per_day": 6, "min_gap_minutes": 90, "hours": [7, 22],
-            "mirror_hours": 6, "reels": True, "keep_files_days": 3}
+            "mirror_hours": 6, "min_score": 55, "reels": True, "keep_files_days": 3}
 
 
 class IGError(Exception):
@@ -67,7 +67,8 @@ def log(st, now, msg):
 # ------------------------------------------------------------------ captions
 
 def caption(s):
-    """Headline, the opening of the checked summary, attribution, link-in-bio line, hashtags (max 5)."""
+    """Headline, the opening of the checked summary (when there is one), attribution, link-in-bio line,
+    hashtags (max 5). Without a summary the post is the headline and the publisher only, never invented text."""
     parts = [so.headline(s)]
     sents = so.summary_sentences(s)
     if sents:
@@ -206,11 +207,26 @@ def pick_from_facebook(cfg, st, stories, now):
             continue
         s = by_id.get(r["story_id"])
         key = "s-" + r["story_id"]
-        if not s or not s.get("summary") or key in st.get("done", {}) or any(p["key"] == key for p in st.get("pending", [])):
+        if not s or key in st.get("done", {}) or any(p["key"] == key for p in st.get("pending", [])):
             continue
         cands.append((r["posted_at"], key, s))
     cands.sort(reverse=True)
-    return cands[0] if cands else None
+    if cands:
+        return cands[0]
+    # Nothing new from Facebook: Instagram picks its own story (checked summary, recent, important enough).
+    import editorial
+    own = []
+    for s in editorial.eligible(stories):
+        key = "s-" + s["id"]
+        if s.get("importance", 0) < cfg["min_score"] or s.get("kind", "news") not in ("news", "disruption"):
+            continue
+        if key in st.get("done", {}) or any(p["key"] == key for p in st.get("pending", [])):
+            continue
+        if not 0 <= (now - editorial._when(s)).total_seconds() <= cfg["mirror_hours"] * 3600:
+            continue
+        own.append((s.get("importance", 0), s.get("published", ""), key, s))
+    own.sort(reverse=True)
+    return (own[0][1], own[0][2], own[0][3]) if own else None
 
 
 def due_for_photo(cfg, st, now):
@@ -249,6 +265,9 @@ def run(now=None, client=None, live=url_live, stories=None):
         return st
     stories = stories if stories is not None else load_json("news.json", [])
     try:
+        if not st.get("account"):  # first run with the secrets: confirm the token works before anything else
+            st["account"] = client.check().get("username") or "ok"
+            log(st, now, "connected to Instagram as @%s" % st["account"])
         _publish_ready(cfg, st, now, client, live)
         if not any(p["kind"] == "photo" for p in st["pending"]) and due_for_photo(cfg, st, now):
             pick = pick_from_facebook(cfg, st, stories, now)

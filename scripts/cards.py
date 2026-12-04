@@ -228,9 +228,10 @@ def photo_card(spec):
     img.paste(logo, (P, 64), logo)
     _label_box(d, P + logo.width + 30, 68, spec.get("kicker") or "Trucking news", 260, 46, 21)
     d.line([P, 158, Wp - P, 158], fill=RULE, width=3)
-    f, lines = _fit(d, spec["headline"], "serif", (84, 76, 68, 60, 54), Wp - 2 * P, 5, weight=900)
+    sizes = (84, 76, 68, 60, 54) if spec.get("sentences") else (104, 96, 88, 80, 72, 64)
+    f, lines = _fit(d, spec["headline"], "serif", sizes, Wp - 2 * P, 6, weight=900)
     lh = round(f.size * 1.15)
-    y = 210
+    y = 210 if spec.get("sentences") else max(210, 158 + (Hp - 102 - 158 - len(lines) * lh) // 2 - 20)  # headline only: centred
     for line in lines:
         d.text((P, y), line, font=f, fill=INK)
         y += lh

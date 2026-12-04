@@ -34,6 +34,9 @@ class FakeClient:
     def status(self, c):
         return self.code
 
+    def check(self):
+        return {"username": "haultimesnews"}
+
     def publish(self, c):
         self.published.append(c)
         return "M" + c
@@ -86,10 +89,14 @@ class TwoRunFlow(Base):
         ig.run(NOW + timedelta(hours=3), client=c, live=lambda u: True, stories=[story()])
         self.assertEqual(len(c.published), 1)
 
-    def test_house_posts_and_old_posts_skipped(self):
+    def test_house_posts_not_mirrored_but_own_pick_works(self):
         self.files["social_facebook.json"]["items"]["x"]["house"] = "border"
+        low = dict(story(), importance=40)
+        st = ig.run(NOW, client=FakeClient(), live=lambda u: True, stories=[low])
+        self.assertEqual(st["pending"], [], "below Instagram's own threshold")
         st = ig.run(NOW, client=FakeClient(), live=lambda u: True, stories=[story()])
-        self.assertEqual(st["pending"], [])
+        self.assertEqual(st["pending"][0]["key"], "s-a1", "important recent story picked without Facebook")
+        self.assertEqual(st["account"], "haultimesnews")
 
     def test_night_hours_wait(self):
         st = ig.run(NOW.replace(hour=6), client=FakeClient(), live=lambda u: True, stories=[story()])  # 1 AM Eastern
@@ -127,6 +134,16 @@ class TwoRunFlow(Base):
         self.assertTrue(os.path.exists(os.path.join(self.data, "ig", "s-a1.jpg")))
         ig.run(NOW + timedelta(days=4), client=c, live=lambda u: True, stories=[])
         self.assertFalse(os.path.exists(os.path.join(self.data, "ig", "s-a1.jpg")))
+
+    def test_story_without_summary_is_headline_only(self):
+        s = dict(story(), summary="")
+        c = FakeClient()
+        ig.run(NOW, client=c, live=lambda u: True, stories=[s])
+        ig.run(NOW + timedelta(minutes=10), client=c, live=lambda u: True, stories=[s])
+        cap = c.created[0][2]
+        self.assertTrue(cap.startswith("FMCSA finalizes broker bond rule"))
+        self.assertNotIn("FMCSA finalized", cap)
+        self.assertIn("Reported by FreightWaves", cap)
 
     def test_no_secrets_no_calls(self):
         with mock.patch.dict(os.environ, {"IG_TOKEN": "", "IG_USER_ID": ""}):
