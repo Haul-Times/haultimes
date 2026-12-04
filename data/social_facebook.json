@@ -7520,7 +7520,7 @@
    "reason": "importance 62 (threshold 55), Regulations, local/other outlet",
    "breaking": null,
    "edited": false,
-   "wait_summary": true
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -9278,7 +9278,8 @@
   "aba1422710": "queued|importance 61 (threshold 55), Industry, trade publication",
   "818b1018d1": "skipped|minor item (feature) or low-quality source",
   "ff5bf5041b": "skipped|minor item (announcement) or low-quality source",
-  "45ee906234": "queued|importance 62 (threshold 55), Regulations, local/other outlet"
+  "45ee906234": "queued|importance 62 (threshold 55), Regulations, local/other outlet",
+  "2274a349de": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
   {
@@ -18632,6 +18633,13 @@
    "title": "Federal Enforcement Sweep Removes Tens Of Thousands Of Commercial Truck Drivers From U.S. Highways",
    "action": "queued",
    "reason": "importance 62 (threshold 55), Regulations, local/other outlet"
+  },
+  {
+   "at": "2026-12-04T20:41:39.165922+00:00",
+   "story_id": "2274a349de",
+   "title": "Brunch for truck drivers being held Saturday",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
   }
  ],
  "visibility": {
