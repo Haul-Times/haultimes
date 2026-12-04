@@ -8515,7 +8515,9 @@
   "17b75cbf60": "skipped|importance 51 is below this platform's threshold (65)",
   "d38b7f0010": "skipped|importance 45 is below this platform's threshold (65)",
   "05826f738f": "skipped|importance 45 is below this platform's threshold (65)",
-  "e07e959f95": "skipped|importance 50 is below this platform's threshold (65)"
+  "e07e959f95": "skipped|importance 50 is below this platform's threshold (65)",
+  "cf2986d32d": "skipped|importance 55 is below this platform's threshold (65)",
+  "2ccd8527a5": "skipped|importance 45 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -17400,6 +17402,20 @@
    "title": "Kodiak AI Issues Statement on BUILD America 250 Act Bill Supporting Autonomous Trucks",
    "action": "skipped",
    "reason": "importance 50 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-04T12:41:49.326888+00:00",
+   "story_id": "cf2986d32d",
+   "title": "Kayaan Shield: Prevent Freight Theft with AI",
+   "action": "skipped",
+   "reason": "importance 55 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-04T12:41:49.326888+00:00",
+   "story_id": "2ccd8527a5",
+   "title": "The future of trucks looks like this... or at least for short distances ᐉ News from Fakti.bg - Technozone",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
