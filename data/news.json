@@ -32,49 +32,16 @@
   "sum_status": "withheld",
   "source_fp": "939383bf29405603",
   "source_scope": "full_article",
-  "sum_at": "2026-12-04T13:21:03.722551+00:00",
-  "sum_version": 1,
+  "sum_at": "2026-12-04T13:31:04.485150+00:00",
+  "sum_version": 2,
   "sum_model": "claude-haiku-5-5",
-  "sum_evidence": [
-   {
-    "sentence": "1",
-    "quote": "Transit Technologies recently hired Tim Coxwell"
-   },
-   {
-    "sentence": "2",
-    "quote": "overseeing 593 vehicles from 2013 to 2026"
-   },
-   {
-    "sentence": "3",
-    "quote": "expand their use of Faster"
-   },
-   {
-    "sentence": "4",
-    "quote": "recently promoted Todd DiMascio to VP of sales"
-   },
-   {
-    "sentence": "5",
-    "quote": "joined STEMCO as a district sales manager in 2008"
-   },
-   {
-    "sentence": "6",
-    "quote": "will retire December 31, after 35 years with the organization"
-   },
-   {
-    "sentence": "7",
-    "quote": "MTA doubled its membership"
-   },
-   {
-    "sentence": "8",
-    "quote": "joined MTA as lead lobbyist in 1992"
-   }
-  ],
+  "sum_evidence": [],
   "sum_problems": [
-   "name 'Mid-West Truckers Association President' is not in the source",
-   "copies a 12-word run from the source: 'hired tim coxwell, the 2026 nafa fleet professional of the year, as'"
+   "your answer could not be read as complete JSON (max_tokens: {\n  \"relevant\": true,\n  \"na_connection\": \"\",\n  \"); answer with the JSON object only, keep evidence quotes short"
   ],
   "ai_category": "other",
-  "ai_importance": 30
+  "ai_importance": 55,
+  "sum_v3": true
  },
  {
   "id": "0fb28b7779",
@@ -17542,6 +17509,35 @@
   "sum_pending": false
  },
  {
+  "id": "297ec576e3",
+  "slug": "poilievre-says-tax-code-is-holding-back-canadian-economic-growth-297ec576e3",
+  "title": "Poilievre says tax code is holding back Canadian economic growth",
+  "orig_title": "Poilievre says tax code is holding back Canadian economic growth",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "CTV News",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdkNlN29qUlpMUExBZTNRdkU2c013cnBBVGNqOUoteGR5TEdpUmREY2FEMXRMT2h0MEljb0czU0RlMW5Yd3U2RWR2OFBIRW01cWZ3WWdreVBScEgyZzB5b0k1NUtJaVNBN2J5V3V4M2tPVWYwbG85NGpleExtMnVHenlWVERmcThSWmgyeUhqZ051MkttS18zYkpEcmdvbG55XzNTZnVWbG0?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdkNlN29qUlpMUExBZTNRdkU2c013cnBBVGNqOUoteGR5TEdpUmREY2FEMXRMT2h0MEljb0czU0RlMW5Yd3U2RWR2OFBIRW01cWZ3WWdreVBScEgyZzB5b0k1NUtJaVNBN2J5V3V4M2tPVWYwbG85NGpleExtMnVHenlWVERmcThSWmgyeUhqZ051MkttS18zYkpEcmdvbG55XzNTZnVWbG0",
+  "snippet": "Poilievre says tax code is holding back Canadian economic growth CTV News",
+  "published": "2026-12-02T21:45:49+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-04T13:31:04.485150+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
   "id": "0f4124e44f",
   "slug": "darkness-complicates-recovery-after-deadly-grain-bin-accident-0f4124e44f",
   "title": "Darkness complicates recovery after deadly grain bin accident",
@@ -18569,6 +18565,35 @@
   "sum_tries": 3,
   "pub_url": "https://www.thetrucker.com/trucking-news/the-nation/fmcsa-announces-2026-road-safety-student-art-contest-winners",
   "source_note": "ok · 458 words"
+ },
+ {
+  "id": "9dc7fee334",
+  "slug": "hundreds-of-parents-and-children-facing-hardships-this-holiday-season-9dc7fee334",
+  "title": "Hundreds of parents and children facing hardships this holiday season receiving help from local charity",
+  "orig_title": "Hundreds of parents and children facing hardships this holiday season receiving help from local charity",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "CTV News",
+  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbWNHcGM0WkV3TU9OcHNnMkhpX19Dd0Y4cmlFNGtNZlcxd3g3elNIMW4xc1pKdFFlY0Q4VFZickNPTGtMR0JaUFFMcW1Nd1VFcmpQYzU5UGtKWUh2ejRDYTBYcWZkZkRkUFdHaVB4ZHZNRHp3dWtYeEZFcUlwdkhVWFNseFFUUkozaXd3OFlCZ09FTkItWklyUFpYaTRzay1NZ2h0TlR6R2pnSUNPdnhVUEQxbE5jbzJkOGNiR21KUS1mbTNiNTVmamhDWHpTSlJkNDJ6RVA5SjJ4aDQ?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbWNHcGM0WkV3TU9OcHNnMkhpX19Dd0Y4cmlFNGtNZlcxd3g3elNIMW4xc1pKdFFlY0Q4VFZickNPTGtMR0JaUFFMcW1Nd1VFcmpQYzU5UGtKWUh2ejRDYTBYcWZkZkRkUFdHaVB4ZHZNRHp3dWtYeEZFcUlwdkhVWFNseFFUUkozaXd3OFlCZ09FTkItWklyUFpYaTRzay1NZ2h0TlR6R2pnSUNPdnhVUEQxbE5jbzJkOGNiR21KUS1mbTNiNTVmamhDWHpTSlJkNDJ6RVA5SjJ4aDQ",
+  "snippet": "Hundreds of parents and children facing hardships this holiday season receiving help from local charity CTV News",
+  "published": "2026-12-02T20:16:56+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-04T13:31:04.485150+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
  },
  {
   "id": "f5baf44f09",
@@ -22348,6 +22373,35 @@
   ],
   "labels": [],
   "kind": "review",
+  "sum_pending": false
+ },
+ {
+  "id": "320a81177e",
+  "slug": "quebec-homelessness-summit-to-be-held-on-april-15-and-16-320a81177e",
+  "title": "Quebec homelessness summit to be held on April 15 and 16",
+  "orig_title": "Quebec homelessness summit to be held on April 15 and 16",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "CTV News",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYlZxa1BNMFhTR0lpOHpndkNIRVE3MXJSMTJlOG85dFhCbEJJdmpSa3R2TU9TdHJqNnQ5b00zeGNKb1R5TUhKaUx5d0ZPemlxMjh0alQzT0F5RldVTlV3UXJNZmFFdVpER2hydmUwZmt0c09lajdnNWU3Z2puOXFXVHFmOEZFNkFCYlUyaXdZMUdJLXVtbFJSRS1wd0xQZw?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYlZxa1BNMFhTR0lpOHpndkNIRVE3MXJSMTJlOG85dFhCbEJJdmpSa3R2TU9TdHJqNnQ5b00zeGNKb1R5TUhKaUx5d0ZPemlxMjh0alQzT0F5RldVTlV3UXJNZmFFdVpER2hydmUwZmt0c09lajdnNWU3Z2puOXFXVHFmOEZFNkFCYlUyaXdZMUdJLXVtbFJSRS1wd0xQZw",
+  "snippet": "Quebec homelessness summit to be held on April 15 and 16 CTV News",
+  "published": "2026-12-02T15:16:35+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-04T13:31:04.485150+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
   "sum_pending": false
  },
  {
@@ -28646,6 +28700,35 @@
   "dup_of": "dde5e93c03"
  },
  {
+  "id": "34960462f8",
+  "slug": "don-t-leave-anything-running-n-s-chief-issues-warning-after-dryer-catc-34960462f8",
+  "title": "‘Don’t leave anything running’: N.S. chief issues warning after dryer catches fire",
+  "orig_title": "‘Don’t leave anything running’: N.S. chief issues warning after dryer catches fire",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "CTV News",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY2lFaXkyOEtnRmFPOGMyWmdDQ0ExaUZkd0hEeFZVVnY2U19qSE9LbmY2LVZ2VHFJUFdQeTI0M1JOdV8zalp1T0VkUGdrZWNidm41dWxSaEVtU0t2djRiRm50aFByLWxabHp2cHFneWVRb0RYS0FqMDFSV1RLSUJpSVdLMFV4bEh6b1l6YzJPOHFjTVlYak16X1NNaE5CWVdlcjl0bWJ0QnRldw?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY2lFaXkyOEtnRmFPOGMyWmdDQ0ExaUZkd0hEeFZVVnY2U19qSE9LbmY2LVZ2VHFJUFdQeTI0M1JOdV8zalp1T0VkUGdrZWNidm41dWxSaEVtU0t2djRiRm50aFByLWxabHp2cHFneWVRb0RYS0FqMDFSV1RLSUJpSVdLMFV4bEh6b1l6YzJPOHFjTVlYak16X1NNaE5CWVdlcjl0bWJ0QnRldw",
+  "snippet": "‘Don’t leave anything running’: N.S. chief issues warning after dryer catches fire CTV News",
+  "published": "2026-12-01T17:51:57+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-04T13:31:04.485150+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
   "id": "7d2ee8ac0e",
   "slug": "edmonton-enacts-downtown-holiday-parking-rate-for-december-7d2ee8ac0e",
   "title": "Edmonton enacts downtown ‘holiday parking rate’ for December",
@@ -31075,6 +31158,35 @@
   "sum_problems": [],
   "ai_category": "equip",
   "ai_importance": 45
+ },
+ {
+  "id": "56ef30d01d",
+  "slug": "misty-morning-to-sunny-afternoon-for-calgary-on-tuesday-56ef30d01d",
+  "title": "Misty morning to sunny afternoon for Calgary on Tuesday",
+  "orig_title": "Misty morning to sunny afternoon for Calgary on Tuesday",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "CTV News",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTTdaZHUwVGg1V1VsWEZ5bUVwc3haeXFsNTFNS0drbmhSQ1FMREJVbEVBTTdHWlV3NzMtcTZNN0FoaUNZNTZXVDZRRjhySWp5d0I0d2xXODE5V0V2YmpQMWE3TEpDYWYyemFkMUlaM1l0M3A2b09qOW5VMWdyVElRVW9LaHB1S2t5dUw5VEpnTERMTVFXQUl6bkZjMA?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTTdaZHUwVGg1V1VsWEZ5bUVwc3haeXFsNTFNS0drbmhSQ1FMREJVbEVBTTdHWlV3NzMtcTZNN0FoaUNZNTZXVDZRRjhySWp5d0I0d2xXODE5V0V2YmpQMWE3TEpDYWYyemFkMUlaM1l0M3A2b09qOW5VMWdyVElRVW9LaHB1S2t5dUw5VEpnTERMTVFXQUl6bkZjMA",
+  "snippet": "Misty morning to sunny afternoon for Calgary on Tuesday CTV News",
+  "published": "2026-12-01T13:53:22+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-04T13:31:04.485150+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
  },
  {
   "id": "5110b3a77a",
@@ -38151,77 +38263,6 @@
   "sum_pending": false
  },
  {
-  "id": "0bc357208b",
-  "slug": "preliminary-october-trailer-orders-rise-126-act-reports-0bc357208b",
-  "title": "Preliminary October Trailer Orders Rise 126%, ACT Reports",
-  "orig_title": "Preliminary October Trailer Orders Rise 126%, ACT Reports",
-  "summary": "",
-  "why": "",
-  "category": "equip",
-  "region": "US",
-  "importance": 56,
-  "source": "Fleet Equipment Magazine",
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNN1k4Qzd4bXJVSlZGRnYxZkVfc1F2ME1ONkloUnhtVFBxYkRWZ3FjbDZIUUM1ZGtxSm94ZEVPN3hTZHVJYUhwc0Izcmt2Yzlac0F1MHAwdTNWNTZXYndpTENvNElNN19lYmxORFhHcGZFSXRialpuTE5XSE9acXBpUGRxYlU?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNN1k4Qzd4bXJVSlZGRnYxZkVfc1F2ME1ONkloUnhtVFBxYkRWZ3FjbDZIUUM1ZGtxSm94ZEVPN3hTZHVJYUhwc0Izcmt2Yzlac0F1MHAwdTNWNTZXYndpTENvNElNN19lYmxORFhHcGZFSXRialpuTE5XSE9acXBpUGRxYlU",
-  "snippet": "Preliminary October Trailer Orders Rise 126%, ACT Reports Fleet Equipment Magazine",
-  "published": "2026-11-30T12:45:00+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-30T13:21:05.826206+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "duplicate",
-  "reasons": [
-   "same story as: Trailer orders stay high despite October dip"
-  ],
-  "labels": [],
-  "kind": "news",
-  "sum_pending": false,
-  "sum_tries": 1,
-  "pub_url": "https://www.fleetequipmentmag.com/preliminary-october-2026-trailer-orders-act/",
-  "source_note": "ok · 274 words",
-  "sum_done": true,
-  "sum_status": "withheld",
-  "source_fp": "c52c4694600ec806",
-  "source_scope": "full_article",
-  "sum_at": "2026-11-30T13:21:05.826206+00:00",
-  "sum_version": 1,
-  "sum_model": "claude-haiku-5-5",
-  "sum_evidence": [
-   {
-    "sentence": "1",
-    "quote": "Preliminary October trailer orders totaled 35,800 units, up 126% year-over-year"
-   },
-   {
-    "sentence": "2",
-    "quote": "Orders fell by 6,900 units, or 16%, from September on an unadjusted basis."
-   },
-   {
-    "sentence": "3",
-    "quote": "October orders totaled 25,200 units, down 31%, or about 11,500 units"
-   },
-   {
-    "sentence": "4",
-    "quote": "the dip from September was somewhat surprising"
-   },
-   {
-    "sentence": "5",
-    "quote": "ACT identified four factors behind the order strength"
-   },
-   {
-    "sentence": "6",
-    "quote": "expected industry backlogs to increase by about 16,800 units"
-   }
-  ],
-  "sum_problems": [
-   "copies a 12-word run from the source: 'after seasonal adjustment, october orders totaled 25,200 units, down 3'"
-  ],
-  "ai_category": "equip",
-  "ai_importance": 45,
-  "dup_of": "31e233eca1"
- },
- {
   "id": "b5a77b52eb",
   "slug": "transunion-says-aging-drivers-high-diesel-raise-commercial-auto-insura-b5a77b52eb",
   "title": "TransUnion says aging drivers, high diesel raise commercial auto insurance risk",
@@ -39778,35 +39819,6 @@
   "source_note": "robots.txt disallows",
   "sum_done": true,
   "sum_status": "no source text (robots.txt disallows)"
- },
- {
-  "id": "a797441db8",
-  "slug": "nec-extends-voter-registration-amid-access-concerns-and-logistical-cha-a797441db8",
-  "title": "NEC extends voter registration amid access concerns and logistical challenges",
-  "orig_title": "NEC extends voter registration amid access concerns and logistical challenges",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "Eye Radio",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMTFIRmNTRXJORWtTQWtBdDhNUHBHeDV6Yk1TaHJCQkVEcGNkX1R2WFBXSGp2VllCMnhXSjNVdnF5YS00djAzUU9GdXViQVg0VW42aG5HNmZVN2NQalVkWUhvejJyMEI5cVpwTVVqc1J5SVRtdTJpSFpJVkxyLUpoWGNoRDA1MHpOODFGZEhpaVdMYnBfaU9WRGh0Q1pRUmNx0gGmAUFVX3lxTE5pcWNZVVZRS2Vrbk8tbDk3RlZjU3dCTUpUdE9aVndEeU9yTVRJZHExN2RMQlZPOUVfai1EbGR3dll6UHh2YlRjSzdINTZzWEZjWXJ2aW1QdTE0MEpSRXRpd0x3cnYyX1d6bk52VDA0a2xBa3FFVnVJMXMzcHJ0a3JmNmJjUEpQTWlBV3lpQzcxSmMxVUhjX0Nlb1lpZGM5RjktTnNMbXc?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMTFIRmNTRXJORWtTQWtBdDhNUHBHeDV6Yk1TaHJCQkVEcGNkX1R2WFBXSGp2VllCMnhXSjNVdnF5YS00djAzUU9GdXViQVg0VW42aG5HNmZVN2NQalVkWUhvejJyMEI5cVpwTVVqc1J5SVRtdTJpSFpJVkxyLUpoWGNoRDA1MHpOODFGZEhpaVdMYnBfaU9WRGh0Q1pRUmNx0gGmAUFVX3lxTE5pcWNZVVZRS2Vrbk8tbDk3RlZjU3dCTUpUdE9aVndEeU9yTVRJZHExN2RMQlZPOUVfai1EbGR3dll6UHh2YlRjSzdINTZzWEZjWXJ2aW1QdTE0MEpSRXRpd0x3cnYyX1d6bk52VDA0a2xBa3FFVnVJMXMzcHJ0a3JmNmJjUEpQTWlBV3lpQzcxSmMxVUhjX0Nlb1lpZGM5RjktTnNMbXc",
-  "snippet": "NEC extends voter registration amid access concerns and logistical challenges Eye Radio",
-  "published": "2026-11-28T16:14:57+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-30T13:21:05.826206+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
  },
  {
   "id": "6a40c4c585",
