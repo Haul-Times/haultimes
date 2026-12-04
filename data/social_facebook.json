@@ -8527,7 +8527,9 @@
   "61d7c88421": "skipped|importance 55 is below this platform's threshold (65)",
   "fc99c9380e": "skipped|importance 55 is below this platform's threshold (65)",
   "b12b1b0233": "skipped|importance 61 is below this platform's threshold (65)",
-  "5219e4235a": "skipped|importance 55 is below this platform's threshold (65)"
+  "5219e4235a": "skipped|importance 55 is below this platform's threshold (65)",
+  "0fe69dad27": "merged|same event already posted",
+  "9f7187ac26": "skipped|importance 57 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -17496,6 +17498,20 @@
    "title": "Bison’s Jeff Pries elected president of Toronto Transportation Club",
    "action": "skipped",
    "reason": "importance 55 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-04T15:21:37.651127+00:00",
+   "story_id": "0fe69dad27",
+   "title": "Feds want to redefine freight brokers as cargo theft losses hit $725 million",
+   "action": "merged",
+   "reason": "same event already posted: Cargo theft losses surge 78.6% in October"
+  },
+  {
+   "at": "2026-12-04T15:21:37.651127+00:00",
+   "story_id": "9f7187ac26",
+   "title": "Hilco Global Acquires Approximately 300 Forklifts and Fleet Vehicles, Bringing Multi-State Inventory to Market for Immediate Sale",
+   "action": "skipped",
+   "reason": "importance 57 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
