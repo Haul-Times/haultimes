@@ -6717,7 +6717,7 @@
    "source": "FreightWaves",
    "dest": "https://haultimes.com/story/why-trucking-capacity-is-breaking-right-now-0faf796450/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=0faf796450",
    "caption": "Why Trucking Capacity Is Breaking Right Now.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #Freight #FreightMarket #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-03T20:31:36.845270+00:00",
    "published": "2026-12-03T20:18:05+00:00",
    "score": 67,
@@ -8489,7 +8489,7 @@
   "51c757d19b": "expired|stale before a slot opened (published 12h ago)",
   "d50fd64136": "skipped|importance 56 is below this platform's threshold (65)",
   "4dc3fed8ac": "skipped|importance 45 is below this platform's threshold (65)",
-  "0faf796450": "queued|importance 67 (threshold 65), Rates & Market, trade publication",
+  "0faf796450": "expired|stale before a slot opened (published 12h ago)",
   "56c9ba85b4": "skipped|importance 51 is below this platform's threshold (65)",
   "0af0027050": "skipped|importance 55 is below this platform's threshold (65)",
   "e7dea51719": "skipped|importance 45 is below this platform's threshold (65)",
@@ -17339,6 +17339,13 @@
    "title": "Agency Information Collection Activities; Renewal of an Approved Information Collection Request: Emergency Exemptions Under 49 CFR 390.25",
    "action": "skipped",
    "reason": "importance 55 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-04T08:21:35.480100+00:00",
+   "story_id": "0faf796450",
+   "title": "Why Trucking Capacity Is Breaking Right Now",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
   }
  ],
  "visibility": {
