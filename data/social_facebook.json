@@ -7219,6 +7219,62 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "c9e2cebc0b": {
+   "story_id": "c9e2cebc0b",
+   "title": "Court slashes Cummins damages in C3 AI case below $1.5M",
+   "url_key": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZQXo1UHhjeVhMb3RGMGZZcVhUWFdINHJYUGxmRFBjRXhxcGtJbzNwQl9VY05fTkFVbWV0MVg3VExla2w0eVVYU1RGcnRreUd1VFluMXBscmJSWjFTaktkcFZ5a29oRGZJN0E",
+   "category": "regs",
+   "source": "Transport Topics",
+   "dest": "https://haultimes.com/story/court-slashes-cummins-damages-in-c3-ai-case-below-1-5m-c9e2cebc0b/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=c9e2cebc0b",
+   "caption": "Court slashes Cummins damages in C3 AI case below $1.5M.\n\nReported by Transport Topics. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-04T16:11:39.813418+00:00",
+   "published": "2026-12-04T16:00:07+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Court slashes Cummins damages in C3 AI case below $1.5M | HaulTimes",
+    "og:description": "Reported by Transport Topics. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/court-slashes-cummins-damages-in-c3-ai-case-below-1-5m-c9e2cebc0b/"
+   },
+   "reason": "importance 55 (threshold 55), Regulations, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "ccf98b184b": {
+   "story_id": "ccf98b184b",
+   "title": "Saia’s November tonnage result tempered by tough prior-year comp",
+   "url_key": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZFhhZ1lubzU5cWNJT3hmWWFHalFLRDlHTXo1TU04X0FieDYxQXNxWEtRZ1lpNHZGYW91ZmpHTm5QbENxX0pIS3laQ1dNUFQ1ZV80bXpUY29SSnhCbU42emFYeFl2UFl5dFlYRExlSnZua1RXWjM2VmdXODJucGFhZXpxNFo0SHZXcW5ENDVtMkE1bWxCX2RSb255cVVRZw",
+   "category": "other",
+   "source": "FreightWaves",
+   "dest": "https://haultimes.com/story/saia-s-november-tonnage-result-tempered-by-tough-prior-year-comp-ccf98b184b/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=ccf98b184b",
+   "caption": "Saia’s November tonnage result tempered by tough prior-year comp.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #FreightMarket #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-04T16:11:39.813418+00:00",
+   "published": "2026-12-04T15:57:04+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Saia’s November tonnage result tempered by tough prior-year comp | HaulTimes",
+    "og:description": "Reported by FreightWaves. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/saia-s-november-tonnage-result-tempered-by-tough-prior-year-comp-ccf98b184b/"
+   },
+   "reason": "importance 55 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -8940,7 +8996,10 @@
   "bb044e41da": "queued|importance 55 (threshold 55), Industry, trade publication",
   "8bd328bf4e": "queued|importance 55 (threshold 55), Industry, trade publication",
   "051f832059": "skipped|minor item (incident) or low-quality source",
-  "4354acff9f": "skipped|importance 50 is below this platform's threshold (55)"
+  "4354acff9f": "skipped|importance 50 is below this platform's threshold (55)",
+  "c9e2cebc0b": "queued|importance 55 (threshold 55), Regulations, trade publication",
+  "ccf98b184b": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "eb290b1040": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
   {
@@ -18131,6 +18190,27 @@
    "at": "2026-12-04T16:04:59.543899+00:00",
    "story_id": "2ccd8527a5",
    "title": "The future of trucks looks like this... or at least for short distances ᐉ News from Fakti.bg - Technozone",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-04T16:11:39.813418+00:00",
+   "story_id": "c9e2cebc0b",
+   "title": "Court slashes Cummins damages in C3 AI case below $1.5M",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Regulations, trade publication"
+  },
+  {
+   "at": "2026-12-04T16:11:39.813418+00:00",
+   "story_id": "ccf98b184b",
+   "title": "Saia’s November tonnage result tempered by tough prior-year comp",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-04T16:11:39.813418+00:00",
+   "story_id": "eb290b1040",
+   "title": "I-20 18-Wheeler Accident in Harrison County",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (55)"
   }
