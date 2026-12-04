@@ -1,16 +1,5 @@
 {
- "pending": [
-  {
-   "key": "s-404d52458d",
-   "kind": "photo",
-   "media": "ig/s-404d52458d.jpg",
-   "caption": "ATA warns PRO Act threatens trucking’s independent contractor model.\n\nReported by FreightWaves. Full story on haultimes.com (link in bio).\n\n#Trucking #TruckingNews #HaulTimes",
-   "story_id": "404d52458d",
-   "queued_at": "2026-12-04T23:31:39.801761+00:00",
-   "container": "18124678316286964",
-   "container_at": "2026-12-04T23:41:34.691507+00:00"
-  }
- ],
+ "pending": [],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -35,6 +24,12 @@
    "posted_at": "2026-12-04T21:51:29.459389+00:00",
    "media_id": "18122022764612268",
    "media": "ig/s-45ee906234.jpg"
+  },
+  "s-404d52458d": {
+   "kind": "photo",
+   "posted_at": "2026-12-04T23:51:35.003411+00:00",
+   "media_id": "18106611965040549",
+   "media": "ig/s-404d52458d.jpg"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
@@ -79,7 +74,11 @@
   {
    "at": "2026-12-04T23:31:39.801761+00:00",
    "msg": "queued s-404d52458d (posts once the picture is live)"
+  },
+  {
+   "at": "2026-12-04T23:51:35.003411+00:00",
+   "msg": "posted s-404d52458d"
   }
  ],
- "last_posted_at": "2026-12-04T21:51:29.459389+00:00"
+ "last_posted_at": "2026-12-04T23:51:35.003411+00:00"
 }
