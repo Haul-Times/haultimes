@@ -9159,7 +9159,9 @@
   "1e9a65e950": "queued|importance 55 (threshold 55), Industry, trade publication",
   "f11e782c22": "posted|importance 65 (threshold 55), Equipment, local/other outlet; waited 40 min in queue",
   "c57e57f58c": "skipped|importance 45 is below this platform's threshold (55)",
-  "5a2e43d40a": "skipped|importance 51 is below this platform's threshold (55)"
+  "5a2e43d40a": "skipped|importance 51 is below this platform's threshold (55)",
+  "7b1df18e19": "skipped|importance 50 is below this platform's threshold (55)",
+  "2c9712f017": "skipped|minor item (announcement) or low-quality source"
  },
  "decisions": [
   {
@@ -18450,6 +18452,20 @@
    "title": "Class 8 truck sales spike as pent-up demand finally uncoils",
    "action": "posted",
    "reason": "importance 65 (threshold 55), Equipment, local/other outlet; waited 40 min in queue"
+  },
+  {
+   "at": "2026-12-04T18:51:36.852141+00:00",
+   "story_id": "7b1df18e19",
+   "title": "Wisconsin truck dealer raises over $100k worth of toys in the best year of Truckers for Tots ever",
+   "action": "skipped",
+   "reason": "importance 50 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-04T18:51:36.852141+00:00",
+   "story_id": "2c9712f017",
+   "title": "Ohio adds 811 truck parking spaces as it completes rest area overhaul",
+   "action": "skipped",
+   "reason": "minor item (announcement) or low-quality source"
   }
  ],
  "visibility": {
