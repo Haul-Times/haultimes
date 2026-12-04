@@ -8513,7 +8513,8 @@
   "f49f6e24fe": "skipped|importance 55 is below this platform's threshold (65)",
   "41600da87f": "skipped|minor item (crime) or low-quality source",
   "17b75cbf60": "skipped|importance 51 is below this platform's threshold (65)",
-  "d38b7f0010": "skipped|importance 45 is below this platform's threshold (65)"
+  "d38b7f0010": "skipped|importance 45 is below this platform's threshold (65)",
+  "05826f738f": "skipped|importance 45 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -17368,6 +17369,13 @@
    "at": "2026-12-04T09:21:25.395054+00:00",
    "story_id": "d38b7f0010",
    "title": "Volvo Trucks and Delhivery Cross 1,000-Truck Milestone",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-04T09:41:45.585146+00:00",
+   "story_id": "05826f738f",
+   "title": "MacKay & Company 2026 Study: Heavy-Duty Parts Brand Shifts",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (65)"
   }
