@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:11:05.821291+00:00",
+ "updated": "2026-12-04T18:21:03.798435+00:00",
  "hour_now": 13,
  "have_us": true,
  "have_ca": true,
@@ -412,7 +412,7 @@
      3,
      3,
      3,
-     5,
+     4,
      5,
      5,
      5,
@@ -1380,7 +1380,7 @@
      0,
      1,
      3,
-     5,
+     4,
      5,
      5,
      4,
@@ -1524,8 +1524,8 @@
    },
    {
     "name": "Gordie Howe International Bridge",
-    "wait": 0,
-    "status": "No Delay"
+    "wait": 10,
+    "status": "10 minutes"
    },
    {
     "name": "Douglas",

@@ -83,7 +83,7 @@
   "labels": [],
   "kind": "news",
   "sum_pending": true,
-  "sum_tries": 2,
+  "sum_tries": 3,
   "pub_url": "https://wisevoter.com/world/us/2026/12/04/refrigerated-trucking-rates-surge-november",
   "source_note": "ok · 471 words"
  },
@@ -17884,6 +17884,35 @@
   "sum_pending": false
  },
  {
+  "id": "cb3bde459a",
+  "slug": "driver-charged-after-rollover-crash-injures-4-passengers-near-kamloops-cb3bde459a",
+  "title": "Driver charged after rollover crash injures 4 passengers near Kamloops, RCMP say",
+  "orig_title": "Driver charged after rollover crash injures 4 passengers near Kamloops, RCMP say",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "CTV News",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNTJVRk1rcGxYbUFiV1B6dkpxUWwxNEdoV3ZwUnN1aHUycjlrMF9qcjQ5MFdpUm5fM0hPdDh0cVNQbFhjejRTOVg2RjdZX3c2MDE2c0lLaU9GUTFvZFpvbG5xd29RWjg2RnVodzZjX21MQnBoQkRmWEVfQ2loaWdvZzZaWU5oQXhPd2tCRkpoLTlVRGtmM3RBelI3VTZMQjQ0OXhNYTRWWEtOb3M5dmY4aHpfTDBSX3RUV1RObDJB?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNTJVRk1rcGxYbUFiV1B6dkpxUWwxNEdoV3ZwUnN1aHUycjlrMF9qcjQ5MFdpUm5fM0hPdDh0cVNQbFhjejRTOVg2RjdZX3c2MDE2c0lLaU9GUTFvZFpvbG5xd29RWjg2RnVodzZjX21MQnBoQkRmWEVfQ2loaWdvZzZaWU5oQXhPd2tCRkpoLTlVRGtmM3RBelI3VTZMQjQ0OXhNYTRWWEtOb3M5dmY4aHpfTDBSX3RUV1RObDJB",
+  "snippet": "Driver charged after rollover crash injures 4 passengers near Kamloops, RCMP say CTV News",
+  "published": "2026-12-03T00:15:00+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-04T18:21:03.914903+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
   "id": "16648af37f",
   "slug": "university-of-saskatchewan-opens-two-new-agriculture-research-faciliti-16648af37f",
   "title": "University of Saskatchewan opens two new agriculture research facilities",
@@ -30938,6 +30967,35 @@
   "sum_pending": false
  },
  {
+  "id": "aea1792ed3",
+  "slug": "calgary-water-use-remains-below-target-for-27th-straight-day-aea1792ed3",
+  "title": "Calgary water use remains below target for 27th straight day",
+  "orig_title": "Calgary water use remains below target for 27th straight day",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "CTV News",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdDFRMDc3a0Q4bUFnbFVob1ZSRHFpZ015cFU2YVI4ejFqV2NCeXFNOGF2QkNKTVBYUFZfanh3bV9FVlpUT3h3YWQ5dkdOcDRkUnV5V2ZfZlRfWWZrY1JRa0VCck1lVHlVMURpNlhncVFaODZNMTZObWVVZ0k4eVZqajlxYmpBbFJnSHNFVWgyZXk0SWhBek04akNLS2h4MG5nYWc?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdDFRMDc3a0Q4bUFnbFVob1ZSRHFpZ015cFU2YVI4ejFqV2NCeXFNOGF2QkNKTVBYUFZfanh3bV9FVlpUT3h3YWQ5dkdOcDRkUnV5V2ZfZlRfWWZrY1JRa0VCck1lVHlVMURpNlhncVFaODZNMTZObWVVZ0k4eVZqajlxYmpBbFJnSHNFVWgyZXk0SWhBek04akNLS2h4MG5nYWc",
+  "snippet": "Calgary water use remains below target for 27th straight day CTV News",
+  "published": "2026-12-01T20:11:34+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-04T18:21:03.914903+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
   "id": "31e233eca1",
   "slug": "trailer-orders-stay-high-despite-october-dip-31e233eca1",
   "title": "Trailer orders stay high despite October dip",
@@ -40364,35 +40422,6 @@
   "ai_importance": 45
  },
  {
-  "id": "6fc0aa7df0",
-  "slug": "hellonation-explains-truck-accident-claims-with-multiple-insurance-com-6fc0aa7df0",
-  "title": "HelloNation Explains Truck Accident Claims With Multiple Insurance Companies Featuring Personal Injury Expert Missy Wigginton",
-  "orig_title": "HelloNation Explains Truck Accident Claims With Multiple Insurance Companies Featuring Personal Injury Expert Missy Wigginton",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "StreetInsider",
-  "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQVXRqenNhOGo4cUZRRWducjB2WDFUcnFtQVBEWjhkbWp5Wmp3cWhuVXZVdjZDNjRTcHFEVk50TkZGRzdWaEE0eWlyRDFaT3k1Tm5zY0NWRlBRZklES3NxZTNnbG1yVUZKdEdIeG12R3FLTFRZYUNrNzEwT1ExLVUyMDZXRVFheXNMeE13QW5Ralhvdy0yTkVUVjZXbDdhTGlLbG8weVdwYmhQVXd2U25VZ3ExT3VzVUNyR182RmVxTVF0NlhiTWhBN1hmUHlvdThkbUVScDYzaE1jeFZoSmZVNU8zRVIxV3V2alJJWjl3N2ZENWowTmtLUGI4UFczZXpldktYWlBkNlFsVmRP?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQVXRqenNhOGo4cUZRRWducjB2WDFUcnFtQVBEWjhkbWp5Wmp3cWhuVXZVdjZDNjRTcHFEVk50TkZGRzdWaEE0eWlyRDFaT3k1Tm5zY0NWRlBRZklES3NxZTNnbG1yVUZKdEdIeG12R3FLTFRZYUNrNzEwT1ExLVUyMDZXRVFheXNMeE13QW5Ralhvdy0yTkVUVjZXbDdhTGlLbG8weVdwYmhQVXd2U25VZ3ExT3VzVUNyR182RmVxTVF0NlhiTWhBN1hmUHlvdThkbUVScDYzaE1jeFZoSmZVNU8zRVIxV3V2alJJWjl3N2ZENWowTmtLUGI4UFczZXpldktYWlBkNlFsVmRP",
-  "snippet": "HelloNation Explains Truck Accident Claims With Multiple Insurance Companies Featuring Personal Injury Expert Missy Wigginton StreetInsider",
-  "published": "2026-11-30T15:29:10+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-30T18:21:03.638425+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
- },
- {
   "id": "c0199ea28e",
   "slug": "trump-administration-proposes-fresh-tariffs-of-up-to-35-on-14-countrie-c0199ea28e",
   "title": "Trump administration proposes fresh tariffs of up to 35% on 14 countries",
@@ -40789,35 +40818,6 @@
   ],
   "labels": [],
   "kind": "rejected",
-  "sum_pending": false
- },
- {
-  "id": "3fe2bbba50",
-  "slug": "port-saint-john-advances-global-gateway-ambitions-with-biggest-ever-co-3fe2bbba50",
-  "title": "Port Saint John advances global gateway ambitions with biggest-ever container ship call",
-  "orig_title": "Port Saint John advances global gateway ambitions with biggest-ever container ship call",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 30,
-  "source": "FreightWaves",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVEZtVUZCeVNvdDg2bTdBRkYteE5nd3pGOURnVXF2REd5RmFINmN1Zk5hSERueEowRGdrcW12R3kyZW1wNllabEFITTBLYVRBZEstdzkxVWs0Vi1FNkxJeXNZT2lOZHlKeC1KM2FLTVk0TXVwRjhIVnA0eVh6SmhQUXFRSjA4bTdaUGxUaFk2YkVMS2QyRTZjWEQ2UnJFX3BwZlRTQ3BSdllLYnNISmNKcnprSFJ1VDhBS3J1QnR3?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVEZtVUZCeVNvdDg2bTdBRkYteE5nd3pGOURnVXF2REd5RmFINmN1Zk5hSERueEowRGdrcW12R3kyZW1wNllabEFITTBLYVRBZEstdzkxVWs0Vi1FNkxJeXNZT2lOZHlKeC1KM2FLTVk0TXVwRjhIVnA0eVh6SmhQUXFRSjA4bTdaUGxUaFk2YkVMS2QyRTZjWEQ2UnJFX3BwZlRTQ3BSdllLYnNISmNKcnprSFJ1VDhBS3J1QnR3",
-  "snippet": "Port Saint John advances global gateway ambitions with biggest-ever container ship call FreightWaves",
-  "published": "2026-11-30T11:01:00+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-30T18:21:03.638425+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "review",
-  "reasons": [
-   "trade-press story with no clear trucking keyword"
-  ],
-  "labels": [],
-  "kind": "review",
   "sum_pending": false
  },
  {

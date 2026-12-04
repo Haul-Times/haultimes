@@ -7388,14 +7388,14 @@
    "source": "TradingView",
    "dest": "https://haultimes.com/story/class-8-truck-sales-spike-as-pent-up-demand-finally-uncoils-f11e782c22/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=f11e782c22",
    "caption": "Class 8 truck sales spike as pent-up demand finally uncoils.\n\nReported by TradingView. The link has the details and the original article.\n\n#Trucking #TruckingEquipment #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-04T17:41:28.628968+00:00",
    "published": "2026-12-04T16:28:55+00:00",
    "score": 65,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122116232235544428",
+   "posted_at": "2026-12-04T18:21:29.386112+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "Class 8 truck sales spike as pent-up demand finally uncoils | HaulTimes",
@@ -7406,7 +7406,9 @@
    "reason": "importance 65 (threshold 55), Equipment, local/other outlet",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-04T18:21:29.386112+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122116232235544428"
   }
  },
  "paused": null,
@@ -8043,6 +8045,10 @@
   {
    "at": "2026-12-04T17:31:34.672561+00:00",
    "msg": "posted 33019af2d4"
+  },
+  {
+   "at": "2026-12-04T18:21:29.386112+00:00",
+   "msg": "posted f11e782c22"
   }
  ],
  "decided": {
@@ -9143,7 +9149,7 @@
   "33019af2d4": "posted|importance 67 (threshold 55), Industry, trade publication; waited 49 min in queue",
   "573f8df31a": "queued|importance 55 (threshold 55), Industry, trade publication, follow-up with a new development",
   "1e9a65e950": "queued|importance 55 (threshold 55), Industry, trade publication",
-  "f11e782c22": "queued|importance 65 (threshold 55), Equipment, local/other outlet",
+  "f11e782c22": "posted|importance 65 (threshold 55), Equipment, local/other outlet; waited 40 min in queue",
   "c57e57f58c": "skipped|importance 45 is below this platform's threshold (55)",
   "5a2e43d40a": "skipped|importance 51 is below this platform's threshold (55)"
  },
@@ -18429,6 +18435,13 @@
    "title": "Refrigerated Trucking Rates Jump 7.6% in November",
    "action": "skipped",
    "reason": "importance 51 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-04T18:21:29.386112+00:00",
+   "story_id": "f11e782c22",
+   "title": "Class 8 truck sales spike as pent-up demand finally uncoils",
+   "action": "posted",
+   "reason": "importance 65 (threshold 55), Equipment, local/other outlet; waited 40 min in queue"
   }
  ],
  "visibility": {
