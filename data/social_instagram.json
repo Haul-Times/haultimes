@@ -1,17 +1,13 @@
 {
- "pending": [
-  {
-   "key": "s-0fe69dad27",
+ "pending": [],
+ "done": {
+  "s-0fe69dad27": {
    "kind": "photo",
-   "media": "ig/s-0fe69dad27.jpg",
-   "caption": "Feds want to redefine freight brokers as cargo theft losses hit $725 million.\n\nReported by FreightWaves. Full story on haultimes.com (link in bio).\n\n#Trucking #Freight #CargoTheft #FreightBrokers #HaulTimes",
-   "story_id": "0fe69dad27",
-   "queued_at": "2026-12-04T16:04:59.660014+00:00",
-   "container": "18124643327286964",
-   "container_at": "2026-12-04T16:11:39.953632+00:00"
+   "posted_at": "2026-12-04T16:21:36.538656+00:00",
+   "media_id": "18114327632237308",
+   "media": "ig/s-0fe69dad27.jpg"
   }
- ],
- "done": {},
+ },
  "host": "https://graph.facebook.com/v25.0",
  "account": "haultimesnews",
  "log": [
@@ -22,6 +18,11 @@
   {
    "at": "2026-12-04T16:04:59.660014+00:00",
    "msg": "queued s-0fe69dad27 (posts once the picture is live)"
+  },
+  {
+   "at": "2026-12-04T16:21:36.538656+00:00",
+   "msg": "posted s-0fe69dad27"
   }
- ]
+ ],
+ "last_posted_at": "2026-12-04T16:21:36.538656+00:00"
 }
