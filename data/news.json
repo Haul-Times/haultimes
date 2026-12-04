@@ -146,7 +146,11 @@
    "Company announcement"
   ],
   "kind": "announcement",
-  "sum_pending": true
+  "sum_pending": false,
+  "sum_tries": 1,
+  "source_note": "publisher refused (403)",
+  "sum_done": true,
+  "sum_status": "no source text (publisher refused (403))"
  },
  {
   "id": "7b1df18e19",
@@ -173,7 +177,7 @@
   "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": true,
+  "sum_pending": false,
   "sum_tries": 3,
   "pub_url": "https://cdllife.com/2026/wisconsin-truck-dealer-raises-over-100k-worth-of-toys-in-the-best-year-of-truckers-for-tots-ever/",
   "source_note": "ok · 213 words"
@@ -384,6 +388,35 @@
   "source_note": "publisher refused (403)",
   "sum_done": true,
   "sum_status": "no source text (publisher refused (403))"
+ },
+ {
+  "id": "a0bdc8e13f",
+  "slug": "miami-lawyers-warn-crash-victims-about-florida-s-two-year-deadline-a0bdc8e13f",
+  "title": "Miami Lawyers Warn Crash Victims About Florida's Two-Year Deadline",
+  "orig_title": "Miami Lawyers Warn Crash Victims About Florida's Two-Year Deadline",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "TradingView",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMTZxYmtUUW9PZHluS0VWT3RXQnVBSm9ZZy1SQnFwdDltSG00TlB5ZC1YNFFaQW52eVJUZ1pBbUpWVWdYUURfNE9GSE90Y1V4S1U2ZENnSlhFZlFhZ1hXUUpsQzR6cjJ2UXc0MkZ1VXRBUlp1dXJEaVdhX3JWOHB0dDdWUlhGaEhlalB1cjV6akVjQllCLWF4VVFYdV96LTZjTDlxSVhKUWdrc1ZMTVdybXROa0xCOER0eHhmNg?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMTZxYmtUUW9PZHluS0VWT3RXQnVBSm9ZZy1SQnFwdDltSG00TlB5ZC1YNFFaQW52eVJUZ1pBbUpWVWdYUURfNE9GSE90Y1V4S1U2ZENnSlhFZlFhZ1hXUUpsQzR6cjJ2UXc0MkZ1VXRBUlp1dXJEaVdhX3JWOHB0dDdWUlhGaEhlalB1cjV6akVjQllCLWF4VVFYdV96LTZjTDlxSVhKUWdrc1ZMTVdybXROa0xCOER0eHhmNg",
+  "snippet": "Miami Lawyers Warn Crash Victims About Florida's Two-Year Deadline TradingView",
+  "published": "2026-12-04T17:15:11+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-04T19:21:05.102435+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
  },
  {
   "id": "592597bccc",
@@ -17026,7 +17059,10 @@
   "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": true
+  "sum_pending": true,
+  "sum_tries": 1,
+  "pub_url": "https://www.issuewire.com/houston-dot-physicals-provides-85-dot-exams-for-cdl-drivers-in-houston-texas-1883554622077389",
+  "source_note": "ok · 442 words"
  },
  {
   "id": "f4cdf14a2a",
@@ -40437,35 +40473,6 @@
   "published": "2026-11-30T16:28:08+00:00",
   "date_known": true,
   "first_seen": "2026-12-01T02:31:12.745650+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
- },
- {
-  "id": "1b946e6fc9",
-  "slug": "cyber-monday-could-set-online-spending-record-as-shoppers-seek-deals-1b946e6fc9",
-  "title": "Cyber Monday could set online spending record as shoppers seek deals",
-  "orig_title": "Cyber Monday could set online spending record as shoppers seek deals",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "The Korea Times",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWEpvdHRtUlEtSzllaDhPSnFMMkxtZlVZX1k2ZjF1Rllqa2NMNW9GeTUwN0tCS25SMlJMWlZDaFhneU1fYkFxQXBsM3FBYnMzamVxZlc1NDNycTNIOHVRUmhTc3pweEF2M0NydHlqbFg4VTIyQjAtcmg2NmN1bTBiUEluTmxzMi0ya1pfRlZSTG1LemFjSVdZby03TlFCcV9KX0pYaEwwWmFkWDBadmhCQzdZSGxEUTjSAbcBQVVfeXFMTVhKb3R0bVJRLUs5ZWg4T0pxTDJMbWZVWV9ZNmYxdUZZamtjTDVvRnk1MDdLQktuUjJSTFpWQ2hYZ3lNX2JBcUFwbDNxQWJzM2plcWZXNTQzcnEzSDh1UVJoU3N6cHhBdjNDcnR5amxYOFUyMkIwLXJoNjZjdW0wYlBJbk5sczItMmtaX0ZWUkxtS3phY0lXWW8tN05RQnFfSl9KWGhMMFphZFgwWnZoQkM3WUhsRFE4?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWEpvdHRtUlEtSzllaDhPSnFMMkxtZlVZX1k2ZjF1Rllqa2NMNW9GeTUwN0tCS25SMlJMWlZDaFhneU1fYkFxQXBsM3FBYnMzamVxZlc1NDNycTNIOHVRUmhTc3pweEF2M0NydHlqbFg4VTIyQjAtcmg2NmN1bTBiUEluTmxzMi0ya1pfRlZSTG1LemFjSVdZby03TlFCcV9KX0pYaEwwWmFkWDBadmhCQzdZSGxEUTjSAbcBQVVfeXFMTVhKb3R0bVJRLUs5ZWg4T0pxTDJMbWZVWV9ZNmYxdUZZamtjTDVvRnk1MDdLQktuUjJSTFpWQ2hYZ3lNX2JBcUFwbDNxQWJzM2plcWZXNTQzcnEzSDh1UVJoU3N6cHhBdjNDcnR5amxYOFUyMkIwLXJoNjZjdW0wYlBJbk5sczItMmtaX0ZWUkxtS3phY0lXWW8tN05RQnFfSl9KWGhMMFphZFgwWnZoQkM3WUhsRFE4",
-  "snippet": "Cyber Monday could set online spending record as shoppers seek deals The Korea Times",
-  "published": "2026-11-30T16:26:03+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-30T19:21:04.909115+00:00",
   "image": "",
   "ai": false,
   "lang": "en",
