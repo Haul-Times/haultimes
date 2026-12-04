@@ -7558,7 +7558,35 @@
    "reason": "importance 67 (threshold 55), Rates & Market, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": true
+   "wait_summary": false
+  },
+  "f36d1b1f57": {
+   "story_id": "f36d1b1f57",
+   "title": "Trucking's common enemy: Inflated insurance, fuel unite owner-ops and fleets",
+   "url_key": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZHE3bWJPZFh2V2Q1Mk11X256OVZ5RzNMa0hEdHBDeHMyaGJ3VDd0bGxSLVU3emVFSnBZS2VoTEZHQVROV1NBeHZUbVdxdENzRTBsSmVBaDJMV245NUY5SEt1R2lqZGpaZnMzVmo2SWg1TjZxNlNCaGg4SEZpQWZ6eURUcUJRY1JDbUUzeTYtcDVqV1l5cjhsRmVUSXVFb0lvTEZmTmNrUWZBakFjWTdzbGMyYy12a3ZRak93",
+   "category": "other",
+   "source": "Overdrive Magazine",
+   "dest": "https://haultimes.com/story/trucking-s-common-enemy-inflated-insurance-fuel-unite-owner-ops-and-fl-f36d1b1f57/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=f36d1b1f57",
+   "caption": "Trucking's common enemy: Inflated insurance, fuel unite owner-ops and fleets.\n\nReported by Overdrive Magazine. The link has the details and the original article.\n\n#Trucking #TruckingInsurance #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-04T21:51:29.347058+00:00",
+   "published": "2026-12-04T18:59:27+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Trucking's common enemy: Inflated insurance, fuel unite owner-ops and fleets | HaulTimes",
+    "og:description": "Reported by Overdrive Magazine. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/trucking-s-common-enemy-inflated-insurance-fuel-unite-owner-ops-and-fl-f36d1b1f57/"
+   },
+   "reason": "importance 55 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -9325,7 +9353,8 @@
   "f6d36c076b": "skipped|importance 50 is below this platform's threshold (55)",
   "862072da58": "queued|importance 67 (threshold 55), Rates & Market, trade publication",
   "efd9489db9": "skipped|importance 51 is below this platform's threshold (55)",
-  "b51454d842": "skipped|importance 50 is below this platform's threshold (55)"
+  "b51454d842": "skipped|importance 50 is below this platform's threshold (55)",
+  "f36d1b1f57": "queued|importance 55 (threshold 55), Industry, trade publication"
  },
  "decisions": [
   {
@@ -18721,6 +18750,13 @@
    "title": "Dangerous on-highway pursuit ends in truck driver's arrest",
    "action": "skipped",
    "reason": "importance 50 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-04T21:51:29.347058+00:00",
+   "story_id": "f36d1b1f57",
+   "title": "Trucking's common enemy: Inflated insurance, fuel unite owner-ops and fleets",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Industry, trade publication"
   }
  ],
  "visibility": {

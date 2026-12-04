@@ -1,16 +1,5 @@
 {
- "pending": [
-  {
-   "key": "s-45ee906234",
-   "kind": "photo",
-   "media": "ig/s-45ee906234.jpg",
-   "caption": "Federal Enforcement Sweep Removes Tens Of Thousands Of Commercial Truck Drivers From U.S. Highways.\n\nReported by Tampa Free Press. Full story on haultimes.com (link in bio).\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
-   "story_id": "45ee906234",
-   "queued_at": "2026-12-04T21:31:36.487990+00:00",
-   "container": "18124671281286964",
-   "container_at": "2026-12-04T21:41:30.583017+00:00"
-  }
- ],
+ "pending": [],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -29,6 +18,12 @@
    "posted_at": "2026-12-04T20:01:33.563645+00:00",
    "media_id": "17948331027089608",
    "media": "ig/s-9f7187ac26.jpg"
+  },
+  "s-45ee906234": {
+   "kind": "photo",
+   "posted_at": "2026-12-04T21:51:29.459389+00:00",
+   "media_id": "18122022764612268",
+   "media": "ig/s-45ee906234.jpg"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
@@ -65,7 +60,11 @@
   {
    "at": "2026-12-04T21:31:36.487990+00:00",
    "msg": "queued s-45ee906234 (posts once the picture is live)"
+  },
+  {
+   "at": "2026-12-04T21:51:29.459389+00:00",
+   "msg": "posted s-45ee906234"
   }
  ],
- "last_posted_at": "2026-12-04T20:01:33.563645+00:00"
+ "last_posted_at": "2026-12-04T21:51:29.459389+00:00"
 }
