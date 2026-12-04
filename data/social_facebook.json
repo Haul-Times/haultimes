@@ -9355,7 +9355,8 @@
   "efd9489db9": "skipped|importance 51 is below this platform's threshold (55)",
   "b51454d842": "skipped|importance 50 is below this platform's threshold (55)",
   "f36d1b1f57": "queued|importance 55 (threshold 55), Industry, trade publication",
-  "556857b6a8": "skipped|minor item (crime) or low-quality source"
+  "556857b6a8": "skipped|minor item (crime) or low-quality source",
+  "f6560f8db9": "skipped|importance 50 is below this platform's threshold (55)"
  },
  "decisions": [
   {
@@ -18765,6 +18766,13 @@
    "title": "Truck driver sentenced to federal prison for felon in possession of firearm, meth",
    "action": "skipped",
    "reason": "minor item (crime) or low-quality source"
+  },
+  {
+   "at": "2026-12-04T22:59:39.646919+00:00",
+   "story_id": "f6560f8db9",
+   "title": "More than 80 decorated trucks hit the road to help feed Greater Victoria families",
+   "action": "skipped",
+   "reason": "importance 50 is below this platform's threshold (55)"
   }
  ],
  "visibility": {
