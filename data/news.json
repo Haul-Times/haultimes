@@ -1,5 +1,34 @@
 [
  {
+  "id": "29c1a0507b",
+  "slug": "forgotten-children-s-fund-celebrates-50-years-of-bringing-holiday-magi-29c1a0507b",
+  "title": "Forgotten Children's Fund celebrates 50 years of bringing holiday magic to families in need",
+  "orig_title": "Forgotten Children's Fund celebrates 50 years of bringing holiday magic to families in need",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "KING5.com",
+  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdHMzM2VFQlZLM3pMU29rRHUtZ1JoOUQxZHQtSEhFR3NDQXQ5dUV6a1Z4dHlaRjhWWGN3OW1SMGZnYUZ4alRFVFJWZDJNOHVUTVU4VWk1SHc4NDYtLUhraEhjMnhCekE2Q1NLTDRtYmJ6NlNZMng1SUtIV3ZpLWpXdTdGNnlEUHEyYVBPX21fc0ZMMjZuSXVEQ0ZUSjBxSGE4Zy01dHYydzh0cWI4R2F3eEhBck85bUZjazB6bTBDVkZyWFlIOXIwMEZFTzYtdlVRSjIzOGJ2NjFUeHd6NUg4?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdHMzM2VFQlZLM3pMU29rRHUtZ1JoOUQxZHQtSEhFR3NDQXQ5dUV6a1Z4dHlaRjhWWGN3OW1SMGZnYUZ4alRFVFJWZDJNOHVUTVU4VWk1SHc4NDYtLUhraEhjMnhCekE2Q1NLTDRtYmJ6NlNZMng1SUtIV3ZpLWpXdTdGNnlEUHEyYVBPX21fc0ZMMjZuSXVEQ0ZUSjBxSGE4Zy01dHYydzh0cWI4R2F3eEhBck85bUZjazB6bTBDVkZyWFlIOXIwMEZFTzYtdlVRSjIzOGJ2NjFUeHd6NUg4",
+  "snippet": "Forgotten Children's Fund celebrates 50 years of bringing holiday magic to families in need KING5.com",
+  "published": "2026-12-04T21:26:00+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-04T21:31:05.436270+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
   "id": "efd9489db9",
   "slug": "old-dominion-revenue-per-hundredweight-rises-5-6-efd9489db9",
   "title": "Old Dominion Revenue Per Hundredweight Rises 5.6%",
@@ -172,7 +201,7 @@
   "labels": [],
   "kind": "news",
   "sum_pending": true,
-  "sum_tries": 1,
+  "sum_tries": 2,
   "pub_url": "https://cantruck.ca/shrinking-capacity-not-stronger-freight-demand-driving-trucking-recovery/",
   "source_note": "ok · 472 words"
  },
@@ -26363,6 +26392,35 @@
   "sum_pending": false
  },
  {
+  "id": "d640260855",
+  "slug": "lebron-mourns-the-loss-of-friend-warren-buffett-d640260855",
+  "title": "LeBron mourns the loss of friend Warren Buffett",
+  "orig_title": "LeBron mourns the loss of friend Warren Buffett",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "CTV News",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcGl3ZGpkOFFHUmI5YlpOS0JvTWxlTEpvUUhGMldyUTR3cFVVTDRpY3paSkFyTllsRGRUWnJyRUVWaWlPRmQ3T1JZNnliNkFGYU84WXplWE5hLU45WWEtTmgwRmhQUU44dVhuZ3VWaWJEZS1nR1BxazdTbDk3eC1PSUdDNW5PU0pFRmNhQ2tuOA?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcGl3ZGpkOFFHUmI5YlpOS0JvTWxlTEpvUUhGMldyUTR3cFVVTDRpY3paSkFyTllsRGRUWnJyRUVWaWlPRmQ3T1JZNnliNkFGYU84WXplWE5hLU45WWEtTmgwRmhQUU44dVhuZ3VWaWJEZS1nR1BxazdTbDk3eC1PSUdDNW5PU0pFRmNhQ2tuOA",
+  "snippet": "LeBron mourns the loss of friend Warren Buffett CTV News",
+  "published": "2026-12-02T15:28:01+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-04T21:31:05.436270+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
   "id": "e078ca15f0",
   "slug": "free-truck-parking-facility-with-32-spaces-opens-on-sh-130-in-texas-e078ca15f0",
   "title": "Free truck parking facility with 32 spaces opens on SH 130 in Texas",
@@ -39696,36 +39754,6 @@
   "ai_category": "other",
   "ai_importance": 8,
   "ai_relevant": false
- },
- {
-  "id": "1939528279",
-  "slug": "huge-moment-as-whistl-refused-operating-licence-for-trucks-at-astley-w-1939528279",
-  "title": "'Huge moment' as Whistl refused operating licence for trucks at Astley warehouse site",
-  "orig_title": "'Huge moment' as Whistl refused operating licence for trucks at Astley warehouse site",
-  "summary": "",
-  "why": "",
-  "category": "regs",
-  "region": "",
-  "importance": 45,
-  "source": "Yorkshire Live",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONTUxMmp4b2FCa2xCNlVIdE51MUdSbm5WTzVVbi01YUtyRXFrdHAycHlwQlk5ZVhRNk5JMEY4NTN5LXFtb25ZRWlqSjJQSDBHOVZSSTdaaGNZRHFOTUxOV2tjdlpNQW5pQzBJYkcya09PLXVHWkNwdlNURWdocjAxVWpRcFQ3RUtsNElQZU5JREpBNWgtNnBxZGhXONIBoAFBVV95cUxQTGI4SzJoeHNubWNXNzF6QU5aMlpyTjBlNkRoMS02TXFxU21qWV9KOHdLRGlzb016UDVVU2JMZ1RNSGh1MjRiSnpGMG1GX3lTYWczdER3U3NsdU5WN2dKYnd3TlpuMkQyUjY0V0F1aFlPS1FLZ2NrUW1aOGJoRzFESnF1N3IwdW0waHhUX0lYNXlEMjRXdjN0Ri1mZjVoQnRh?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONTUxMmp4b2FCa2xCNlVIdE51MUdSbm5WTzVVbi01YUtyRXFrdHAycHlwQlk5ZVhRNk5JMEY4NTN5LXFtb25ZRWlqSjJQSDBHOVZSSTdaaGNZRHFOTUxOV2tjdlpNQW5pQzBJYkcya09PLXVHWkNwdlNURWdocjAxVWpRcFQ3RUtsNElQZU5JREpBNWgtNnBxZGhXONIBoAFBVV95cUxQTGI4SzJoeHNubWNXNzF6QU5aMlpyTjBlNkRoMS02TXFxU21qWV9KOHdLRGlzb016UDVVU2JMZ1RNSGh1MjRiSnpGMG1GX3lTYWczdER3U3NsdU5WN2dKYnd3TlpuMkQyUjY0V0F1aFlPS1FLZ2NrUW1aOGJoRzFESnF1N3IwdW0waHhUX0lYNXlEMjRXdjN0Ri1mZjVoQnRh",
-  "snippet": "'Huge moment' as Whistl refused operating licence for trucks at Astley warehouse site Yorkshire Live",
-  "published": "2026-11-30T21:23:00+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-30T21:31:03.815306+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "duplicate",
-  "reasons": [
-   "same story as: ‘Huge moment’ as Whistl banned from using trucks at controversial Astley warehouse site ‼️"
-  ],
-  "labels": [],
-  "kind": "news",
-  "sum_pending": false,
-  "dup_of": "05eec2c785"
  },
  {
   "id": "753dbdea6c",
