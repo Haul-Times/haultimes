@@ -9143,7 +9143,8 @@
   "33019af2d4": "posted|importance 67 (threshold 55), Industry, trade publication; waited 49 min in queue",
   "573f8df31a": "queued|importance 55 (threshold 55), Industry, trade publication, follow-up with a new development",
   "1e9a65e950": "queued|importance 55 (threshold 55), Industry, trade publication",
-  "f11e782c22": "queued|importance 65 (threshold 55), Equipment, local/other outlet"
+  "f11e782c22": "queued|importance 65 (threshold 55), Equipment, local/other outlet",
+  "c57e57f58c": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
   {
@@ -18413,6 +18414,13 @@
    "title": "Class 8 truck sales spike as pent-up demand finally uncoils",
    "action": "queued",
    "reason": "importance 65 (threshold 55), Equipment, local/other outlet"
+  },
+  {
+   "at": "2026-12-04T17:51:36.590906+00:00",
+   "story_id": "c57e57f58c",
+   "title": "Trucker and daughter stop to help drivers in crash involving driver napping on interstate shoulder",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
   }
  ],
  "visibility": {

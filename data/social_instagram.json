@@ -1,5 +1,14 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "key": "s-33019af2d4",
+   "kind": "photo",
+   "media": "ig/s-33019af2d4.jpg",
+   "caption": "East Coast Warehouse acquires P. Judge trucking and Port Elizabeth warehouse assets.\n\nReported by Truck News. Full story on haultimes.com (link in bio).\n\n#CanadianTrucking #Trucking #TruckingBusiness #Logistics #HaulTimes",
+   "story_id": "33019af2d4",
+   "queued_at": "2026-12-04T17:51:36.724036+00:00"
+  }
+ ],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -22,6 +31,10 @@
   {
    "at": "2026-12-04T16:21:36.538656+00:00",
    "msg": "posted s-0fe69dad27"
+  },
+  {
+   "at": "2026-12-04T17:51:36.724036+00:00",
+   "msg": "queued s-33019af2d4 (posts once the picture is live)"
   }
  ],
  "last_posted_at": "2026-12-04T16:21:36.538656+00:00"
