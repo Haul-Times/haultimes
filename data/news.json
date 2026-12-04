@@ -25,7 +25,7 @@
   "labels": [],
   "kind": "news",
   "sum_pending": true,
-  "sum_tries": 1,
+  "sum_tries": 2,
   "pub_url": "https://www.tampafp.com/federal-enforcement-sweep-removes-tens-of-thousands-of-commercial-truck-drivers-from-u-s-highways/",
   "source_note": "ok · 445 words"
  },
@@ -8995,6 +8995,36 @@
   "labels": [],
   "kind": "rejected",
   "sum_pending": false
+ },
+ {
+  "id": "28b1c3e5c8",
+  "slug": "truckers-for-tots-campaign-tops-100-000-in-18th-year-28b1c3e5c8",
+  "title": "Truckers for Tots campaign tops $100,000 in 18th year",
+  "orig_title": "Truckers for Tots campaign tops $100,000 in 18th year",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 45,
+  "source": "Trucks, Parts, Service",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ3pPZkJkN2pPYmNLSWd4UHdFZTlRX1BvU2c4TUVlMXNOOWdlWGd5MFZZSWk4UmQ1YmNXSjJRbzlvWmRldlZ0MHNnSjJYT1RQRmZ2d25kSVgtT29uc3ZpdHJpM2J6d0g4NXRqc3J2ZC1kRzdJZUpWY2hUUi03SnpNQjBfZmJRdVM1WTRRSWlmREkxSFBoazEyS1RPQXFMX3BFS1FaRnJnVndiMGFqSDR5M09vc2s?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ3pPZkJkN2pPYmNLSWd4UHdFZTlRX1BvU2c4TUVlMXNOOWdlWGd5MFZZSWk4UmQ1YmNXSjJRbzlvWmRldlZ0MHNnSjJYT1RQRmZ2d25kSVgtT29uc3ZpdHJpM2J6d0g4NXRqc3J2ZC1kRzdJZUpWY2hUUi03SnpNQjBfZmJRdVM1WTRRSWlmREkxSFBoazEyS1RPQXFMX3BFS1FaRnJnVndiMGFqSDR5M09vc2s",
+  "snippet": "Truckers for Tots campaign tops $100,000 in 18th year Trucks, Parts, Service",
+  "published": "2026-12-03T20:10:49+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-04T20:21:09.929372+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "duplicate",
+  "reasons": [
+   "same story as: Truck Centers Raise $100,000 for Truckers for Tots"
+  ],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": false,
+  "dup_of": "4dc3fed8ac"
  },
  {
   "id": "4dc3fed8ac",
@@ -31026,6 +31056,35 @@
   "sum_pending": false
  },
  {
+  "id": "b5217f3b6c",
+  "slug": "calgary-crime-police-looking-to-id-suspects-in-beltline-assault-b5217f3b6c",
+  "title": "Calgary crime: Police looking to ID suspects in Beltline assault",
+  "orig_title": "Calgary crime: Police looking to ID suspects in Beltline assault",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "CTV News",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcDhLUDhXSFl5bzRnYnFnTWtYZnA1YWlYOG5CYXlud3M1TVd1TzdVNFpyU2RQLTRKSXQxOU1tQ2xOMVpRUG9DRVcxLURlMS13dkVUQjA5dWYyVWdhTlVYQVNvSThiMElhUUdiMmFLMUZFM3ZjbHg5cE5yQ1VTVVJYRG1pZ0RmaHUwRHNESXlVMXpiRThwZFpKejRZenJ5c3JvQWhMMjhB?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcDhLUDhXSFl5bzRnYnFnTWtYZnA1YWlYOG5CYXlud3M1TVd1TzdVNFpyU2RQLTRKSXQxOU1tQ2xOMVpRUG9DRVcxLURlMS13dkVUQjA5dWYyVWdhTlVYQVNvSThiMElhUUdiMmFLMUZFM3ZjbHg5cE5yQ1VTVVJYRG1pZ0RmaHUwRHNESXlVMXpiRThwZFpKejRZenJ5c3JvQWhMMjhB",
+  "snippet": "Calgary crime: Police looking to ID suspects in Beltline assault CTV News",
+  "published": "2026-12-01T21:29:11+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-04T20:21:09.929372+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
   "id": "a7d4b29d9e",
   "slug": "canada-indonesia-free-trade-agreement-comes-into-force-a7d4b29d9e",
   "title": "Canada-Indonesia free trade agreement comes into force",
@@ -40045,35 +40104,6 @@
   "source_note": "ok · 197 words"
  },
  {
-  "id": "1c12b04371",
-  "slug": "ocean-freight-the-one-metric-impacting-your-supply-chain-most-1c12b04371",
-  "title": "Ocean Freight: The ONE Metric Impacting Your Supply Chain Most",
-  "orig_title": "Ocean Freight: The ONE Metric Impacting Your Supply Chain Most",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "FreightWaves",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbGh0OFZvM2NJa2VSd3Z6LVlxMXJwdDlsbWhEX3M3bFRZQUxNMnBuNkw0VG9XZDhlQlBseXo4ZnlLamlkd2ZvQl90ajlJRjNDOFZpNHlvWE1zRmlyWHNFWl85OVluZVJndk5mOW43SWpucG1tYTFWSC1qX25XU1JvTXg0eGM2VHZyZ2NxaC15dzFoTXQ2Y1Z1MDRZTQ?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbGh0OFZvM2NJa2VSd3Z6LVlxMXJwdDlsbWhEX3M3bFRZQUxNMnBuNkw0VG9XZDhlQlBseXo4ZnlLamlkd2ZvQl90ajlJRjNDOFZpNHlvWE1zRmlyWHNFWl85OVluZVJndk5mOW43SWpucG1tYTFWSC1qX25XU1JvTXg0eGM2VHZyZ2NxaC15dzFoTXQ2Y1Z1MDRZTQ",
-  "snippet": "Ocean Freight: The ONE Metric Impacting Your Supply Chain Most FreightWaves",
-  "published": "2026-11-30T19:21:17+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-30T20:11:12.823327+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "ocean/air freight with no North American trucking link"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
- },
- {
   "id": "a7c1a4fd91",
   "slug": "ontario-reversing-course-on-employers-paying-for-workers-uniforms-wsib-a7c1a4fd91",
   "title": "Ontario reversing course on employers paying for workers' uniforms, WSIB changes",
@@ -42140,35 +42170,6 @@
   "source_note": "paywalled: excerpt only · 15 words",
   "sum_done": true,
   "sum_status": "excerpt too short to summarize"
- },
- {
-  "id": "928f80c545",
-  "slug": "just-tell-the-bank-the-canadian-fintrac-line-for-cross-border-cpa-team-928f80c545",
-  "title": "‘Just Tell the Bank’: The Canadian FINTRAC Line for Cross-Border CPA Teams",
-  "orig_title": "‘Just Tell the Bank’: The Canadian FINTRAC Line for Cross-Border CPA Teams",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "CPA Practice Advisor",
-  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOUxhTFdONDhpRHVtRkFxZDRzZlRweUtMOVAweHpqSlFydGFIeGRzTU96MU5GNHlqdWJXYnplRHYydHVKUW0tMnJBMmRDVVlGYWNQdGZGSWtYN0w5Q3N6ckd4bVVRcHhLSG5YN0tmV2o3M1hBajBSbDlZMmlCbFpubzlQYmQ5U3o5OXhPS0N2Mll4WHgzY0RtUlM0TEZhdVdlSWtmV2Y1VmFGeTdYYlAwbE9zM1AtdGowaVNtUFV0VXkxYXc?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOUxhTFdONDhpRHVtRkFxZDRzZlRweUtMOVAweHpqSlFydGFIeGRzTU96MU5GNHlqdWJXYnplRHYydHVKUW0tMnJBMmRDVVlGYWNQdGZGSWtYN0w5Q3N6ckd4bVVRcHhLSG5YN0tmV2o3M1hBajBSbDlZMmlCbFpubzlQYmQ5U3o5OXhPS0N2Mll4WHgzY0RtUlM0TEZhdVdlSWtmV2Y1VmFGeTdYYlAwbE9zM1AtdGowaVNtUFV0VXkxYXc",
-  "snippet": "‘Just Tell the Bank’: The Canadian FINTRAC Line for Cross-Border CPA Teams CPA Practice Advisor",
-  "published": "2026-11-29T22:53:42+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-30T20:11:12.823327+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
  },
  {
   "id": "3c7bf9fc74",
