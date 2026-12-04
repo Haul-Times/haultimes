@@ -8572,7 +8572,10 @@
   "2b2584305e": "skipped|minor item (incident) or low-quality source",
   "promo-20261204": "posted|HaulTimes update",
   "8649c4f092": "skipped|minor item (announcement) or low-quality source",
-  "ab0098e124": "skipped|importance 45 is below this platform's threshold (65)"
+  "ab0098e124": "skipped|importance 45 is below this platform's threshold (65)",
+  "bb044e41da": "skipped|importance 55 is below this platform's threshold (65)",
+  "8bd328bf4e": "skipped|importance 55 is below this platform's threshold (65)",
+  "051f832059": "skipped|minor item (incident) or low-quality source"
  },
  "decisions": [
   {
@@ -17590,6 +17593,27 @@
    "title": "Truckers for Tots gives $10,000 in toys",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-04T16:01:39.583473+00:00",
+   "story_id": "bb044e41da",
+   "title": "Mid-West Truckers Association president to retire",
+   "action": "skipped",
+   "reason": "importance 55 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-04T16:01:39.583473+00:00",
+   "story_id": "8bd328bf4e",
+   "title": "Truck transportation jobs again more than year ago, may stick this time",
+   "action": "skipped",
+   "reason": "importance 55 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-04T16:01:39.583473+00:00",
+   "story_id": "051f832059",
+   "title": "Semi-Truck Crashes Run Through Russell Nicolet’s Case Record",
+   "action": "skipped",
+   "reason": "minor item (incident) or low-quality source"
   }
  ],
  "visibility": {
