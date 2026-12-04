@@ -6745,7 +6745,7 @@
    "source": "Transport Topics",
    "dest": "https://haultimes.com/story/federal-crackdown-has-removed-5-200-undocumented-truckers-884d0139ba/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=884d0139ba",
    "caption": "Federal crackdown has removed 5,200 undocumented truckers.\n\nReported by Transport Topics. The link has the details and the original article.\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-03T22:01:29.458747+00:00",
    "published": "2026-12-03T21:45:00+00:00",
    "score": 72,
@@ -8496,7 +8496,7 @@
   "c24eaa40f4": "skipped|importance 45 is below this platform's threshold (65)",
   "9a89b710a8": "skipped|importance 55 is below this platform's threshold (65)",
   "7cb844e793": "skipped|importance 55 is below this platform's threshold (65)",
-  "884d0139ba": "queued|importance 72 (threshold 65), Regulations, trade publication",
+  "884d0139ba": "expired|stale before a slot opened (published 12h ago)",
   "9c931d6cbd": "skipped|importance 45 is below this platform's threshold (65)",
   "b0d6216678": "skipped|importance 45 is below this platform's threshold (65)",
   "ec1a5cff84": "skipped|importance 45 is below this platform's threshold (65)",
@@ -17378,6 +17378,13 @@
    "title": "MacKay & Company 2026 Study: Heavy-Duty Parts Brand Shifts",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-04T09:51:31.866355+00:00",
+   "story_id": "884d0139ba",
+   "title": "Federal crackdown has removed 5,200 undocumented truckers",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
   }
  ],
  "visibility": {
