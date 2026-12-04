@@ -8517,7 +8517,10 @@
   "05826f738f": "skipped|importance 45 is below this platform's threshold (65)",
   "e07e959f95": "skipped|importance 50 is below this platform's threshold (65)",
   "cf2986d32d": "skipped|importance 55 is below this platform's threshold (65)",
-  "2ccd8527a5": "skipped|importance 45 is below this platform's threshold (65)"
+  "2ccd8527a5": "skipped|importance 45 is below this platform's threshold (65)",
+  "cdecd34f4d": "skipped|importance 55 is below this platform's threshold (65)",
+  "0d6c2c0f98": "skipped|importance 55 is below this platform's threshold (65)",
+  "0fb28b7779": "skipped|importance 51 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -17416,6 +17419,27 @@
    "title": "The future of trucks looks like this... or at least for short distances ᐉ News from Fakti.bg - Technozone",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-04T13:21:39.132738+00:00",
+   "story_id": "cdecd34f4d",
+   "title": "Transportation Transitions: Transit Technologies, STEMCO, MTA name new leaders in fleet operations and advocacy",
+   "action": "skipped",
+   "reason": "importance 55 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-04T13:21:39.132738+00:00",
+   "story_id": "0d6c2c0f98",
+   "title": "XPO sees LTL tonnage growth accelerate in November",
+   "action": "skipped",
+   "reason": "importance 55 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-04T13:21:39.132738+00:00",
+   "story_id": "0fb28b7779",
+   "title": "Saia’s LTL Shipments Fell 0.6% Across October and November",
+   "action": "skipped",
+   "reason": "importance 51 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
