@@ -8523,7 +8523,8 @@
   "0fb28b7779": "skipped|importance 51 is below this platform's threshold (65)",
   "ee043da6c9": "skipped|importance 45 is below this platform's threshold (65)",
   "ac043598ea": "skipped|importance 57 is below this platform's threshold (65)",
-  "6f634b3986": "skipped|importance 51 is below this platform's threshold (65)"
+  "6f634b3986": "skipped|importance 51 is below this platform's threshold (65)",
+  "61d7c88421": "skipped|importance 55 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -17464,6 +17465,13 @@
    "title": "Ohio Turnpike debt lists show higher balances for more than 80% of matched trucking entries",
    "action": "skipped",
    "reason": "importance 51 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-04T14:31:37.311317+00:00",
+   "story_id": "61d7c88421",
+   "title": "Shipduo is building shipping into business software and AI workflows to save users time and money",
+   "action": "skipped",
+   "reason": "importance 55 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
