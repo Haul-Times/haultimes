@@ -6557,7 +6557,7 @@
    "source": "Overdrive Magazine",
    "dest": "https://haultimes.com/story/fmcsa-s-broker-transparency-rule-clears-omb-1cb558b191/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=1cb558b191",
    "caption": "FMCSA’s broker transparency rule clears OMB.\n\nReported by Overdrive Magazine. The link has the details and the original article.\n\n#Trucking #FMCSA #FreightBrokers #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-03T16:51:43.565643+00:00",
    "published": "2026-12-03T16:41:15+00:00",
    "score": 67,
@@ -6585,7 +6585,7 @@
    "source": "Transport Topics",
    "dest": "https://haultimes.com/story/trump-s-expired-tariffs-face-lawsuit-for-31b-in-refunds-e0a78d2058/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=e0a78d2058",
    "caption": "Trump’s expired tariffs face lawsuit for $31B in refunds.\n\nReported by Transport Topics. The link has the details and the original article.\n\n#Trucking #CrossBorder #Tariffs #TruckingInsurance #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-03T17:11:32.992723+00:00",
    "published": "2026-12-03T16:38:23+00:00",
    "score": 67,
@@ -8462,8 +8462,8 @@
   "fa8b289d1b": "skipped|importance 45 is below this platform's threshold (65)",
   "a792aa90d4": "posted|importance 75 (threshold 65), Regulations, trade publication; waited 10 min in queue",
   "adb8f89721": "posted|importance 70 (threshold 65), Industry, established outlet; waited 60 min in queue",
-  "1cb558b191": "queued|importance 67 (threshold 65), Regulations, trade publication",
-  "e0a78d2058": "queued|importance 67 (threshold 65), Cross-Border, trade publication",
+  "1cb558b191": "expired|stale before a slot opened (published 12h ago)",
+  "e0a78d2058": "expired|stale before a slot opened (published 12h ago)",
   "47c8434f2a": "posted|importance 67 (threshold 65), Regulations, trade publication; waited 60 min in queue",
   "4e38132a1b": "posted|importance 67 (threshold 65), Industry, trade publication; waited 99 min in queue",
   "55099a7992": "skipped|minor item (incident) or low-quality source",
@@ -8493,7 +8493,8 @@
   "c9b3e38a4d": "skipped|minor item (incident) or low-quality source",
   "border-peace-south-2026120321": "queued|HaulTimes update",
   "8d7d3d64e5": "skipped|importance 55 is below this platform's threshold (65)",
-  "05ad9272f5": "skipped|importance 45 is below this platform's threshold (65)"
+  "05ad9272f5": "skipped|importance 45 is below this platform's threshold (65)",
+  "73adff60fd": "skipped|importance 45 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -17271,6 +17272,27 @@
    "at": "2026-12-04T03:21:44.446526+00:00",
    "story_id": "05ad9272f5",
    "title": "Colorado law doesn't require truck drivers to know how to use tire chains",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-04T04:41:59.061184+00:00",
+   "story_id": "1cb558b191",
+   "title": "FMCSA’s broker transparency rule clears OMB",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-04T04:41:59.061184+00:00",
+   "story_id": "e0a78d2058",
+   "title": "Trump’s expired tariffs face lawsuit for $31B in refunds",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-04T04:41:59.061184+00:00",
+   "story_id": "73adff60fd",
+   "title": "Colorado Plans Private Chain-Up Service for Truckers",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (65)"
   }
