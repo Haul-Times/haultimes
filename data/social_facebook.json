@@ -6815,7 +6815,15 @@
    "reason": "HaulTimes update: border",
    "breaking": "unusual border delay",
    "last_attempt_at": "2026-12-04T05:01:28.789209+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122115982539544428"
+   "post_url": "https://www.facebook.com/1476615495528085_122115982539544428",
+   "fb_check": {
+    "is_published": true,
+    "is_hidden": false,
+    "privacy": "EVERYONE",
+    "permalink": "https://www.facebook.com/122100287007544428/posts/122115982539544428",
+    "created": "2026-12-04T05:01:28+0000",
+    "at": "2026-12-04T05:11:38.301714+00:00"
+   }
   }
  },
  "paused": null,
@@ -17311,13 +17319,13 @@
   }
  ],
  "visibility": {
-  "post": "1476615495528085_122115839997544428",
+  "post": "1476615495528085_122115982539544428",
   "is_published": true,
   "is_hidden": false,
   "privacy": "EVERYONE",
-  "permalink": "https://www.facebook.com/122100287007544428/posts/122115839997544428",
-  "created": "2026-12-03T19:21:27+0000",
-  "at": "2026-12-03T19:31:32.076927+00:00"
+  "permalink": "https://www.facebook.com/122100287007544428/posts/122115982539544428",
+  "created": "2026-12-04T05:01:28+0000",
+  "at": "2026-12-04T05:11:38.301714+00:00"
  },
  "promo_i": 4
 }
