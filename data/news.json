@@ -25,7 +25,7 @@
   "labels": [],
   "kind": "news",
   "sum_pending": true,
-  "sum_tries": 1,
+  "sum_tries": 2,
   "pub_url": "https://www.ctvnews.ca/vancouver/vancouver-island/article/more-than-80-decorated-trucks-hit-the-road-to-help-feed-greater-victoria-families/",
   "source_note": "ok · 394 words"
  },
@@ -39372,35 +39372,6 @@
   "sum_pending": false
  },
  {
-  "id": "d37b26174e",
-  "slug": "spotted-lanternfly-detected-in-ontario-cfia-urges-industry-to-remain-v-d37b26174e",
-  "title": "Spotted Lanternfly Detected in Ontario – CFIA Urges Industry to Remain Vigilant",
-  "orig_title": "Spotted Lanternfly Detected in Ontario – CFIA Urges Industry to Remain Vigilant",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 30,
-  "source": "Canadian Trucking Alliance",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV3dvNjdSOUdtTlEyZlZ5eUlkRFV1RWpsZm5nTzY4VDRUdjUxQXBaYlJjbW05NXh2eXNiM3FJMGE3Z0JpUWhNVnYwSlA5NVI3b2Q5dWJZQ08wUVpkM0FrdG5MYjNMS2tGM25aNElybkI5TUptdGlKdnhuYmR4aEdKSWo4UmUzVWpEbXhNMWVlQms5MHF2NFJWRjkwRjZSMmM?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV3dvNjdSOUdtTlEyZlZ5eUlkRFV1RWpsZm5nTzY4VDRUdjUxQXBaYlJjbW05NXh2eXNiM3FJMGE3Z0JpUWhNVnYwSlA5NVI3b2Q5dWJZQ08wUVpkM0FrdG5MYjNMS2tGM25aNElybkI5TUptdGlKdnhuYmR4aEdKSWo4UmUzVWpEbXhNMWVlQms5MHF2NFJWRjkwRjZSMmM",
-  "snippet": "Spotted Lanternfly Detected in Ontario – CFIA Urges Industry to Remain Vigilant Canadian Trucking Alliance",
-  "published": "2026-11-30T22:23:03+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-30T23:01:11.891861+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "review",
-  "reasons": [
-   "trade-press story with no clear trucking keyword"
-  ],
-  "labels": [],
-  "kind": "review",
-  "sum_pending": false
- },
- {
   "id": "b77549e67d",
   "slug": "federal-regulators-deny-colorado-prison-transport-exemption-b77549e67d",
   "title": "Federal Regulators Deny Colorado Prison Transport Exemption",
@@ -39482,35 +39453,6 @@
   "sum_problems": [],
   "ai_category": "regs",
   "ai_importance": 40
- },
- {
-  "id": "37d8008528",
-  "slug": "desormeaux-vows-to-keep-louisiana-roster-together-for-2027-37d8008528",
-  "title": "Desormeaux vows to keep Louisiana roster together for 2027",
-  "orig_title": "Desormeaux vows to keep Louisiana roster together for 2027",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "KATC",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMXpUT3NhTDFTU2FiNkZsT1lvczVsM3RwSEpzOVVSQVU3eFlBcVpaNFdmWmJqeVpHcHdKNkk0WU9STXhpNTRDNW1lcWNOTU5DWG9iYU5HQ0ctczdnN19BLUh2RzZuVVI5b3pkdzV2aDFySGRBOTdYYnY2YXVQYlFzSG0ta3pNWk9na09HLUZWRE5pVExReXZpY1ZabXkzajVlQVZsZnIyMFRWZ2swOWF2OXJ30gGyAUFVX3lxTE4xelRPc2FMMVNTYWI2RmxPWW9zNWwzdHBISnM5VVJBVTd4WUFxWlo0V2ZaYmp5Wkdwd0o2STRZT1JNeGk1NEM1bWVxY05NTkNYb2JhTkdDRy1zN2c3X0EtSHZHNm5VUjlvemR3NXZoMXJIZEE5N1hidjZhdVBiUXNIbS1rek1aT2drT0ctRlZETmlUTFF5dmljVlpteTNqNWVBVmxmcjIwVFZnazA5YXY5cnc?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMXpUT3NhTDFTU2FiNkZsT1lvczVsM3RwSEpzOVVSQVU3eFlBcVpaNFdmWmJqeVpHcHdKNkk0WU9STXhpNTRDNW1lcWNOTU5DWG9iYU5HQ0ctczdnN19BLUh2RzZuVVI5b3pkdzV2aDFySGRBOTdYYnY2YXVQYlFzSG0ta3pNWk9na09HLUZWRE5pVExReXZpY1ZabXkzajVlQVZsZnIyMFRWZ2swOWF2OXJ30gGyAUFVX3lxTE4xelRPc2FMMVNTYWI2RmxPWW9zNWwzdHBISnM5VVJBVTd4WUFxWlo0V2ZaYmp5Wkdwd0o2STRZT1JNeGk1NEM1bWVxY05NTkNYb2JhTkdDRy1zN2c3X0EtSHZHNm5VUjlvemR3NXZoMXJIZEE5N1hidjZhdVBiUXNIbS1rek1aT2drT0ctRlZETmlUTFF5dmljVlpteTNqNWVBVmxmcjIwVFZnazA5YXY5cnc",
-  "snippet": "Desormeaux vows to keep Louisiana roster together for 2027 KATC",
-  "published": "2026-11-30T22:17:07+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-30T23:01:11.891861+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
  },
  {
   "id": "5f35c6f36b",
