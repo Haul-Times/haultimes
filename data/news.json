@@ -82,7 +82,7 @@
   "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": true,
+  "sum_pending": false,
   "sum_tries": 3,
   "pub_url": "https://wisevoter.com/world/us/2026/12/04/old-dominion-ltl-revenue-per-hundredweight-rises",
   "source_note": "ok · 415 words"
@@ -112,7 +112,11 @@
   "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": true
+  "sum_pending": false,
+  "sum_tries": 1,
+  "source_note": "publisher refused (403)",
+  "sum_done": true,
+  "sum_status": "no source text (publisher refused (403))"
  },
  {
   "id": "f6d36c076b",
@@ -836,7 +840,10 @@
   "reasons": [],
   "labels": [],
   "kind": "crime",
-  "sum_pending": true
+  "sum_pending": true,
+  "sum_tries": 1,
+  "pub_url": "https://www.newsbreak.com/cdllife-2245284/5048242051908-truck-driver-sentenced-to-federal-prison-for-felon-in-possession-of-firearm-meth",
+  "source_note": "ok · 255 words"
  },
  {
   "id": "2519904837",
@@ -39277,36 +39284,6 @@
   "sum_pending": false
  },
  {
-  "id": "dbb9cfc668",
-  "slug": "cargo-thieves-infiltrate-carriers-to-steal-freight-dbb9cfc668",
-  "title": "Cargo Thieves Infiltrate Carriers to Steal Freight",
-  "orig_title": "Cargo Thieves Infiltrate Carriers to Steal Freight",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 50,
-  "source": "Wisevoter",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNHdERGZPckEwZl9oTlpJdU1KWWFydUc5S05kZ195T3BxZEtmZGptYWthMnR6Z3FaS2hKUy1meFZCV2FoUGNhR0hRb05aRllzdHduZkVSQVpvRjQ1YWRrRk11ejh6QUp2U25UcmpPUVlBTkhZb29GMVpvMmphU2dscHMzWmh0andEZlN1M3dSVFF3UQ?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNHdERGZPckEwZl9oTlpJdU1KWWFydUc5S05kZ195T3BxZEtmZGptYWthMnR6Z3FaS2hKUy1meFZCV2FoUGNhR0hRb05aRllzdHduZkVSQVpvRjQ1YWRrRk11ejh6QUp2U25UcmpPUVlBTkhZb29GMVpvMmphU2dscHMzWmh0andEZlN1M3dSVFF3UQ",
-  "snippet": "Cargo Thieves Infiltrate Carriers to Steal Freight Wisevoter",
-  "published": "2026-11-30T22:19:53+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-30T22:21:02.248735+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "duplicate",
-  "reasons": [
-   "same story as: CargoNet warns cargo thieves are getting hired by trucking companies to steal freight"
-  ],
-  "labels": [],
-  "kind": "news",
-  "sum_pending": false,
-  "dup_of": "10dd862141"
- },
- {
   "id": "b77549e67d",
   "slug": "federal-regulators-deny-colorado-prison-transport-exemption-b77549e67d",
   "title": "Federal Regulators Deny Colorado Prison Transport Exemption",
@@ -39508,35 +39485,6 @@
   "sum_pending": false
  },
  {
-  "id": "0e7b3ca616",
-  "slug": "content-authored-by-ilena-peng-and-derek-decloet-0e7b3ca616",
-  "title": "Content Authored By Ilena Peng and Derek Decloet",
-  "orig_title": "Content Authored By Ilena Peng and Derek Decloet",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 30,
-  "source": "Transport Topics",
-  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44c0M5U2xLYVo3azJFeVRxN1Fjb3hHQmFxR2YtZXo4a3dDaFZMbTRzVlVBVDRGVDAzdTQyUkNtZmNFanNlOWlFRG1hZ3NUUHNEdWM4UEJ4RUFCdHp4REFQc1lPMmI3U3J3bG5v?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44c0M5U2xLYVo3azJFeVRxN1Fjb3hHQmFxR2YtZXo4a3dDaFZMbTRzVlVBVDRGVDAzdTQyUkNtZmNFanNlOWlFRG1hZ3NUUHNEdWM4UEJ4RUFCdHp4REFQc1lPMmI3U3J3bG5v",
-  "snippet": "Content Authored By Ilena Peng and Derek Decloet Transport Topics",
-  "published": "2026-11-30T22:12:32+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-30T22:21:02.248735+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "review",
-  "reasons": [
-   "trade-press story with no clear trucking keyword"
-  ],
-  "labels": [],
-  "kind": "review",
-  "sum_pending": false
- },
- {
   "id": "50985fc0c3",
   "slug": "energy-minister-tells-washington-audience-it-s-time-to-put-down-our-di-50985fc0c3",
   "title": "Energy minister tells Washington audience it's time 'to put down our differences'",
@@ -39592,35 +39540,6 @@
   ],
   "labels": [],
   "kind": "rejected",
-  "sum_pending": false
- },
- {
-  "id": "887665de52",
-  "slug": "nutrien-plans-fertilizer-sales-boost-of-2-million-metric-tons-887665de52",
-  "title": "Nutrien plans fertilizer sales boost of 2 million metric tons",
-  "orig_title": "Nutrien plans fertilizer sales boost of 2 million metric tons",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 30,
-  "source": "Transport Topics",
-  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBQa1piNDk0VDZWZHhrOUNMem5VdzlNOXpYYmdlZEVfazUxWGpQNVo3SEJYTmFBLTBHLW1FTTBaYWZrWVNVQnpLM0lzT3BsY2FSOTJZdko4SlRZaExhWmk4VldWQ2lWelNhR0lyelNXbw?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBQa1piNDk0VDZWZHhrOUNMem5VdzlNOXpYYmdlZEVfazUxWGpQNVo3SEJYTmFBLTBHLW1FTTBaYWZrWVNVQnpLM0lzT3BsY2FSOTJZdko4SlRZaExhWmk4VldWQ2lWelNhR0lyelNXbw",
-  "snippet": "Nutrien plans fertilizer sales boost of 2 million metric tons Transport Topics",
-  "published": "2026-11-30T22:00:00+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-30T22:21:02.248735+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "review",
-  "reasons": [
-   "trade-press story with no clear trucking keyword"
-  ],
-  "labels": [],
-  "kind": "review",
   "sum_pending": false
  },
  {
@@ -41026,36 +40945,6 @@
   ],
   "ai_importance": 56,
   "sum_v4": true
- },
- {
-  "id": "9e06174556",
-  "slug": "aging-truckers-and-high-diesel-strain-us-fleet-insurance-9e06174556",
-  "title": "Aging Truckers and High Diesel Strain US Fleet Insurance",
-  "orig_title": "Aging Truckers and High Diesel Strain US Fleet Insurance",
-  "summary": "",
-  "why": "",
-  "category": "fuel",
-  "region": "",
-  "importance": 50,
-  "source": "Dosya Haber",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORHgwSDQ5M2p3N3lEWUZkUlNRZ25JaWh4aEp1Z182VVV1Sy1KdklvTW1KcTh3LXMwYVVlVDUwcHNmMFZGVzhEY2czTE9laE1SSjNPdWFuVEVNMjMwdDRIWEJESW5yNVBZUjczSlV5ZU1uR21LZXNZRFRfMUhTdWVnTTRnejM2aVFzaUd2TVNmc1FPRi1jTDdxaWx5Q2VpZVEx?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORHgwSDQ5M2p3N3lEWUZkUlNRZ25JaWh4aEp1Z182VVV1Sy1KdklvTW1KcTh3LXMwYVVlVDUwcHNmMFZGVzhEY2czTE9laE1SSjNPdWFuVEVNMjMwdDRIWEJESW5yNVBZUjczSlV5ZU1uR21LZXNZRFRfMUhTdWVnTTRnejM2aVFzaUd2TVNmc1FPRi1jTDdxaWx5Q2VpZVEx",
-  "snippet": "Aging Truckers and High Diesel Strain US Fleet Insurance Dosya Haber",
-  "published": "2026-11-30T17:01:53+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-30T22:11:10.645339+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "duplicate",
-  "reasons": [
-   "same story as: TransUnion says aging drivers, high diesel raise commercial auto insurance risk"
-  ],
-  "labels": [],
-  "kind": "news",
-  "sum_pending": false,
-  "dup_of": "b5a77b52eb"
  },
  {
   "id": "3e3e452883",
