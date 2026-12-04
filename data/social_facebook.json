@@ -6689,7 +6689,7 @@
    "source": "FreightWaves",
    "dest": "https://haultimes.com/story/uber-freight-forecasts-12-5-jump-in-truckload-contract-rates-in-2027-51c757d19b/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=51c757d19b",
    "caption": "Uber Freight forecasts 12.5% jump in truckload contract rates in 2027.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #Freight #FreightRates #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-03T19:11:39.581146+00:00",
    "published": "2026-12-03T19:00:00+00:00",
    "score": 73,
@@ -8486,7 +8486,7 @@
   "f0818f1e17": "skipped|importance 45 is below this platform's threshold (65)",
   "0a2fd54e84": "skipped|importance 61 is below this platform's threshold (65)",
   "6e10348a55": "skipped|importance 55 is below this platform's threshold (65)",
-  "51c757d19b": "queued|importance 73 (threshold 65), Rates & Market, trade publication",
+  "51c757d19b": "expired|stale before a slot opened (published 12h ago)",
   "d50fd64136": "skipped|importance 56 is below this platform's threshold (65)",
   "4dc3fed8ac": "skipped|importance 45 is below this platform's threshold (65)",
   "0faf796450": "queued|importance 67 (threshold 65), Rates & Market, trade publication",
@@ -8508,7 +8508,9 @@
   "border-peace-south-2026120321": "posted|unusual border delay; waited 170 min in queue",
   "8d7d3d64e5": "skipped|importance 55 is below this platform's threshold (65)",
   "05ad9272f5": "skipped|importance 45 is below this platform's threshold (65)",
-  "73adff60fd": "skipped|importance 45 is below this platform's threshold (65)"
+  "73adff60fd": "skipped|importance 45 is below this platform's threshold (65)",
+  "8ffed1f0cc": "skipped|importance 55 is below this platform's threshold (65)",
+  "f49f6e24fe": "skipped|importance 55 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -17316,6 +17318,27 @@
    "title": "Long truck wait at the Peace Bridge (Buffalo, NY - Fort Erie, ON): about 1 hr 38 min for c",
    "action": "posted",
    "reason": "unusual border delay; waited 170 min in queue"
+  },
+  {
+   "at": "2026-12-04T07:01:51.593311+00:00",
+   "story_id": "51c757d19b",
+   "title": "Uber Freight forecasts 12.5% jump in truckload contract rates in 2027",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-04T07:01:51.593311+00:00",
+   "story_id": "8ffed1f0cc",
+   "title": "Hours of Service: Konexial, Inc.; Application for Exemption",
+   "action": "skipped",
+   "reason": "importance 55 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-04T07:01:51.593311+00:00",
+   "story_id": "f49f6e24fe",
+   "title": "Agency Information Collection Activities; Renewal of an Approved Information Collection Request: Emergency Exemptions Under 49 CFR 390.25",
+   "action": "skipped",
+   "reason": "importance 55 is below this platform's threshold (65)"
   }
  ],
  "visibility": {

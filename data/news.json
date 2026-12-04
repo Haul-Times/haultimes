@@ -87,6 +87,127 @@
   "sum_pending": false
  },
  {
+  "id": "8ffed1f0cc",
+  "slug": "hours-of-service-konexial-inc-application-for-exemption-8ffed1f0cc",
+  "title": "Hours of Service: Konexial, Inc.; Application for Exemption",
+  "orig_title": "Hours of Service: Konexial, Inc.; Application for Exemption",
+  "summary": "",
+  "why": "",
+  "category": "regs",
+  "region": "US",
+  "importance": 55,
+  "source": "Federal Register (FMCSA)",
+  "link": "https://www.federalregister.gov/documents/2026/12/04/2026-24656/hours-of-service-konexial-inc-application-for-exemption",
+  "url_key": "https://federalregister.gov/documents/2026/12/04/2026-24656/hours-of-service-konexial-inc-application-for-exemption",
+  "snippet": "FMCSA requests public comment on Konexial, Inc.'s (Konexial) application for an exemption from the technical specifications for electronic logging devices (ELDs) that require manual duty status recording and use of the standard four-line grid graph layout. Konexial seeks an exemption to use global p",
+  "published": "2026-12-04T05:00:00+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-04T07:01:11.186852+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "official",
+  "status": "ok",
+  "reasons": [],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": false,
+  "sum_tries": 1,
+  "pub_url": "https://www.federalregister.gov/documents/2026/12/04/2026-24656/hours-of-service-konexial-inc-application-for-exemption",
+  "source_note": "ok · 499 words",
+  "sum_done": true,
+  "sum_status": "withheld",
+  "source_fp": "21244244c19054a9",
+  "source_scope": "full_article",
+  "sum_at": "2026-12-04T07:01:11.186852+00:00",
+  "sum_version": 1,
+  "sum_model": "claude-haiku-5-5",
+  "sum_evidence": [],
+  "sum_problems": [
+   "source did not support a summary"
+  ],
+  "ai_category": "drivers",
+  "ai_importance": 45
+ },
+ {
+  "id": "f49f6e24fe",
+  "slug": "agency-information-collection-activities-renewal-of-an-approved-inform-f49f6e24fe",
+  "title": "Agency Information Collection Activities; Renewal of an Approved Information Collection Request: Emergency Exemptions Under 49 CFR 390.25",
+  "orig_title": "Agency Information Collection Activities; Renewal of an Approved Information Collection Request: Emergency Exemptions Under 49 CFR 390.25",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "US",
+  "importance": 55,
+  "source": "Federal Register (FMCSA)",
+  "link": "https://www.federalregister.gov/documents/2026/12/04/2026-24624/agency-information-collection-activities-renewal-of-an-approved-information-collection-request",
+  "url_key": "https://federalregister.gov/documents/2026/12/04/2026-24624/agency-information-collection-activities-renewal-of-an-approved-information-collection-request",
+  "snippet": "In accordance with the Paperwork Reduction Act of 1995, FMCSA announces its plan to submit the Information Collection Request (ICR) described below to the Office of Management and Budget (OMB) for review and approval. This notice invites comments on the renewal of an approved information collection ",
+  "published": "2026-12-04T05:00:00+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-04T07:01:11.186852+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "official",
+  "status": "ok",
+  "reasons": [],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": false,
+  "sum_tries": 1,
+  "pub_url": "https://www.federalregister.gov/documents/2026/12/04/2026-24624/agency-information-collection-activities-renewal-of-an-approved-information-collection-request",
+  "source_note": "ok · 1132 words",
+  "sum_done": true,
+  "sum_status": "review",
+  "source_fp": "db9e20e839ac0ea4",
+  "source_scope": "full_article",
+  "sum_at": "2026-12-04T07:01:11.186852+00:00",
+  "sum_version": 1,
+  "sum_model": "claude-haiku-5-5",
+  "sum_evidence": [
+   {
+    "sentence": "1",
+    "quote": "FMCSA announces its plan to submit the Information Collection Request"
+   },
+   {
+    "sentence": "2",
+    "quote": "which is currently due to expire on January 31, 2027"
+   },
+   {
+    "sentence": "2",
+    "quote": "No comments were received in response to the 60-day Federal Register notice publication"
+   },
+   {
+    "sentence": "3",
+    "quote": "Estimated Number of Respondents: 25 extension and modification requests per year"
+   },
+   {
+    "sentence": "3",
+    "quote": "Estimated Time per Response: 15 minutes"
+   },
+   {
+    "sentence": "4",
+    "quote": "automatically creates a 30-day exemption from the hours of service regulations"
+   },
+   {
+    "sentence": "5",
+    "quote": "extend the automatic emergency exemption period from 14 days to 30 days"
+   },
+   {
+    "sentence": "6",
+    "quote": "Comments on this notice must be received on or before January 4, 2027"
+   }
+  ],
+  "sum_problems": [
+   "The notice says comments are due January 4, 2027 but also says comments should be submitted within 30 days of publication, which would fall on about January 2, 2027. Confirm the deadline before publishing."
+  ],
+  "ai_category": "regs",
+  "ai_importance": 35,
+  "pending_summary": "The Federal Motor Carrier Safety Administration said it plans to submit a renewal of its emergency exemptions information collection to the Office of Management and Budget for review. The collection, OMB Control No. 2126-0077, is due to expire on January 31, 2027, and no comments were received on the 60-day notice. The agency estimates 25 extension or modification requests a year, at 15 minutes each. Under section 390.23, a 30-day exemption from certain hours-of-service rules applies automatically when a governor or FMCSA declares an emergency and a motor carrier or driver provides direct assistance. An October 5, 2026 final rule extended that automatic period from 14 days to 30 days. The notice says comments must be received by January 4, 2027.",
+  "pending_why": ""
+ },
+ {
   "id": "de6c2bc4bb",
   "slug": "dhs-chief-says-5-188-migrant-truckers-taken-off-the-road-de6c2bc4bb",
   "title": "DHS Chief Says 5,188 Migrant Truckers Taken off the Road",
@@ -3949,6 +4070,35 @@
   "sum_status": "excerpt too short to summarize"
  },
  {
+  "id": "9e0a1f4983",
+  "slug": "wilder-institute-s-calgary-zoo-among-5-canadian-zoos-championing-exoti-9e0a1f4983",
+  "title": "Wilder Institute’s Calgary Zoo among 5 Canadian zoos championing exotic animal welfare standards",
+  "orig_title": "Wilder Institute’s Calgary Zoo among 5 Canadian zoos championing exotic animal welfare standards",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "CTV News",
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNUxsNEQ0Q09pWjRnamhSV00yWXJCSS1ZVERLa1VxWktQZGptd0sxZ0ZIMHdlcThvdW1CUEZaYWZ6Y0RVUzhrWml5My15ZlpfempvT2NDTkMyalNnTGNjMGZOQzJmTURfNnpEYzVqM1o3eEtQT0RrTU8taE1DS1FFVG1ndTB1TDQwRWRuNWdueVhLM0NrT1UxeVpaZDNFdW5xenFiUHRmMUJsRGVUZExsNTYtMEJ5UnNQWlNucU5nS0ZFckhEeEhOUEZvekM2YU51ZHltZg?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNUxsNEQ0Q09pWjRnamhSV00yWXJCSS1ZVERLa1VxWktQZGptd0sxZ0ZIMHdlcThvdW1CUEZaYWZ6Y0RVUzhrWml5My15ZlpfempvT2NDTkMyalNnTGNjMGZOQzJmTURfNnpEYzVqM1o3eEtQT0RrTU8taE1DS1FFVG1ndTB1TDQwRWRuNWdueVhLM0NrT1UxeVpaZDNFdW5xenFiUHRmMUJsRGVUZExsNTYtMEJ5UnNQWlNucU5nS0ZFckhEeEhOUEZvekM2YU51ZHltZg",
+  "snippet": "Wilder Institute’s Calgary Zoo among 5 Canadian zoos championing exotic animal welfare standards CTV News",
+  "published": "2026-12-03T20:18:03+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-04T07:01:11.186852+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
   "id": "997c2de5c9",
   "slug": "why-freight-spot-rates-will-drop-30-by-2027-997c2de5c9",
   "title": "Why Freight Spot Rates Will Drop 30% by 2027",
@@ -5175,6 +5325,35 @@
   "kind": "news",
   "sum_pending": false,
   "dup_of": "e66a6a2e73"
+ },
+ {
+  "id": "e11993de7c",
+  "slug": "sask-announces-funding-for-housing-units-for-veterans-at-risk-of-homel-e11993de7c",
+  "title": "Sask. announces funding for housing units for veterans at risk of homelessness in Regina",
+  "orig_title": "Sask. announces funding for housing units for veterans at risk of homelessness in Regina",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "CTV News",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMEZfOV9hc3JjdTFCM24wYUV3TFVCTWZRdjVOVHJmUlJhTkcxSTFjeWw1NHZsS3VyRlplaWRtUkh6bzlMLU42aVdyak94emZQdnpfdExaSTJiVy1Eam4xVzdrSzNvaWpuLTQ3eXZGWm5XZVJBYXFrV25wTE5HY1FsTFd2MTVTQTloSTB3elYyTEU2Q2ZiaVFfSUkwYXR5THpaVTFoSGVVSUNkZGE2Zmp2cGlzcXVScy1LVXRaNFV2Z1ZOV1NM?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMEZfOV9hc3JjdTFCM24wYUV3TFVCTWZRdjVOVHJmUlJhTkcxSTFjeWw1NHZsS3VyRlplaWRtUkh6bzlMLU42aVdyak94emZQdnpfdExaSTJiVy1Eam4xVzdrSzNvaWpuLTQ3eXZGWm5XZVJBYXFrV25wTE5HY1FsTFd2MTVTQTloSTB3elYyTEU2Q2ZiaVFfSUkwYXR5THpaVTFoSGVVSUNkZGE2Zmp2cGlzcXVScy1LVXRaNFV2Z1ZOV1NM",
+  "snippet": "Sask. announces funding for housing units for veterans at risk of homelessness in Regina CTV News",
+  "published": "2026-12-03T19:00:00+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-04T07:01:11.186852+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
  },
  {
   "id": "593b3583bc",
@@ -9142,6 +9321,35 @@
   "sum_pending": false
  },
  {
+  "id": "c3e433f36c",
+  "slug": "deadly-base-jumping-traps-discovered-in-swiss-tourist-idyll-c3e433f36c",
+  "title": "Deadly base-jumping traps discovered in Swiss tourist idyll",
+  "orig_title": "Deadly base-jumping traps discovered in Swiss tourist idyll",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "CTV News",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ3lOaGIzc09JbVBMcHlfeXhVMnFoeUNCMFNFZWd6TFNrWV9aaDBBZ25lcktMTmRTcGhqc05xdWNYakxNdnJQUmNUdEZGREhRekRuaUpPbGYyamdPbU1rSThJSHhfYmtLOS1SbEs0NHoyTnlGVEZEaXZEUmEzUTJSOVExMTRwandlekMxLTVnNmI0OUlXYTJacWNVYjUzUQ?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ3lOaGIzc09JbVBMcHlfeXhVMnFoeUNCMFNFZWd6TFNrWV9aaDBBZ25lcktMTmRTcGhqc05xdWNYakxNdnJQUmNUdEZGREhRekRuaUpPbGYyamdPbU1rSThJSHhfYmtLOS1SbEs0NHoyTnlGVEZEaXZEUmEzUTJSOVExMTRwandlekMxLTVnNmI0OUlXYTJacWNVYjUzUQ",
+  "snippet": "Deadly base-jumping traps discovered in Swiss tourist idyll CTV News",
+  "published": "2026-12-03T14:12:13+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-04T07:01:11.186852+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "story about another country"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
   "id": "e7dea51719",
   "slug": "dhs-mullin-blames-sanctuary-policies-for-5k-cdl-related-arrests-e7dea51719",
   "title": "DHS’ Mullin blames ‘sanctuary’ policies for 5K CDL-related arrests",
@@ -12073,6 +12281,35 @@
   "sum_pending": false
  },
  {
+  "id": "771e79f150",
+  "slug": "icbc-changes-delayed-by-election-promised-when-legislature-returns-771e79f150",
+  "title": "ICBC changes delayed by election; promised when legislature returns",
+  "orig_title": "ICBC changes delayed by election; promised when legislature returns",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "CTV News",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdURQV2ZJdkxuc3JmVG5HZjNwS2VTOVk3YnZtX3JzWnd5VW94bnB5cTNadl9KTFBJUjZybC15c2MtcjFpaWRUVXlMNENhZ3lHZ1VCRWtnZl9vMTFqRjU3TnNLQjEyNjVqbF9ERTlKNjBCdFhtVnNOMlhmM0N6UVJOYUNabWlEbU5UQVpCcmlkYTVIMlNxM005em5US3FSMjV2RW9FTlVyU010TWx3?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdURQV2ZJdkxuc3JmVG5HZjNwS2VTOVk3YnZtX3JzWnd5VW94bnB5cTNadl9KTFBJUjZybC15c2MtcjFpaWRUVXlMNENhZ3lHZ1VCRWtnZl9vMTFqRjU3TnNLQjEyNjVqbF9ERTlKNjBCdFhtVnNOMlhmM0N6UVJOYUNabWlEbU5UQVpCcmlkYTVIMlNxM005em5US3FSMjV2RW9FTlVyU010TWx3",
+  "snippet": "ICBC changes delayed by election; promised when legislature returns CTV News",
+  "published": "2026-12-03T01:39:00+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-04T07:01:11.186852+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
   "id": "13ffcc0339",
   "slug": "manitoba-church-goes-up-in-flames-following-intentional-fire-13ffcc0339",
   "title": "Manitoba church goes up in flames following intentional fire",
@@ -12586,6 +12823,35 @@
   "published": "2026-12-02T23:41:07+00:00",
   "date_known": true,
   "first_seen": "2026-12-04T03:41:05.652358+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
+  "id": "9d44d97123",
+  "slug": "wrh-emergency-department-volumes-up-limited-bed-capacity-9d44d97123",
+  "title": "WRH emergency department volumes up, limited bed capacity",
+  "orig_title": "WRH emergency department volumes up, limited bed capacity",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "CTV News",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeEJRWmNxcU9yMGltdmFzbE1MalBsVVQyb3kwRk4tU1BQU2FiMnNGNXMtWVQtNDlrNlBiTWt2MkNSNnFLenV6M3BZUG1XeDZlTk1iSDFJTlNmTllJLXhRSWI1bXlGcUdtZVlPbjMwRXVNdnNLbGptWUdIYVoxMFowU0hLeklBaGhfWkd2SHdRdElSZEYtMFBiMC1VZGY?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeEJRWmNxcU9yMGltdmFzbE1MalBsVVQyb3kwRk4tU1BQU2FiMnNGNXMtWVQtNDlrNlBiTWt2MkNSNnFLenV6M3BZUG1XeDZlTk1iSDFJTlNmTllJLXhRSWI1bXlGcUdtZVlPbjMwRXVNdnNLbGptWUdIYVoxMFowU0hLeklBaGhfWkd2SHdRdElSZEYtMFBiMC1VZGY",
+  "snippet": "WRH emergency department volumes up, limited bed capacity CTV News",
+  "published": "2026-12-02T23:35:43+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-04T07:01:11.186852+00:00",
   "image": "",
   "ai": false,
   "lang": "en",
