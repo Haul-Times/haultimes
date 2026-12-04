@@ -6846,7 +6846,15 @@
    "house": "promo",
    "reason": "HaulTimes update: promo",
    "last_attempt_at": "2026-12-04T15:51:45.904706+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122116183845544428"
+   "post_url": "https://www.facebook.com/1476615495528085_122116183845544428",
+   "fb_check": {
+    "is_published": true,
+    "is_hidden": false,
+    "privacy": "EVERYONE",
+    "permalink": "https://www.facebook.com/122100287007544428/posts/122116183845544428",
+    "created": "2026-12-04T15:51:45+0000",
+    "at": "2026-12-04T15:56:45.191798+00:00"
+   }
   }
  },
  "paused": null,
@@ -8562,7 +8570,9 @@
   "0fe69dad27": "merged|same event already posted",
   "9f7187ac26": "skipped|importance 57 is below this platform's threshold (65)",
   "2b2584305e": "skipped|minor item (incident) or low-quality source",
-  "promo-20261204": "posted|HaulTimes update"
+  "promo-20261204": "posted|HaulTimes update",
+  "8649c4f092": "skipped|minor item (announcement) or low-quality source",
+  "ab0098e124": "skipped|importance 45 is below this platform's threshold (65)"
  },
  "decisions": [
   {
@@ -17566,16 +17576,30 @@
    "title": "Freight Market reminder",
    "action": "posted",
    "reason": "HaulTimes update: promo; waited 10 min in queue"
+  },
+  {
+   "at": "2026-12-04T15:56:45.191798+00:00",
+   "story_id": "8649c4f092",
+   "title": "Freightmate launches AI platform for freight forwarders",
+   "action": "skipped",
+   "reason": "minor item (announcement) or low-quality source"
+  },
+  {
+   "at": "2026-12-04T15:56:45.191798+00:00",
+   "story_id": "ab0098e124",
+   "title": "Truckers for Tots gives $10,000 in toys",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (65)"
   }
  ],
  "visibility": {
-  "post": "1476615495528085_122115982539544428",
+  "post": "1476615495528085_122116183845544428",
   "is_published": true,
   "is_hidden": false,
   "privacy": "EVERYONE",
-  "permalink": "https://www.facebook.com/122100287007544428/posts/122115982539544428",
-  "created": "2026-12-04T05:01:28+0000",
-  "at": "2026-12-04T05:11:38.301714+00:00"
+  "permalink": "https://www.facebook.com/122100287007544428/posts/122116183845544428",
+  "created": "2026-12-04T15:51:45+0000",
+  "at": "2026-12-04T15:56:45.191798+00:00"
  },
  "promo_i": 1
 }
