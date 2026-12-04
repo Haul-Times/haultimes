@@ -869,7 +869,7 @@
   "reasons": [],
   "labels": [],
   "kind": "crime",
-  "sum_pending": true,
+  "sum_pending": false,
   "sum_tries": 3,
   "pub_url": "https://www.newsbreak.com/cdllife-2245284/5048242051908-truck-driver-sentenced-to-federal-prison-for-felon-in-possession-of-firearm-meth",
   "source_note": "ok · 255 words"
@@ -39850,35 +39850,6 @@
   "kind": "news",
   "sum_pending": false,
   "sum_tries": 3
- },
- {
-  "id": "973bc142f6",
-  "slug": "st-mary-parish-deputy-shoots-person-in-patterson-973bc142f6",
-  "title": "St. Mary Parish deputy shoots person in Patterson",
-  "orig_title": "St. Mary Parish deputy shoots person in Patterson",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "KATC",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZ3lXZldhWFY5VW9NWmE0eFV0aFJLLWpBQjZPQ3YzRDBNN19SNUdOS0lCTUI4V3V3SnkwNkZvU09aWEpQUWxhSVBzWWczVFNSNlkyYXRuSlZzNmlHYnQ1NVBTQkphaXByaTFhcXpTMG9ydVdmV25JSVFpQ3ZxMzczcGFoVVEyVWZ6YWdJTnY1OTZGR0xlTTc5OWxrMEJFc1JMUi1YTUhHVWhqQdIBqgFBVV95cUxPZ3lXZldhWFY5VW9NWmE0eFV0aFJLLWpBQjZPQ3YzRDBNN19SNUdOS0lCTUI4V3V3SnkwNkZvU09aWEpQUWxhSVBzWWczVFNSNlkyYXRuSlZzNmlHYnQ1NVBTQkphaXByaTFhcXpTMG9ydVdmV25JSVFpQ3ZxMzczcGFoVVEyVWZ6YWdJTnY1OTZGR0xlTTc5OWxrMEJFc1JMUi1YTUhHVWhqQQ?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZ3lXZldhWFY5VW9NWmE0eFV0aFJLLWpBQjZPQ3YzRDBNN19SNUdOS0lCTUI4V3V3SnkwNkZvU09aWEpQUWxhSVBzWWczVFNSNlkyYXRuSlZzNmlHYnQ1NVBTQkphaXByaTFhcXpTMG9ydVdmV25JSVFpQ3ZxMzczcGFoVVEyVWZ6YWdJTnY1OTZGR0xlTTc5OWxrMEJFc1JMUi1YTUhHVWhqQdIBqgFBVV95cUxPZ3lXZldhWFY5VW9NWmE0eFV0aFJLLWpBQjZPQ3YzRDBNN19SNUdOS0lCTUI4V3V3SnkwNkZvU09aWEpQUWxhSVBzWWczVFNSNlkyYXRuSlZzNmlHYnQ1NVBTQkphaXByaTFhcXpTMG9ydVdmV25JSVFpQ3ZxMzczcGFoVVEyVWZ6YWdJTnY1OTZGR0xlTTc5OWxrMEJFc1JMUi1YTUhHVWhqQQ",
-  "snippet": "St. Mary Parish deputy shoots person in Patterson KATC",
-  "published": "2026-11-30T21:08:48+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-30T22:51:03.899419+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
  },
  {
   "id": "a110abec1b",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:41:06.585529+00:00",
+ "updated": "2026-12-04T22:51:04.749109+00:00",
  "hour_now": 17,
  "have_us": true,
  "have_ca": true,
@@ -142,7 +142,7 @@
      0,
      0,
      6,
-     5,
+     6,
      0,
      0,
      0,
@@ -239,13 +239,13 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 5:27 pm EST",
+    "updated": "At 5:37 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 22,
-    "status": "22 minutes",
-    "updated": "2026-12-04 17:20 EST"
+    "wait": 24,
+    "status": "24 minutes",
+    "updated": "2026-12-04 17:40 EST"
    },
    "usual": {
     "south": [
@@ -292,7 +292,7 @@
      10,
      9,
      10,
-     13,
+     14,
      12,
      14,
      11,
@@ -314,13 +314,13 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 5:27 pm EST",
+    "updated": "At 5:37 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 5,
-    "status": "5 minutes",
-    "updated": "2026-12-04 17:20 EST"
+    "wait": 19,
+    "status": "19 minutes",
+    "updated": "2026-12-04 17:40 EST"
    },
    "usual": {
     "south": [
@@ -367,7 +367,7 @@
      4,
      4,
      2,
-     6,
+     7,
      13,
      20,
      22,
@@ -592,7 +592,7 @@
      0,
      0,
      0,
-     5,
+     4,
      5,
      0,
      0,
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "17:33:55",
+    "updated": "17:43:56",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1234,7 +1234,7 @@
      6,
      6,
      6,
-     7,
+     6,
      9,
      25,
      34,
@@ -1288,7 +1288,7 @@
    "north": {
     "wait": 5,
     "status": "5 minutes",
-    "updated": "2026-12-04 15:20 PDT"
+    "updated": "2026-12-04 15:40 PDT"
    },
    "usual": {
     "south": [
@@ -1363,7 +1363,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-04 15:20 PDT"
+    "updated": "2026-12-04 15:40 PDT"
    },
    "usual": {
     "south": [
