@@ -6833,18 +6833,20 @@
    "source": "HaulTimes",
    "dest": "https://haultimes.com/s/promo-20261204/?utm_source=facebook&utm_medium=organic_social&utm_campaign=freight_market",
    "caption": "Is that load offer fair? Check any lane against what other carriers reported this week: dry van, reefer, flatbed and step deck, across the US and Canada. Free and anonymous on HaulTimes Freight Market.\n\n#Trucking #FreightRates #OwnerOperator #TruckDrivers",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-04T15:41:31.776621+00:00",
    "published": "2026-12-04T15:41:31.776621+00:00",
    "score": 65,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122116183845544428",
+   "posted_at": "2026-12-04T15:51:45.904706+00:00",
    "next_attempt_at": null,
    "preview": {},
    "house": "promo",
-   "reason": "HaulTimes update: promo"
+   "reason": "HaulTimes update: promo",
+   "last_attempt_at": "2026-12-04T15:51:45.904706+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122116183845544428"
   }
  },
  "paused": null,
@@ -7469,6 +7471,10 @@
   {
    "at": "2026-12-04T15:41:31.776621+00:00",
    "msg": "credentials OK: connected to HaulTimes"
+  },
+  {
+   "at": "2026-12-04T15:51:45.904706+00:00",
+   "msg": "posted promo-20261204"
   }
  ],
  "decided": {
@@ -8556,7 +8562,7 @@
   "0fe69dad27": "merged|same event already posted",
   "9f7187ac26": "skipped|importance 57 is below this platform's threshold (65)",
   "2b2584305e": "skipped|minor item (incident) or low-quality source",
-  "promo-20261204": "queued|HaulTimes update"
+  "promo-20261204": "posted|HaulTimes update"
  },
  "decisions": [
   {
@@ -17553,6 +17559,13 @@
    "title": "Freight Market reminder",
    "action": "queued",
    "reason": "HaulTimes update: promo"
+  },
+  {
+   "at": "2026-12-04T15:51:45.904706+00:00",
+   "story_id": "promo-20261204",
+   "title": "Freight Market reminder",
+   "action": "posted",
+   "reason": "HaulTimes update: promo; waited 10 min in queue"
   }
  ],
  "visibility": {
