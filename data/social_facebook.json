@@ -6801,19 +6801,21 @@
    "source": "HaulTimes",
    "dest": "https://haultimes.com/s/border-peace-south-2026120321/?utm_source=facebook&utm_medium=organic_social&utm_campaign=border",
    "caption": "Long truck wait at the Peace Bridge (Buffalo, NY - Fort Erie, ON): about 1 hr 38 min for commercial vehicles entering the US, per CBP, against a usual 23 min at this hour.\n\nLive waits at every crossing on HaulTimes.\n\n#CrossBorder #Trucking #CanadianTrucking #BorderWaitTimes #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-04T02:11:27.977304+00:00",
    "published": "2026-12-04T02:11:27.977304+00:00",
    "score": 85,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122115982539544428",
+   "posted_at": "2026-12-04T05:01:28.789209+00:00",
    "next_attempt_at": null,
    "preview": {},
    "house": "border",
    "reason": "HaulTimes update: border",
-   "breaking": "unusual border delay"
+   "breaking": "unusual border delay",
+   "last_attempt_at": "2026-12-04T05:01:28.789209+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122115982539544428"
   }
  },
  "paused": null,
@@ -7430,6 +7432,10 @@
   {
    "at": "2026-12-03T19:21:27.608275+00:00",
    "msg": "posted 4e38132a1b"
+  },
+  {
+   "at": "2026-12-04T05:01:28.789209+00:00",
+   "msg": "posted border-peace-south-2026120321"
   }
  ],
  "decided": {
@@ -8491,7 +8497,7 @@
   "0df5a205af": "skipped|importance 50 is below this platform's threshold (65)",
   "0b74ed98b6": "skipped|minor item (feature) or low-quality source",
   "c9b3e38a4d": "skipped|minor item (incident) or low-quality source",
-  "border-peace-south-2026120321": "queued|HaulTimes update",
+  "border-peace-south-2026120321": "posted|unusual border delay; waited 170 min in queue",
   "8d7d3d64e5": "skipped|importance 55 is below this platform's threshold (65)",
   "05ad9272f5": "skipped|importance 45 is below this platform's threshold (65)",
   "73adff60fd": "skipped|importance 45 is below this platform's threshold (65)"
@@ -17295,6 +17301,13 @@
    "title": "Colorado Plans Private Chain-Up Service for Truckers",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (65)"
+  },
+  {
+   "at": "2026-12-04T05:01:28.789209+00:00",
+   "story_id": "border-peace-south-2026120321",
+   "title": "Long truck wait at the Peace Bridge (Buffalo, NY - Fort Erie, ON): about 1 hr 38 min for c",
+   "action": "posted",
+   "reason": "unusual border delay; waited 170 min in queue"
   }
  ],
  "visibility": {
