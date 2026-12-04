@@ -1464,6 +1464,11 @@ def main(argv):
         build_editor_page(settings, states, now, SITE, traffic)
     except Exception as e:
         print("editor page failed:", type(e).__name__, e)
+    try:  # Instagram mirror of the Facebook story posts and the Reel (see instagram.py)
+        import instagram
+        instagram.run()
+    except Exception as e:
+        print("instagram skipped:", type(e).__name__, scrub(str(e), [os.environ.get("IG_TOKEN", "")]))
     try:  # daily "Top 3" Reel (once each morning; see social.json "reels")
         import reels
         reels.main([])

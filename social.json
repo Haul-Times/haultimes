@@ -68,5 +68,18 @@
     "after_hour": 7,
     "until_hour": 12,
     "min_stories": 3
+  },
+  "instagram": {
+    "_help": "Instagram @haultimesnews mirrors the Facebook Page: story posts Facebook made in the last mirror_hours (as the tall picture, 'link in bio' caption) and the daily Reel. Each post takes two runs (picture goes live on haultimes.com first, then Instagram fetches it). mode: live or off. At most max_per_day pictures, min_gap_minutes apart, between hours (Eastern).",
+    "mode": "live",
+    "max_per_day": 6,
+    "min_gap_minutes": 90,
+    "hours": [
+      7,
+      22
+    ],
+    "mirror_hours": 6,
+    "reels": true,
+    "keep_files_days": 3
   }
 }

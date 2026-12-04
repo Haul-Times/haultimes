@@ -168,6 +168,11 @@ def main(argv):
         with tempfile.TemporaryDirectory() as tmp:
             video = make_video(top, date_label(now), os.path.join(tmp, "reel.mp4"))
             vid = publish(page_id, token, video, desc)
+            try:  # same video for Instagram (posted there once it is live on the site)
+                import instagram
+                instagram.queue_reel(video, desc, now)
+            except Exception as e:
+                print("reels: Instagram copy skipped:", type(e).__name__, e)
     except so.RateLimited as e:
         st["backoff_until"] = e.retry_at.isoformat()
         log(st, now, "Facebook asked us to wait: %s" % so.scrub(str(e), [token]))

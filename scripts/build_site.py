@@ -15,7 +15,7 @@ from email.utils import format_datetime
 
 import editorial
 import market_page
-from common import CATEGORIES, IMAGES, SITE, STATIC, load_config, load_json, save_json
+from common import CATEGORIES, DATA, IMAGES, SITE, STATIC, load_config, load_json, save_json
 
 try:
     from zoneinfo import ZoneInfo
@@ -919,6 +919,9 @@ def main():
     shutil.copy(os.path.join(STATIC, "favicon.ico"), os.path.join(SITE, "favicon.ico"))  # browsers and Google look here
     if os.path.isdir(IMAGES):
         shutil.copytree(IMAGES, os.path.join(SITE, "images"))
+    ig_media = os.path.join(DATA, "ig")
+    if os.path.isdir(ig_media):  # pictures and videos waiting for Instagram to fetch them (instagram.py)
+        shutil.copytree(ig_media, os.path.join(SITE, "ig"))
 
     build_home(stories, border)
     build_shares()
