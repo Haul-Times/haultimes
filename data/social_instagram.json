@@ -1,5 +1,14 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "key": "s-9f7187ac26",
+   "kind": "photo",
+   "media": "ig/s-9f7187ac26.jpg",
+   "caption": "Hilco Global Acquires Approximately 300 Forklifts and Fleet Vehicles, Bringing Multi-State Inventory to Market for Immediate Sale.\n\nReported by StreetInsider. Full story on haultimes.com (link in bio).\n\n#Trucking #TruckingBusiness #TruckingNews #HaulTimes",
+   "story_id": "9f7187ac26",
+   "queued_at": "2026-12-04T19:51:46.892677+00:00"
+  }
+ ],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -36,6 +45,10 @@
   {
    "at": "2026-12-04T18:11:37.592341+00:00",
    "msg": "posted s-33019af2d4"
+  },
+  {
+   "at": "2026-12-04T19:51:46.892677+00:00",
+   "msg": "queued s-9f7187ac26 (posts once the picture is live)"
   }
  ],
  "last_posted_at": "2026-12-04T18:11:37.592341+00:00"
