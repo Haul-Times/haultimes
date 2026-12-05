@@ -1,5 +1,14 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "key": "s-f5e28c8fff",
+   "kind": "photo",
+   "media": "ig/s-f5e28c8fff.jpg",
+   "caption": "A ‘chameleon carrier’ of trucking slips through Canada’s broken system.\n\nReported by The Globe and Mail. Full story on haultimes.com (link in bio).\n\n#CanadianTrucking #Trucking #TruckingNews #HaulTimes",
+   "story_id": "f5e28c8fff",
+   "queued_at": "2026-12-05T11:11:34.129115+00:00"
+  }
+ ],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -134,6 +143,10 @@
   {
    "at": "2026-12-05T08:31:36.915570+00:00",
    "msg": "posted s-aba1422710"
+  },
+  {
+   "at": "2026-12-05T11:11:34.129115+00:00",
+   "msg": "queued s-f5e28c8fff (posts once the picture is live)"
   }
  ],
  "last_posted_at": "2026-12-05T08:31:36.915570+00:00"
