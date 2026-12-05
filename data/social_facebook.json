@@ -7370,7 +7370,7 @@
    "source": "Truck News",
    "dest": "https://haultimes.com/story/saskatchewan-proposes-stiff-penalties-for-illegal-highway-blockades-1e9a65e950/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=1e9a65e950",
    "caption": "Saskatchewan proposes stiff penalties for illegal highway blockades.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-04T17:31:34.672561+00:00",
    "published": "2026-12-04T17:20:23+00:00",
    "score": 55,
@@ -9380,7 +9380,7 @@
   "eb290b1040": "skipped|importance 45 is below this platform's threshold (55)",
   "33019af2d4": "posted|importance 67 (threshold 55), Industry, trade publication; waited 49 min in queue",
   "573f8df31a": "expired|stale before a slot opened (published 12h ago)",
-  "1e9a65e950": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "1e9a65e950": "expired|stale before a slot opened (published 12h ago)",
   "f11e782c22": "posted|importance 65 (threshold 55), Equipment, local/other outlet; waited 40 min in queue",
   "c57e57f58c": "skipped|importance 45 is below this platform's threshold (55)",
   "5a2e43d40a": "skipped|importance 51 is below this platform's threshold (55)",
@@ -18930,6 +18930,13 @@
    "title": "Shrinking capacity, not stronger freight demand, driving trucking recovery",
    "action": "posted",
    "reason": "importance 67 (threshold 55), Rates & Market, trade publication; waited 459 min in queue"
+  },
+  {
+   "at": "2026-12-05T05:21:31.370361+00:00",
+   "story_id": "1e9a65e950",
+   "title": "Saskatchewan proposes stiff penalties for illegal highway blockades",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
   }
  ],
  "visibility": {
