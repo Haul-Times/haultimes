@@ -1,5 +1,14 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "key": "s-b94aa9a76b",
+   "kind": "photo",
+   "media": "ig/s-b94aa9a76b.jpg",
+   "caption": "Paccar to build five new sleeper cab truck models at Quebec plant.\n\nReported by Truck News. Full story on haultimes.com (link in bio).\n\n#CanadianTrucking #Trucking #Quebec #HaulTimes",
+   "story_id": "b94aa9a76b",
+   "queued_at": "2026-12-05T14:51:30.313105+00:00"
+  }
+ ],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -162,6 +171,10 @@
   {
    "at": "2026-12-05T13:20:54.465160+00:00",
    "msg": "posted s-cd3a6ad586"
+  },
+  {
+   "at": "2026-12-05T14:51:30.313105+00:00",
+   "msg": "queued s-b94aa9a76b (posts once the picture is live)"
   }
  ],
  "last_posted_at": "2026-12-05T13:20:54.465160+00:00"
