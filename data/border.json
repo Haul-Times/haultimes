@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T18:11:03.856471+00:00",
+ "updated": "2026-12-05T18:21:03.635783+00:00",
  "hour_now": 13,
  "have_us": true,
  "have_ca": true,
@@ -85,11 +85,11 @@
    "ports": "Port Huron, MI ↔ Sarnia, ON",
    "region": "on-mi",
    "south": {
-    "wait": 0,
+    "wait": 10,
     "fast_wait": null,
     "lanes": "2",
-    "status": "no delay",
-    "updated": "At Noon EST",
+    "status": "delay",
+    "updated": "At 1:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -112,7 +112,7 @@
      0,
      3,
      1,
-     0,
+     1,
      0,
      0,
      0,
@@ -138,7 +138,7 @@
      7,
      6,
      6,
-     2,
+     3,
      0,
      0,
      0,
@@ -235,11 +235,11 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 17,
+    "wait": 0,
     "fast_wait": null,
     "lanes": "4",
-    "status": "delay",
-    "updated": "At 12:57 pm EST",
+    "status": "no delay",
+    "updated": "At 1:07 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 12:57 pm EST",
+    "updated": "At 1:07 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -412,7 +412,7 @@
      3,
      3,
      3,
-     5,
+     4,
      5,
      6,
      5,
@@ -470,7 +470,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-05 12:15 EST"
+    "updated": "2026-12-05 13:07 EST"
    },
    "usual": {
     "south": [
@@ -764,7 +764,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At Noon EST",
+    "updated": "At 1:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -787,7 +787,7 @@
      0,
      0,
      0,
-     7,
+     6,
      9,
      0,
      0,
@@ -989,13 +989,13 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "13:05:26",
+    "updated": "13:15:26",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": null,
     "status": "Not Applicable",
-    "updated": "2026-12-05 12:48 AST"
+    "updated": "2026-12-05 14:10 AST"
    },
    "usual": {
     "south": [
@@ -1087,7 +1087,7 @@
      20,
      26,
      25,
-     15,
+     16,
      7,
      6,
      8,
@@ -1498,7 +1498,7 @@
     "status": "No Delay"
    },
    {
-    "name": "Lacolle: Route 223",
+    "name": "Lacolle: Route 221",
     "wait": 0,
     "status": "No Delay"
    },
@@ -1519,8 +1519,8 @@
    },
    {
     "name": "Windsor and Detroit Tunnel",
-    "wait": 25,
-    "status": "25 minutes"
+    "wait": 20,
+    "status": "20 minutes"
    },
    {
     "name": "Gordie Howe International Bridge",
