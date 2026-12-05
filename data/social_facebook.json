@@ -7679,6 +7679,62 @@
    "edited": false,
    "wait_summary": false,
    "last_attempt_at": "2026-12-05T11:31:25.099801+00:00"
+  },
+  "cd3a6ad586": {
+   "story_id": "cd3a6ad586",
+   "title": "A fresh look at natural gas in trucking",
+   "url_key": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2bXpwcTNJVjZCcFZpRTFGSVRheWY5dktoVkJ3c1pGeUo2WWhsUF83My0xYlJWOWNwQnVvWUxSdFlWMWRKLUtFNl95cFZOcW9ocHhLWWthbERPWkxjUk5VT1N3X1ZaQTBwWFhR",
+   "category": "other",
+   "source": "Transport Topics",
+   "dest": "https://haultimes.com/story/a-fresh-look-at-natural-gas-in-trucking-cd3a6ad586/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=cd3a6ad586",
+   "caption": "A fresh look at natural gas in trucking.\n\nReported by Transport Topics. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-05T12:11:38.088628+00:00",
+   "published": "2026-12-05T12:00:00+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "A fresh look at natural gas in trucking | HaulTimes",
+    "og:description": "Reported by Transport Topics. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/a-fresh-look-at-natural-gas-in-trucking-cd3a6ad586/"
+   },
+   "reason": "importance 55 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "6a9c9c3b73": {
+   "story_id": "6a9c9c3b73",
+   "title": "Regulatory rollback reshapes trucking’s alternative-fuel landscape",
+   "url_key": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56eGtjbzQzVFBhMzFsWWYxNkJsUHB3elpnX3JaOWZtUjRHZmVJaHhPRXhxN1dFMVBveExveVczNU9lN1pnOUJGX0dzY3hLcTZ0SzZ4WTFyX3F0S3lwQ05aaWdDakQ0TjJoVUNwZg",
+   "category": "other",
+   "source": "Transport Topics",
+   "dest": "https://haultimes.com/story/regulatory-rollback-reshapes-trucking-s-alternative-fuel-landscape-6a9c9c3b73/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=6a9c9c3b73",
+   "caption": "Regulatory rollback reshapes trucking’s alternative-fuel landscape.\n\nReported by Transport Topics. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-05T12:11:38.088628+00:00",
+   "published": "2026-12-05T12:00:00+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Regulatory rollback reshapes trucking’s alternative-fuel landscape | HaulTimes",
+    "og:description": "Reported by Transport Topics. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/regulatory-rollback-reshapes-trucking-s-alternative-fuel-landscape-6a9c9c3b73/"
+   },
+   "reason": "importance 55 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -9468,7 +9524,9 @@
   "7402fc4c26": "skipped|importance 50 is below this platform's threshold (55)",
   "1914a4ed6c": "skipped|importance 45 is below this platform's threshold (55)",
   "f5e28c8fff": "queued|importance 55 (threshold 55), Industry, established outlet",
-  "192c6a983a": "skipped|importance 45 is below this platform's threshold (55)"
+  "192c6a983a": "skipped|importance 45 is below this platform's threshold (55)",
+  "cd3a6ad586": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "6a9c9c3b73": "queued|importance 55 (threshold 55), Industry, trade publication"
  },
  "decisions": [
   {
@@ -19060,6 +19118,20 @@
    "title": "Disgruntled truck drivers block R42 in Vereeniging over salary disputes",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-05T12:11:38.088628+00:00",
+   "story_id": "cd3a6ad586",
+   "title": "A fresh look at natural gas in trucking",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-05T12:11:38.088628+00:00",
+   "story_id": "6a9c9c3b73",
+   "title": "Regulatory rollback reshapes trucking’s alternative-fuel landscape",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Industry, trade publication"
   }
  ],
  "visibility": {
