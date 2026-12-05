@@ -1,5 +1,66 @@
 [
  {
+  "id": "1914a4ed6c",
+  "slug": "truckers-groups-challenge-pamt-driver-permit-exemption-1914a4ed6c",
+  "title": "Truckers Groups Challenge PAMT Driver Permit Exemption",
+  "orig_title": "Truckers Groups Challenge PAMT Driver Permit Exemption",
+  "summary": "",
+  "why": "",
+  "category": "drivers",
+  "region": "US",
+  "importance": 45,
+  "source": "Wisevoter",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVEstc1BVemNQQk5ZVEJkLWZtOWxXeVFmY0hGS0xiOFZLWlFVV1VZRjRlRE44YkhqVW1OX3J5T0RJeUVsSkhwSXRVRGZNVHlSeFBXYjRrWkJBb1VkbEdyR3BkVHgta0hFUWRScFRndnF1bGxmN1BYR2xNRFNTakZQSWJ6cm5EVmNDcDMzMlFGemRSQ0dyQmc?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVEstc1BVemNQQk5ZVEJkLWZtOWxXeVFmY0hGS0xiOFZLWlFVV1VZRjRlRE44YkhqVW1OX3J5T0RJeUVsSkhwSXRVRGZNVHlSeFBXYjRrWkJBb1VkbEdyR3BkVHgta0hFUWRScFRndnF1bGxmN1BYR2xNRFNTakZQSWJ6cm5EVmNDcDMzMlFGemRSQ0dyQmc",
+  "snippet": "Truckers Groups Challenge PAMT Driver Permit Exemption Wisevoter",
+  "published": "2026-12-05T06:55:00+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-05T07:11:05.363106+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "ok",
+  "reasons": [],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": false,
+  "sum_tries": 1,
+  "pub_url": "https://wisevoter.com/world/us/2026/12/05/pamt-cdl-permit-exemption-safety-groups-challenge",
+  "source_note": "ok · 462 words",
+  "sum_done": true,
+  "sum_status": "withheld",
+  "source_fp": "575530ef925b4d0a",
+  "source_scope": "full_article",
+  "sum_at": "2026-12-05T07:11:05.363106+00:00",
+  "sum_version": 1,
+  "sum_model": "claude-haiku-5-5",
+  "sum_evidence": [
+   {
+    "sentence": "1",
+    "quote": "filed a joint comment challenging a five-year exemption"
+   },
+   {
+    "sentence": "2",
+    "quote": "would let learner's permit holders who passed the CDL skills test drive"
+   },
+   {
+    "sentence": "3",
+    "quote": "The public comment period on the request closed in late November"
+   },
+   {
+    "sentence": "4",
+    "quote": "PAMT reported a third-quarter loss of $8.1 million, or 38 cents per share"
+   }
+  ],
+  "sum_problems": [
+   "name 'CDL-licensed' is not in the source",
+   "copies a 12-word run from the source: 'a loss of $5.6 million, or 27 cents per share, a year'"
+  ],
+  "ai_category": "regs",
+  "ai_importance": 65
+ },
+ {
   "id": "7402fc4c26",
   "slug": "us-bars-35k-truck-drivers-from-operating-in-us-over-english-test-failu-7402fc4c26",
   "title": "US Bars 35k Truck Drivers from Operating in US Over English Test Failure, Arrests 5k",
@@ -430,7 +491,7 @@
   "source_type": "reporting",
   "status": "duplicate",
   "reasons": [
-   "same story as: CDL arrests top 5,100 as feds ramp up trucking enforcement"
+   "same story as: Exclusive | More than 5,000 illegal migrants with commercial trucking licenses ‘taken off "
   ],
   "labels": [],
   "kind": "news",
@@ -19978,12 +20039,12 @@
   "source_type": "reporting",
   "status": "duplicate",
   "reasons": [
-   "same story as: Cargo Theft Losses Climb, ENFORCER(R) Maker Invests Millions in Fleet Security"
+   "same story as: Feds want to redefine freight brokers as cargo theft losses hit $725 million"
   ],
   "labels": [],
   "kind": "news",
   "sum_pending": false,
-  "dup_of": "69a490eb8b"
+  "dup_of": "0fe69dad27"
  },
  {
   "id": "5df315f250",
@@ -39938,50 +39999,6 @@
   "source_note": "publisher refused (403)",
   "sum_done": true,
   "sum_status": "no source text (publisher refused (403))"
- },
- {
-  "id": "746dfeca23",
-  "slug": "truck-driver-health-stats-highlight-the-importance-of-regular-screenin-746dfeca23",
-  "title": "Truck Driver health stats highlight the importance of regular screenings",
-  "orig_title": "Truck Driver health stats highlight the importance of regular screenings",
-  "summary": "",
-  "why": "",
-  "category": "drivers",
-  "region": "Other",
-  "importance": 45,
-  "source": "truckandfreight.co.za",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRzFVSzh1Nkh5anBHWGx5cXNfWEViVUpTVFdiaFVFM3JxZ0dEa2w3WFhXRnhuRHpoM2d2dmhtSmVocGxqalQwdVhPV05LSHJCVEZsMUNrMm9pd2pMdXV6aExVX3J3LXpMR3ZyQUwwQW9ZMmJFNjlEZGZ1RmtqcE04MFRNOGpIVUh6ZUtqWjR0bnYtTHh4QTE3eFpNZjFHei1kMUh3S1ZR?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRzFVSzh1Nkh5anBHWGx5cXNfWEViVUpTVFdiaFVFM3JxZ0dEa2w3WFhXRnhuRHpoM2d2dmhtSmVocGxqalQwdVhPV05LSHJCVEZsMUNrMm9pd2pMdXV6aExVX3J3LXpMR3ZyQUwwQW9ZMmJFNjlEZGZ1RmtqcE04MFRNOGpIVUh6ZUtqWjR0bnYtTHh4QTE3eFpNZjFHei1kMUh3S1ZR",
-  "snippet": "Truck Driver health stats highlight the importance of regular screenings truckandfreight.co.za",
-  "published": "2026-12-01T06:07:56+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-01T07:11:05.106119+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "Claude judged it off-topic"
-  ],
-  "labels": [],
-  "kind": "news",
-  "sum_pending": false,
-  "sum_tries": 1,
-  "pub_url": "https://truckandfreight.co.za/truck-driver-health-stats-highlight-the-importance-of-regular-screenings/",
-  "source_note": "ok · 827 words",
-  "sum_done": true,
-  "sum_status": "irrelevant",
-  "source_fp": "19f43913c86733f1",
-  "source_scope": "full_article",
-  "sum_at": "2026-12-01T07:11:05.106119+00:00",
-  "sum_version": 1,
-  "sum_model": "claude-haiku-5-5",
-  "sum_evidence": [],
-  "sum_problems": [],
-  "ai_category": "drivers",
-  "ai_importance": 5,
-  "ai_relevant": false
  },
  {
   "id": "7c3afe40b0",

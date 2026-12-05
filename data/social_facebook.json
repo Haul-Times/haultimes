@@ -9431,7 +9431,8 @@
   "ae3bf90148": "skipped|importance 45 is below this platform's threshold (55)",
   "d39b1be02e": "posted|importance 57 (threshold 55), Regulations, local/other outlet; waited 79 min in queue",
   "386960712f": "merged|same event already posted",
-  "7402fc4c26": "skipped|importance 50 is below this platform's threshold (55)"
+  "7402fc4c26": "skipped|importance 50 is below this platform's threshold (55)",
+  "1914a4ed6c": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
   {
@@ -19002,6 +19003,13 @@
    "title": "Trucking's common enemy: Inflated insurance, fuel unite owner-ops and fleets",
    "action": "expired",
    "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-05T07:11:54.406983+00:00",
+   "story_id": "1914a4ed6c",
+   "title": "Truckers Groups Challenge PAMT Driver Permit Exemption",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
   }
  ],
  "visibility": {
