@@ -1,16 +1,5 @@
 {
- "pending": [
-  {
-   "key": "s-6a9c9c3b73",
-   "kind": "photo",
-   "media": "ig/s-6a9c9c3b73.jpg",
-   "caption": "Regulatory rollback reshapes trucking’s alternative-fuel landscape.\n\nReported by Transport Topics. Full story on haultimes.com (link in bio).\n\n#Trucking #TruckingNews #HaulTimes",
-   "story_id": "6a9c9c3b73",
-   "queued_at": "2026-12-05T16:41:34.070608+00:00",
-   "container": "18124764671286964",
-   "container_at": "2026-12-05T16:51:33.625182+00:00"
-  }
- ],
+ "pending": [],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -83,6 +72,12 @@
    "posted_at": "2026-12-05T15:11:31.904009+00:00",
    "media_id": "18122816675052414",
    "media": "ig/s-b94aa9a76b.jpg"
+  },
+  "s-6a9c9c3b73": {
+   "kind": "photo",
+   "posted_at": "2026-12-05T17:01:35.555293+00:00",
+   "media_id": "17916447021580297",
+   "media": "ig/s-6a9c9c3b73.jpg"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
@@ -191,7 +186,11 @@
   {
    "at": "2026-12-05T16:41:34.070608+00:00",
    "msg": "queued s-6a9c9c3b73 (posts once the picture is live)"
+  },
+  {
+   "at": "2026-12-05T17:01:35.555293+00:00",
+   "msg": "posted s-6a9c9c3b73"
   }
  ],
- "last_posted_at": "2026-12-05T15:11:31.904009+00:00"
+ "last_posted_at": "2026-12-05T17:01:35.555293+00:00"
 }
