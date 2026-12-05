@@ -1,5 +1,66 @@
 [
  {
+  "id": "97f5a89a52",
+  "slug": "truck-drivers-block-n4-over-lebombo-border-delays-97f5a89a52",
+  "title": "Truck Drivers Block N4 Over Lebombo Border Delays",
+  "orig_title": "Truck Drivers Block N4 Over Lebombo Border Delays",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "Other",
+  "importance": 45,
+  "source": "Wisevoter",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUlQtSGd1Wl80UFlJWU93bS0xRWJJZUlVSEFKSVVaNFR4bDJvTTd0ZE9jZGs3VTBwRnJMUXoxVG92V3lXV1BGV0pBajJxQ1BNbzdqUG9nZ3dzRGY5T0d1ZlJ5clFmdkY2RHFiNVhEVWxqd2QtTnowN0tzYTNHamhnMGFuT2QxQ3o1Q3hB?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUlQtSGd1Wl80UFlJWU93bS0xRWJJZUlVSEFKSVVaNFR4bDJvTTd0ZE9jZGs3VTBwRnJMUXoxVG92V3lXV1BGV0pBajJxQ1BNbzdqUG9nZ3dzRGY5T0d1ZlJ5clFmdkY2RHFiNVhEVWxqd2QtTnowN0tzYTNHamhnMGFuT2QxQ3o1Q3hB",
+  "snippet": "Truck Drivers Block N4 Over Lebombo Border Delays Wisevoter",
+  "published": "2026-12-05T11:38:00+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-05T11:51:04.773918+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "Claude judged it off-topic"
+  ],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": false,
+  "sum_tries": 1,
+  "pub_url": "https://wisevoter.com/world/2026/12/05/truck-drivers-block-n4-lebombo-border-delays",
+  "source_note": "ok · 427 words",
+  "sum_done": true,
+  "sum_status": "irrelevant",
+  "source_fp": "78a6fd759c21eb42",
+  "source_scope": "full_article",
+  "sum_at": "2026-12-05T11:51:04.773918+00:00",
+  "sum_version": 1,
+  "sum_model": "claude-haiku-5-5",
+  "sum_evidence": [
+   {
+    "sentence": "1",
+    "quote": "Truck drivers blocked the N4 between Strydomblok and Komatipoort"
+   },
+   {
+    "sentence": "2",
+    "quote": "Truck operators cite insufficient government staffing at the Lebombo border"
+   },
+   {
+    "sentence": "3",
+    "quote": "More than 2,500 side-tipper trucks were queued on the South African side"
+   },
+   {
+    "sentence": "4",
+    "quote": "The Border Management Authority is the South African agency responsible for managing border posts"
+   }
+  ],
+  "sum_problems": [],
+  "ai_category": "border",
+  "ai_importance": 8,
+  "ai_relevant": false
+ },
+ {
   "id": "868ad465aa",
   "slug": "woman-surprises-father-with-times-square-billboard-celebrating-his-40-868ad465aa",
   "title": "Woman Surprises Father With Times Square Billboard Celebrating His 40-Year Career",
