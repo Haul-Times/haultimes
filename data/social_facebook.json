@@ -9467,7 +9467,8 @@
   "386960712f": "merged|same event already posted",
   "7402fc4c26": "skipped|importance 50 is below this platform's threshold (55)",
   "1914a4ed6c": "skipped|importance 45 is below this platform's threshold (55)",
-  "f5e28c8fff": "queued|importance 55 (threshold 55), Industry, established outlet"
+  "f5e28c8fff": "queued|importance 55 (threshold 55), Industry, established outlet",
+  "192c6a983a": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
   {
@@ -19052,6 +19053,13 @@
    "title": "A ‘chameleon carrier’ of trucking slips through Canada’s broken system",
    "action": "queued",
    "reason": "importance 55 (threshold 55), Industry, established outlet"
+  },
+  {
+   "at": "2026-12-05T11:41:41.175516+00:00",
+   "story_id": "192c6a983a",
+   "title": "Disgruntled truck drivers block R42 in Vereeniging over salary disputes",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
   }
  ],
  "visibility": {
