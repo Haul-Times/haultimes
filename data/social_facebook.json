@@ -9592,7 +9592,8 @@
   "f3ac548d38": "skipped|importance 45 is below this platform's threshold (55)",
   "8ca48e8e55": "skipped|minor item (incident) or low-quality source",
   "4ca01870a8": "queued|importance 57 (threshold 55), Regulations, local/other outlet",
-  "2124250f57": "skipped|minor item (incident) or low-quality source"
+  "2124250f57": "skipped|minor item (incident) or low-quality source",
+  "0ab61b3326": "skipped|minor item (incident) or low-quality source"
  },
  "decisions": [
   {
@@ -19247,6 +19248,13 @@
    "title": "A ‘chameleon carrier’ of trucking slips through Canada’s broken system",
    "action": "expired",
    "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-05T23:41:32.824535+00:00",
+   "story_id": "0ab61b3326",
+   "title": "Florida woman injured in South Dakota crash involving big rig",
+   "action": "skipped",
+   "reason": "minor item (incident) or low-quality source"
   }
  ],
  "visibility": {
