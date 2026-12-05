@@ -7763,6 +7763,34 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "4ca01870a8": {
+   "story_id": "4ca01870a8",
+   "title": "Trump pumps brakes on 35,000 truckers who failed English checks in sweeping crackdown",
+   "url_key": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLXlkejJjeGFyNk01SENPY1FxeThabTJHVzViaUFldE9RVHQ5ajF0V3hRdkhSRWhwemNHQ2cwUFRzQjRjTHBjcjNiQnNuM3hvR2MzcWMxZWRLN21hd1MzeHFiWEFheGZMTkEyOXc2YUlMb0hpeGd6cE1PWlNFOUg0b0tMbllTdER1dkJUZmlNTTZzUzMyTFo5dVo1NU1RejI4SXNlZkRlbFM0VkxwdGJQddIBtgFBVV95cUxOWDZMQkRfUDNrRTR1bVJHcTlGZkkzT0R3Tjh2VGpoMXhNVlNndVNISzlPOTVPY1RwdDJZbmZBN2JpZlR5dTIxNG1wV28yY2hYNnkyblgtRlFzbGFUdnlxM1ZVQUp0RFJUcmQyRkU0ZnFZRzhIUzNzNjZkUFBmZGx0RTF6ay1uSE81ZFhmQ1NfQWwtRm5kYm5QUWhWM2ZSbGtYdUNEbW9HT0ozb0llZG82dmxaWVZ4UQ",
+   "category": "regs",
+   "source": "Fox News",
+   "dest": "https://haultimes.com/story/trump-pumps-brakes-on-35-000-truckers-who-failed-english-checks-in-swe-4ca01870a8/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=4ca01870a8",
+   "caption": "Trump pumps brakes on 35,000 truckers who failed English checks in sweeping crackdown.\n\nReported by Fox News. The link has the details and the original article.\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-05T19:32:01.785511+00:00",
+   "published": "2026-12-05T19:21:02+00:00",
+   "score": 57,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Trump pumps brakes on 35,000 truckers who failed English checks in sweeping crackdown | HaulTimes",
+    "og:description": "Reported by Fox News. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/trump-pumps-brakes-on-35-000-truckers-who-failed-english-checks-in-swe-4ca01870a8/"
+   },
+   "reason": "importance 57 (threshold 55), Regulations, local/other outlet",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -9562,7 +9590,8 @@
   "4b8e5c94cc": "skipped|minor item (announcement) or low-quality source",
   "b94aa9a76b": "queued|importance 55 (threshold 55), Equipment, trade publication",
   "f3ac548d38": "skipped|importance 45 is below this platform's threshold (55)",
-  "8ca48e8e55": "skipped|minor item (incident) or low-quality source"
+  "8ca48e8e55": "skipped|minor item (incident) or low-quality source",
+  "4ca01870a8": "queued|importance 57 (threshold 55), Regulations, local/other outlet"
  },
  "decisions": [
   {
@@ -19196,6 +19225,13 @@
    "title": "Woman sues over fatal U.S. 71 crash, alleging truck driver was watching YouTube",
    "action": "skipped",
    "reason": "minor item (incident) or low-quality source"
+  },
+  {
+   "at": "2026-12-05T19:32:01.785511+00:00",
+   "story_id": "4ca01870a8",
+   "title": "Trump pumps brakes on 35,000 truckers who failed English checks in sweeping crackdown",
+   "action": "queued",
+   "reason": "importance 57 (threshold 55), Regulations, local/other outlet"
   }
  ],
  "visibility": {

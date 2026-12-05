@@ -1,5 +1,14 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "key": "s-4ca01870a8",
+   "kind": "photo",
+   "media": "ig/s-4ca01870a8.jpg",
+   "caption": "Trump pumps brakes on 35,000 truckers who failed English checks in sweeping crackdown.\n\nReported by Fox News. Full story on haultimes.com (link in bio).\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
+   "story_id": "4ca01870a8",
+   "queued_at": "2026-12-05T19:32:01.973225+00:00"
+  }
+ ],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -190,6 +199,10 @@
   {
    "at": "2026-12-05T17:01:35.555293+00:00",
    "msg": "posted s-6a9c9c3b73"
+  },
+  {
+   "at": "2026-12-05T19:32:01.973225+00:00",
+   "msg": "queued s-4ca01870a8 (posts once the picture is live)"
   }
  ],
  "last_posted_at": "2026-12-05T17:01:35.555293+00:00"
