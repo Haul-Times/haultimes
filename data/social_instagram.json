@@ -1,16 +1,5 @@
 {
- "pending": [
-  {
-   "key": "s-d39b1be02e",
-   "kind": "photo",
-   "media": "ig/s-d39b1be02e.jpg",
-   "caption": "FMCSA Probes Trucking Firms Over Illegal Alien CDLs.\n\nReported by Breitbart. Full story on haultimes.com (link in bio).\n\n#Trucking #FMCSA #TruckingNews #HaulTimes",
-   "story_id": "d39b1be02e",
-   "queued_at": "2026-12-05T04:31:57.795300+00:00",
-   "container": "18124703669286964",
-   "container_at": "2026-12-05T04:41:28.566238+00:00"
-  }
- ],
+ "pending": [],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -47,6 +36,12 @@
    "posted_at": "2026-12-05T01:41:34.986254+00:00",
    "media_id": "17980741965217339",
    "media": "ig/s-862072da58.jpg"
+  },
+  "s-d39b1be02e": {
+   "kind": "photo",
+   "posted_at": "2026-12-05T04:51:30.138792+00:00",
+   "media_id": "18621976546064085",
+   "media": "ig/s-d39b1be02e.jpg"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
@@ -107,7 +102,11 @@
   {
    "at": "2026-12-05T04:31:57.795300+00:00",
    "msg": "queued s-d39b1be02e (posts once the picture is live)"
+  },
+  {
+   "at": "2026-12-05T04:51:30.138792+00:00",
+   "msg": "posted s-d39b1be02e"
   }
  ],
- "last_posted_at": "2026-12-05T01:41:34.986254+00:00"
+ "last_posted_at": "2026-12-05T04:51:30.138792+00:00"
 }
