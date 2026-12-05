@@ -1,5 +1,14 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "key": "s-cd3a6ad586",
+   "kind": "photo",
+   "media": "ig/s-cd3a6ad586.jpg",
+   "caption": "A fresh look at natural gas in trucking.\n\nReported by Transport Topics. Full story on haultimes.com (link in bio).\n\n#Trucking #TruckingNews #HaulTimes",
+   "story_id": "cd3a6ad586",
+   "queued_at": "2026-12-05T13:01:32.863795+00:00"
+  }
+ ],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -148,6 +157,10 @@
   {
    "at": "2026-12-05T11:31:27.779020+00:00",
    "msg": "posted s-f5e28c8fff"
+  },
+  {
+   "at": "2026-12-05T13:01:32.863795+00:00",
+   "msg": "queued s-cd3a6ad586 (posts once the picture is live)"
   }
  ],
  "last_posted_at": "2026-12-05T11:31:27.779020+00:00"
