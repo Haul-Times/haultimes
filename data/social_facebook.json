@@ -7052,7 +7052,7 @@
    "source": "Heavy Duty Trucking",
    "dest": "https://haultimes.com/story/class-8-truck-orders-roar-back-in-november-after-week-start-to-order-s-fc99c9380e/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=fc99c9380e",
    "caption": "Class 8 Truck Orders Roar Back in November After Week Start to Order Season.\n\nReported by Heavy Duty Trucking. The link has the details and the original article.\n\n#Trucking #TruckingEquipment #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-04T16:04:59.543899+00:00",
    "published": "2026-12-04T14:50:05+00:00",
    "score": 55,
@@ -9320,7 +9320,7 @@
   "ac043598ea": "expired|stale before a slot opened (published 12h ago)",
   "6f634b3986": "skipped|importance 51 is below this platform's threshold (55)",
   "61d7c88421": "expired|stale before a slot opened (published 12h ago)",
-  "fc99c9380e": "queued|importance 55 (threshold 55), Equipment, trade publication",
+  "fc99c9380e": "expired|stale before a slot opened (published 12h ago)",
   "b12b1b0233": "posted|importance 61 (threshold 55), Industry, trade publication; waited 36 min in queue",
   "5219e4235a": "queued|importance 55 (threshold 55), Industry, trade publication",
   "0fe69dad27": "merged|same event already posted",
@@ -18822,6 +18822,13 @@
    "at": "2026-12-05T02:11:36.556458+00:00",
    "story_id": "61d7c88421",
    "title": "Shipduo is building shipping into business software and AI workflows to save users time and money",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-05T02:51:36.194411+00:00",
+   "story_id": "fc99c9380e",
+   "title": "Class 8 Truck Orders Roar Back in November After Week Start to Order Season",
    "action": "expired",
    "reason": "stale before a slot opened (published 12h ago)"
   }
