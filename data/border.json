@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T00:41:04.417180+00:00",
+ "updated": "2026-12-05T00:51:04.428277+00:00",
  "hour_now": 19,
  "have_us": true,
  "have_ca": true,
@@ -43,7 +43,7 @@
      13,
      14,
      8,
-     5,
+     4,
      2,
      0,
      0,
@@ -144,7 +144,7 @@
      6,
      7,
      5,
-     5,
+     6,
      0,
      0,
      0,
@@ -239,13 +239,13 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 7:27 pm EST",
+    "updated": "At 7:37 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 9,
-    "status": "9 minutes",
-    "updated": "2026-12-04 19:20 EST"
+    "wait": 12,
+    "status": "12 minutes",
+    "updated": "2026-12-04 19:40 EST"
    },
    "usual": {
     "south": [
@@ -268,7 +268,7 @@
      0,
      1,
      4,
-     4,
+     3,
      2,
      3,
      9,
@@ -314,13 +314,13 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 7:27 pm EST",
+    "updated": "At 7:37 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 34,
-    "status": "34 minutes",
-    "updated": "2026-12-04 19:20 EST"
+    "wait": 52,
+    "status": "52 minutes",
+    "updated": "2026-12-04 19:40 EST"
    },
    "usual": {
     "south": [
@@ -369,7 +369,7 @@
      2,
      7,
      18,
-     22,
+     23,
      22,
      20,
      11,
@@ -418,7 +418,7 @@
      3,
      3,
      3,
-     4,
+     3,
      5,
      4,
      0,
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "19:39:05",
+    "updated": "19:49:05",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1070,7 +1070,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-04 19:15 CDT"
+    "updated": "2026-12-04 19:37 CDT"
    },
    "usual": {
     "south": [
@@ -1236,7 +1236,7 @@
      6,
      6,
      6,
-     18,
+     17,
      34,
      35,
      15,
@@ -1288,7 +1288,7 @@
    "north": {
     "wait": 5,
     "status": "5 minutes",
-    "updated": "2026-12-04 17:20 PDT"
+    "updated": "2026-12-04 17:40 PDT"
    },
    "usual": {
     "south": [
@@ -1363,7 +1363,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-04 17:20 PDT"
+    "updated": "2026-12-04 17:40 PDT"
    },
    "usual": {
     "south": [
@@ -1494,11 +1494,6 @@
    },
    {
     "name": "Edmundston",
-    "wait": 0,
-    "status": "No Delay"
-   },
-   {
-    "name": "Lacolle: Route 223",
     "wait": 0,
     "status": "No Delay"
    },
