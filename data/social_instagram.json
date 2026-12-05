@@ -1,5 +1,14 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "key": "s-aba1422710",
+   "kind": "photo",
+   "media": "ig/s-aba1422710.jpg",
+   "caption": "Used Class 8 truck retail prices climb 13% year over year.\n\nReported by Transport Topics. Full story on haultimes.com (link in bio).\n\n#Trucking #TruckingEquipment #TruckingNews #HaulTimes",
+   "story_id": "aba1422710",
+   "queued_at": "2026-12-05T08:21:23.819924+00:00"
+  }
+ ],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -120,6 +129,10 @@
   {
    "at": "2026-12-05T06:42:01.422723+00:00",
    "msg": "posted s-386960712f"
+  },
+  {
+   "at": "2026-12-05T08:21:23.819924+00:00",
+   "msg": "queued s-aba1422710 (posts once the picture is live)"
   }
  ],
  "last_posted_at": "2026-12-05T06:42:01.422723+00:00"
