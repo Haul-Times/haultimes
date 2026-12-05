@@ -15,6 +15,11 @@
   {
    "at": "2026-12-04T12:01:35.941494+00:00",
    "msg": "posted Reel 1650002562751746"
+  },
+  {
+   "at": "2026-12-05T12:01:37.372884+00:00",
+   "msg": "Facebook asked us to wait: Facebook error 368: We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More"
   }
- ]
+ ],
+ "backoff_until": "2026-12-06T12:01:50.041134+00:00"
 }
