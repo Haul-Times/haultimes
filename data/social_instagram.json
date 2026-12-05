@@ -1,16 +1,5 @@
 {
- "pending": [
-  {
-   "key": "s-b94aa9a76b",
-   "kind": "photo",
-   "media": "ig/s-b94aa9a76b.jpg",
-   "caption": "Paccar to build five new sleeper cab truck models at Quebec plant.\n\nReported by Truck News. Full story on haultimes.com (link in bio).\n\n#CanadianTrucking #Trucking #Quebec #HaulTimes",
-   "story_id": "b94aa9a76b",
-   "queued_at": "2026-12-05T14:51:30.313105+00:00",
-   "container": "18124752905286964",
-   "container_at": "2026-12-05T15:01:40.037263+00:00"
-  }
- ],
+ "pending": [],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -77,6 +66,12 @@
    "posted_at": "2026-12-05T13:20:54.465160+00:00",
    "media_id": "18118991363137905",
    "media": "ig/s-cd3a6ad586.jpg"
+  },
+  "s-b94aa9a76b": {
+   "kind": "photo",
+   "posted_at": "2026-12-05T15:11:31.904009+00:00",
+   "media_id": "18122816675052414",
+   "media": "ig/s-b94aa9a76b.jpg"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
@@ -177,7 +172,11 @@
   {
    "at": "2026-12-05T14:51:30.313105+00:00",
    "msg": "queued s-b94aa9a76b (posts once the picture is live)"
+  },
+  {
+   "at": "2026-12-05T15:11:31.904009+00:00",
+   "msg": "posted s-b94aa9a76b"
   }
  ],
- "last_posted_at": "2026-12-05T13:20:54.465160+00:00"
+ "last_posted_at": "2026-12-05T15:11:31.904009+00:00"
 }
