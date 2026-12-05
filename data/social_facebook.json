@@ -7588,7 +7588,7 @@
    "source": "Overdrive Magazine",
    "dest": "https://haultimes.com/story/trucking-s-common-enemy-inflated-insurance-fuel-unite-owner-ops-and-fl-f36d1b1f57/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=f36d1b1f57",
    "caption": "Trucking's common enemy: Inflated insurance, fuel unite owner-ops and fleets.\n\nReported by Overdrive Magazine. The link has the details and the original article.\n\n#Trucking #TruckingInsurance #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-04T21:51:29.347058+00:00",
    "published": "2026-12-04T18:59:27+00:00",
    "score": 55,
@@ -9424,7 +9424,7 @@
   "862072da58": "posted|importance 67 (threshold 55), Rates & Market, trade publication; waited 459 min in queue",
   "efd9489db9": "skipped|importance 51 is below this platform's threshold (55)",
   "b51454d842": "skipped|importance 50 is below this platform's threshold (55)",
-  "f36d1b1f57": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "f36d1b1f57": "expired|stale before a slot opened (published 12h ago)",
   "556857b6a8": "skipped|minor item (crime) or low-quality source",
   "f6560f8db9": "skipped|importance 50 is below this platform's threshold (55)",
   "9a21f2dd1e": "skipped|minor item (incident) or low-quality source",
@@ -18995,6 +18995,13 @@
    "title": "Used Class 8 truck retail prices climb 13% year over year",
    "action": "posted",
    "reason": "importance 61 (threshold 55), Industry, trade publication; waited 690 min in queue"
+  },
+  {
+   "at": "2026-12-05T07:01:30.394133+00:00",
+   "story_id": "f36d1b1f57",
+   "title": "Trucking's common enemy: Inflated insurance, fuel unite owner-ops and fleets",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
   }
  ],
  "visibility": {
