@@ -9561,7 +9561,8 @@
   "6a9c9c3b73": "queued|importance 55 (threshold 55), Industry, trade publication",
   "4b8e5c94cc": "skipped|minor item (announcement) or low-quality source",
   "b94aa9a76b": "queued|importance 55 (threshold 55), Equipment, trade publication",
-  "f3ac548d38": "skipped|importance 45 is below this platform's threshold (55)"
+  "f3ac548d38": "skipped|importance 45 is below this platform's threshold (55)",
+  "8ca48e8e55": "skipped|minor item (incident) or low-quality source"
  },
  "decisions": [
   {
@@ -19188,6 +19189,13 @@
    "title": "Truck drivers shut down R42 over unpaid salaries and pension contributions",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-05T16:41:33.894233+00:00",
+   "story_id": "8ca48e8e55",
+   "title": "Woman sues over fatal U.S. 71 crash, alleging truck driver was watching YouTube",
+   "action": "skipped",
+   "reason": "minor item (incident) or low-quality source"
   }
  ],
  "visibility": {
