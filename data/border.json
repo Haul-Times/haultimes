@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T15:11:07.262352+00:00",
+ "updated": "2026-12-05T15:21:02.870408+00:00",
  "hour_now": 10,
  "have_us": true,
  "have_ca": true,
@@ -20,7 +20,7 @@
    "north": {
     "wait": 10,
     "status": "10 minutes",
-    "updated": "2026-12-05 08:54 EST"
+    "updated": "2026-12-05 10:11 EST"
    },
    "usual": {
     "south": [
@@ -135,7 +135,7 @@
      6,
      6,
      6,
-     3,
+     4,
      0,
      0,
      0,
@@ -239,7 +239,7 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 9:57 am EST",
+    "updated": "At 10:07 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -259,7 +259,7 @@
      1,
      0,
      1,
-     8,
+     7,
      10,
      2,
      3,
@@ -310,11 +310,11 @@
    "ports": "Lewiston, NY ↔ Queenston, ON",
    "region": "on-ny",
    "south": {
-    "wait": 11,
+    "wait": 0,
     "fast_wait": null,
     "lanes": "2",
-    "status": "delay",
-    "updated": "At 9:57 am EST",
+    "status": "no delay",
+    "updated": "At 10:07 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -409,7 +409,7 @@
      6,
      5,
      3,
-     5,
+     4,
      5,
      5,
      5,
@@ -810,7 +810,7 @@
      0,
      0,
      0,
-     5,
+     4,
      7,
      8,
      7,
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "10:05:12",
+    "updated": "10:15:13",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1060,11 +1060,11 @@
    "ports": "Pembina, ND ↔ Emerson, MB",
    "region": "pra",
    "south": {
-    "wait": 20,
+    "wait": 30,
     "fast_wait": null,
     "lanes": "1",
     "status": "delay",
-    "updated": "At 8:00 am CST",
+    "updated": "At 9:00 am CST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1084,7 +1084,7 @@
      0,
      0,
      11,
-     16,
+     17,
      25,
      23,
      13,
@@ -1138,7 +1138,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-05 07:15 CST"
+    "updated": "2026-12-05 09:05 CST"
    },
    "usual": {
     "south": [
@@ -1278,11 +1278,11 @@
    "ports": "Blaine, WA ↔ Surrey, BC",
    "region": "bc",
    "south": {
-    "wait": 0,
+    "wait": 20,
     "fast_wait": null,
     "lanes": "1",
-    "status": "no delay",
-    "updated": "At 6:00 am PST",
+    "status": "delay",
+    "updated": "At 7:00 am PST",
     "hours": "24 hrs/day"
    },
    "north": {
