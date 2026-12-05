@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T12:11:11.792232+00:00",
+ "updated": "2026-12-05T12:21:02.463488+00:00",
  "hour_now": 7,
  "have_us": true,
  "have_ca": true,
@@ -12,9 +12,9 @@
    "south": {
     "wait": 0,
     "fast_wait": null,
-    "lanes": "3",
+    "lanes": "4",
     "status": "no delay",
-    "updated": "At 6:00 am EST",
+    "updated": "At 7:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -132,7 +132,7 @@
      6,
      6,
      6,
-     2,
+     3,
      0,
      0,
      0,
@@ -170,7 +170,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-05 06:15 EST"
+    "updated": "2026-12-05 07:12 EST"
    },
    "usual": {
     "south": [
@@ -239,7 +239,7 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 6:57 am EST",
+    "updated": "At 7:07 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 6:57 am EST",
+    "updated": "At 7:07 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -357,7 +357,7 @@
      1,
      2,
      5,
-     11,
+     10,
      3,
      2,
      2,
@@ -389,7 +389,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "07:05:05",
+    "updated": "07:15:05",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -470,7 +470,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-05 05:15 EST"
+    "updated": "2026-12-05 07:12 EST"
    },
    "usual": {
     "south": [
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "07:05:05",
+    "updated": "07:15:05",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1070,7 +1070,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-05 05:15 CDT"
+    "updated": "2026-12-05 07:10 CDT"
    },
    "usual": {
     "south": [
@@ -1282,7 +1282,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 3:00 am PST",
+    "updated": "At 4:00 am PST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1462,8 +1462,8 @@
    },
    {
     "name": "Detroit Windsor Tunnel",
-    "wait": null,
-    "status": "Lanes Closed"
+    "wait": 0,
+    "status": "no delay"
    },
    {
     "name": "Jackman",
