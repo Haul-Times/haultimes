@@ -1,5 +1,14 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "key": "s-862072da58",
+   "kind": "photo",
+   "media": "ig/s-862072da58.jpg",
+   "caption": "Shrinking capacity, not stronger freight demand, driving trucking recovery.\n\nReported by Canadian Trucking Alliance. Full story on haultimes.com (link in bio).\n\n#Trucking #Freight #FreightMarket #HaulTimes",
+   "story_id": "862072da58",
+   "queued_at": "2026-12-05T01:31:40.196555+00:00"
+  }
+ ],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -78,6 +87,10 @@
   {
    "at": "2026-12-04T23:51:35.003411+00:00",
    "msg": "posted s-404d52458d"
+  },
+  {
+   "at": "2026-12-05T01:31:40.196555+00:00",
+   "msg": "queued s-862072da58 (posts once the picture is live)"
   }
  ],
  "last_posted_at": "2026-12-04T23:51:35.003411+00:00"
