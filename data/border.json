@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T16:01:04.418545+00:00",
+ "updated": "2026-12-05T16:11:04.659722+00:00",
  "hour_now": 11,
  "have_us": true,
  "have_ca": true,
@@ -61,7 +61,7 @@
      2,
      3,
      7,
-     8,
+     9,
      11,
      18,
      17,
@@ -85,11 +85,11 @@
    "ports": "Port Huron, MI ↔ Sarnia, ON",
    "region": "on-mi",
    "south": {
-    "wait": 0,
+    "wait": 10,
     "fast_wait": null,
     "lanes": "2",
-    "status": "no delay",
-    "updated": "At 10:00 am EST",
+    "status": "delay",
+    "updated": "At 11:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -110,7 +110,7 @@
      0,
      0,
      0,
-     0,
+     1,
      0,
      0,
      0,
@@ -136,7 +136,7 @@
      6,
      6,
      7,
-     1,
+     2,
      0,
      0,
      0,
@@ -239,13 +239,13 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 10:47 am EST",
+    "updated": "At 11:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 22,
-    "status": "22 minutes",
-    "updated": "2026-12-05 10:40 EST"
+    "wait": 13,
+    "status": "13 minutes",
+    "updated": "2026-12-05 11:00 EST"
    },
    "usual": {
     "south": [
@@ -260,7 +260,7 @@
      0,
      1,
      6,
-     9,
+     8,
      2,
      3,
      4,
@@ -314,13 +314,13 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 10:47 am EST",
+    "updated": "At 11:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 3,
-    "status": "3 minutes",
-    "updated": "2026-12-05 10:40 EST"
+    "wait": 15,
+    "status": "15 minutes",
+    "updated": "2026-12-05 11:00 EST"
    },
    "usual": {
     "south": [
@@ -764,7 +764,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 10:00 am EST",
+    "updated": "At 11:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -811,7 +811,7 @@
      0,
      0,
      3,
-     7,
+     6,
      8,
      7,
      8,
@@ -839,7 +839,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 11:00 am EST",
+    "updated": "At Noon EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "10:55:15",
+    "updated": "11:10:17",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1228,7 +1228,7 @@
      0,
      0,
      1,
-     2,
+     1,
      0,
      7,
      4,
@@ -1280,15 +1280,15 @@
    "south": {
     "wait": 20,
     "fast_wait": null,
-    "lanes": "1",
+    "lanes": "2",
     "status": "delay",
-    "updated": "At 7:00 am PST",
+    "updated": "At 8:00 am PST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 10,
-    "status": "10 minutes",
-    "updated": "2026-12-05 08:40 PDT"
+    "wait": 5,
+    "status": "5 minutes",
+    "updated": "2026-12-05 09:00 PDT"
    },
    "usual": {
     "south": [
@@ -1363,7 +1363,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-05 08:40 PDT"
+    "updated": "2026-12-05 09:00 PDT"
    },
    "usual": {
     "south": [
@@ -1524,6 +1524,11 @@
    },
    {
     "name": "Gordie Howe International Bridge",
+    "wait": 0,
+    "status": "No Delay"
+   },
+   {
+    "name": "Aldergrove",
     "wait": 0,
     "status": "No Delay"
    },
