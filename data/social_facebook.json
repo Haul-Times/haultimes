@@ -7474,14 +7474,14 @@
    "source": "Transport Topics",
    "dest": "https://haultimes.com/story/used-class-8-truck-retail-prices-climb-13-year-over-year-aba1422710/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=aba1422710",
    "caption": "Used Class 8 truck retail prices climb 13% year over year.\n\nReported by Transport Topics. The link has the details and the original article.\n\n#Trucking #TruckingEquipment #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-04T19:11:44.162058+00:00",
    "published": "2026-12-04T19:00:00+00:00",
    "score": 61,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122116427445544428",
+   "posted_at": "2026-12-05T06:41:56.498572+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "Used Class 8 truck retail prices climb 13% year over year | HaulTimes",
@@ -7492,7 +7492,9 @@
    "reason": "importance 61 (threshold 55), Industry, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-05T06:41:56.498572+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122116427445544428"
   },
   "45ee906234": {
    "story_id": "45ee906234",
@@ -8295,6 +8297,10 @@
   {
    "at": "2026-12-05T05:51:35.511290+00:00",
    "msg": "posted d39b1be02e"
+  },
+  {
+   "at": "2026-12-05T06:41:56.498572+00:00",
+   "msg": "posted aba1422710"
   }
  ],
  "decided": {
@@ -9401,7 +9407,7 @@
   "7b1df18e19": "skipped|importance 50 is below this platform's threshold (55)",
   "2c9712f017": "skipped|minor item (announcement) or low-quality source",
   "404d52458d": "posted|importance 61 (threshold 55), Industry, trade publication; waited 49 min in queue",
-  "aba1422710": "queued|importance 61 (threshold 55), Industry, trade publication",
+  "aba1422710": "posted|importance 61 (threshold 55), Industry, trade publication; waited 690 min in queue",
   "818b1018d1": "skipped|minor item (feature) or low-quality source",
   "ff5bf5041b": "skipped|minor item (announcement) or low-quality source",
   "45ee906234": "posted|importance 62 (threshold 55), Regulations, local/other outlet; waited 39 min in queue",
@@ -9416,7 +9422,8 @@
   "9a21f2dd1e": "skipped|minor item (incident) or low-quality source",
   "ae3bf90148": "skipped|importance 45 is below this platform's threshold (55)",
   "d39b1be02e": "posted|importance 57 (threshold 55), Regulations, local/other outlet; waited 79 min in queue",
-  "386960712f": "merged|same event already posted"
+  "386960712f": "merged|same event already posted",
+  "7402fc4c26": "skipped|importance 50 is below this platform's threshold (55)"
  },
  "decisions": [
   {
@@ -18966,6 +18973,20 @@
    "title": "Class 8 Net Orders (35)",
    "action": "merged",
    "reason": "same event already posted: FTR: Preliminary North American Class 8 net orders surge in November"
+  },
+  {
+   "at": "2026-12-05T06:41:56.498572+00:00",
+   "story_id": "7402fc4c26",
+   "title": "US Bars 35k Truck Drivers from Operating in US Over English Test Failure, Arrests 5k",
+   "action": "skipped",
+   "reason": "importance 50 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-05T06:41:56.498572+00:00",
+   "story_id": "aba1422710",
+   "title": "Used Class 8 truck retail prices climb 13% year over year",
+   "action": "posted",
+   "reason": "importance 61 (threshold 55), Industry, trade publication; waited 690 min in queue"
   }
  ],
  "visibility": {

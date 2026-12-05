@@ -1,5 +1,73 @@
 [
  {
+  "id": "7402fc4c26",
+  "slug": "us-bars-35k-truck-drivers-from-operating-in-us-over-english-test-failu-7402fc4c26",
+  "title": "US Bars 35k Truck Drivers from Operating in US Over English Test Failure, Arrests 5k",
+  "orig_title": "US Bars 35k Truck Drivers from Operating in US Over English Test Failure, Arrests 5k",
+  "summary": "",
+  "why": "",
+  "category": "equip",
+  "region": "US",
+  "importance": 50,
+  "source": "Tuko News",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSW5zT2tXQVVsTHFQRENvckZ0bkFSRjVjamotZU1oeG1tZzBiRTBoN3pOM01KVjJ4VUFFTUI3QXFJdkFuUlhJQnl0Z0ZaUjNRc3ZVUmdQQXFpSWRkWWo4UHUzNENMMHN3ODdpbkR1LVg0N2c2VXZUc01KVDdfVjFsd2RYbzVRWEZEUlJickNsaTZvR2Y2eUN3dXZCZkp3UGU3VTlma0p5MmUwbld3eDgwX3h5LVhtUTE1VFh0UldnY1o?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSW5zT2tXQVVsTHFQRENvckZ0bkFSRjVjamotZU1oeG1tZzBiRTBoN3pOM01KVjJ4VUFFTUI3QXFJdkFuUlhJQnl0Z0ZaUjNRc3ZVUmdQQXFpSWRkWWo4UHUzNENMMHN3ODdpbkR1LVg0N2c2VXZUc01KVDdfVjFsd2RYbzVRWEZEUlJickNsaTZvR2Y2eUN3dXZCZkp3UGU3VTlma0p5MmUwbld3eDgwX3h5LVhtUTE1VFh0UldnY1o",
+  "snippet": "US Bars 35k Truck Drivers from Operating in US Over English Test Failure, Arrests 5k Tuko News",
+  "published": "2026-12-05T06:36:28+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-05T06:41:12.759255+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "ok",
+  "reasons": [],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": false,
+  "sum_tries": 1,
+  "pub_url": "https://www.tuko.co.ke/business-economy/economy/648889-us-bars-35k-truck-drivers-operating-english-test-failure-arrests-5k/",
+  "source_note": "ok · 543 words",
+  "sum_done": true,
+  "sum_status": "withheld",
+  "source_fp": "ec55153f0e1da517",
+  "source_scope": "full_article",
+  "sum_at": "2026-12-05T06:41:12.759255+00:00",
+  "sum_version": 1,
+  "sum_model": "claude-haiku-5-5",
+  "sum_evidence": [
+   {
+    "sentence": "1",
+    "quote": "barred more than 35,000 commercial truck drivers from operating on US roads"
+   },
+   {
+    "sentence": "2",
+    "quote": "the cancellation of more than 31,000 non-domiciled commercial driver's licences"
+   },
+   {
+    "sentence": "3",
+    "quote": "authorities shut down more than 10,000 driver training schools"
+   },
+   {
+    "sentence": "3",
+    "quote": "arrested more than 5,000 individuals allegedly holding CDLs obtained through illegal means"
+   },
+   {
+    "sentence": "4",
+    "quote": "read and speak English well enough to understand road signs"
+   },
+   {
+    "sentence": "5",
+    "quote": "Those found operating with invalidated licences could face arrest"
+   }
+  ],
+  "sum_problems": [
+   "copies a 12-word run from the source: 'has barred more than 35,000 commercial truck drivers from operating on'"
+  ],
+  "ai_category": "drivers",
+  "ai_importance": 85
+ },
+ {
   "id": "16a567fdd0",
   "slug": "img-0143-16a567fdd0",
   "title": "IMG_0143",
@@ -83,6 +151,35 @@
   "status": "rejected",
   "reasons": [
    "broken or publisher-only headline"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
+  "id": "3a787233df",
+  "slug": "meiborg-companies-expands-rockford-footprint-with-purchase-of-ninth-st-3a787233df",
+  "title": "Meiborg Companies expands Rockford footprint with purchase of Ninth Street warehouse",
+  "orig_title": "Meiborg Companies expands Rockford footprint with purchase of Ninth Street warehouse",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "Rock River Current",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVGlWcTNWaVhiakZ1dl9RazlYTG02c2dkVzFZVnFGZjcyczJvQTRvS19xd3pFamU0VmE2RzFSa3RoSUdkTjhqRUo5VjliVGxjUTBBakV5aUw0MWtPZmVkOHFkT0NjVFFnQ2t1bjN2UzFEYmpfUXg0em9WdlNBSnJWOGt6cWVWeXZKc3VpdDlIaS1mcXdrWHFMUmwyRDdqUk9YbEJ4N0tfVXNBdHRpRDRoUmZZQVMtanNmdm90ZUFlLThLNmwt?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVGlWcTNWaVhiakZ1dl9RazlYTG02c2dkVzFZVnFGZjcyczJvQTRvS19xd3pFamU0VmE2RzFSa3RoSUdkTjhqRUo5VjliVGxjUTBBakV5aUw0MWtPZmVkOHFkT0NjVFFnQ2t1bjN2UzFEYmpfUXg0em9WdlNBSnJWOGt6cWVWeXZKc3VpdDlIaS1mcXdrWHFMUmwyRDdqUk9YbEJ4N0tfVXNBdHRpRDRoUmZZQVMtanNmdm90ZUFlLThLNmwt",
+  "snippet": "Meiborg Companies expands Rockford footprint with purchase of Ninth Street warehouse Rock River Current",
+  "published": "2026-12-05T05:09:12+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-05T06:41:12.759255+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
   ],
   "labels": [],
   "kind": "rejected",
@@ -4442,6 +4539,35 @@
   "published": "2026-12-04T12:17:19+00:00",
   "date_known": true,
   "first_seen": "2026-12-04T12:21:17.237702+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
+  "id": "7a6f529f23",
+  "slug": "two-dead-after-three-vehicle-crash-in-caledon-police-7a6f529f23",
+  "title": "Two dead after three-vehicle crash in Caledon: police",
+  "orig_title": "Two dead after three-vehicle crash in Caledon: police",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "CTV News",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSWx5cVUxT2tVMHZFeGZqX3B1Z1NmVmxXbW1sc1BjUUNEUi1xRDNuLVNtX1RPT180blVOQWhxbmRGazM3M1h6WFNxMXdqN0lNUktHakJMU000bjBqVGZGd19sR0dhaUdrMGdhLUN2a1VUS2hGWEZWQmF3TTFROG02R3JobUYzN2lUSU9MVzJWNnRUMHpSTXpRSW1VUnA?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSWx5cVUxT2tVMHZFeGZqX3B1Z1NmVmxXbW1sc1BjUUNEUi1xRDNuLVNtX1RPT180blVOQWhxbmRGazM3M1h6WFNxMXdqN0lNUktHakJMU000bjBqVGZGd19sR0dhaUdrMGdhLUN2a1VUS2hGWEZWQmF3TTFROG02R3JobUYzN2lUSU9MVzJWNnRUMHpSTXpRSW1VUnA",
+  "snippet": "Two dead after three-vehicle crash in Caledon: police CTV News",
+  "published": "2026-12-04T12:17:19+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-05T06:41:12.759255+00:00",
   "image": "",
   "ai": false,
   "lang": "en",
@@ -16408,6 +16534,35 @@
   "source_note": "no usable text",
   "sum_done": true,
   "sum_status": "no source text (no usable text)"
+ },
+ {
+  "id": "1a35a3a839",
+  "slug": "gordon-earle-nova-scotia-s-first-black-mp-dies-1a35a3a839",
+  "title": "Gordon Earle, Nova Scotia’s first Black MP, dies",
+  "orig_title": "Gordon Earle, Nova Scotia’s first Black MP, dies",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "CTV News",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQXzRkM0hrU1J2eVhMYlA2cHBtLWVEYnVtN2EzOTdqd0p0ZnVsbURDd1lfdXN6aDM5dGlkR1BSU0lCampDTFJ0U2dKemFQWmdmNTFSU1JFVmxhQnYzUFhCSG51Rkp1ckp2Z2dMT0xIaG9sZHJwaF9NZHlkT1hVNm43OEdYMEg2bWc3bURhN3E1YXFDR09WMFc5UGRLVm16NWM?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQXzRkM0hrU1J2eVhMYlA2cHBtLWVEYnVtN2EzOTdqd0p0ZnVsbURDd1lfdXN6aDM5dGlkR1BSU0lCampDTFJ0U2dKemFQWmdmNTFSU1JFVmxhQnYzUFhCSG51Rkp1ckp2Z2dMT0xIaG9sZHJwaF9NZHlkT1hVNm43OEdYMEg2bWc3bURhN3E1YXFDR09WMFc5UGRLVm16NWM",
+  "snippet": "Gordon Earle, Nova Scotia’s first Black MP, dies CTV News",
+  "published": "2026-12-03T14:57:41+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-05T06:41:12.759255+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
  },
  {
   "id": "ad2ebbaf95",
@@ -39797,71 +39952,6 @@
   "sum_problems": [],
   "ai_category": "drivers",
   "ai_importance": 5,
-  "ai_relevant": false
- },
- {
-  "id": "4b9d53f9de",
-  "slug": "truckers-press-government-on-dec-1-for-35-baht-litre-diesel-4b9d53f9de",
-  "title": "Truckers press government on Dec 1 for 35-baht/litre diesel",
-  "orig_title": "Truckers press government on Dec 1 for 35-baht/litre diesel",
-  "summary": "",
-  "why": "",
-  "category": "fuel",
-  "region": "Other",
-  "importance": 45,
-  "source": "Nation Thailand",
-  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtSEJQZHpWaThMclBHY0dkd2ZKSmNQS3RITEJHcXZYYTZCZkxIclkwczBieVp6Q19VUHp3MEl0cnVPeEp1ZUFjbHQtZHJ5VFBqUnBxNFVBTkFXdjAzTkw5Q3NFSQ?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtSEJQZHpWaThMclBHY0dkd2ZKSmNQS3RITEJHcXZYYTZCZkxIclkwczBieVp6Q19VUHp3MEl0cnVPeEp1ZUFjbHQtZHJ5VFBqUnBxNFVBTkFXdjAzTkw5Q3NFSQ",
-  "snippet": "Truckers press government on Dec 1 for 35-baht/litre diesel Nation Thailand",
-  "published": "2026-12-01T06:01:00+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-01T06:41:01.632494+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "Claude judged it off-topic"
-  ],
-  "labels": [],
-  "kind": "news",
-  "sum_pending": false,
-  "sum_tries": 1,
-  "pub_url": "https://www.nationthailand.com/news/politics/40074135",
-  "source_note": "ok · 979 words",
-  "sum_done": true,
-  "sum_status": "irrelevant",
-  "source_fp": "a0d002c5e734be90",
-  "source_scope": "full_article",
-  "sum_at": "2026-12-01T06:41:01.632494+00:00",
-  "sum_version": 1,
-  "sum_model": "claude-haiku-5-5",
-  "sum_evidence": [
-   {
-    "sentence": "1",
-    "quote": "staged a truck convoy in Bangkok on December 1, 2026"
-   },
-   {
-    "sentence": "2",
-    "quote": "described the convoy around the Ratchadaphisek ring road as an initial mobilisation on the outskirts"
-   },
-   {
-    "sentence": "3",
-    "quote": "feeble government"
-   },
-   {
-    "sentence": "4",
-    "quote": "On October 28, the the Cabinet resolved to give a B20 excise reduction"
-   },
-   {
-    "sentence": "5",
-    "quote": "Thongyoo put B20 consumption at 4 million litres a day, up from 3 million"
-   }
-  ],
-  "sum_problems": [],
-  "ai_category": "fuel",
-  "ai_importance": 12,
   "ai_relevant": false
  },
  {

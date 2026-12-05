@@ -1,16 +1,5 @@
 {
- "pending": [
-  {
-   "key": "s-386960712f",
-   "kind": "photo",
-   "media": "ig/s-386960712f.jpg",
-   "caption": "Class 8 Net Orders (35).\n\nReported by Truck News. Full story on haultimes.com (link in bio).\n\n#CanadianTrucking #Trucking #TruckingEquipment #HaulTimes",
-   "story_id": "386960712f",
-   "queued_at": "2026-12-05T06:21:33.263937+00:00",
-   "container": "18124711577286964",
-   "container_at": "2026-12-05T06:31:35.035524+00:00"
-  }
- ],
+ "pending": [],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -53,6 +42,12 @@
    "posted_at": "2026-12-05T04:51:30.138792+00:00",
    "media_id": "18621976546064085",
    "media": "ig/s-d39b1be02e.jpg"
+  },
+  "s-386960712f": {
+   "kind": "photo",
+   "posted_at": "2026-12-05T06:42:01.422723+00:00",
+   "media_id": "18004226811108043",
+   "media": "ig/s-386960712f.jpg"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
@@ -121,7 +116,11 @@
   {
    "at": "2026-12-05T06:21:33.263937+00:00",
    "msg": "queued s-386960712f (posts once the picture is live)"
+  },
+  {
+   "at": "2026-12-05T06:42:01.422723+00:00",
+   "msg": "posted s-386960712f"
   }
  ],
- "last_posted_at": "2026-12-05T04:51:30.138792+00:00"
+ "last_posted_at": "2026-12-05T06:42:01.422723+00:00"
 }
