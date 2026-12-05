@@ -9591,7 +9591,8 @@
   "b94aa9a76b": "queued|importance 55 (threshold 55), Equipment, trade publication",
   "f3ac548d38": "skipped|importance 45 is below this platform's threshold (55)",
   "8ca48e8e55": "skipped|minor item (incident) or low-quality source",
-  "4ca01870a8": "queued|importance 57 (threshold 55), Regulations, local/other outlet"
+  "4ca01870a8": "queued|importance 57 (threshold 55), Regulations, local/other outlet",
+  "2124250f57": "skipped|minor item (incident) or low-quality source"
  },
  "decisions": [
   {
@@ -19232,6 +19233,13 @@
    "title": "Trump pumps brakes on 35,000 truckers who failed English checks in sweeping crackdown",
    "action": "queued",
    "reason": "importance 57 (threshold 55), Regulations, local/other outlet"
+  },
+  {
+   "at": "2026-12-05T19:41:35.119987+00:00",
+   "story_id": "2124250f57",
+   "title": "Car versus big rig crash in New York sends one to the hospital",
+   "action": "skipped",
+   "reason": "minor item (incident) or low-quality source"
   }
  ],
  "visibility": {
