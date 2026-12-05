@@ -9415,7 +9415,8 @@
   "f6560f8db9": "skipped|importance 50 is below this platform's threshold (55)",
   "9a21f2dd1e": "skipped|minor item (incident) or low-quality source",
   "ae3bf90148": "skipped|importance 45 is below this platform's threshold (55)",
-  "d39b1be02e": "posted|importance 57 (threshold 55), Regulations, local/other outlet; waited 79 min in queue"
+  "d39b1be02e": "posted|importance 57 (threshold 55), Regulations, local/other outlet; waited 79 min in queue",
+  "386960712f": "merged|same event already posted"
  },
  "decisions": [
   {
@@ -18958,6 +18959,13 @@
    "title": "FMCSA Probes Trucking Firms Over Illegal Alien CDLs",
    "action": "posted",
    "reason": "importance 57 (threshold 55), Regulations, local/other outlet; waited 79 min in queue"
+  },
+  {
+   "at": "2026-12-05T06:21:33.159298+00:00",
+   "story_id": "386960712f",
+   "title": "Class 8 Net Orders (35)",
+   "action": "merged",
+   "reason": "same event already posted: FTR: Preliminary North American Class 8 net orders surge in November"
   }
  ],
  "visibility": {
