@@ -7658,11 +7658,16 @@
    "created_at": "2026-12-05T11:11:34.027858+00:00",
    "published": "2026-12-05T11:00:00+00:00",
    "score": 55,
-   "attempts": 0,
-   "errors": [],
+   "attempts": 1,
+   "errors": [
+    {
+     "at": "2026-12-05T11:31:25.099801+00:00",
+     "msg": "Facebook error 368: We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More"
+    }
+   ],
    "post_id": null,
    "posted_at": null,
-   "next_attempt_at": null,
+   "next_attempt_at": "2026-12-06T11:31:27.742503+00:00",
    "preview": {
     "og:title": "A ‘chameleon carrier’ of trucking slips through Canada’s broken system | HaulTimes",
     "og:description": "Reported by The Globe and Mail. Read the original article and more US and Canada trucking news on HaulTimes.",
@@ -7672,7 +7677,8 @@
    "reason": "importance 55 (threshold 55), Industry, established outlet",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-05T11:31:25.099801+00:00"
   }
  },
  "paused": null,
@@ -19057,5 +19063,6 @@
   "created": "2026-12-05T06:41:56+0000",
   "at": "2026-12-05T06:51:32.967616+00:00"
  },
- "promo_i": 1
+ "promo_i": 1,
+ "backoff_until": "2026-12-06T11:31:27.742503+00:00"
 }
