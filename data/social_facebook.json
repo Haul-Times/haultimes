@@ -7108,7 +7108,7 @@
    "source": "FleetOwner",
    "dest": "https://haultimes.com/story/transportation-transitions-transit-technologies-stemco-mta-name-new-le-cdecd34f4d/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=cdecd34f4d",
    "caption": "Transportation Transitions: Transit Technologies, STEMCO, MTA name new leaders in fleet operations and advocacy.\n\nReported by FleetOwner. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-04T16:04:59.543899+00:00",
    "published": "2026-12-04T13:19:03+00:00",
    "score": 55,
@@ -9313,7 +9313,7 @@
   "e07e959f95": "skipped|importance 50 is below this platform's threshold (55)",
   "cf2986d32d": "expired|stale before a slot opened (published 12h ago)",
   "2ccd8527a5": "skipped|importance 45 is below this platform's threshold (55)",
-  "cdecd34f4d": "queued|importance 55 (threshold 55), Equipment, trade publication",
+  "cdecd34f4d": "expired|stale before a slot opened (published 12h ago)",
   "0d6c2c0f98": "expired|stale before a slot opened (published 12h ago)",
   "0fb28b7779": "skipped|importance 51 is below this platform's threshold (55)",
   "ee043da6c9": "skipped|importance 45 is below this platform's threshold (55)",
@@ -18801,6 +18801,13 @@
    "at": "2026-12-05T01:11:38.661220+00:00",
    "story_id": "0d6c2c0f98",
    "title": "XPO sees LTL tonnage growth accelerate in November",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-05T01:21:30.473390+00:00",
+   "story_id": "cdecd34f4d",
+   "title": "Transportation Transitions: Transit Technologies, STEMCO, MTA name new leaders in fleet operations and advocacy",
    "action": "expired",
    "reason": "stale before a slot opened (published 12h ago)"
   }
