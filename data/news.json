@@ -631,6 +631,70 @@
   "dup_of": "4e38132a1b"
  },
  {
+  "id": "a77c513aaf",
+  "slug": "daughter-surprises-her-retiring-truck-driver-dad-with-a-times-square-b-a77c513aaf",
+  "title": "Daughter Surprises Her Retiring Truck Driver Dad With a Times Square Billboard",
+  "orig_title": "Daughter Surprises Her Retiring Truck Driver Dad With a Times Square Billboard",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "US",
+  "importance": 45,
+  "source": "Wide Open Country",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYnAxQTlETlR6UG9wd2h0bEpPOW5kT0djdml1OUJVY3dCemJ5dGVQVWRsZ00xMUJ6X0JyWDBWa2g1MGVqbm1DRGt3cjAydGRYQnRYU0ZtZ0lPZmc0M3ZnazlydzdIVU9WekVNX183SmpNeUQ4c3hXa3E2WnhoUXVDd2s4OUJsNHlWTDgwV2dDdmxkYXQ3M25YVnpQQkdGdmRpWnFfOHo5ckEzdmw3RHRqRA?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYnAxQTlETlR6UG9wd2h0bEpPOW5kT0djdml1OUJVY3dCemJ5dGVQVWRsZ00xMUJ6X0JyWDBWa2g1MGVqbm1DRGt3cjAydGRYQnRYU0ZtZ0lPZmc0M3ZnazlydzdIVU9WekVNX183SmpNeUQ4c3hXa3E2WnhoUXVDd2s4OUJsNHlWTDgwV2dDdmxkYXQ3M25YVnpQQkdGdmRpWnFfOHo5ckEzdmw3RHRqRA",
+  "snippet": "Daughter Surprises Her Retiring Truck Driver Dad With a Times Square Billboard Wide Open Country",
+  "published": "2026-12-04T20:15:03+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-05T01:51:12.570500+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "Claude judged it off-topic"
+  ],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": false,
+  "sum_tries": 1,
+  "pub_url": "https://www.wideopencountry.com/daughter-surprises-her-retiring-truck-driver-dad-with-a-times-square-billboard/",
+  "source_note": "ok · 377 words",
+  "sum_done": true,
+  "sum_status": "irrelevant",
+  "source_fp": "f46c6a67843089a8",
+  "source_scope": "full_article",
+  "sum_at": "2026-12-05T01:51:12.570500+00:00",
+  "sum_version": 1,
+  "sum_model": "claude-haiku-5-5",
+  "sum_evidence": [
+   {
+    "sentence": "1",
+    "quote": "his daughter blessed him with a billboard in New York City's Times Square"
+   },
+   {
+    "sentence": "2",
+    "quote": "I put my ticket in with one thing in mind"
+   },
+   {
+    "sentence": "3",
+    "quote": "31 years at XPO"
+   },
+   {
+    "sentence": "4",
+    "quote": "People around us realized it was him and started cheering"
+   }
+  ],
+  "sum_problems": [
+   "The source spells the retiree's surname both 'Schaffer' and 'Schaeffer'; the summary avoids the name to sidestep the conflict.",
+   "Low relevance to road freight operations; likely a human-interest item."
+  ],
+  "ai_category": "drivers",
+  "ai_importance": 8,
+  "ai_relevant": false
+ },
+ {
   "id": "45ee906234",
   "slug": "federal-enforcement-sweep-removes-tens-of-thousands-of-commercial-truc-45ee906234",
   "title": "Federal Enforcement Sweep Removes Tens Of Thousands Of Commercial Truck Drivers From U.S. Highways",
@@ -41890,35 +41954,6 @@
   "status": "rejected",
   "reasons": [
    "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
- },
- {
-  "id": "776ef024c0",
-  "slug": "trucking-firm-owned-by-alleged-fake-filipino-linked-to-illicit-cigaret-776ef024c0",
-  "title": "Trucking firm owned by alleged ‘fake Filipino’ linked to illicit cigarette, quarrying operations",
-  "orig_title": "Trucking firm owned by alleged ‘fake Filipino’ linked to illicit cigarette, quarrying operations",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "Bilyonaryo Business",
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY2FNNGpHUHJ2UWJ2ekNBUEF1c2Jma2RXUXJQRVRoNmxCdk9SZ1JadnJUSG8yYkVxZk9CQ1RsUVRLQ2pPX092ZnB6UzNlZzFwdm5Rc191OXY5SnYzaWNMWWJmOGFZVWlZNkRvNTBwRGdZRVVLTEZsVngxYlE4c1dRLUs5czQxekRlNVBJOVA4VThlblgtU0hGbXIzejlvTGVqdTZHcnZZbXpiY1ViOUZ5ZkM5c0VheGxFN2daN0trSEVsM0Jh?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY2FNNGpHUHJ2UWJ2ekNBUEF1c2Jma2RXUXJQRVRoNmxCdk9SZ1JadnJUSG8yYkVxZk9CQ1RsUVRLQ2pPX092ZnB6UzNlZzFwdm5Rc191OXY5SnYzaWNMWWJmOGFZVWlZNkRvNTBwRGdZRVVLTEZsVngxYlE4c1dRLUs5czQxekRlNVBJOVA4VThlblgtU0hGbXIzejlvTGVqdTZHcnZZbXpiY1ViOUZ5ZkM5c0VheGxFN2daN0trSEVsM0Jh",
-  "snippet": "Trucking firm owned by alleged ‘fake Filipino’ linked to illicit cigarette, quarrying operations Bilyonaryo Business",
-  "published": "2026-11-30T08:33:44+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-01T01:51:02.917823+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "story about another country"
   ],
   "labels": [],
   "kind": "rejected",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T01:41:09.653027+00:00",
+ "updated": "2026-12-05T01:51:12.287323+00:00",
  "hour_now": 20,
  "have_us": true,
  "have_ca": true,
@@ -145,7 +145,7 @@
      7,
      5,
      6,
-     5,
+     6,
      0,
      0,
      0
@@ -235,17 +235,17 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 12,
+    "wait": 0,
     "fast_wait": null,
     "lanes": "4",
-    "status": "delay",
-    "updated": "At 8:27 pm EST",
+    "status": "no delay",
+    "updated": "At 8:37 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 13,
-    "status": "13 minutes",
-    "updated": "2026-12-04 20:20 EST"
+    "wait": 25,
+    "status": "25 minutes",
+    "updated": "2026-12-04 20:40 EST"
    },
    "usual": {
     "south": [
@@ -314,13 +314,13 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 8:27 pm EST",
+    "updated": "At 8:37 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 51,
-    "status": "51 minutes",
-    "updated": "2026-12-04 20:20 EST"
+    "wait": 57,
+    "status": "57 minutes",
+    "updated": "2026-12-04 20:40 EST"
    },
    "usual": {
     "south": [
@@ -370,7 +370,7 @@
      7,
      18,
      23,
-     28,
+     30,
      20,
      11,
      6
@@ -764,7 +764,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 9:00 pm EST",
+    "updated": "At 10:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "20:34:08",
+    "updated": "20:49:12",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1237,7 +1237,7 @@
      6,
      6,
      17,
-     25,
+     23,
      35,
      15,
      11
@@ -1288,7 +1288,7 @@
    "north": {
     "wait": 5,
     "status": "5 minutes",
-    "updated": "2026-12-04 18:20 PDT"
+    "updated": "2026-12-04 18:40 PDT"
    },
    "usual": {
     "south": [
@@ -1363,7 +1363,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-04 18:20 PDT"
+    "updated": "2026-12-04 18:40 PDT"
    },
    "usual": {
     "south": [
