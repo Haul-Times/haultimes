@@ -7735,6 +7735,34 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "b94aa9a76b": {
+   "story_id": "b94aa9a76b",
+   "title": "Paccar to build five new sleeper cab truck models at Quebec plant",
+   "url_key": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcUo4Ymg5a1p2OWdVUUNaSGI0QWM5Mms0dUQ1SVRsWkkyQWZLT2kwVUhfSzdfcUxtaVpyTEd5cWJOVlQyUW1QbFFNdTA0V0ZPMUYtYmxLa2psVmF0aGZyVG1saHlONmc1T19mbFV6WTd4bGp6OU1LRW9FbHlmVUtiNFF4aFhJWFhsX18zOWZ3cVFLX24zaGZOMjhwdkQtc194TlJHeEhfVW4wd0lOekhWN09aVQ",
+   "category": "equip",
+   "source": "Truck News",
+   "dest": "https://haultimes.com/story/paccar-to-build-five-new-sleeper-cab-truck-models-at-quebec-plant-b94aa9a76b/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=b94aa9a76b",
+   "caption": "Paccar to build five new sleeper cab truck models at Quebec plant.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #Quebec #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-05T14:41:35.613644+00:00",
+   "published": "2026-12-05T14:31:19+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Paccar to build five new sleeper cab truck models at Quebec plant | HaulTimes",
+    "og:description": "Reported by Truck News. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/paccar-to-build-five-new-sleeper-cab-truck-models-at-quebec-plant-b94aa9a76b/"
+   },
+   "reason": "importance 55 (threshold 55), Equipment, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -9527,7 +9555,8 @@
   "192c6a983a": "skipped|importance 45 is below this platform's threshold (55)",
   "cd3a6ad586": "queued|importance 55 (threshold 55), Industry, trade publication",
   "6a9c9c3b73": "queued|importance 55 (threshold 55), Industry, trade publication",
-  "4b8e5c94cc": "skipped|minor item (announcement) or low-quality source"
+  "4b8e5c94cc": "skipped|minor item (announcement) or low-quality source",
+  "b94aa9a76b": "queued|importance 55 (threshold 55), Equipment, trade publication"
  },
  "decisions": [
   {
@@ -19140,6 +19169,13 @@
    "title": "Samsara adds autonomous trucks to its safety and ELD tools",
    "action": "skipped",
    "reason": "minor item (announcement) or low-quality source"
+  },
+  {
+   "at": "2026-12-05T14:41:35.613644+00:00",
+   "story_id": "b94aa9a76b",
+   "title": "Paccar to build five new sleeper cab truck models at Quebec plant",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Equipment, trade publication"
   }
  ],
  "visibility": {
