@@ -29,6 +29,63 @@
   "sum_pending": false
  },
  {
+  "id": "f214c8c2a6",
+  "slug": "n4-near-lebombo-partially-reopens-as-truck-drivers-end-protest-f214c8c2a6",
+  "title": "N4 near Lebombo partially reopens as truck drivers end protest",
+  "orig_title": "N4 near Lebombo partially reopens as truck drivers end protest",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "Other",
+  "importance": 45,
+  "source": "The Citizen",
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWGtrMEl0NFhTdU9DUFJnUzNzTW8xaVhMcHZpekpOSno2emRGU3VWZVZVaWhsQWNjeEk1M0FGbm5hLVBidjVTdVg2eGxwemZ5N2NtajVKTm84Q1RPR0FrekNQLTA4S0xDOXBEMzdZOUd6Z1B3NUhVSjVqTTJJcmwxdV9paHRlVG42TzJLMDRwRS1oSWF4dk9fa3BPRnJEWkhIcWx5RnpQWWVBa1hiU3gyQjEzczQ0NHZ2WG5leG0zTE9VQjFPQktTdHJpY0d4bTl3YWc?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWGtrMEl0NFhTdU9DUFJnUzNzTW8xaVhMcHZpekpOSno2emRGU3VWZVZVaWhsQWNjeEk1M0FGbm5hLVBidjVTdVg2eGxwemZ5N2NtajVKTm84Q1RPR0FrekNQLTA4S0xDOXBEMzdZOUd6Z1B3NUhVSjVqTTJJcmwxdV9paHRlVG42TzJLMDRwRS1oSWF4dk9fa3BPRnJEWkhIcWx5RnpQWWVBa1hiU3gyQjEzczQ0NHZ2WG5leG0zTE9VQjFPQktTdHJpY0d4bTl3YWc",
+  "snippet": "N4 near Lebombo partially reopens as truck drivers end protest The Citizen",
+  "published": "2026-12-05T15:02:24+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-05T15:31:06.439174+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "Claude judged it off-topic"
+  ],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": false,
+  "sum_tries": 1,
+  "pub_url": "https://www.citizen.co.za/lowvelder/news-headlines/local-news/2026/12/05/n4-near-lebombo-partially-reopens-as-truck-drivers-end-protest/",
+  "source_note": "ok · 279 words",
+  "sum_done": true,
+  "sum_status": "irrelevant",
+  "source_fp": "58646a16d9ce24cb",
+  "source_scope": "full_article",
+  "sum_at": "2026-12-05T15:31:06.439174+00:00",
+  "sum_version": 1,
+  "sum_model": "claude-haiku-5-5",
+  "sum_evidence": [
+   {
+    "sentence": "1",
+    "quote": "reach an agreement to reopen the road to traffic from 14:00 on December 5"
+   },
+   {
+    "sentence": "2",
+    "quote": "deploying only two officials to process about 2 000 trucks"
+   },
+   {
+    "sentence": "3",
+    "quote": "promised to resolve the problem of understaffing at the border by this coming week"
+   }
+  ],
+  "sum_problems": [],
+  "ai_category": "border",
+  "ai_importance": 10,
+  "ai_relevant": false
+ },
+ {
   "id": "c5894f6057",
   "slug": "truck-fire-traps-vehicles-in-chinese-traffic-tunnel-killing-26-people-c5894f6057",
   "title": "Truck fire traps vehicles in Chinese traffic tunnel, killing 26 people",
@@ -29659,6 +29716,35 @@
   "sum_pending": false
  },
  {
+  "id": "d992a16045",
+  "slug": "u-s-senate-approves-bill-to-force-the-release-of-epstein-files-unclear-d992a16045",
+  "title": "U.S. Senate approves bill to force the release of Epstein files, unclear if Trump will sign",
+  "orig_title": "U.S. Senate approves bill to force the release of Epstein files, unclear if Trump will sign",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "The Globe and Mail",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNS200VzJZbnJhT2NqQUFHaEQwazdiRTdTQjBfUHlXM0NFMFVVZzdjM0w5blR2RElZMHA3Vl9fSVBBX0tuY01tbGlVRzBNZlNxbERYMEtvNWQzaVVZNU5PUUliaEk3d2JmZHhFUzFTNFBzcm9KY3JuN3dUMmRucVNnbw?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNS200VzJZbnJhT2NqQUFHaEQwazdiRTdTQjBfUHlXM0NFMFVVZzdjM0w5blR2RElZMHA3Vl9fSVBBX0tuY01tbGlVRzBNZlNxbERYMEtvNWQzaVVZNU5PUUliaEk3d2JmZHhFUzFTNFBzcm9KY3JuN3dUMmRucVNnbw",
+  "snippet": "U.S. Senate approves bill to force the release of Epstein files, unclear if Trump will sign The Globe and Mail",
+  "published": "2026-12-02T17:13:07+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-05T15:31:06.439174+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
   "id": "2a080d07c7",
   "slug": "salary-cap-proposal-a-key-issue-in-mlb-lockout-2a080d07c7",
   "title": "Salary cap proposal a key issue in MLB lockout",
@@ -39534,35 +39620,6 @@
   "sum_pending": false
  },
  {
-  "id": "9591189cc1",
-  "slug": "disclosure-day-vfx-supervisor-production-designer-break-down-invisible-9591189cc1",
-  "title": "‘Disclosure Day’ VFX Supervisor & Production Designer Break Down Invisible Fire Truck Escape",
-  "orig_title": "‘Disclosure Day’ VFX Supervisor & Production Designer Break Down Invisible Fire Truck Escape",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "Deadline",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTVZhZHlyODFEM0o5TFU3T09rUEJ0R2FnNUFhQlRJTGVOb2JNUmFvS3ZSeENqak1TNS1aUnl1VnZNZHk2Ym9VR3g3OF9PUGMxVzNpV2N3TGJYMWZIQWlNZlU4MWVWOUxkeVR4Q2ZXVVRmRWdkVUxRYW16VlQ1dVZIM0VPOGM1RzhPdlU4eHlHSTk?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTVZhZHlyODFEM0o5TFU3T09rUEJ0R2FnNUFhQlRJTGVOb2JNUmFvS3ZSeENqak1TNS1aUnl1VnZNZHk2Ym9VR3g3OF9PUGMxVzNpV2N3TGJYMWZIQWlNZlU4MWVWOUxkeVR4Q2ZXVVRmRWdkVUxRYW16VlQ1dVZIM0VPOGM1RzhPdlU4eHlHSTk",
-  "snippet": "‘Disclosure Day’ VFX Supervisor & Production Designer Break Down Invisible Fire Truck Escape Deadline",
-  "published": "2026-12-01T15:15:00+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-01T15:21:18.188777+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "consumer vehicle / lifestyle story"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
- },
- {
   "id": "4234aa9153",
   "slug": "diesel-s-slide-at-pump-continues-with-variances-in-price-estimates-4234aa9153",
   "title": "Diesel’s slide at pump continues, with variances in price estimates",
@@ -39732,35 +39789,6 @@
   "sum_v3": true
  },
  {
-  "id": "9f9d8c2cc5",
-  "slug": "iraq-signals-it-wants-oil-output-boost-amid-opec-spat-9f9d8c2cc5",
-  "title": "Iraq signals it wants oil output boost amid OPEC spat",
-  "orig_title": "Iraq signals it wants oil output boost amid OPEC spat",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "Transport Topics",
-  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8yTnFtazdjbEc0blV2SlgtZXdXd0cwejBqQjRJQzI1Ul9vR2NEMmJZZmFKYjN1WHlsMXMzUldxeVRHV2VQOWNGSG11Tm0xRmlvbGtQYUlPV19GTmNGRE1fdHU5WDh6VDFHbDd6SA?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8yTnFtazdjbEc0blV2SlgtZXdXd0cwejBqQjRJQzI1Ul9vR2NEMmJZZmFKYjN1WHlsMXMzUldxeVRHV2VQOWNGSG11Tm0xRmlvbGtQYUlPV19GTmNGRE1fdHU5WDh6VDFHbDd6SA",
-  "snippet": "Iraq signals it wants oil output boost amid OPEC spat Transport Topics",
-  "published": "2026-12-01T15:03:32+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-01T15:31:04.400575+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "story about another country"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
- },
- {
   "id": "6df078d87f",
   "slug": "freight-fraud-thrives-when-employees-rely-on-technology-without-unders-6df078d87f",
   "title": "Freight fraud thrives when employees rely on technology without understanding the risk",
@@ -39889,35 +39917,6 @@
   "sum_problems": [],
   "ai_category": "other",
   "ai_importance": 30
- },
- {
-  "id": "7041eaf8dd",
-  "slug": "the-big-picture-labor-management-systems-go-right-to-the-bottom-line-7041eaf8dd",
-  "title": "The Big Picture: Labor management systems go right to the bottom line",
-  "orig_title": "The Big Picture: Labor management systems go right to the bottom line",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "Modern Materials Handling",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZEdjcUJZMGI3eFhKOGVFZkZQVHI5VURVUTdtTWN5U2dHYnFadjVtTGgyYnRnc0NRUTAyblRjN1Q1VnBFSjBxclMyWmxfQml6R3Q4azd0TElVcDFBOHA1cGxjdThLbFV6eGJ4S2hsb19nNHQ2REtlZDJQZDBWTXA2UC1yYU5yNkxxUjZZRHBXSFB4MjdLWm5zeTRoSUk?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZEdjcUJZMGI3eFhKOGVFZkZQVHI5VURVUTdtTWN5U2dHYnFadjVtTGgyYnRnc0NRUTAyblRjN1Q1VnBFSjBxclMyWmxfQml6R3Q4azd0TElVcDFBOHA1cGxjdThLbFV6eGJ4S2hsb19nNHQ2REtlZDJQZDBWTXA2UC1yYU5yNkxxUjZZRHBXSFB4MjdLWm5zeTRoSUk",
-  "snippet": "The Big Picture: Labor management systems go right to the bottom line Modern Materials Handling",
-  "published": "2026-12-01T14:59:34+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-01T15:21:18.188777+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
  },
  {
   "id": "a868234210",
@@ -40118,35 +40117,6 @@
   "published": "2026-12-01T14:24:39+00:00",
   "date_known": true,
   "first_seen": "2026-12-01T19:21:04.338780+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
- },
- {
-  "id": "b463285336",
-  "slug": "i-10-eb-closed-in-lafayette-due-to-crash-b463285336",
-  "title": "I-10 EB closed in Lafayette due to crash",
-  "orig_title": "I-10 EB closed in Lafayette due to crash",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "KATC",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaDZJS3FOT2tTd0JLTG1OMTh6WnlTNUhjRkpEUTNOZEVqOFBSRnhFZHBQTlU5TjNOZERxUjZQYVJwUllNd21nU0xPZEpDZ1hNLXhaQnBDVHB1T3hBRmRHQnBsQzhWOWY2WmVoU01Ed3lOclZrMkY4b2RwX3Z3OVEzX0FwMlp1QzBrWnhtVXdDMmFoWmNJUmJZdVlyONIBmwFBVV95cUxQaDZJS3FOT2tTd0JLTG1OMTh6WnlTNUhjRkpEUTNOZEVqOFBSRnhFZHBQTlU5TjNOZERxUjZQYVJwUllNd21nU0xPZEpDZ1hNLXhaQnBDVHB1T3hBRmRHQnBsQzhWOWY2WmVoU01Ed3lOclZrMkY4b2RwX3Z3OVEzX0FwMlp1QzBrWnhtVXdDMmFoWmNJUmJZdVlyOA?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaDZJS3FOT2tTd0JLTG1OMTh6WnlTNUhjRkpEUTNOZEVqOFBSRnhFZHBQTlU5TjNOZERxUjZQYVJwUllNd21nU0xPZEpDZ1hNLXhaQnBDVHB1T3hBRmRHQnBsQzhWOWY2WmVoU01Ed3lOclZrMkY4b2RwX3Z3OVEzX0FwMlp1QzBrWnhtVXdDMmFoWmNJUmJZdVlyONIBmwFBVV95cUxQaDZJS3FOT2tTd0JLTG1OMTh6WnlTNUhjRkpEUTNOZEVqOFBSRnhFZHBQTlU5TjNOZERxUjZQYVJwUllNd21nU0xPZEpDZ1hNLXhaQnBDVHB1T3hBRmRHQnBsQzhWOWY2WmVoU01Ed3lOclZrMkY4b2RwX3Z3OVEzX0FwMlp1QzBrWnhtVXdDMmFoWmNJUmJZdVlyOA",
-  "snippet": "I-10 EB closed in Lafayette due to crash KATC",
-  "published": "2026-12-01T14:09:18+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-01T15:31:04.400575+00:00",
   "image": "",
   "ai": false,
   "lang": "en",
