@@ -7768,7 +7768,7 @@
  "paused": null,
  "account": {
   "name": "HaulTimes",
-  "checked_at": "2026-12-04T15:41:31.776621+00:00",
+  "checked_at": "2026-12-05T15:41:39.248865+00:00",
   "checked_fp": "45e47322b1f3"
  },
  "log": [
@@ -8427,6 +8427,10 @@
   {
    "at": "2026-12-05T06:41:56.498572+00:00",
    "msg": "posted aba1422710"
+  },
+  {
+   "at": "2026-12-05T15:41:39.248865+00:00",
+   "msg": "credentials OK: connected to HaulTimes"
   }
  ],
  "decided": {
