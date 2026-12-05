@@ -9356,7 +9356,8 @@
   "b51454d842": "skipped|importance 50 is below this platform's threshold (55)",
   "f36d1b1f57": "queued|importance 55 (threshold 55), Industry, trade publication",
   "556857b6a8": "skipped|minor item (crime) or low-quality source",
-  "f6560f8db9": "skipped|importance 50 is below this platform's threshold (55)"
+  "f6560f8db9": "skipped|importance 50 is below this platform's threshold (55)",
+  "9a21f2dd1e": "skipped|minor item (incident) or low-quality source"
  },
  "decisions": [
   {
@@ -18773,6 +18774,13 @@
    "title": "More than 80 decorated trucks hit the road to help feed Greater Victoria families",
    "action": "skipped",
    "reason": "importance 50 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-05T00:01:33.247535+00:00",
+   "story_id": "9a21f2dd1e",
+   "title": "Family Seeks To Reinstate JB Hunt Ariz. Crash Liability Claim",
+   "action": "skipped",
+   "reason": "minor item (incident) or low-quality source"
   }
  ],
  "visibility": {
