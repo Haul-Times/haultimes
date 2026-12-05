@@ -1,5 +1,62 @@
 [
  {
+  "id": "c5a1d93448",
+  "slug": "video-truck-operators-threaten-to-close-lebombo-border-over-delays-lnn-c5a1d93448",
+  "title": "Video: Truck operators threaten to close Lebombo border over delays - LNN - Network News",
+  "orig_title": "Video: Truck operators threaten to close Lebombo border over delays - LNN - Network News",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "Other",
+  "importance": 45,
+  "source": "The Citizen",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdE5vdW1WM0prNXdQcDVGY2RLcWZiUHRBNW1uNThBOEJLZnVvWGhzalZPdHJycGllZTZXb2hNci00OGw3RmZpRGF1N1NNa3IzWUt1R1pMSTl6NzlseEJRcWNGdWZJWkVBZHJ3aEo2eDgwZmhLN04zdUFhcV9Hdzk4MUxkd2dMSkxpV0U2TVk3NlZsbzhGMVNkVlB0ejV4ajVFQ3ZLc05WREZSWlpjX0hmMWcyT2JpeHhTNXc?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdE5vdW1WM0prNXdQcDVGY2RLcWZiUHRBNW1uNThBOEJLZnVvWGhzalZPdHJycGllZTZXb2hNci00OGw3RmZpRGF1N1NNa3IzWUt1R1pMSTl6NzlseEJRcWNGdWZJWkVBZHJ3aEo2eDgwZmhLN04zdUFhcV9Hdzk4MUxkd2dMSkxpV0U2TVk3NlZsbzhGMVNkVlB0ejV4ajVFQ3ZLc05WREZSWlpjX0hmMWcyT2JpeHhTNXc",
+  "snippet": "Video: Truck operators threaten to close Lebombo border over delays - LNN - Network News The Citizen",
+  "published": "2026-12-05T10:55:01+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-05T11:01:09.164765+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "Claude judged it off-topic"
+  ],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": false,
+  "sum_tries": 1,
+  "pub_url": "https://www.citizen.co.za/network-news/lnn/article/video-truck-operators-threaten-to-close-lebombo-border-over-delays/",
+  "source_note": "ok · 475 words",
+  "sum_done": true,
+  "sum_status": "irrelevant",
+  "source_fp": "664add7ff271f133",
+  "source_scope": "full_article",
+  "sum_at": "2026-12-05T11:01:09.164765+00:00",
+  "sum_version": 1,
+  "sum_model": "claude-haiku-5-5",
+  "sum_evidence": [
+   {
+    "sentence": "1",
+    "quote": "have blocked the N4 between Strydomblok and Komatipoort"
+   },
+   {
+    "sentence": "2",
+    "quote": "will close the Lebombo border completely unless the South African government deploys additional staff"
+   },
+   {
+    "sentence": "3",
+    "quote": "A truck has been parked across the road blocking both eastbound and westbound lanes."
+   }
+  ],
+  "sum_problems": [],
+  "ai_category": "border",
+  "ai_importance": 12,
+  "ai_relevant": false
+ },
+ {
   "id": "84426a5207",
   "slug": "us-places-35-000-truckers-out-of-service-cancels-31-000-foreign-cdls-84426a5207",
   "title": "US places 35,000 truckers out of service, cancels 31,000 foreign CDLs",
