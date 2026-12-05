@@ -1,16 +1,5 @@
 {
- "pending": [
-  {
-   "key": "s-cd3a6ad586",
-   "kind": "photo",
-   "media": "ig/s-cd3a6ad586.jpg",
-   "caption": "A fresh look at natural gas in trucking.\n\nReported by Transport Topics. Full story on haultimes.com (link in bio).\n\n#Trucking #TruckingNews #HaulTimes",
-   "story_id": "cd3a6ad586",
-   "queued_at": "2026-12-05T13:01:32.863795+00:00",
-   "container": "18124742780286964",
-   "container_at": "2026-12-05T13:11:42.021647+00:00"
-  }
- ],
+ "pending": [],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -71,6 +60,12 @@
    "posted_at": "2026-12-05T11:31:27.779020+00:00",
    "media_id": "17947040121097146",
    "media": "ig/s-f5e28c8fff.jpg"
+  },
+  "s-cd3a6ad586": {
+   "kind": "photo",
+   "posted_at": "2026-12-05T13:20:54.465160+00:00",
+   "media_id": "18118991363137905",
+   "media": "ig/s-cd3a6ad586.jpg"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
@@ -163,7 +158,11 @@
   {
    "at": "2026-12-05T13:01:32.863795+00:00",
    "msg": "queued s-cd3a6ad586 (posts once the picture is live)"
+  },
+  {
+   "at": "2026-12-05T13:20:54.465160+00:00",
+   "msg": "posted s-cd3a6ad586"
   }
  ],
- "last_posted_at": "2026-12-05T11:31:27.779020+00:00"
+ "last_posted_at": "2026-12-05T13:20:54.465160+00:00"
 }
