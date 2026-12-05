@@ -9556,7 +9556,8 @@
   "cd3a6ad586": "queued|importance 55 (threshold 55), Industry, trade publication",
   "6a9c9c3b73": "queued|importance 55 (threshold 55), Industry, trade publication",
   "4b8e5c94cc": "skipped|minor item (announcement) or low-quality source",
-  "b94aa9a76b": "queued|importance 55 (threshold 55), Equipment, trade publication"
+  "b94aa9a76b": "queued|importance 55 (threshold 55), Equipment, trade publication",
+  "f3ac548d38": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
   {
@@ -19176,6 +19177,13 @@
    "title": "Paccar to build five new sleeper cab truck models at Quebec plant",
    "action": "queued",
    "reason": "importance 55 (threshold 55), Equipment, trade publication"
+  },
+  {
+   "at": "2026-12-05T15:01:39.904886+00:00",
+   "story_id": "f3ac548d38",
+   "title": "Truck drivers shut down R42 over unpaid salaries and pension contributions",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
   }
  ],
  "visibility": {
