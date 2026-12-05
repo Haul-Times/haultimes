@@ -32,16 +32,46 @@
   "sum_status": "withheld",
   "source_fp": "575530ef925b4d0a",
   "source_scope": "full_article",
-  "sum_at": "2026-12-05T07:21:04.331250+00:00",
-  "sum_version": 2,
+  "sum_at": "2026-12-05T07:31:05.288965+00:00",
+  "sum_version": 3,
   "sum_model": "claude-haiku-5-5",
-  "sum_evidence": [],
+  "sum_evidence": [
+   {
+    "sentence": "1",
+    "quote": "filed a joint comment challenging a five-year exemption PAMT Corp. requested"
+   },
+   {
+    "sentence": "2",
+    "quote": "learner's permit holders who passed the CDL skills test"
+   },
+   {
+    "sentence": "3",
+    "quote": "The rule requires a licensed commercial driver to be in the passenger seat"
+   },
+   {
+    "sentence": "3",
+    "quote": "The public comment period on the request closed in late November"
+   },
+   {
+    "sentence": "4",
+    "quote": "would boost productivity and help qualified drivers enter the workforce sooner"
+   },
+   {
+    "sentence": "5",
+    "quote": "PAMT reported a third-quarter loss of $8.1 million, or 38 cents per share"
+   },
+   {
+    "sentence": "6",
+    "quote": "The company's federal exemption request is still pending"
+   }
+  ],
   "sum_problems": [
-   "your answer could not be read as complete JSON (max_tokens: ); answer with the JSON object only, keep evidence quotes short"
+   "copies a 12-word run from the source: 'pamt corp. requested from the federal motor carrier safety administrat'"
   ],
   "ai_category": "regs",
-  "ai_importance": 45,
-  "sum_v3": true
+  "ai_importance": 55,
+  "sum_v3": true,
+  "sum_v4": true
  },
  {
   "id": "7402fc4c26",
@@ -13632,6 +13662,35 @@
   "published": "2026-12-03T17:52:11+00:00",
   "date_known": true,
   "first_seen": "2026-12-04T03:01:06.882138+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
+  "id": "77ec32f7e4",
+  "slug": "reign-rule-wranglers-in-3-1-victory-in-california-77ec32f7e4",
+  "title": "Reign rule Wranglers in 3-1 victory in California",
+  "orig_title": "Reign rule Wranglers in 3-1 victory in California",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "CTV News",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRHZPMHBjYXRKRC0yUGR5RkdmMjNVUm1ScnBXaFhpTzJpZGdLNmxFRVRtWmNESDVmdG02T3l0OXljMmF5cGFOMDFaZUoybExpb1JHbEVQMksyWWQ5Qm1jb2xqTzJKX282ZHJBNmFWcTZpck9hV21ZbmNqTlpCOHg3NzRhSnpXYS03Tnk2cHVVWjAyUnc?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRHZPMHBjYXRKRC0yUGR5RkdmMjNVUm1ScnBXaFhpTzJpZGdLNmxFRVRtWmNESDVmdG02T3l0OXljMmF5cGFOMDFaZUoybExpb1JHbEVQMksyWWQ5Qm1jb2xqTzJKX282ZHJBNmFWcTZpck9hV21ZbmNqTlpCOHg3NzRhSnpXYS03Tnk2cHVVWjAyUnc",
+  "snippet": "Reign rule Wranglers in 3-1 victory in California CTV News",
+  "published": "2026-12-03T17:50:37+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-05T07:31:05.288965+00:00",
   "image": "",
   "ai": false,
   "lang": "en",
@@ -41061,35 +41120,6 @@
   "kind": "news",
   "sum_pending": false,
   "sum_tries": 3
- },
- {
-  "id": "a110abec1b",
-  "slug": "meta-title-sectors-a110abec1b",
-  "title": "META_TITLE_SECTORS",
-  "orig_title": "META_TITLE_SECTORS",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "Yahoo Finance",
-  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tN0RpWG1mVVJTWTlROHhDblVFejVfUmV2c1FRVXE0dHphaWc1SFBpTnBrUldWLS1YcHlqTS05Mm1lTzJlRGJZd3d1dWpVS0E3LXBRTWJhTkNjQ3dvMUI4cFgzRy1HUQ?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tN0RpWG1mVVJTWTlROHhDblVFejVfUmV2c1FRVXE0dHphaWc1SFBpTnBrUldWLS1YcHlqTS05Mm1lTzJlRGJZd3d1dWpVS0E3LXBRTWJhTkNjQ3dvMUI4cFgzRy1HUQ",
-  "snippet": "META_TITLE_SECTORS Yahoo Finance",
-  "published": "2026-11-30T20:56:30+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-01T07:21:05.697542+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "broken or publisher-only headline"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
  },
  {
   "id": "8c37266b6a",
