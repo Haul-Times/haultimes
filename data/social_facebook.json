@@ -9526,7 +9526,8 @@
   "f5e28c8fff": "queued|importance 55 (threshold 55), Industry, established outlet",
   "192c6a983a": "skipped|importance 45 is below this platform's threshold (55)",
   "cd3a6ad586": "queued|importance 55 (threshold 55), Industry, trade publication",
-  "6a9c9c3b73": "queued|importance 55 (threshold 55), Industry, trade publication"
+  "6a9c9c3b73": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "4b8e5c94cc": "skipped|minor item (announcement) or low-quality source"
  },
  "decisions": [
   {
@@ -19132,6 +19133,13 @@
    "title": "Regulatory rollback reshapes trucking’s alternative-fuel landscape",
    "action": "queued",
    "reason": "importance 55 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-05T13:11:41.910829+00:00",
+   "story_id": "4b8e5c94cc",
+   "title": "Samsara adds autonomous trucks to its safety and ELD tools",
+   "action": "skipped",
+   "reason": "minor item (announcement) or low-quality source"
   }
  ],
  "visibility": {
