@@ -7654,7 +7654,7 @@
    "source": "The Globe and Mail",
    "dest": "https://haultimes.com/story/a-chameleon-carrier-of-trucking-slips-through-canada-s-broken-system-f5e28c8fff/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=f5e28c8fff",
    "caption": "A ‘chameleon carrier’ of trucking slips through Canada’s broken system.\n\nReported by The Globe and Mail. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-05T11:11:34.027858+00:00",
    "published": "2026-12-05T11:00:00+00:00",
    "score": 55,
@@ -9583,7 +9583,7 @@
   "386960712f": "merged|same event already posted",
   "7402fc4c26": "skipped|importance 50 is below this platform's threshold (55)",
   "1914a4ed6c": "skipped|importance 45 is below this platform's threshold (55)",
-  "f5e28c8fff": "queued|importance 55 (threshold 55), Industry, established outlet",
+  "f5e28c8fff": "expired|stale before a slot opened (published 12h ago)",
   "192c6a983a": "skipped|importance 45 is below this platform's threshold (55)",
   "cd3a6ad586": "queued|importance 55 (threshold 55), Industry, trade publication",
   "6a9c9c3b73": "queued|importance 55 (threshold 55), Industry, trade publication",
@@ -19240,6 +19240,13 @@
    "title": "Car versus big rig crash in New York sends one to the hospital",
    "action": "skipped",
    "reason": "minor item (incident) or low-quality source"
+  },
+  {
+   "at": "2026-12-05T23:01:29.243458+00:00",
+   "story_id": "f5e28c8fff",
+   "title": "A ‘chameleon carrier’ of trucking slips through Canada’s broken system",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
   }
  ],
  "visibility": {

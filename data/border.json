@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T22:51:07.592784+00:00",
- "hour_now": 17,
+ "updated": "2026-12-05T23:01:04.784099+00:00",
+ "hour_now": 18,
  "have_us": true,
  "have_ca": true,
  "crossings": [
@@ -14,7 +14,7 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 5:00 pm EST",
+    "updated": "At 6:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -143,7 +143,7 @@
      5,
      7,
      6,
-     0,
+     1,
      0,
      0,
      0,
@@ -152,7 +152,7 @@
     ]
    },
    "best_south": "Usually fastest around 12 AM",
-   "best_north": "Usually fastest around 6 PM"
+   "best_north": "Usually fastest around 7 PM"
   },
   {
    "id": "sault",
@@ -164,7 +164,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 5:00 pm EST",
+    "updated": "At 6:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -235,11 +235,11 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 24,
+    "wait": 29,
     "fast_wait": null,
     "lanes": "4",
     "status": "delay",
-    "updated": "At 5:37 pm EST",
+    "updated": "At 5:47 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -267,7 +267,7 @@
      10,
      12,
      12,
-     6,
+     7,
      4,
      2,
      2,
@@ -293,7 +293,7 @@
      8,
      7,
      11,
-     6,
+     8,
      10,
      7,
      8,
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 5:37 pm EST",
+    "updated": "At 5:47 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -368,7 +368,7 @@
      4,
      9,
      5,
-     5,
+     4,
      7,
      8,
      9,
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "17:50:45",
+    "updated": "18:00:45",
     "hours": "24 hrs/day"
    },
    "north": {
