@@ -1464,6 +1464,11 @@ def main(argv):
         build_editor_page(settings, states, now, SITE, traffic)
     except Exception as e:
         print("editor page failed:", type(e).__name__, e)
+    try:  # one-time sample news video with a Piper voice (social.json "video": {"preview": true}); posts nothing
+        import news_video
+        news_video.preview()
+    except Exception as e:
+        print("video preview skipped:", type(e).__name__, e)
     try:  # Instagram mirror of the Facebook story posts and the Reel (see instagram.py)
         import instagram
         instagram.run()

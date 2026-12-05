@@ -55,7 +55,7 @@ WIRE_SOURCES = ["pr newswire", "prnewswire", "business wire", "businesswire", "g
 # Trucking outlets in other countries (their headlines rarely say which country).
 UK_WORDS = ["pence", "petrol", "motorists", "dvla", "mot test", "fuel duty", "a-road", "m25", "m6 ", "nhs",
             "council tax", "sainsbury", "tesco", "asda", "rac ", "aa says", "quid"]
-FOREIGN_SOURCES = ["daily express", "express.co.uk", "daily mail", "the sun", "daily mirror", "mirror", "gb news",
+FOREIGN_SOURCES = ["timeslive", "enca", "news24", "iol", "sabc", "the citizen", "tuko", "daily express", "express.co.uk", "daily mail", "the sun", "daily mirror", "mirror", "gb news",
                    "the independent", "the telegraph", "telegraph", "the guardian", "bbc", "sky news", "metro.co.uk",
                    "birmingham live", "manchester evening news", "wales online", "chronicle live", "telesur", "mercopress", "buenos aires times", "rio times", "bnamericas", "prensa latina",
                    "sa trucker", "australasian transport", "prime mover", "big rigs", "owner//driver", "owner driver",
@@ -269,7 +269,11 @@ DISRUPTION = ["shut down", "shutdown", "closed for", "closure", "closed", "diver
 HUMAN_INTEREST = ["enjoys", "award", "honored", "honoured", "highway angel", "wins ", "winner", "voting underway",
                   "contest", "road warrior", "spotlight", "meet the", "celebrates", "retires", "veteran of the year",
                   "transition trucking", "truck show", "parade", "christmas convoy", "wreaths across america",
-                  "third generation", "family tradition"]
+                  "third generation", "family tradition", "decorated trucks", "brunch", "toy drive", "food drive",
+                  "help feed", "raises over", "raised over"]
+# Sports teams called the Truckers, scores and games
+SPORTS = ["in ot against", "overtime against", "hockey", "basketball", "football", "playoff", "season opener",
+          "scores", "touchdown", "goalie", "wrestling", "volleyball", "softball", "baseball"]
 EVENT = ["agenda", "expo", "conference", "summit", "webinar", "trade show", "awards"]
 ROUNDUP = ["biggest trucking industry headlines", "headlines this week", "week in review", "news roundup",
            "this week in trucking", "top stories this week", "what you missed"]
@@ -498,6 +502,8 @@ def assess(title, source="", snippet=""):
         return reject("music / entertainment")
     if _has(t, ENTERTAINMENT):
         return reject("film / TV / book / game, not trucking business news")
+    if _has(t, SPORTS):
+        return reject("sports, not trucking business news")
     if IDIOM.search(t) or (_has(t, FOOD_BANK) and "truckload" in t):
         return reject("'truckload' used as an expression, not freight news")
     if _has(t, CONSUMER) and not _has(t, ["fleet", "class 8", "commercial", "trucking", "semi"]):

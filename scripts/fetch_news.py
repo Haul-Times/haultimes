@@ -21,7 +21,7 @@ from email.utils import parsedate_to_datetime
 import article_meta
 import editorial
 import summarize
-from common import CATEGORIES, IMAGES, load_config, load_json, save_json, slugify
+from common import CATEGORIES, DATA, IMAGES, load_config, load_json, save_json, slugify
 
 SYSTEM_PROMPT = """You write for HaulTimes, a trucking and road-freight news site for truck drivers,
 owner-operators, small fleet owners, dispatchers and freight brokers in the US and Canada.
@@ -270,6 +270,20 @@ def main():
         todo = [s for s in all_stories if s["status"] == "ok" and not s.get("sum_done") and s.get("sum_tries", 0) < 3
                 and not s.get("manual_summary") and datetime.fromisoformat(s["published"]) >= two_days]
         todo.sort(key=lambda s: s["importance"], reverse=True)
+        # Spend AI credit only on stories good enough to be posted to Facebook/Instagram (the site no longer
+        # shows summaries): important enough, fresh, real news, and at most ai_stories_per_day a day.
+        try:
+            with open(os.path.join(os.path.dirname(DATA), "social.json"), encoding="utf-8") as f:
+                post_min = int((json.load(f).get("facebook") or {}).get("min_score", 55))
+        except (OSError, ValueError, TypeError):
+            post_min = 55
+        fresh = now - timedelta(hours=cfg.get("ai_max_age_hours", 12))
+        todo = [s for s in todo if (s.get("pinned") or (
+            s["importance"] >= post_min and s.get("kind", "news") in ("news", "disruption")
+            and datetime.fromisoformat(s["published"]) >= fresh))]
+        today = now.date().isoformat()
+        used_today = sum(1 for s in all_stories if (s.get("sum_at") or "").startswith(today))
+        todo = todo[:max(0, cfg.get("ai_stories_per_day", 10) - used_today)]
         for s in all_stories:  # tells the Facebook queue to wait (briefly) for a summary that is on its way
             s["sum_pending"] = mode == "publish" and s in todo
         for s in todo[: cfg.get("ai_per_run", 8)]:

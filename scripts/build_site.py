@@ -14,6 +14,7 @@ from datetime import datetime, timedelta, timezone
 from email.utils import format_datetime
 
 import editorial
+import home_board
 import market_page
 from common import CATEGORIES, DATA, IMAGES, SITE, STATIC, load_config, load_json, save_json
 
@@ -126,7 +127,9 @@ def has_page(s):
 
 
 def has_summary(s):
-    return bool(s.get("summary"))
+    """Summaries shown on the site? config.json "summaries_on_site": false keeps them off the site
+    (they are still written and checked, and used for Facebook/Instagram captions and video scripts)."""
+    return bool(s.get("summary")) and CFG.get("summaries_on_site", True)
 
 
 def story_url(s):
@@ -405,8 +408,8 @@ def build_home(stories, border):
                     break
         return out
 
-    def front(s):  # minor crashes, crime, features and roundups stay on topic pages, not the front page
-        return s.get("pinned") or s.get("kind", "news") in ("news", "disruption", "announcement", "event")
+    def front(s):  # crashes get their own box; crime, features, launches and press releases stay on topic pages
+        return s.get("pinned") or (s.get("kind", "news") in ("news", "disruption") and home_board.niche(s))
 
     lead = take(by_score, 1, editorial.lead_eligible) or take(by_score, 1)
     lead = lead[0] if lead else None
@@ -419,7 +422,11 @@ def build_home(stories, border):
 
     out = [head(CFG["site_name"] + " | " + CFG["tagline"],
                 "U.S. & Canadian trucking news, freight markets and border updates in one place: rates, border crossings, regulations, fuel, equipment and drivers.", "/"),
-           header("home", stories), '<main class="wrap">']
+           header("home", stories)]
+    market = load_json("market.json", {})
+    out.append(home_board.rate_board(market))
+    out.append('<main class="wrap">')
+    out.append(home_board.data_strip(market, border))
 
     if not lead:
         out.append('<p class="empty">The first stories arrive within 15 minutes of launch. Meanwhile, check the <a href="/border-wait-times/">live border wait times</a>.</p>')
@@ -443,10 +450,10 @@ def build_home(stories, border):
                           '<article class="lm"><a class="kicker" href="%s">%s</a><h3 class="h-sm"><a href="%s">%s</a></h3><span class="meta">%s · %s%s</span></article>' % (
                               cat_url(x["category"]), E(cat_label(x["category"])), story_url(x), E(x["title"]), time_tag(x), src(x), share_icon(x)) for x in more_latest)) if more_latest else "",
                           pic=pic(lead), cu=cat_url(lead["category"]), cl=E(cat_label(lead["category"])), su=story_url(lead),
-                          t=E(lead["title"]), sm=('<p class="dek">%s</p>' % E(lead["summary"])) if lead.get("summary") else "", why=why,
+                          t=E(lead["title"]), sm=('<p class="dek">%s</p>' % E(lead["summary"])) if has_summary(lead) else "", why=why if has_summary(lead) else "",
                           cm=(' · <a href="%s">Comments</a>' % story_url(lead)) if has_page(lead) and CFG.get("cusdis_app_id") else "", tm=time_tag(lead), src=src(lead),
                           link=out_url(lead), src_plain=E(lead["source"]), share=share_icon(lead), rel=('<div class="related">%s</div>' % rel) if rel else "")
-        right = ['<aside class="col-right">', market_card()]
+        right = ['<aside class="col-right">', home_board.fraud_watch(stories, NOW, story_url, src, time_tag)]
         if top_week:
             right.append('<section aria-label="Top stories this week"><h2 class="sec-title">Top this week</h2><ol class="ranked">%s</ol></section>' %
                          "".join('<li><a href="%s">%s</a></li>' % (story_url(s), E(s["title"])) for s in top_week))
@@ -465,22 +472,17 @@ def build_home(stories, border):
         out.append('<div class="front">%s%s%s</div>' % ("".join(lc), lead_html, "".join(right)))
         out.append(ad())
 
-        blocks = []
-        for key, (label, slug) in CATEGORIES.items():
-            pool = sorted([s for s in stories if s["category"] == key and s["id"] not in used and hours_old(s) <= 96],
-                          key=lambda s: (editorial.rank_score(s, NOW), s["published"]), reverse=True)
-            if not pool:
-                continue
-            first, more = pool[0], pool[1:4]
-            used.update(s["id"] for s in pool[:4])
-            blocks.append('<section class="block"><h2 class="sec-title"><a href="/topic/%s/">%s ›</a></h2>%s'
-                          '<h3 class="h-md"><a href="%s">%s</a></h3><span class="meta">%s · %s</span><div class="more">%s</div></section>' % (
-                              slug, E(label), pic(first), story_url(first), E(first["title"]), time_tag(first), src(first),
-                              "".join('<a href="%s">%s <span class="src-in">%s</span></a>' % (story_url(s), E(s["title"]), E(s["source"])) for s in more)))
-        if blocks:
-            out.append('<div class="blocks">%s</div>' % "".join(blocks))
+        # Below the front: crashes and closures, then the latest niche headlines. Full topic lists live on topic pages.
+        latest = take(sorted(stories, key=when, reverse=True), 12, front)
+        topics = " · ".join('<a href="/topic/%s/">%s</a>' % (slug, E(label)) for key, (label, slug) in CATEGORIES.items())
+        out.append('<div class="below">%s<section class="latest" aria-labelledby="lt-h"><h2 id="lt-h" class="sec-title">Latest</h2><ul>%s</ul>'
+                   '<p class="note">More by topic: %s</p></section></div>' % (
+                       home_board.crashes(stories, NOW, story_url, src, time_tag),
+                       "".join('<li><a class="kicker" href="%s">%s</a><a class="t" href="%s">%s</a><span class="meta">%s · %s</span></li>' % (
+                           cat_url(x["category"]), E(cat_label(x["category"])), story_url(x), E(x["title"]), time_tag(x), src(x)) for x in latest),
+                       topics))
     out.append("</main>")
-    out.append(footer())
+    out.append(footer('<script src="/static/board.js?v=%s" defer></script>' % ASSET_VER))
     write("/", "".join(out))
 
 
@@ -714,15 +716,18 @@ def build_border(border, stories):
           footer('<script src="/static/border.js" defer></script>'))
 
 
-def build_market(stories):
+def fetch_market_data():
     # Fetch here so no workflow change is needed. fetch_market limits itself to one try every 6-12 hours
-    # per source and keeps the last good data when a source fails.
+    # per source and keeps the last good data when a source fails. Runs before the homepage is built.
     if not os.environ.get("HAULTIMES_NO_FETCH"):
         try:
             import fetch_market
             fetch_market.main()
         except Exception as e:  # never let market data break the news site
             print("Freight market fetch failed: %s" % e)
+
+
+def build_market(stories):
     market = load_json("market.json", {})
     write("/freight-market/", head("Freight Market: Lane Rates, Load Market and Diesel Prices",
                                    "Check a load offer against what carriers report on the same lane, see this week's load market by state and province, and current US and Canadian diesel prices.",
@@ -923,6 +928,7 @@ def main():
     if os.path.isdir(ig_media):  # pictures and videos waiting for Instagram to fetch them (instagram.py)
         shutil.copytree(ig_media, os.path.join(SITE, "ig"))
 
+    fetch_market_data()
     build_home(stories, border)
     build_shares()
     write_status(stories)

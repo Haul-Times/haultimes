@@ -81,5 +81,9 @@
     "mirror_hours": 6,
     "reels": true,
     "keep_files_days": 3
+  },
+  "video": {
+    "_help": "Animated news videos with a free Piper voice-over. preview: true makes one sample video in data/video_preview/ on the next run and posts nothing.",
+    "preview": true
   }
 }
