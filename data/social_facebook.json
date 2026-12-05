@@ -7164,7 +7164,7 @@
    "source": "Commercial Carrier Journal",
    "dest": "https://haultimes.com/story/kayaan-shield-prevent-freight-theft-with-ai-cf2986d32d/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=cf2986d32d",
    "caption": "Kayaan Shield: Prevent Freight Theft with AI.\n\nReported by Commercial Carrier Journal. The link has the details and the original article.\n\n#Trucking #CargoTheft #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-04T16:04:59.543899+00:00",
    "published": "2026-12-04T12:33:45+00:00",
    "score": 55,
@@ -9311,7 +9311,7 @@
   "d38b7f0010": "skipped|importance 45 is below this platform's threshold (55)",
   "05826f738f": "skipped|importance 45 is below this platform's threshold (65)",
   "e07e959f95": "skipped|importance 50 is below this platform's threshold (55)",
-  "cf2986d32d": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "cf2986d32d": "expired|stale before a slot opened (published 12h ago)",
   "2ccd8527a5": "skipped|importance 45 is below this platform's threshold (55)",
   "cdecd34f4d": "queued|importance 55 (threshold 55), Equipment, trade publication",
   "0d6c2c0f98": "queued|importance 55 (threshold 55), Industry, trade publication",
@@ -9357,7 +9357,8 @@
   "f36d1b1f57": "queued|importance 55 (threshold 55), Industry, trade publication",
   "556857b6a8": "skipped|minor item (crime) or low-quality source",
   "f6560f8db9": "skipped|importance 50 is below this platform's threshold (55)",
-  "9a21f2dd1e": "skipped|minor item (incident) or low-quality source"
+  "9a21f2dd1e": "skipped|minor item (incident) or low-quality source",
+  "ae3bf90148": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
   {
@@ -18781,6 +18782,20 @@
    "title": "Family Seeks To Reinstate JB Hunt Ariz. Crash Liability Claim",
    "action": "skipped",
    "reason": "minor item (incident) or low-quality source"
+  },
+  {
+   "at": "2026-12-05T00:41:32.422722+00:00",
+   "story_id": "cf2986d32d",
+   "title": "Kayaan Shield: Prevent Freight Theft with AI",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-05T00:41:32.422722+00:00",
+   "story_id": "ae3bf90148",
+   "title": "Truckers run out of gas in OT against Marinette",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
   }
  ],
  "visibility": {

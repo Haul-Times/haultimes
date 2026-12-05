@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T00:31:17.917728+00:00",
+ "updated": "2026-12-05T00:41:04.417180+00:00",
  "hour_now": 19,
  "have_us": true,
  "have_ca": true,
@@ -18,9 +18,9 @@
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 15,
-    "status": "15 minutes",
-    "updated": "2026-12-04 19:01 EST"
+    "wait": 10,
+    "status": "10 minutes",
+    "updated": "2026-12-04 19:29 EST"
    },
    "usual": {
     "south": [
@@ -144,7 +144,7 @@
      6,
      7,
      5,
-     4,
+     5,
      0,
      0,
      0,
@@ -239,7 +239,7 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 7:17 pm EST",
+    "updated": "At 7:27 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -294,7 +294,7 @@
      10,
      14,
      15,
-     14,
+     13,
      11,
      9,
      7,
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 7:17 pm EST",
+    "updated": "At 7:27 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -369,7 +369,7 @@
      2,
      7,
      18,
-     21,
+     22,
      22,
      20,
      11,
@@ -695,7 +695,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-04 18:15 EST"
+    "updated": "2026-12-04 19:15 EST"
    },
    "usual": {
     "south": [
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "19:29:03",
+    "updated": "19:39:05",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1236,7 +1236,7 @@
      6,
      6,
      6,
-     19,
+     18,
      34,
      35,
      15,
@@ -1498,7 +1498,7 @@
     "status": "No Delay"
    },
    {
-    "name": "Lacolle: Route 221",
+    "name": "Lacolle: Route 223",
     "wait": 0,
     "status": "No Delay"
    },
