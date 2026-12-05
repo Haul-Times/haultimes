@@ -7540,14 +7540,14 @@
    "source": "Canadian Trucking Alliance",
    "dest": "https://haultimes.com/story/shrinking-capacity-not-stronger-freight-demand-driving-trucking-recove-862072da58/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=862072da58",
    "caption": "Shrinking capacity, not stronger freight demand, driving trucking recovery.\n\nReported by Canadian Trucking Alliance. The link has the details and the original article.\n\n#Trucking #Freight #FreightMarket #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-04T21:21:38.116406+00:00",
    "published": "2026-12-04T20:28:40+00:00",
    "score": 67,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122116411431544428",
+   "posted_at": "2026-12-05T05:01:26.437388+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "Shrinking capacity, not stronger freight demand, driving trucking recovery | HaulTimes",
@@ -7558,7 +7558,9 @@
    "reason": "importance 67 (threshold 55), Rates & Market, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-05T05:01:26.437388+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122116411431544428"
   },
   "f36d1b1f57": {
    "story_id": "f36d1b1f57",
@@ -8267,6 +8269,10 @@
   {
    "at": "2026-12-04T20:51:29.992739+00:00",
    "msg": "posted 45ee906234"
+  },
+  {
+   "at": "2026-12-05T05:01:26.437388+00:00",
+   "msg": "posted 862072da58"
   }
  ],
  "decided": {
@@ -9379,7 +9385,7 @@
   "45ee906234": "posted|importance 62 (threshold 55), Regulations, local/other outlet; waited 39 min in queue",
   "2274a349de": "skipped|importance 45 is below this platform's threshold (55)",
   "f6d36c076b": "skipped|importance 50 is below this platform's threshold (55)",
-  "862072da58": "queued|importance 67 (threshold 55), Rates & Market, trade publication",
+  "862072da58": "posted|importance 67 (threshold 55), Rates & Market, trade publication; waited 459 min in queue",
   "efd9489db9": "skipped|importance 51 is below this platform's threshold (55)",
   "b51454d842": "skipped|importance 50 is below this platform's threshold (55)",
   "f36d1b1f57": "queued|importance 55 (threshold 55), Industry, trade publication",
@@ -18909,6 +18915,13 @@
    "title": "FMCSA Probes Trucking Firms Over Illegal Alien CDLs",
    "action": "queued",
    "reason": "importance 57 (threshold 55), Regulations, local/other outlet"
+  },
+  {
+   "at": "2026-12-05T05:01:26.437388+00:00",
+   "story_id": "862072da58",
+   "title": "Shrinking capacity, not stronger freight demand, driving trucking recovery",
+   "action": "posted",
+   "reason": "importance 67 (threshold 55), Rates & Market, trade publication; waited 459 min in queue"
   }
  ],
  "visibility": {
