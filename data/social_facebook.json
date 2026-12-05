@@ -7342,7 +7342,7 @@
    "source": "Transport Topics",
    "dest": "https://haultimes.com/story/talks-end-without-deal-on-carbon-rules-for-shipping-573f8df31a/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=573f8df31a",
    "caption": "Talks end without deal on carbon rules for shipping.\n\nReported by Transport Topics. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-04T16:51:28.142462+00:00",
    "published": "2026-12-04T16:26:27+00:00",
    "score": 55,
@@ -7584,6 +7584,34 @@
     "og:url": "https://haultimes.com/story/trucking-s-common-enemy-inflated-insurance-fuel-unite-owner-ops-and-fl-f36d1b1f57/"
    },
    "reason": "importance 55 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "d39b1be02e": {
+   "story_id": "d39b1be02e",
+   "title": "FMCSA Probes Trucking Firms Over Illegal Alien CDLs",
+   "url_key": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZVNRUm0zUGxBVFUwb0JiTmVtY2o2RWdZV29XazdrekQxLVJIamRwZlNUWHB4TUFkb0hpY1VtNWVlNE1IdVIwUnpFQkN1Qm9vQTRKUGdBUllQdVN2cWY5YVRra0NGTTlucnpWNzY4bGI3ckVUZXFyVjVmNlZCSndsSW9tSTRPVkd1OVg4Rmc1LWluR1ZZaW5LcWthNVBSRHVXb1FxWEp1TnJ3b3NmbEl1cE8xN3BzNUN6cGc",
+   "category": "regs",
+   "source": "Breitbart",
+   "dest": "https://haultimes.com/story/fmcsa-probes-trucking-firms-over-illegal-alien-cdls-d39b1be02e/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=d39b1be02e",
+   "caption": "FMCSA Probes Trucking Firms Over Illegal Alien CDLs.\n\nReported by Breitbart. The link has the details and the original article.\n\n#Trucking #FMCSA #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-05T04:31:57.681359+00:00",
+   "published": "2026-12-05T04:07:06+00:00",
+   "score": 57,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "FMCSA Probes Trucking Firms Over Illegal Alien CDLs | HaulTimes",
+    "og:description": "Reported by Breitbart. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/fmcsa-probes-trucking-firms-over-illegal-alien-cdls-d39b1be02e/"
+   },
+   "reason": "importance 57 (threshold 55), Regulations, local/other outlet",
    "breaking": null,
    "edited": false,
    "wait_summary": false
@@ -9337,7 +9365,7 @@
   "ccf98b184b": "expired|stale before a slot opened (published 12h ago)",
   "eb290b1040": "skipped|importance 45 is below this platform's threshold (55)",
   "33019af2d4": "posted|importance 67 (threshold 55), Industry, trade publication; waited 49 min in queue",
-  "573f8df31a": "queued|importance 55 (threshold 55), Industry, trade publication, follow-up with a new development",
+  "573f8df31a": "expired|stale before a slot opened (published 12h ago)",
   "1e9a65e950": "queued|importance 55 (threshold 55), Industry, trade publication",
   "f11e782c22": "posted|importance 65 (threshold 55), Equipment, local/other outlet; waited 40 min in queue",
   "c57e57f58c": "skipped|importance 45 is below this platform's threshold (55)",
@@ -9358,7 +9386,8 @@
   "556857b6a8": "skipped|minor item (crime) or low-quality source",
   "f6560f8db9": "skipped|importance 50 is below this platform's threshold (55)",
   "9a21f2dd1e": "skipped|minor item (incident) or low-quality source",
-  "ae3bf90148": "skipped|importance 45 is below this platform's threshold (55)"
+  "ae3bf90148": "skipped|importance 45 is below this platform's threshold (55)",
+  "d39b1be02e": "queued|importance 57 (threshold 55), Regulations, local/other outlet"
  },
  "decisions": [
   {
@@ -18866,6 +18895,20 @@
    "title": "Saia’s November tonnage result tempered by tough prior-year comp",
    "action": "expired",
    "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-05T04:31:57.681359+00:00",
+   "story_id": "573f8df31a",
+   "title": "Talks end without deal on carbon rules for shipping",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-05T04:31:57.681359+00:00",
+   "story_id": "d39b1be02e",
+   "title": "FMCSA Probes Trucking Firms Over Illegal Alien CDLs",
+   "action": "queued",
+   "reason": "importance 57 (threshold 55), Regulations, local/other outlet"
   }
  ],
  "visibility": {
