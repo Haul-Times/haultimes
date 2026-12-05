@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T01:51:12.287323+00:00",
- "hour_now": 20,
+ "updated": "2026-12-05T02:01:05.994195+00:00",
+ "hour_now": 21,
  "have_us": true,
  "have_ca": true,
  "crossings": [
@@ -146,7 +146,7 @@
      5,
      6,
      6,
-     0,
+     1,
      0,
      0
     ]
@@ -164,7 +164,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 8:00 pm EST",
+    "updated": "At 9:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -235,11 +235,11 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 0,
+    "wait": 27,
     "fast_wait": null,
     "lanes": "4",
-    "status": "no delay",
-    "updated": "At 8:37 pm EST",
+    "status": "delay",
+    "updated": "At 8:47 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -270,7 +270,7 @@
      4,
      3,
      2,
-     3,
+     4,
      9,
      9
     ],
@@ -296,7 +296,7 @@
      15,
      13,
      15,
-     9,
+     11,
      7,
      3
     ]
@@ -310,11 +310,11 @@
    "ports": "Lewiston, NY ↔ Queenston, ON",
    "region": "on-ny",
    "south": {
-    "wait": 0,
+    "wait": 12,
     "fast_wait": null,
     "lanes": "2",
-    "status": "no delay",
-    "updated": "At 8:37 pm EST",
+    "status": "delay",
+    "updated": "At 8:47 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -371,7 +371,7 @@
      18,
      23,
      30,
-     20,
+     23,
      11,
      6
     ]
@@ -420,7 +420,7 @@
      3,
      3,
      3,
-     4,
+     3,
      0,
      0
     ],
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "20:49:12",
+    "updated": "20:59:13",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1238,7 +1238,7 @@
      6,
      17,
      23,
-     35,
+     33,
      15,
      11
     ],
@@ -1282,7 +1282,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 4:00 pm PST",
+    "updated": "At 6:00 pm PST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1313,7 +1313,7 @@
      0,
      0,
      0,
-     3,
+     2,
      0,
      0
     ],

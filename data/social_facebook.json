@@ -6940,7 +6940,7 @@
    "source": "Inbound Logistics",
    "dest": "https://haultimes.com/story/how-high-value-cargo-theft-is-changing-broker-vetting-ac043598ea/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=ac043598ea",
    "caption": "How High-Value Cargo Theft Is Changing Broker Vetting.\n\nReported by Inbound Logistics. The link has the details and the original article.\n\n#Trucking #Freight #CargoTheft #FreightBrokers #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-04T16:04:59.543899+00:00",
    "published": "2026-12-04T13:59:23+00:00",
    "score": 57,
@@ -9317,7 +9317,7 @@
   "0d6c2c0f98": "expired|stale before a slot opened (published 12h ago)",
   "0fb28b7779": "skipped|importance 51 is below this platform's threshold (55)",
   "ee043da6c9": "skipped|importance 45 is below this platform's threshold (55)",
-  "ac043598ea": "queued|importance 57 (threshold 55), Industry, local/other outlet",
+  "ac043598ea": "expired|stale before a slot opened (published 12h ago)",
   "6f634b3986": "skipped|importance 51 is below this platform's threshold (55)",
   "61d7c88421": "queued|importance 55 (threshold 55), Equipment, trade publication",
   "fc99c9380e": "queued|importance 55 (threshold 55), Equipment, trade publication",
@@ -18808,6 +18808,13 @@
    "at": "2026-12-05T01:21:30.473390+00:00",
    "story_id": "cdecd34f4d",
    "title": "Transportation Transitions: Transit Technologies, STEMCO, MTA name new leaders in fleet operations and advocacy",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-05T02:01:37.618889+00:00",
+   "story_id": "ac043598ea",
+   "title": "How High-Value Cargo Theft Is Changing Broker Vetting",
    "action": "expired",
    "reason": "stale before a slot opened (published 12h ago)"
   }
