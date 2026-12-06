@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T21:51:11.323593+00:00",
- "hour_now": 16,
+ "updated": "2026-12-06T22:01:05.979203+00:00",
+ "hour_now": 17,
  "have_us": true,
  "have_ca": true,
  "crossings": [
@@ -41,7 +41,7 @@
      6,
      4,
      8,
-     9,
+     8,
      6,
      3,
      2,
@@ -142,7 +142,7 @@
      6,
      5,
      6,
-     0,
+     1,
      0,
      0,
      0,
@@ -152,7 +152,7 @@
     ]
    },
    "best_south": "Usually fastest around 12 AM",
-   "best_north": "Usually fastest around 5 PM"
+   "best_north": "Usually fastest around 6 PM"
   },
   {
    "id": "sault",
@@ -235,11 +235,11 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 28,
+    "wait": 35,
     "fast_wait": null,
     "lanes": "4",
     "status": "delay",
-    "updated": "At 4:37 pm EST",
+    "updated": "At 4:47 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -266,7 +266,7 @@
      13,
      16,
      23,
-     19,
+     20,
      23,
      7,
      3,
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 4:37 pm EST",
+    "updated": "At 4:47 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -341,7 +341,7 @@
      6,
      10,
      15,
-     17,
+     16,
      6,
      0,
      0,
@@ -716,7 +716,7 @@
      4,
      4,
      5,
-     5,
+     4,
      2,
      0,
      0,
@@ -817,7 +817,7 @@
      2,
      5,
      10,
-     17,
+     16,
      16,
      4,
      0,
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "16:42:49",
+    "updated": "16:52:49",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1091,7 +1091,7 @@
      24,
      28,
      34,
-     30,
+     31,
      19,
      15,
      12,
@@ -1234,7 +1234,7 @@
      26,
      16,
      16,
-     7,
+     6,
      4,
      11,
      5,
@@ -1278,11 +1278,11 @@
    "ports": "Blaine, WA ↔ Surrey, BC",
    "region": "bc",
    "south": {
-    "wait": 10,
+    "wait": 0,
     "fast_wait": null,
-    "lanes": "2",
-    "status": "delay",
-    "updated": "At Noon PST",
+    "lanes": "1",
+    "status": "no delay",
+    "updated": "At 1:00 pm PST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1335,7 +1335,7 @@
      5,
      8,
      14,
-     6,
+     8,
      6,
      11,
      17,
