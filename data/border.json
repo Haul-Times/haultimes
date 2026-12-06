@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T04:31:04.391487+00:00",
+ "updated": "2026-12-06T04:41:09.830248+00:00",
  "hour_now": 23,
  "have_us": true,
  "have_ca": true,
@@ -73,7 +73,7 @@
      6,
      5,
      5,
-     3
+     4
     ]
    },
    "best_south": "Usually fastest around 2 AM",
@@ -152,7 +152,7 @@
     ]
    },
    "best_south": "Usually fastest around 12 AM",
-   "best_north": "Usually fastest around 11 PM"
+   "best_north": "Usually fastest around 3 PM"
   },
   {
    "id": "sault",
@@ -239,7 +239,7 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 11:17 pm EST",
+    "updated": "At 11:37 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 11:17 pm EST",
+    "updated": "At 11:37 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -373,7 +373,7 @@
      6,
      6,
      3,
-     3
+     4
     ]
    },
    "best_south": "Usually fastest around 12 AM",
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "23:26:06",
+    "updated": "23:41:07",
     "hours": "24 hrs/day"
    },
    "north": {
