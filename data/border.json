@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T20:11:08.501735+00:00",
+ "updated": "2026-12-06T20:21:04.159952+00:00",
  "hour_now": 15,
  "have_us": true,
  "have_ca": true,
@@ -14,7 +14,7 @@
     "fast_wait": 0,
     "lanes": "6",
     "status": "no delay",
-    "updated": "At 2:00 pm EST",
+    "updated": "At 3:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -114,7 +114,7 @@
      3,
      14,
      17,
-     9,
+     10,
      9,
      12,
      9,
@@ -140,7 +140,7 @@
      6,
      6,
      6,
-     2,
+     3,
      0,
      0,
      0,
@@ -239,7 +239,7 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 2:57 pm EST",
+    "updated": "At 3:07 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -264,7 +264,7 @@
      10,
      16,
      13,
-     17,
+     16,
      25,
      19,
      23,
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 2:57 pm EST",
+    "updated": "At 3:07 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -339,7 +339,7 @@
      2,
      5,
      6,
-     13,
+     12,
      21,
      17,
      6,
@@ -939,7 +939,7 @@
      0,
      0,
      1,
-     6,
+     5,
      4,
      0,
      0,
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "15:02:41",
+    "updated": "15:12:42",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1060,11 +1060,11 @@
    "ports": "Pembina, ND ↔ Emerson, MB",
    "region": "pra",
    "south": {
-    "wait": 22,
+    "wait": 30,
     "fast_wait": null,
-    "lanes": "1",
+    "lanes": "2",
     "status": "delay",
-    "updated": "At 9:00 am CST",
+    "updated": "At 2:00 pm CST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1203,11 +1203,11 @@
    "ports": "Sweetgrass, MT ↔ Coutts, AB",
    "region": "pra",
    "south": {
-    "wait": 10,
+    "wait": 0,
     "fast_wait": null,
     "lanes": "1",
-    "status": "delay",
-    "updated": "At Noon MST",
+    "status": "no delay",
+    "updated": "At 1:00 pm MST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1232,7 +1232,7 @@
      10,
      25,
      26,
-     19,
+     18,
      23,
      7,
      4,
@@ -1519,8 +1519,8 @@
    },
    {
     "name": "Windsor and Detroit Tunnel",
-    "wait": 10,
-    "status": "10 minutes"
+    "wait": 5,
+    "status": "5 minutes"
    },
    {
     "name": "Gordie Howe International Bridge",
