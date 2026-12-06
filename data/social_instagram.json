@@ -1,14 +1,5 @@
 {
- "pending": [
-  {
-   "key": "s-1e24db3394",
-   "kind": "photo",
-   "media": "ig/s-1e24db3394.jpg",
-   "caption": "Spot and rejection rate separation suggests shipper strategy shift.\n\nReported by FreightWaves. Full story on haultimes.com (link in bio).\n\n#Trucking #TruckingNews #HaulTimes",
-   "story_id": "1e24db3394",
-   "queued_at": "2026-12-06T01:51:23.233897+00:00"
-  }
- ],
+ "pending": [],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -93,6 +84,12 @@
    "posted_at": "2026-12-05T19:51:36.524548+00:00",
    "media_id": "18124638781963686",
    "media": "ig/s-4ca01870a8.jpg"
+  },
+  "s-1e24db3394": {
+   "kind": "photo",
+   "posted_at": "2026-12-06T02:01:30.552341+00:00",
+   "media_id": "18060982307804621",
+   "media": "ig/s-1e24db3394.jpg"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
@@ -217,7 +214,11 @@
   {
    "at": "2026-12-06T01:51:23.233897+00:00",
    "msg": "queued s-1e24db3394 (posts once the picture is live)"
+  },
+  {
+   "at": "2026-12-06T02:01:30.552341+00:00",
+   "msg": "posted s-1e24db3394"
   }
  ],
- "last_posted_at": "2026-12-05T19:51:36.524548+00:00"
+ "last_posted_at": "2026-12-06T02:01:30.552341+00:00"
 }
