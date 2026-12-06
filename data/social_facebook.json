@@ -7828,14 +7828,14 @@
    "source": "Brasil do Trecho",
    "dest": "https://haultimes.com/story/trucking-logistics-and-manufacturing-companies-announce-up-to-7-656-jo-b5cb8cf8d3/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=b5cb8cf8d3",
    "caption": "Trucking, logistics and manufacturing companies announce up to 7,656 job cuts across the US.\n\nBrasil do Trecho, citing a November 25 FreightWaves report, says nine companies have announced workforce reductions affecting up to 7,656 employees across US trucking, logistics and manufacturing.\n\nReported by Brasil do Trecho. The link has the details and the original article.\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-06T06:21:49.148118+00:00",
    "published": "2026-12-06T01:56:09+00:00",
    "score": 62,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122116894293544428",
+   "posted_at": "2026-12-06T11:31:30.742389+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "Trucking, logistics and manufacturing companies announce up to 7,656 job cuts across the US | HaulTimes",
@@ -7846,7 +7846,9 @@
    "reason": "importance 62 (threshold 55), Drivers & Jobs, local/other outlet",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-06T11:31:30.742389+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122116894293544428"
   }
  },
  "paused": null,
@@ -8515,6 +8517,10 @@
   {
    "at": "2026-12-05T15:41:39.248865+00:00",
    "msg": "credentials OK: connected to HaulTimes"
+  },
+  {
+   "at": "2026-12-06T11:31:30.742389+00:00",
+   "msg": "posted b5cb8cf8d3"
   }
  ],
  "decided": {
@@ -9651,7 +9657,7 @@
   "2124250f57": "skipped|minor item (incident) or low-quality source",
   "0ab61b3326": "skipped|minor item (incident) or low-quality source",
   "1e24db3394": "queued|importance 55 (threshold 55), Industry, trade publication",
-  "b5cb8cf8d3": "queued|importance 62 (threshold 55), Drivers & Jobs, local/other outlet",
+  "b5cb8cf8d3": "posted|importance 62 (threshold 55), Drivers & Jobs, local/other outlet; waited 309 min in queue",
   "c5cb0cbba9": "skipped|importance 50 is below this platform's threshold (55)"
  },
  "decisions": [
@@ -19363,6 +19369,13 @@
    "title": "Supporting our trucking industry by not proceeding with road user charge increase",
    "action": "skipped",
    "reason": "importance 50 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-06T11:31:30.742389+00:00",
+   "story_id": "b5cb8cf8d3",
+   "title": "Trucking, logistics and manufacturing companies announce up to 7,656 job cuts across the US",
+   "action": "posted",
+   "reason": "importance 62 (threshold 55), Drivers & Jobs, local/other outlet; waited 309 min in queue"
   }
  ],
  "visibility": {
@@ -19374,6 +19387,5 @@
   "created": "2026-12-05T06:41:56+0000",
   "at": "2026-12-05T06:51:32.967616+00:00"
  },
- "promo_i": 1,
- "backoff_until": "2026-12-06T11:31:27.742503+00:00"
+ "promo_i": 1
 }
