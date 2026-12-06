@@ -9651,7 +9651,8 @@
   "2124250f57": "skipped|minor item (incident) or low-quality source",
   "0ab61b3326": "skipped|minor item (incident) or low-quality source",
   "1e24db3394": "queued|importance 55 (threshold 55), Industry, trade publication",
-  "b5cb8cf8d3": "queued|importance 62 (threshold 55), Drivers & Jobs, local/other outlet"
+  "b5cb8cf8d3": "queued|importance 62 (threshold 55), Drivers & Jobs, local/other outlet",
+  "c5cb0cbba9": "skipped|importance 50 is below this platform's threshold (55)"
  },
  "decisions": [
   {
@@ -19355,6 +19356,13 @@
    "title": "Trump pumps brakes on 35,000 truckers who failed English checks in sweeping crackdown",
    "action": "expired",
    "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-06T10:21:34.442946+00:00",
+   "story_id": "c5cb0cbba9",
+   "title": "Supporting our trucking industry by not proceeding with road user charge increase",
+   "action": "skipped",
+   "reason": "importance 50 is below this platform's threshold (55)"
   }
  ],
  "visibility": {
