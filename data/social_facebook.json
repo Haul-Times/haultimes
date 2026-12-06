@@ -7820,7 +7820,15 @@
    "edited": false,
    "wait_summary": false,
    "last_attempt_at": "2026-12-06T12:21:30.864983+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122116909275544428"
+   "post_url": "https://www.facebook.com/1476615495528085_122116909275544428",
+   "fb_check": {
+    "is_published": true,
+    "is_hidden": false,
+    "privacy": "EVERYONE",
+    "permalink": "https://www.facebook.com/122100287007544428/posts/122116909275544428",
+    "created": "2026-12-06T12:21:31+0000",
+    "at": "2026-12-06T12:31:38.876278+00:00"
+   }
   },
   "b5cb8cf8d3": {
    "story_id": "b5cb8cf8d3",
@@ -7859,6 +7867,34 @@
     "created": "2026-12-06T11:31:30+0000",
     "at": "2026-12-06T11:41:30.895649+00:00"
    }
+  },
+  "eac30dd8a8": {
+   "story_id": "eac30dd8a8",
+   "title": "Borderlands Mexico: Breaking the border’s ‘digital wall’ could transform trucking gateways",
+   "url_key": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdHVOWV9leFMtTlVWYnpCRXpvWHZkZTNKbnlkMmIwYVlhR08yZFhzNFlEVVVzSVVxWWlHT3pLZ2E5UlpfaWttUjBqZWZ3UGVYT0xLT0Jqb3F4RnVQQVJyYjVkQXp6UnJWbExkalFWa1Zrb2JOOTVtSTZjQTVYRGhPZXdPMElfNDRaQjJ1VmxwWWpaRGw5R0k2V05CWlh6SkpZdENYdFdfdEdvR241azlRUGhLbWlUSjZzb2tHcQ",
+   "category": "border",
+   "source": "FreightWaves",
+   "dest": "https://haultimes.com/story/borderlands-mexico-breaking-the-border-s-digital-wall-could-transform-eac30dd8a8/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=eac30dd8a8",
+   "caption": "Borderlands Mexico: Breaking the border’s ‘digital wall’ could transform trucking gateways.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #CrossBorder #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-06T12:31:38.876278+00:00",
+   "published": "2026-12-06T12:00:00+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Borderlands Mexico: Breaking the border’s ‘digital wall’ could transform trucking gateways | HaulTimes",
+    "og:description": "Reported by FreightWaves. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/borderlands-mexico-breaking-the-border-s-digital-wall-could-transform-eac30dd8a8/"
+   },
+   "reason": "importance 55 (threshold 55), Cross-Border, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -9672,7 +9708,8 @@
   "0ab61b3326": "skipped|minor item (incident) or low-quality source",
   "1e24db3394": "posted|importance 55 (threshold 55), Industry, trade publication; waited 630 min in queue",
   "b5cb8cf8d3": "posted|importance 62 (threshold 55), Drivers & Jobs, local/other outlet; waited 309 min in queue",
-  "c5cb0cbba9": "skipped|importance 50 is below this platform's threshold (55)"
+  "c5cb0cbba9": "skipped|importance 50 is below this platform's threshold (55)",
+  "eac30dd8a8": "queued|importance 55 (threshold 55), Cross-Border, trade publication"
  },
  "decisions": [
   {
@@ -19397,16 +19434,23 @@
    "title": "Spot and rejection rate separation suggests shipper strategy shift",
    "action": "posted",
    "reason": "importance 55 (threshold 55), Industry, trade publication; waited 630 min in queue"
+  },
+  {
+   "at": "2026-12-06T12:31:38.876278+00:00",
+   "story_id": "eac30dd8a8",
+   "title": "Borderlands Mexico: Breaking the border’s ‘digital wall’ could transform trucking gateways",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Cross-Border, trade publication"
   }
  ],
  "visibility": {
-  "post": "1476615495528085_122116894293544428",
+  "post": "1476615495528085_122116909275544428",
   "is_published": true,
   "is_hidden": false,
   "privacy": "EVERYONE",
-  "permalink": "https://www.facebook.com/122100287007544428/posts/122116894293544428",
-  "created": "2026-12-06T11:31:30+0000",
-  "at": "2026-12-06T11:41:30.895649+00:00"
+  "permalink": "https://www.facebook.com/122100287007544428/posts/122116909275544428",
+  "created": "2026-12-06T12:21:31+0000",
+  "at": "2026-12-06T12:31:38.876278+00:00"
  },
  "promo_i": 1
 }
