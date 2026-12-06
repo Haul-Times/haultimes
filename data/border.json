@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T13:01:05.600135+00:00",
+ "updated": "2026-12-06T13:11:05.692872+00:00",
  "hour_now": 8,
  "have_us": true,
  "have_ca": true,
@@ -58,7 +58,7 @@
      5,
      5,
      5,
-     1,
+     2,
      0,
      0,
      0,
@@ -133,7 +133,7 @@
      7,
      6,
      6,
-     1,
+     3,
      0,
      0,
      0,
@@ -235,17 +235,17 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 0,
+    "wait": 10,
     "fast_wait": null,
     "lanes": "4",
-    "status": "no delay",
-    "updated": "At 7:47 am EST",
+    "status": "delay",
+    "updated": "At 7:57 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 5,
-    "status": "5 minutes",
-    "updated": "2026-12-06 07:40 EST"
+    "wait": 2,
+    "status": "2 minutes",
+    "updated": "2026-12-06 08:00 EST"
    },
    "usual": {
     "south": [
@@ -314,13 +314,13 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 7:47 am EST",
+    "updated": "At 7:57 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-06 07:40 EST"
+    "updated": "2026-12-06 08:00 EST"
    },
    "usual": {
     "south": [
@@ -389,7 +389,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "07:52:01",
+    "updated": "08:02:01",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -464,7 +464,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 8:00 am EST",
+    "updated": "At 11:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -695,7 +695,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-06 07:15 EST"
+    "updated": "2026-12-06 08:04 EST"
    },
    "usual": {
     "south": [
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "07:52:01",
+    "updated": "08:02:01",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1207,7 +1207,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 5:00 am MST",
+    "updated": "At 6:00 am MST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1288,7 +1288,7 @@
    "north": {
     "wait": 5,
     "status": "5 minutes",
-    "updated": "2026-12-06 05:40 PDT"
+    "updated": "2026-12-06 06:00 PDT"
    },
    "usual": {
     "south": [
@@ -1357,13 +1357,13 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 5:00 am PST",
+    "updated": "At 6:00 am PST",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-06 05:40 PDT"
+    "updated": "2026-12-06 06:00 PDT"
    },
    "usual": {
     "south": [
@@ -1494,6 +1494,11 @@
    },
    {
     "name": "Edmundston",
+    "wait": 0,
+    "status": "No Delay"
+   },
+   {
+    "name": "Lacolle: Route 221",
     "wait": 0,
     "status": "No Delay"
    },
