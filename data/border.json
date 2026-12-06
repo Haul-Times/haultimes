@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T08:31:15.021354+00:00",
+ "updated": "2026-12-06T08:41:04.767399+00:00",
  "hour_now": 3,
  "have_us": true,
  "have_ca": true,
@@ -53,7 +53,7 @@
      4,
      5,
      5,
-     3,
+     4,
      0,
      0,
      0,
@@ -164,7 +164,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 3:00 am EST",
+    "updated": "At 4:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -239,7 +239,7 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 3:17 am EST",
+    "updated": "At 3:27 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 3:17 am EST",
+    "updated": "At 3:27 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -353,7 +353,7 @@
      3,
      0,
      0,
-     0,
+     1,
      0,
      0,
      0,
@@ -389,7 +389,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "03:26:26",
+    "updated": "03:36:27",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -614,7 +614,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 2:00 am CST",
+    "updated": "At 3:00 am CST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -689,7 +689,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 1:00 am EST",
+    "updated": "At 3:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -764,7 +764,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 2:00 am EST",
+    "updated": "At 5:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -839,7 +839,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "03:26:26",
+    "updated": "03:36:27",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -914,7 +914,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 2:00 am EST",
+    "updated": "At 3:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "03:26:26",
+    "updated": "03:36:27",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1353,11 +1353,11 @@
    "ports": "Sumas, WA ↔ Abbotsford, BC",
    "region": "bc",
    "south": {
-    "wait": null,
+    "wait": 0,
     "fast_wait": null,
-    "lanes": "",
-    "status": "Update Pending",
-    "updated": "00:26:26",
+    "lanes": "1",
+    "status": "no delay",
+    "updated": "At 2:00 am PST",
     "hours": "24 hrs/day"
    },
    "north": {
