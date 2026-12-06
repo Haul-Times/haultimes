@@ -1,16 +1,5 @@
 {
- "pending": [
-  {
-   "key": "s-b5cb8cf8d3",
-   "kind": "photo",
-   "media": "ig/s-b5cb8cf8d3.jpg",
-   "caption": "Trucking, logistics and manufacturing companies announce up to 7,656 job cuts across the US.\n\nBrasil do Trecho, citing a November 25 FreightWaves report, says nine companies have announced workforce reductions affecting up to 7,656 employees across US trucking, logistics and manufacturing.\n\nReported by Brasil do Trecho. Full story on haultimes.com (link in bio).\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
-   "story_id": "b5cb8cf8d3",
-   "queued_at": "2026-12-06T06:21:49.326543+00:00",
-   "container": "18124820273286964",
-   "container_at": "2026-12-06T06:31:26.489236+00:00"
-  }
- ],
+ "pending": [],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -101,6 +90,12 @@
    "posted_at": "2026-12-06T02:01:30.552341+00:00",
    "media_id": "18060982307804621",
    "media": "ig/s-1e24db3394.jpg"
+  },
+  "s-b5cb8cf8d3": {
+   "kind": "photo",
+   "posted_at": "2026-12-06T06:41:30.547435+00:00",
+   "media_id": "18503652670129880",
+   "media": "ig/s-b5cb8cf8d3.jpg"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
@@ -233,7 +228,11 @@
   {
    "at": "2026-12-06T06:21:49.326543+00:00",
    "msg": "queued s-b5cb8cf8d3 (posts once the picture is live)"
+  },
+  {
+   "at": "2026-12-06T06:41:30.547435+00:00",
+   "msg": "posted s-b5cb8cf8d3"
   }
  ],
- "last_posted_at": "2026-12-06T02:01:30.552341+00:00"
+ "last_posted_at": "2026-12-06T06:41:30.547435+00:00"
 }
