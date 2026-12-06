@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T14:51:07.297703+00:00",
- "hour_now": 9,
+ "updated": "2026-12-06T15:01:05.347662+00:00",
+ "hour_now": 10,
  "have_us": true,
  "have_ca": true,
  "crossings": [
@@ -34,7 +34,7 @@
      0,
      0,
      0,
-     7,
+     6,
      7,
      7,
      11,
@@ -60,7 +60,7 @@
      5,
      5,
      5,
-     0,
+     1,
      0,
      0,
      0,
@@ -77,7 +77,7 @@
     ]
    },
    "best_south": "Usually fastest around 1 AM",
-   "best_north": "Usually fastest around 10 AM"
+   "best_north": "Usually fastest around 11 AM"
   },
   {
    "id": "blue-water",
@@ -135,7 +135,7 @@
      6,
      6,
      6,
-     0,
+     1,
      0,
      0,
      0,
@@ -152,7 +152,7 @@
     ]
    },
    "best_south": "Usually fastest around 12 AM",
-   "best_north": "Usually fastest around 10 AM"
+   "best_north": "Usually fastest around 11 AM"
   },
   {
    "id": "sault",
@@ -239,7 +239,7 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 9:37 am EST",
+    "updated": "At 9:47 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 9:37 am EST",
+    "updated": "At 9:47 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -385,11 +385,11 @@
    "ports": "Alexandria Bay, NY ↔ Lansdowne, ON",
    "region": "on-ny",
    "south": {
-    "wait": null,
+    "wait": 0,
     "fast_wait": null,
-    "lanes": "",
-    "status": "Update Pending",
-    "updated": "09:42:11",
+    "lanes": "2",
+    "status": "no delay",
+    "updated": "At 10:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "09:42:11",
+    "updated": "09:52:14",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1207,7 +1207,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 7:00 am MST",
+    "updated": "At 8:00 am MST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1302,7 +1302,7 @@
      3,
      1,
      2,
-     12,
+     11,
      19,
      14,
      5,
