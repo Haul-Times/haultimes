@@ -9728,7 +9728,8 @@
   "b5cb8cf8d3": "posted|importance 62 (threshold 55), Drivers & Jobs, local/other outlet; waited 309 min in queue",
   "c5cb0cbba9": "skipped|importance 50 is below this platform's threshold (55)",
   "eac30dd8a8": "posted|importance 55 (threshold 55), Cross-Border, trade publication; waited 39 min in queue",
-  "1572b3b95f": "skipped|importance 45 is below this platform's threshold (55)"
+  "1572b3b95f": "skipped|importance 45 is below this platform's threshold (55)",
+  "0ffa8d70be": "skipped|minor item (incident) or low-quality source"
  },
  "decisions": [
   {
@@ -19474,6 +19475,13 @@
    "title": "Mitsubishi Forklift Trucks Renamed Logisnext Forklifts",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-06T23:31:30.682106+00:00",
+   "story_id": "0ffa8d70be",
+   "title": "Tow truck driver struck by passing vehicle while working on Highway 7 in Mission",
+   "action": "skipped",
+   "reason": "minor item (incident) or low-quality source"
   }
  ],
  "visibility": {
