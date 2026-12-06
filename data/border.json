@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T23:41:04.419265+00:00",
+ "updated": "2026-12-06T23:51:05.493502+00:00",
  "hour_now": 18,
  "have_us": true,
  "have_ca": true,
@@ -143,7 +143,7 @@
      5,
      6,
      5,
-     5,
+     6,
      0,
      0,
      0,
@@ -239,13 +239,13 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 6:17 pm EST",
+    "updated": "At 6:37 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": 2,
     "status": "2 minutes",
-    "updated": "2026-12-06 18:20 EST"
+    "updated": "2026-12-06 18:40 EST"
    },
    "usual": {
     "south": [
@@ -267,7 +267,7 @@
      16,
      23,
      22,
-     20,
+     19,
      7,
      3,
      6,
@@ -314,13 +314,13 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 6:17 pm EST",
+    "updated": "At 6:37 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 5,
-    "status": "5 minutes",
-    "updated": "2026-12-06 18:20 EST"
+    "wait": 1,
+    "status": "1 minute",
+    "updated": "2026-12-06 18:40 EST"
    },
    "usual": {
     "south": [
@@ -539,7 +539,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 10:00 am EST",
+    "updated": "At 8:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -818,7 +818,7 @@
      5,
      10,
      12,
-     12,
+     11,
      4,
      0,
      0,
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "18:27:58",
+    "updated": "18:42:59",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1092,7 +1092,7 @@
      28,
      34,
      34,
-     18,
+     17,
      15,
      12,
      16,
@@ -1286,9 +1286,9 @@
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 20,
-    "status": "20 minutes",
-    "updated": "2026-12-06 16:20 PDT"
+    "wait": 5,
+    "status": "5 minutes",
+    "updated": "2026-12-06 16:40 PDT"
    },
    "usual": {
     "south": [
@@ -1363,7 +1363,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-06 16:20 PDT"
+    "updated": "2026-12-06 16:40 PDT"
    },
    "usual": {
     "south": [
