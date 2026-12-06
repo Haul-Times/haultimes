@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T08:51:08.408435+00:00",
- "hour_now": 3,
+ "updated": "2026-12-06T09:01:02.839449+00:00",
+ "hour_now": 4,
  "have_us": true,
  "have_ca": true,
  "crossings": [
@@ -12,9 +12,9 @@
    "south": {
     "wait": 0,
     "fast_wait": null,
-    "lanes": "2",
+    "lanes": "3",
     "status": "no delay",
-    "updated": "At 3:00 am EST",
+    "updated": "At 4:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -54,7 +54,7 @@
      5,
      5,
      5,
-     0,
+     1,
      0,
      0,
      0,
@@ -77,7 +77,7 @@
     ]
    },
    "best_south": "Usually fastest around 1 AM",
-   "best_north": "Usually fastest around 4 AM"
+   "best_north": "Usually fastest around 5 AM"
   },
   {
    "id": "blue-water",
@@ -129,7 +129,7 @@
      6,
      6,
      6,
-     0,
+     1,
      0,
      0,
      0,
@@ -152,7 +152,7 @@
     ]
    },
    "best_south": "Usually fastest around 12 AM",
-   "best_north": "Usually fastest around 4 AM"
+   "best_north": "Usually fastest around 5 AM"
   },
   {
    "id": "sault",
@@ -235,11 +235,11 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 0,
+    "wait": 10,
     "fast_wait": null,
     "lanes": "4",
-    "status": "no delay",
-    "updated": "At 3:37 am EST",
+    "status": "delay",
+    "updated": "At 3:47 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -253,7 +253,7 @@
      0,
      0,
      0,
-     0,
+     1,
      1,
      1,
      2,
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 3:37 am EST",
+    "updated": "At 3:47 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -377,7 +377,7 @@
     ]
    },
    "best_south": "Usually fastest around 12 AM",
-   "best_north": "Usually fastest around 4 AM"
+   "best_north": "Usually fastest around 8 AM"
   },
   {
    "id": "thousand-islands",
@@ -389,7 +389,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "03:46:29",
+    "updated": "03:56:31",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -703,7 +703,7 @@
      0,
      0,
      0,
-     null,
+     0,
      null,
      null,
      0,
@@ -839,7 +839,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "03:46:29",
+    "updated": "03:56:31",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,13 +989,13 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "03:46:29",
+    "updated": "03:56:31",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": null,
     "status": "Not Applicable",
-    "updated": "2026-12-06 03:45 AST"
+    "updated": "2026-12-06 04:47 AST"
    },
    "usual": {
     "south": [
@@ -1078,7 +1078,7 @@
      5,
      0,
      0,
-     null,
+     0,
      null,
      null,
      null,
@@ -1207,7 +1207,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 1:00 am MST",
+    "updated": "At 2:00 am MST",
     "hours": "24 hrs/day"
    },
    "north": {
