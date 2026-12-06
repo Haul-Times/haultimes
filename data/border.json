@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T20:51:04.933424+00:00",
- "hour_now": 15,
+ "updated": "2026-12-06T21:01:06.746340+00:00",
+ "hour_now": 16,
  "have_us": true,
  "have_ca": true,
  "crossings": [
@@ -40,7 +40,7 @@
      11,
      6,
      4,
-     11,
+     10,
      9,
      6,
      3,
@@ -115,7 +115,7 @@
      14,
      17,
      10,
-     9,
+     8,
      12,
      9,
      1,
@@ -141,7 +141,7 @@
      6,
      6,
      5,
-     0,
+     1,
      0,
      0,
      0,
@@ -152,7 +152,7 @@
     ]
    },
    "best_south": "Usually fastest around 12 AM",
-   "best_north": "Usually fastest around 4 PM"
+   "best_north": "Usually fastest around 5 PM"
   },
   {
    "id": "sault",
@@ -164,7 +164,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 3:00 pm EST",
+    "updated": "At 4:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -235,11 +235,11 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 14,
+    "wait": 19,
     "fast_wait": null,
     "lanes": "4",
     "status": "delay",
-    "updated": "At 3:37 pm EST",
+    "updated": "At 3:47 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -265,7 +265,7 @@
      16,
      13,
      16,
-     25,
+     24,
      19,
      23,
      7,
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 3:37 pm EST",
+    "updated": "At 3:47 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -340,7 +340,7 @@
      5,
      6,
      10,
-     21,
+     20,
      17,
      6,
      0,
@@ -415,7 +415,7 @@
      4,
      3,
      2,
-     5,
+     4,
      5,
      5,
      4,
@@ -764,7 +764,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 2:00 pm EST",
+    "updated": "At 3:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -816,7 +816,7 @@
      3,
      2,
      5,
-     15,
+     14,
      17,
      16,
      4,
@@ -845,7 +845,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-06 15:15 EST"
+    "updated": "2026-12-06 15:48 EST"
    },
    "usual": {
     "south": [
@@ -914,7 +914,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 3:00 pm EST",
+    "updated": "At 4:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "15:42:45",
+    "updated": "15:52:46",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1233,7 +1233,7 @@
      25,
      26,
      16,
-     23,
+     21,
      7,
      4,
      11,
@@ -1308,7 +1308,7 @@
      4,
      0,
      1,
-     0,
+     1,
      0,
      2,
      1,
@@ -1472,8 +1472,8 @@
    },
    {
     "name": "Lynden",
-    "wait": 0,
-    "status": "no delay"
+    "wait": 10,
+    "status": "delay"
    },
    {
     "name": "Madawaska",
