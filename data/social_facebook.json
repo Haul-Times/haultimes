@@ -9723,7 +9723,8 @@
   "1e24db3394": "posted|importance 55 (threshold 55), Industry, trade publication; waited 630 min in queue",
   "b5cb8cf8d3": "posted|importance 62 (threshold 55), Drivers & Jobs, local/other outlet; waited 309 min in queue",
   "c5cb0cbba9": "skipped|importance 50 is below this platform's threshold (55)",
-  "eac30dd8a8": "posted|importance 55 (threshold 55), Cross-Border, trade publication; waited 39 min in queue"
+  "eac30dd8a8": "posted|importance 55 (threshold 55), Cross-Border, trade publication; waited 39 min in queue",
+  "1572b3b95f": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
   {
@@ -19462,6 +19463,13 @@
    "title": "Borderlands Mexico: Breaking the border’s ‘digital wall’ could transform trucking gateways",
    "action": "posted",
    "reason": "importance 55 (threshold 55), Cross-Border, trade publication; waited 39 min in queue"
+  },
+  {
+   "at": "2026-12-06T13:31:38.909952+00:00",
+   "story_id": "1572b3b95f",
+   "title": "Mitsubishi Forklift Trucks Renamed Logisnext Forklifts",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
   }
  ],
  "visibility": {
