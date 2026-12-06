@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T22:51:06.448800+00:00",
- "hour_now": 17,
+ "updated": "2026-12-06T23:01:04.542709+00:00",
+ "hour_now": 18,
  "have_us": true,
  "have_ca": true,
  "crossings": [
@@ -18,9 +18,9 @@
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 5,
-    "status": "5 minutes",
-    "updated": "2026-12-06 16:29 EST"
+    "wait": 0,
+    "status": "No Delay",
+    "updated": "2026-12-06 17:45 EST"
    },
    "usual": {
     "south": [
@@ -42,7 +42,7 @@
      4,
      8,
      6,
-     6,
+     5,
      3,
      2,
      1,
@@ -143,7 +143,7 @@
      5,
      6,
      5,
-     0,
+     1,
      0,
      0,
      0,
@@ -152,7 +152,7 @@
     ]
    },
    "best_south": "Usually fastest around 12 AM",
-   "best_north": "Usually fastest around 6 PM"
+   "best_north": "Usually fastest around 7 PM"
   },
   {
    "id": "sault",
@@ -235,11 +235,11 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 18,
+    "wait": 23,
     "fast_wait": null,
     "lanes": "4",
     "status": "delay",
-    "updated": "At 5:37 pm EST",
+    "updated": "At 5:47 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 5:37 pm EST",
+    "updated": "At 5:47 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -417,7 +417,7 @@
      2,
      3,
      3,
-     5,
+     4,
      4,
      3,
      4,
@@ -818,7 +818,7 @@
      5,
      10,
      12,
-     16,
+     15,
      4,
      0,
      0,
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "17:42:54",
+    "updated": "17:57:55",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1092,7 +1092,7 @@
      28,
      34,
      34,
-     19,
+     20,
      15,
      12,
      16,
@@ -1207,7 +1207,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 3:00 pm MST",
+    "updated": "At 4:00 pm MST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1235,7 +1235,7 @@
      16,
      16,
      5,
-     4,
+     3,
      11,
      5,
      3,
@@ -1336,7 +1336,7 @@
      8,
      14,
      11,
-     6,
+     7,
      11,
      17,
      6,
