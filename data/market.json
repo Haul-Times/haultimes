@@ -848,7 +848,7 @@
     ]
    }
   ],
-  "retrieved_at": "2026-12-06T10:01:32.546879+00:00",
+  "retrieved_at": "2026-12-06T16:01:34.793333+00:00",
   "history": {
    "2026-11-03": {
     "NORTH, CENTRAL AND SOUTH FLORIDA|OKRA, TOMATOES, CHERRY TOMATOES, GRAPE TOMATOES, PLUM TOMATOES": {
@@ -1438,7 +1438,7 @@
     }
    }
   },
-  "last_attempt_at": "2026-12-06T10:01:32.546879+00:00",
+  "last_attempt_at": "2026-12-06T16:01:34.793333+00:00",
   "last_error": null,
   "source_url": "https://agtransport.usda.gov/d/acar-e3r8"
  },
@@ -1524,8 +1524,8 @@
    "CA": 7.436
   },
   "units": "US$ per gallon",
-  "retrieved_at": "2026-12-06T10:01:32.546879+00:00",
-  "last_attempt_at": "2026-12-06T10:01:32.546879+00:00",
+  "retrieved_at": "2026-12-06T16:01:34.793333+00:00",
+  "last_attempt_at": "2026-12-06T16:01:34.793333+00:00",
   "last_error": null,
   "source_url": "https://www.eia.gov/petroleum/gasdiesel/",
   "parser": 3,
