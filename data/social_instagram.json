@@ -1,16 +1,5 @@
 {
- "pending": [
-  {
-   "key": "s-eac30dd8a8",
-   "kind": "photo",
-   "media": "ig/s-eac30dd8a8.jpg",
-   "caption": "Borderlands Mexico: Breaking the border’s ‘digital wall’ could transform trucking gateways.\n\nReported by FreightWaves. Full story on haultimes.com (link in bio).\n\n#Trucking #CrossBorder #TruckingNews #HaulTimes",
-   "story_id": "eac30dd8a8",
-   "queued_at": "2026-12-06T12:31:39.643452+00:00",
-   "container": "18124847294286964",
-   "container_at": "2026-12-06T12:41:38.574578+00:00"
-  }
- ],
+ "pending": [],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -113,6 +102,12 @@
    "posted_at": "2026-12-06T12:21:35.878396+00:00",
    "media_id": "18650397004052547",
    "media": "ig/reel-2026-12-06.mp4"
+  },
+  "s-eac30dd8a8": {
+   "kind": "photo",
+   "posted_at": "2026-12-06T12:51:28.324556+00:00",
+   "media_id": "18149138272720913",
+   "media": "ig/s-eac30dd8a8.jpg"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
@@ -261,7 +256,11 @@
   {
    "at": "2026-12-06T12:31:39.643452+00:00",
    "msg": "queued s-eac30dd8a8 (posts once the picture is live)"
+  },
+  {
+   "at": "2026-12-06T12:51:28.324556+00:00",
+   "msg": "posted s-eac30dd8a8"
   }
  ],
- "last_posted_at": "2026-12-06T06:41:30.547435+00:00"
+ "last_posted_at": "2026-12-06T12:51:28.324556+00:00"
 }
