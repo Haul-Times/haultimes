@@ -1,5 +1,13 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "key": "reel-2026-12-06",
+   "kind": "reel",
+   "media": "ig/reel-2026-12-06.mp4",
+   "caption": "Daily Freight Briefing, Dec 6: the key developments for carriers, brokers and shippers.\n\n1. Trucking, logistics and manufacturing companies announce up to 7,656 job cuts across the US (Brasil do Trecho)\n2. Spot and rejection rate separation suggests shipper strategy shift (FreightWaves)\n3. Trump pumps brakes on 35,000 truckers who failed English checks in sweeping crackdown (Fox News)\n\nFull stories and the original reporting: haultimes.com (link in bio)\n\n#Trucking #TruckingNews #FreightNews #HaulTimes",
+   "queued_at": "2026-12-06T12:11:20.849916+00:00"
+  }
+ ],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -232,6 +240,10 @@
   {
    "at": "2026-12-06T06:41:30.547435+00:00",
    "msg": "posted s-b5cb8cf8d3"
+  },
+  {
+   "at": "2026-12-06T12:11:20.849916+00:00",
+   "msg": "queued today's Reel"
   }
  ],
  "last_posted_at": "2026-12-06T06:41:30.547435+00:00"

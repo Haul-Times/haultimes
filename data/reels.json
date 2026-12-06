@@ -1,5 +1,5 @@
 {
- "last_date": "2026-12-04",
+ "last_date": "2026-12-06",
  "posted": [
   {
    "at": "2026-12-04T12:01:35.941494+00:00",
@@ -8,6 +8,15 @@
     "884d0139ba",
     "a792aa90d4",
     "51c757d19b"
+   ]
+  },
+  {
+   "at": "2026-12-06T12:11:20.849916+00:00",
+   "video_id": "1717023656488749",
+   "stories": [
+    "b5cb8cf8d3",
+    "1e24db3394",
+    "4ca01870a8"
    ]
   }
  ],
@@ -19,6 +28,10 @@
   {
    "at": "2026-12-05T12:01:37.372884+00:00",
    "msg": "Facebook asked us to wait: Facebook error 368: We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More"
+  },
+  {
+   "at": "2026-12-06T12:11:20.849916+00:00",
+   "msg": "posted Reel 1717023656488749"
   }
  ],
  "backoff_until": "2026-12-06T12:01:50.041134+00:00"
