@@ -7772,7 +7772,7 @@
    "source": "Fox News",
    "dest": "https://haultimes.com/story/trump-pumps-brakes-on-35-000-truckers-who-failed-english-checks-in-swe-4ca01870a8/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=4ca01870a8",
    "caption": "Trump pumps brakes on 35,000 truckers who failed English checks in sweeping crackdown.\n\nReported by Fox News. The link has the details and the original article.\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-05T19:32:01.785511+00:00",
    "published": "2026-12-05T19:21:02+00:00",
    "score": 57,
@@ -9647,7 +9647,7 @@
   "b94aa9a76b": "expired|stale before a slot opened (published 12h ago)",
   "f3ac548d38": "skipped|importance 45 is below this platform's threshold (55)",
   "8ca48e8e55": "skipped|minor item (incident) or low-quality source",
-  "4ca01870a8": "queued|importance 57 (threshold 55), Regulations, local/other outlet",
+  "4ca01870a8": "expired|stale before a slot opened (published 12h ago)",
   "2124250f57": "skipped|minor item (incident) or low-quality source",
   "0ab61b3326": "skipped|minor item (incident) or low-quality source",
   "1e24db3394": "queued|importance 55 (threshold 55), Industry, trade publication",
@@ -19348,6 +19348,13 @@
    "title": "Trucking, logistics and manufacturing companies announce up to 7,656 job cuts across the US",
    "action": "queued",
    "reason": "importance 62 (threshold 55), Drivers & Jobs, local/other outlet"
+  },
+  {
+   "at": "2026-12-06T07:21:40.225816+00:00",
+   "story_id": "4ca01870a8",
+   "title": "Trump pumps brakes on 35,000 truckers who failed English checks in sweeping crackdown",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
   }
  ],
  "visibility": {
