@@ -235,43 +235,17 @@
   "sum_status": "withheld",
   "source_fp": "6449c0bd7c7a7f2e",
   "source_scope": "full_article",
-  "sum_at": "2026-12-06T00:01:03.474857+00:00",
-  "sum_version": 2,
+  "sum_at": "2026-12-06T00:11:11.477635+00:00",
+  "sum_version": 3,
   "sum_model": "claude-haiku-5-5",
-  "sum_evidence": [
-   {
-    "sentence": "1",
-    "quote": "who failed English proficiency checks"
-   },
-   {
-    "sentence": "2",
-    "quote": "more than 31,000 commercial driver's licenses"
-   },
-   {
-    "sentence": "3",
-    "quote": "That is a long-standing rule."
-   },
-   {
-    "sentence": "4",
-    "quote": "ordered more than 110 trucking schools shut out of the federal training registry"
-   },
-   {
-    "sentence": "5",
-    "quote": "improperly issuing commercial driver's licenses to foreign drivers"
-   },
-   {
-    "sentence": "6",
-    "quote": "improperly withheld $73.5 million in highway funding from New York"
-   }
-  ],
+  "sum_evidence": [],
   "sum_problems": [
-   "name 'Federal Motor Carrier Safety Administration Administrator Derek Barrs' is not in the source",
-   "name 'November Second Circuit' is not in the source",
-   "copies a 12-word run from the source: 'that the transportation department improperly withheld $73.5 million i'"
+   "your answer could not be read as complete JSON (max_tokens: {\n  \"relevant\": true,\n  \"na_connection\": \"\",\n  \"); answer with the JSON object only, keep evidence quotes short"
   ],
-  "ai_importance": 78,
+  "ai_importance": 57,
   "sum_v4": true,
-  "ai_category": "drivers"
+  "ai_category": "drivers",
+  "sum_v3": true
  },
  {
   "id": "1978355745",
@@ -5876,6 +5850,33 @@
   "source_note": "paywalled: excerpt only · 23 words",
   "sum_done": true,
   "sum_status": "excerpt too short to summarize"
+ },
+ {
+  "id": "04ab2388e7",
+  "slug": "mullen-group-sets-2-5-billion-revenue-target-04ab2388e7",
+  "title": "Mullen Group Sets $2.5 Billion Revenue Target",
+  "orig_title": "Mullen Group Sets $2.5 Billion Revenue Target",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 51,
+  "source": "Wisevoter",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOE5uanY1aXJweEJmYmFwbWRmajdFS0JHaGQyX2xfVTJkMkRfQzhQMTNrdTVwUlZNTmNxX3Bld3ZKbDdOdFRTOHRGM1lLRGQ5YmhORG52ZjBJU2wtUW1CTmNkTmxtamhSVHZQNG1yZmp2aXBNaGduQ0VLNTFnQldUZjFTZHltcWF2U2ln?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOE5uanY1aXJweEJmYmFwbWRmajdFS0JHaGQyX2xfVTJkMkRfQzhQMTNrdTVwUlZNTmNxX3Bld3ZKbDdOdFRTOHRGM1lLRGQ5YmhORG52ZjBJU2wtUW1CTmNkTmxtamhSVHZQNG1yZmp2aXBNaGduQ0VLNTFnQldUZjFTZHltcWF2U2ln",
+  "snippet": "Mullen Group Sets $2.5 Billion Revenue Target Wisevoter",
+  "published": "2026-12-04T15:44:00+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-06T00:11:11.477635+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "ok",
+  "reasons": [],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": false
  },
  {
   "id": "2bd26653ff",
@@ -37138,35 +37139,6 @@
   "sum_status": "excerpt too short to summarize"
  },
  {
-  "id": "5710cf5fca",
-  "slug": "runaway-tires-raise-safety-concerns-as-drivers-switch-to-winter-tires-5710cf5fca",
-  "title": "Runaway tires raise safety concerns as drivers switch to winter tires",
-  "orig_title": "Runaway tires raise safety concerns as drivers switch to winter tires",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "CTV News",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTVduV2QyUUM0U25WUU83WC1DSG9OMlNXSEp4bVVnV0FUanhWV1d5ODlmTzJ4LU1JOHVyZ3BjYkF6eWhmTmdiS2w5YWlSdWRUc1JiLXVXSXlPdElyTlN3TVk2TngzQzk0b2ZBWVYyQTBhRjBHYWFtQUFadTl0ejVHcExKN0JuTVlvanNKVEF1X0JMa1RfUmlwNTZBZmZ0N1M0QUVmVGE2U0U1TXFU?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTVduV2QyUUM0U25WUU83WC1DSG9OMlNXSEp4bVVnV0FUanhWV1d5ODlmTzJ4LU1JOHVyZ3BjYkF6eWhmTmdiS2w5YWlSdWRUc1JiLXVXSXlPdElyTlN3TVk2TngzQzk0b2ZBWVYyQTBhRjBHYWFtQUFadTl0ejVHcExKN0JuTVlvanNKVEF1X0JMa1RfUmlwNTZBZmZ0N1M0QUVmVGE2U0U1TXFU",
-  "snippet": "Runaway tires raise safety concerns as drivers switch to winter tires CTV News",
-  "published": "2026-12-02T00:07:00+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-02T00:11:05.446426+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
- },
- {
   "id": "c9d6b5e047",
   "slug": "u-s-tariffs-force-b-c-plywood-mill-to-cut-shifts-halt-american-sales-c9d6b5e047",
   "title": "U.S. tariffs force B.C. plywood mill to cut shifts, halt American sales",
@@ -41418,50 +41390,6 @@
   "sum_problems": [],
   "ai_category": "fuel",
   "ai_importance": 55
- },
- {
-  "id": "13a72f0d64",
-  "slug": "magodo-landlords-accuse-estate-residents-of-assaulting-truck-drivers-13a72f0d64",
-  "title": "Magodo: Landlords Accuse Estate Residents Of Assaulting Truck Drivers",
-  "orig_title": "Magodo: Landlords Accuse Estate Residents Of Assaulting Truck Drivers",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "Other",
-  "importance": 45,
-  "source": "New National Star",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX0lYenp1eFp3UXNVSEJxOXR5T2dtckxHZU50MVVGR0ljOU40R3lXaXdMZDV0dnlNOHFGLVZfajBpeENKZmdTQVp1WThCWlFoeldXTklGWmt4RkdUNG41Z05jYVVUR1lTc3V5UlB1Sm1nVU4wNTVXSlJKU09Hc2tuU2ZXckFCX1d6ZlpPWmVWSWNHcXZ1cDdvRmtpTnd1UQ?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX0lYenp1eFp3UXNVSEJxOXR5T2dtckxHZU50MVVGR0ljOU40R3lXaXdMZDV0dnlNOHFGLVZfajBpeENKZmdTQVp1WThCWlFoeldXTklGWmt4RkdUNG41Z05jYVVUR1lTc3V5UlB1Sm1nVU4wNTVXSlJKU09Hc2tuU2ZXckFCX1d6ZlpPWmVWSWNHcXZ1cDdvRmtpTnd1UQ",
-  "snippet": "Magodo: Landlords Accuse Estate Residents Of Assaulting Truck Drivers New National Star",
-  "published": "2026-12-01T04:25:56+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-02T00:11:05.446426+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "Claude judged it off-topic"
-  ],
-  "labels": [],
-  "kind": "news",
-  "sum_pending": false,
-  "sum_tries": 1,
-  "pub_url": "https://newnationalstar.com/magodo-landlords-accuse-estate-residents-of-assaulting-truck-drivers/",
-  "source_note": "ok · 454 words",
-  "sum_done": true,
-  "sum_status": "irrelevant",
-  "source_fp": "e944cd32a2a99436",
-  "source_scope": "full_article",
-  "sum_at": "2026-12-02T00:11:05.446426+00:00",
-  "sum_version": 1,
-  "sum_model": "claude-haiku-5-5",
-  "sum_evidence": [],
-  "sum_problems": [],
-  "ai_category": "other",
-  "ai_importance": 3,
-  "ai_relevant": false
  },
  {
   "id": "a9ef92e6c6",
