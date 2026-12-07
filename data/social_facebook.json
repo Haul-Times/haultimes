@@ -10635,7 +10635,8 @@
   "62a134133b": "skipped|importance 45 is below this platform's threshold (55)",
   "5baeb2fa24": "skipped|minor item (incident) or low-quality source",
   "e535cf1d8c": "queued|importance 55 (threshold 55), Regulations, trade publication",
-  "b93c9bb409": "skipped|minor item (news) or low-quality source"
+  "b93c9bb409": "skipped|minor item (news) or low-quality source",
+  "22ba0450a6": "skipped|minor item (news) or low-quality source"
  },
  "decisions": [
   {
@@ -20834,6 +20835,13 @@
    "at": "2026-12-07T22:21:32.469684+00:00",
    "story_id": "b93c9bb409",
    "title": "Love’s opens Missouri location off I-70 with 100 truck parking spots",
+   "action": "skipped",
+   "reason": "minor item (news) or low-quality source"
+  },
+  {
+   "at": "2026-12-07T23:11:39.009934+00:00",
+   "story_id": "22ba0450a6",
+   "title": "The White House Says 35,000 Truckers Failed English Checks: What Happened Next?",
    "action": "skipped",
    "reason": "minor item (news) or low-quality source"
   }
