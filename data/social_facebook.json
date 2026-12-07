@@ -10425,7 +10425,8 @@
   "157e048b86": "skipped|importance 45 is below this platform's threshold (55)",
   "03278bd236": "queued|importance 67 (threshold 55), Cross-Border, trade publication",
   "5e77fa567d": "skipped|minor item (news) or low-quality source",
-  "b3ae007067": "skipped|minor item (news) or low-quality source"
+  "b3ae007067": "skipped|minor item (news) or low-quality source",
+  "c4bd792e18": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
   {
@@ -20528,6 +20529,13 @@
    "title": "Watch this unhooked trailer park itself on the shoulder after cutting off a trucker",
    "action": "skipped",
    "reason": "minor item (news) or low-quality source"
+  },
+  {
+   "at": "2026-12-07T19:51:44.554566+00:00",
+   "story_id": "c4bd792e18",
+   "title": "Trump Pulls 35,000 Truck Drivers Over Failed English Tests",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
   }
  ],
  "visibility": {

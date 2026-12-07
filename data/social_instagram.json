@@ -1,16 +1,5 @@
 {
- "pending": [
-  {
-   "key": "s-3ed5d75d36",
-   "kind": "photo",
-   "media": "ig/s-3ed5d75d36.jpg",
-   "caption": "US diesel prices fall below $5.50 a gallon.\n\nReported by Transport Topics. Full story on haultimes.com (link in bio).\n\n#Trucking #Diesel #TruckingNews #HaulTimes",
-   "story_id": "3ed5d75d36",
-   "queued_at": "2026-12-07T19:34:36.620092+00:00",
-   "container": "18125000927286964",
-   "container_at": "2026-12-07T19:41:37.464107+00:00"
-  }
- ],
+ "pending": [],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -165,6 +154,12 @@
    "posted_at": "2026-12-07T18:01:27.466337+00:00",
    "media_id": "17915114454604397",
    "media": "ig/s-0be3b93eda.jpg"
+  },
+  "s-3ed5d75d36": {
+   "kind": "photo",
+   "posted_at": "2026-12-07T19:51:44.744009+00:00",
+   "media_id": "18129395140938347",
+   "media": "ig/s-3ed5d75d36.jpg"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
@@ -385,7 +380,11 @@
   {
    "at": "2026-12-07T19:34:36.620092+00:00",
    "msg": "queued s-3ed5d75d36 (posts once the picture is live)"
+  },
+  {
+   "at": "2026-12-07T19:51:44.744009+00:00",
+   "msg": "posted s-3ed5d75d36"
   }
  ],
- "last_posted_at": "2026-12-07T18:01:27.466337+00:00"
+ "last_posted_at": "2026-12-07T19:51:44.744009+00:00"
 }
