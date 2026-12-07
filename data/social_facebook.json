@@ -7905,6 +7905,34 @@
     "created": "2026-12-06T13:11:30+0000",
     "at": "2026-12-06T13:21:32.016775+00:00"
    }
+  },
+  "71f0ec4cd4": {
+   "story_id": "71f0ec4cd4",
+   "title": "Latest Globe & Mail Report Underscores Urgent Need to Close ‘Chameleon Carrier’ Loopholes: CTA",
+   "url_key": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZXJVQWlJWjI5Nm5nZU9BYnpmWk42aFFIN0VJVWtRNG1COVFkU2pVQWlrSUU0NHotUDRHbDNlQV9ZMURZNmVEX0FmLVdKUWdoMXVBMl9WUG45NXRsdnNWN2FNR2c2NlNScVRIejZiQzBmV0RNWG9rTkpfdjVzeXpOYUtZRWJuODl1c2VZS3V0WmVUMHRpZ2hDMjdGOHpibmc1SHZORzFtU3U5TGxYTENz",
+   "category": "other",
+   "source": "Ontario Trucking Association",
+   "dest": "https://haultimes.com/story/latest-globe-mail-report-underscores-urgent-need-to-close-chameleon-ca-71f0ec4cd4/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=71f0ec4cd4",
+   "caption": "Latest Globe & Mail Report Underscores Urgent Need to Close ‘Chameleon Carrier’ Loopholes: CTA.\n\nReported by Ontario Trucking Association. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-07T01:41:50.065583+00:00",
+   "published": "2026-12-06T17:58:38+00:00",
+   "score": 61,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Latest Globe & Mail Report Underscores Urgent Need to Close ‘Chameleon Carrier’ Loopholes: CTA | HaulTimes",
+    "og:description": "Reported by Ontario Trucking Association. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/dd79db732c.png",
+    "og:url": "https://haultimes.com/story/latest-globe-mail-report-underscores-urgent-need-to-close-chameleon-ca-71f0ec4cd4/"
+   },
+   "reason": "importance 61 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -9730,7 +9758,8 @@
   "eac30dd8a8": "posted|importance 55 (threshold 55), Cross-Border, trade publication; waited 39 min in queue",
   "1572b3b95f": "skipped|importance 45 is below this platform's threshold (55)",
   "0ffa8d70be": "skipped|minor item (incident) or low-quality source",
-  "4d23d01a51": "skipped|minor item (news) or low-quality source"
+  "4d23d01a51": "skipped|minor item (news) or low-quality source",
+  "71f0ec4cd4": "queued|importance 61 (threshold 55), Industry, trade publication"
  },
  "decisions": [
   {
@@ -19490,6 +19519,13 @@
    "title": "Florida Truckers Swear These 7 24-Hour Diners Serve The Best Breakfast After Midnight",
    "action": "skipped",
    "reason": "minor item (news) or low-quality source"
+  },
+  {
+   "at": "2026-12-07T01:41:50.065583+00:00",
+   "story_id": "71f0ec4cd4",
+   "title": "Latest Globe & Mail Report Underscores Urgent Need to Close ‘Chameleon Carrier’ Loopholes: CTA",
+   "action": "queued",
+   "reason": "importance 61 (threshold 55), Industry, trade publication"
   }
  ],
  "visibility": {

@@ -433,6 +433,62 @@
   "sum_pending": false
  },
  {
+  "id": "71f0ec4cd4",
+  "slug": "latest-globe-mail-report-underscores-urgent-need-to-close-chameleon-ca-71f0ec4cd4",
+  "title": "Latest Globe & Mail Report Underscores Urgent Need to Close ‘Chameleon Carrier’ Loopholes: CTA",
+  "orig_title": "Latest Globe & Mail Report Underscores Urgent Need to Close ‘Chameleon Carrier’ Loopholes: CTA",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "Canada",
+  "importance": 61,
+  "source": "Ontario Trucking Association",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZXJVQWlJWjI5Nm5nZU9BYnpmWk42aFFIN0VJVWtRNG1COVFkU2pVQWlrSUU0NHotUDRHbDNlQV9ZMURZNmVEX0FmLVdKUWdoMXVBMl9WUG45NXRsdnNWN2FNR2c2NlNScVRIejZiQzBmV0RNWG9rTkpfdjVzeXpOYUtZRWJuODl1c2VZS3V0WmVUMHRpZ2hDMjdGOHpibmc1SHZORzFtU3U5TGxYTENz?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZXJVQWlJWjI5Nm5nZU9BYnpmWk42aFFIN0VJVWtRNG1COVFkU2pVQWlrSUU0NHotUDRHbDNlQV9ZMURZNmVEX0FmLVdKUWdoMXVBMl9WUG45NXRsdnNWN2FNR2c2NlNScVRIejZiQzBmV0RNWG9rTkpfdjVzeXpOYUtZRWJuODl1c2VZS3V0WmVUMHRpZ2hDMjdGOHpibmc1SHZORzFtU3U5TGxYTENz",
+  "snippet": "Latest Globe & Mail Report Underscores Urgent Need to Close ‘Chameleon Carrier’ Loopholes: CTA Ontario Trucking Association",
+  "published": "2026-12-06T17:58:38+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-07T01:41:04.356756+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "ok",
+  "reasons": [],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": false,
+  "sum_tries": 1,
+  "pub_url": "https://ontruck.org/latest-globe-mail-report-underscores-urgent-need-to-close-chameleon-carrier-loopholes-cta/",
+  "source_note": "ok · 736 words",
+  "sum_done": true,
+  "sum_status": "withheld",
+  "source_fp": "d084efd1ca1bb0d7",
+  "source_scope": "full_article",
+  "sum_at": "2026-12-07T01:41:04.356756+00:00",
+  "sum_version": 1,
+  "sum_model": "claude-haiku-5-5",
+  "sum_evidence": [
+   {
+    "sentence": "1",
+    "quote": "proactive coordinated federal and provincial enforcement"
+   },
+   {
+    "sentence": "2",
+    "quote": "nine federal labour payment orders from Employment and Social Development Canada"
+   },
+   {
+    "sentence": "3",
+    "quote": "modernize the Carrier Data Exchange with a real-time API framework"
+   }
+  ],
+  "sum_problems": [
+   "copies a 12-word run from the source: 'calling for proactive coordinated federal and provincial enforcement a'"
+  ],
+  "ai_category": "regs",
+  "ai_importance": 60
+ },
+ {
   "id": "e54fb18d82",
   "slug": "toronto-water-safety-advisory-issued-with-heavy-rain-forecast-e54fb18d82",
   "title": "Toronto water safety advisory issued with heavy rain forecast",
