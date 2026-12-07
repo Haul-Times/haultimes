@@ -1,16 +1,5 @@
 {
- "pending": [
-  {
-   "key": "s-cebd0f3c40",
-   "kind": "photo",
-   "media": "ig/s-cebd0f3c40.jpg",
-   "caption": "Top 250 Carriers Show 8% Driver Drop in 2026.\n\nReported by Wisevoter. Full story on haultimes.com (link in bio).\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
-   "story_id": "cebd0f3c40",
-   "queued_at": "2026-12-07T09:31:24.166974+00:00",
-   "container": "18124947209286964",
-   "container_at": "2026-12-07T09:41:39.386152+00:00"
-  }
- ],
+ "pending": [],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -131,6 +120,12 @@
    "posted_at": "2026-12-07T08:01:23.727646+00:00",
    "media_id": "18135810010698416",
    "media": "ig/s-eeed58e1d5.jpg"
+  },
+  "s-cebd0f3c40": {
+   "kind": "photo",
+   "posted_at": "2026-12-07T09:51:31.211153+00:00",
+   "media_id": "17970080777983809",
+   "media": "ig/s-cebd0f3c40.jpg"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
@@ -303,7 +298,11 @@
   {
    "at": "2026-12-07T09:31:24.166974+00:00",
    "msg": "queued s-cebd0f3c40 (posts once the picture is live)"
+  },
+  {
+   "at": "2026-12-07T09:51:31.211153+00:00",
+   "msg": "posted s-cebd0f3c40"
   }
  ],
- "last_posted_at": "2026-12-07T08:01:23.727646+00:00"
+ "last_posted_at": "2026-12-07T09:51:31.211153+00:00"
 }
