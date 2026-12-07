@@ -8210,12 +8210,40 @@
    "preview": {},
    "house": "promo",
    "reason": "HaulTimes update: promo"
+  },
+  "4e2823346b": {
+   "story_id": "4e2823346b",
+   "title": "U.S. sidelines 35,000 drivers, cancels 31,000 commercial licenses in trucking crackdown",
+   "url_key": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUC1IUVNQUUt4LUtzNUxFdHlfVHd1bm5jNlJjRFNzcFl0NDkwYjFuRUxjSnJLVG9vcDU5SzJFdXNWc3ByVmJYVEVnWjFfajdsd0c3QzVCVmpaamtVWGZxRHRJbTh0ZFRLejJLS2JTOFM3MF9tV3NxemlMTEI0ZmtteFpRenF6QmxFc0pmLXdVeWZ5ZndnaUFJZWxLY2U0eU1haXdJYzk2VEVBRkZCTERXYmtzVDJLT2JzVDRxNHZYUUVmdHdRaUdEbzFmcU4tVmpkNFFz",
+   "category": "regs",
+   "source": "Truck News",
+   "dest": "https://haultimes.com/story/u-s-sidelines-35-000-drivers-cancels-31-000-commercial-licenses-in-tru-4e2823346b/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=4e2823346b",
+   "caption": "U.S. sidelines 35,000 drivers, cancels 31,000 commercial licenses in trucking crackdown.\n\nReported by Truck News. The link has the details and the original article.\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-07T15:51:41.196117+00:00",
+   "published": "2026-12-07T15:41:27+00:00",
+   "score": 72,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "U.S. sidelines 35,000 drivers, cancels 31,000 commercial licenses in trucking crackdown | HaulTimes",
+    "og:description": "Reported by Truck News. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/62a33267b1.png",
+    "og:url": "https://haultimes.com/story/u-s-sidelines-35-000-drivers-cancels-31-000-commercial-licenses-in-tru-4e2823346b/"
+   },
+   "reason": "importance 72 (threshold 55), Regulations, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
  "account": {
   "name": "HaulTimes",
-  "checked_at": "2026-12-06T15:51:39.414231+00:00",
+  "checked_at": "2026-12-07T15:51:41.196117+00:00",
   "checked_fp": "45e47322b1f3"
  },
  "log": [
@@ -8918,6 +8946,10 @@
   {
    "at": "2026-12-07T15:21:51.466313+00:00",
    "msg": "posted 4bff3f21f5"
+  },
+  {
+   "at": "2026-12-07T15:51:41.196117+00:00",
+   "msg": "credentials OK: connected to HaulTimes"
   }
  ],
  "decided": {
@@ -10077,7 +10109,9 @@
   "227d6bb311": "skipped|importance 45 is below this platform's threshold (55)",
   "3ed5d75d36": "queued|importance 72 (threshold 55), Fuel, trade publication",
   "68b08787e4": "skipped|minor item (announcement) or low-quality source",
-  "promo-20261207": "queued|HaulTimes update"
+  "promo-20261207": "queued|HaulTimes update",
+  "4e2823346b": "queued|importance 72 (threshold 55), Regulations, trade publication",
+  "0a497b8d9f": "skipped|minor item (announcement) or low-quality source"
  },
  "decisions": [
   {
@@ -20005,6 +20039,20 @@
    "title": "Freight Market reminder",
    "action": "queued",
    "reason": "HaulTimes update: promo"
+  },
+  {
+   "at": "2026-12-07T15:51:41.196117+00:00",
+   "story_id": "4e2823346b",
+   "title": "U.S. sidelines 35,000 drivers, cancels 31,000 commercial licenses in trucking crackdown",
+   "action": "queued",
+   "reason": "importance 72 (threshold 55), Regulations, trade publication"
+  },
+  {
+   "at": "2026-12-07T15:51:41.196117+00:00",
+   "story_id": "0a497b8d9f",
+   "title": "Kenworth adds optional extended warranty for certified used trucks",
+   "action": "skipped",
+   "reason": "minor item (announcement) or low-quality source"
   }
  ],
  "visibility": {
