@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T14:21:15.777101+00:00",
+ "updated": "2026-12-07T14:31:05.659694+00:00",
  "hour_now": 9,
  "have_us": true,
  "have_ca": true,
@@ -20,7 +20,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-07 07:15 EST"
+    "updated": "2026-12-07 09:15 EST"
    },
    "usual": {
     "south": [
@@ -170,7 +170,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-07 07:22 EST"
+    "updated": "2026-12-07 09:15 EST"
    },
    "usual": {
     "south": [
@@ -239,13 +239,13 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 9:07 am EST",
+    "updated": "At 9:17 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 1,
-    "status": "1 minute",
-    "updated": "2026-12-07 09:00 EST"
+    "wait": 11,
+    "status": "11 minutes",
+    "updated": "2026-12-07 09:20 EST"
    },
    "usual": {
     "south": [
@@ -310,17 +310,17 @@
    "ports": "Lewiston, NY ↔ Queenston, ON",
    "region": "on-ny",
    "south": {
-    "wait": 27,
+    "wait": 22,
     "fast_wait": null,
     "lanes": "2",
     "status": "delay",
-    "updated": "At 9:07 am EST",
+    "updated": "At 9:17 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 2,
-    "status": "2 minutes",
-    "updated": "2026-12-07 09:00 EST"
+    "wait": 1,
+    "status": "1 minute",
+    "updated": "2026-12-07 09:20 EST"
    },
    "usual": {
     "south": [
@@ -333,7 +333,7 @@
      0,
      3,
      9,
-     4,
+     5,
      0,
      0,
      1,
@@ -389,13 +389,13 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "09:14:31",
+    "updated": "09:24:32",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-07 07:15 EST"
+    "updated": "2026-12-07 09:15 EST"
    },
    "usual": {
     "south": [
@@ -620,7 +620,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-07 07:33 CDT"
+    "updated": "2026-12-07 09:15 CDT"
    },
    "usual": {
     "south": [
@@ -764,7 +764,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "09:14:31",
+    "updated": "09:24:32",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -845,7 +845,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-07 07:21 EST"
+    "updated": "2026-12-07 09:15 EST"
    },
    "usual": {
     "south": [
@@ -920,7 +920,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-07 09:15 AST"
+    "updated": "2026-12-07 10:23 AST"
    },
    "usual": {
     "south": [
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "09:14:31",
+    "updated": "09:24:32",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1138,7 +1138,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-07 06:40 CST"
+    "updated": "2026-12-07 08:15 CST"
    },
    "usual": {
     "south": [
@@ -1288,7 +1288,7 @@
    "north": {
     "wait": 5,
     "status": "5 minutes",
-    "updated": "2026-12-07 07:00 PDT"
+    "updated": "2026-12-07 07:20 PDT"
    },
    "usual": {
     "south": [
@@ -1301,7 +1301,7 @@
      11,
      25,
      35,
-     31,
+     33,
      27,
      18,
      12,
@@ -1363,7 +1363,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-07 07:00 PDT"
+    "updated": "2026-12-07 07:20 PDT"
    },
    "usual": {
     "south": [
