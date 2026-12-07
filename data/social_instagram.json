@@ -1,5 +1,14 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "key": "s-cebd0f3c40",
+   "kind": "photo",
+   "media": "ig/s-cebd0f3c40.jpg",
+   "caption": "Top 250 Carriers Show 8% Driver Drop in 2026.\n\nReported by Wisevoter. Full story on haultimes.com (link in bio).\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
+   "story_id": "cebd0f3c40",
+   "queued_at": "2026-12-07T09:31:24.166974+00:00"
+  }
+ ],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -288,6 +297,10 @@
   {
    "at": "2026-12-07T08:01:23.727646+00:00",
    "msg": "posted s-eeed58e1d5"
+  },
+  {
+   "at": "2026-12-07T09:31:24.166974+00:00",
+   "msg": "queued s-cebd0f3c40 (posts once the picture is live)"
   }
  ],
  "last_posted_at": "2026-12-07T08:01:23.727646+00:00"
