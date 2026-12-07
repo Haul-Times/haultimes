@@ -8095,6 +8095,34 @@
     "created": "2026-12-07T14:21:44+0000",
     "at": "2026-12-07T14:31:33.623970+00:00"
    }
+  },
+  "4bff3f21f5": {
+   "story_id": "4bff3f21f5",
+   "title": "Carrier vetting importance surges; one broker discloses its guidelines",
+   "url_key": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONTJCOVNFNUFXWXUzYnZsQmo4YWN3bVNZcTdqSGgwOUtkVE1XTzlsM1dRQS1SNWtsZ1FpZWFrZDVVUjJmbW1zWFhpa0p5ckFoeEJLQW5XU2ZSOFBnSXMyMWxxWFlfVEp6cloyOEN0eHBLMXhlY2hWeHMtbDB4cHdoUW1RVThrbEJBeTFHNXZ3d0dQMzV6MUJrdUJ3bjRfc3hWSXBDbEpB",
+   "category": "other",
+   "source": "FreightWaves",
+   "dest": "https://haultimes.com/story/carrier-vetting-importance-surges-one-broker-discloses-its-guidelines-4bff3f21f5/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=4bff3f21f5",
+   "caption": "Carrier vetting importance surges; one broker discloses its guidelines.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #Freight #FreightBrokers #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-07T15:11:40.036019+00:00",
+   "published": "2026-12-07T14:58:31+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Carrier vetting importance surges; one broker discloses its guidelines | HaulTimes",
+    "og:description": "Reported by FreightWaves. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/carrier-vetting-importance-surges-one-broker-discloses-its-guidelines-4bff3f21f5/"
+   },
+   "reason": "importance 55 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -9950,7 +9978,8 @@
   "aa412849ed": "skipped|importance 45 is below this platform's threshold (55)",
   "f88a7cdf7d": "skipped|importance 51 is below this platform's threshold (55)",
   "9235764460": "skipped|importance 45 is below this platform's threshold (55)",
-  "3cf6078ab8": "posted|importance 55 (threshold 55), Industry, trade publication; waited 10 min in queue"
+  "3cf6078ab8": "posted|importance 55 (threshold 55), Industry, trade publication; waited 10 min in queue",
+  "4bff3f21f5": "queued|importance 55 (threshold 55), Industry, trade publication"
  },
  "decisions": [
   {
@@ -19815,6 +19844,13 @@
    "title": "Catch It in the Shop, Not on the Shoulder: Winter Truck Checklists",
    "action": "posted",
    "reason": "importance 55 (threshold 55), Industry, trade publication; waited 10 min in queue"
+  },
+  {
+   "at": "2026-12-07T15:11:40.036019+00:00",
+   "story_id": "4bff3f21f5",
+   "title": "Carrier vetting importance surges; one broker discloses its guidelines",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Industry, trade publication"
   }
  ],
  "visibility": {
