@@ -8604,6 +8604,34 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "9625b97417": {
+   "story_id": "9625b97417",
+   "title": "ATA says EPA has finalized refrigerant leak repair exemption for road, intermodal units",
+   "url_key": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSVNFNGFMWTNXb1RhMDYzQkZDSU9qWmg4Z2pFanV1REtjc3l5YlQ0YlB3bU1xeWluZ1pjT21BQkhtM3hnYWtiOFdfZVFHN0ZmRWFSNVB5dms0c0VHZ19tc1hKOGRfZ0RzY0RxU3hnbl9QVy14dDJuM01SQkZycHJaTDVBd1hKZkYtdFJaTm9QUzdmZnZzN2NUZzFObDgyX1ExcWsza1NidEY2OW55bkgtZWN1UEhTazZBVFJ2V253YmFmMGFJN2tnOFFibERhc2s",
+   "category": "regs",
+   "source": "Truck News",
+   "dest": "https://haultimes.com/story/ata-says-epa-has-finalized-refrigerant-leak-repair-exemption-for-road-9625b97417/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=9625b97417",
+   "caption": "ATA says EPA has finalized refrigerant leak repair exemption for road, intermodal units.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #Logistics #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-07T21:11:39.456541+00:00",
+   "published": "2026-12-07T20:55:39+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "ATA says EPA has finalized refrigerant leak repair exemption for road, intermodal units | HaulTimes",
+    "og:description": "Reported by Truck News. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/ata-says-epa-has-finalized-refrigerant-leak-repair-exemption-for-road-9625b97417/"
+   },
+   "reason": "importance 55 (threshold 55), Regulations, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -10515,7 +10543,8 @@
   "a35fe8eb5e": "skipped|importance 50 is below this platform's threshold (55)",
   "54712887d8": "queued|importance 65 (threshold 55), Equipment, local/other outlet",
   "4df22cb0f4": "queued|importance 55 (threshold 55), Industry, trade publication",
-  "f0c4e5c74f": "skipped|importance 45 is below this platform's threshold (55)"
+  "f0c4e5c74f": "skipped|importance 45 is below this platform's threshold (55)",
+  "9625b97417": "queued|importance 55 (threshold 55), Regulations, trade publication"
  },
  "decisions": [
   {
@@ -20660,6 +20689,13 @@
    "title": "Truck drivers wait days at Lebombo border post",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-07T21:11:39.456541+00:00",
+   "story_id": "9625b97417",
+   "title": "ATA says EPA has finalized refrigerant leak repair exemption for road, intermodal units",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Regulations, trade publication"
   }
  ],
  "visibility": {

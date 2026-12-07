@@ -1,5 +1,65 @@
 [
  {
+  "id": "c560febca4",
+  "slug": "epa-exempts-some-trus-from-costly-requirements-c560febca4",
+  "title": "EPA exempts some TRUs from costly requirements",
+  "orig_title": "EPA exempts some TRUs from costly requirements",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 30,
+  "source": "Transport Topics",
+  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1qRlgxdXd2ZkFNQ0NTQVp1R0Zld3N5RHNHbDQxdG9IZ0JVOXZrT0pVMDQyeDBTTHdvVUtOVmtycUoybVU2blZvLTVNZ3J4aERaNkx4TjhKbFNMc1Y5MkNBNG9PNA?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1qRlgxdXd2ZkFNQ0NTQVp1R0Zld3N5RHNHbDQxdG9IZ0JVOXZrT0pVMDQyeDBTTHdvVUtOVmtycUoybVU2blZvLTVNZ3J4aERaNkx4TjhKbFNMc1Y5MkNBNG9PNA",
+  "snippet": "EPA exempts some TRUs from costly requirements Transport Topics",
+  "published": "2026-12-07T21:08:58+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-07T21:11:09.377856+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "review",
+  "reasons": [
+   "trade-press story with no clear trucking keyword"
+  ],
+  "labels": [],
+  "kind": "review",
+  "sum_pending": false
+ },
+ {
+  "id": "9625b97417",
+  "slug": "ata-says-epa-has-finalized-refrigerant-leak-repair-exemption-for-road-9625b97417",
+  "title": "ATA says EPA has finalized refrigerant leak repair exemption for road, intermodal units",
+  "orig_title": "ATA says EPA has finalized refrigerant leak repair exemption for road, intermodal units",
+  "summary": "",
+  "why": "",
+  "category": "regs",
+  "region": "",
+  "importance": 55,
+  "source": "Truck News",
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSVNFNGFMWTNXb1RhMDYzQkZDSU9qWmg4Z2pFanV1REtjc3l5YlQ0YlB3bU1xeWluZ1pjT21BQkhtM3hnYWtiOFdfZVFHN0ZmRWFSNVB5dms0c0VHZ19tc1hKOGRfZ0RzY0RxU3hnbl9QVy14dDJuM01SQkZycHJaTDVBd1hKZkYtdFJaTm9QUzdmZnZzN2NUZzFObDgyX1ExcWsza1NidEY2OW55bkgtZWN1UEhTazZBVFJ2V253YmFmMGFJN2tnOFFibERhc2s?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSVNFNGFMWTNXb1RhMDYzQkZDSU9qWmg4Z2pFanV1REtjc3l5YlQ0YlB3bU1xeWluZ1pjT21BQkhtM3hnYWtiOFdfZVFHN0ZmRWFSNVB5dms0c0VHZ19tc1hKOGRfZ0RzY0RxU3hnbl9QVy14dDJuM01SQkZycHJaTDVBd1hKZkYtdFJaTm9QUzdmZnZzN2NUZzFObDgyX1ExcWsza1NidEY2OW55bkgtZWN1UEhTazZBVFJ2V253YmFmMGFJN2tnOFFibERhc2s",
+  "snippet": "ATA says EPA has finalized refrigerant leak repair exemption for road, intermodal units Truck News",
+  "published": "2026-12-07T20:55:39+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-07T21:11:09.377856+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "ok",
+  "reasons": [],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": false,
+  "sum_tries": 1,
+  "source_note": "publisher refused (403)",
+  "sum_done": true,
+  "sum_status": "no source text (publisher refused (403))"
+ },
+ {
   "id": "70dc8a76ed",
   "slug": "upper-valley-toys-for-tots-distributes-thousands-of-gifts-to-local-chi-70dc8a76ed",
   "title": "Upper Valley Toys for Tots distributes thousands of gifts to local children",
@@ -774,6 +834,35 @@
   "source_note": "publisher refused (403)",
   "sum_done": true,
   "sum_status": "no source text (publisher refused (403))"
+ },
+ {
+  "id": "bfe02e921b",
+  "slug": "mpox-outbreak-declared-in-toronto-as-number-of-confirmed-cases-top-100-bfe02e921b",
+  "title": "Mpox outbreak declared in Toronto as number of confirmed cases top 100",
+  "orig_title": "Mpox outbreak declared in Toronto as number of confirmed cases top 100",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "The Globe and Mail",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOV29xR25qY0tYSnR5c3BWb09KOVZ5SHBnZFgzdHZhZlNfQm5LVi04Vzd3aTNfSHZQTDZnMWlQQVVSY1VZZElKR3VyRTVlaWdXSTVaSEY1VnFwVWtXOGUzQTFwZEh4U0haWG9KeU16T2RPdUM1djVzRmFlYi04QVNLZTlIQQ?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOV29xR25qY0tYSnR5c3BWb09KOVZ5SHBnZFgzdHZhZlNfQm5LVi04Vzd3aTNfSHZQTDZnMWlQQVVSY1VZZElKR3VyRTVlaWdXSTVaSEY1VnFwVWtXOGUzQTFwZEh4U0haWG9KeU16T2RPdUM1djVzRmFlYi04QVNLZTlIQQ",
+  "snippet": "Mpox outbreak declared in Toronto as number of confirmed cases top 100 The Globe and Mail",
+  "published": "2026-12-07T17:53:48+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-07T21:11:09.377856+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
  },
  {
   "id": "4c68be5381",
@@ -2465,11 +2554,14 @@
   "ai": false,
   "lang": "en",
   "source_type": "reporting",
-  "status": "ok",
-  "reasons": [],
+  "status": "duplicate",
+  "reasons": [
+   "same story as: Trump pumps brakes on 35,000 truckers who failed English checks in sweeping crackdown"
+  ],
   "labels": [],
   "kind": "news",
-  "sum_pending": false
+  "sum_pending": false,
+  "dup_of": "4ca01870a8"
  },
  {
   "id": "e3cd01f78f",
@@ -6701,10 +6793,8 @@
   "ai": false,
   "lang": "en",
   "source_type": "reporting",
-  "status": "duplicate",
-  "reasons": [
-   "same story as: '31,000 illegal non-domiciled CDLs' canceled, 5K drivers arrested: DOT, DHS"
-  ],
+  "status": "ok",
+  "reasons": [],
   "labels": [],
   "kind": "news",
   "sum_pending": false,
@@ -6725,8 +6815,7 @@
   "ai_importance": 57,
   "sum_v4": true,
   "ai_category": "drivers",
-  "sum_v3": true,
-  "dup_of": "4e38132a1b"
+  "sum_v3": true
  },
  {
   "id": "1978355745",
@@ -7634,7 +7723,7 @@
   "source_type": "reporting",
   "status": "duplicate",
   "reasons": [
-   "same story as: '31,000 illegal non-domiciled CDLs' canceled, 5K drivers arrested: DOT, DHS"
+   "same story as: Trump cracks down on foreign truck drivers, cancels 31,000 commercial licences in US"
   ],
   "labels": [],
   "kind": "news",
@@ -17881,7 +17970,7 @@
   "source_type": "reporting",
   "status": "duplicate",
   "reasons": [
-   "same story as: '31,000 illegal non-domiciled CDLs' canceled, 5K drivers arrested: DOT, DHS"
+   "same story as: CDL arrests top 5,100 as feds ramp up trucking enforcement"
   ],
   "labels": [],
   "kind": "news",
@@ -22417,36 +22506,6 @@
   "labels": [],
   "kind": "rejected",
   "sum_pending": false
- },
- {
-  "id": "23c13ef8df",
-  "slug": "31-000-illegal-non-domiciled-cdls-canceled-5k-drivers-arrested-dot-dhs-23c13ef8df",
-  "title": "'31,000 illegal non-domiciled CDLs' canceled, 5K drivers arrested: DOT, DHS",
-  "orig_title": "'31,000 illegal non-domiciled CDLs' canceled, 5K drivers arrested: DOT, DHS",
-  "summary": "",
-  "why": "",
-  "category": "regs",
-  "region": "",
-  "importance": 55,
-  "source": "www.overdriveonline.com",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTUR0aVpweE45elEzVEo2OVRpenhtRnJ2M01UMjhNaU5DY1NCcGdxcGh2bEpDbUFyNmFzcXJwMndNU056elMtOTVSWFR0OUxacnN0RWtRTjc5S0psMzY1dFk5NTBYV01nTlNsVW5qdUZ5RTZuWG8tUFhCTEtrOGdnT0k3Qkxicy1WN2Y2cFJUeWVUU0dvN1BLRGxCYTN4X0lBblRBR256UnBTT2l0UW83ODVIQXpLTm5oNjZ3?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTUR0aVpweE45elEzVEo2OVRpenhtRnJ2M01UMjhNaU5DY1NCcGdxcGh2bEpDbUFyNmFzcXJwMndNU056elMtOTVSWFR0OUxacnN0RWtRTjc5S0psMzY1dFk5NTBYV01nTlNsVW5qdUZ5RTZuWG8tUFhCTEtrOGdnT0k3Qkxicy1WN2Y2cFJUeWVUU0dvN1BLRGxCYTN4X0lBblRBR256UnBTT2l0UW83ODVIQXpLTm5oNjZ3",
-  "snippet": "'31,000 illegal non-domiciled CDLs' canceled, 5K drivers arrested: DOT, DHS www.overdriveonline.com",
-  "published": "2026-12-03T19:53:23+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-03T21:11:05.428024+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "duplicate",
-  "reasons": [
-   "same story as: CDL arrests top 5,100 as feds ramp up trucking enforcement"
-  ],
-  "labels": [],
-  "kind": "crime",
-  "sum_pending": false,
-  "dup_of": "4e38132a1b"
  },
  {
   "id": "33d8c84e3b",
