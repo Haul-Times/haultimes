@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T04:31:06.592567+00:00",
+ "updated": "2026-12-07T04:41:13.847159+00:00",
  "hour_now": 23,
  "have_us": true,
  "have_ca": true,
@@ -20,7 +20,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-06 23:15 EST"
+    "updated": "2026-12-06 23:32 EST"
    },
    "usual": {
     "south": [
@@ -148,11 +148,11 @@
      5,
      5,
      6,
-     4
+     5
     ]
    },
    "best_south": "Usually fastest around 12 AM",
-   "best_north": "Usually fastest around 11 PM"
+   "best_north": "Usually fastest around 3 PM"
   },
   {
    "id": "sault",
@@ -164,13 +164,13 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 10:00 pm EST",
+    "updated": "At 11:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-06 22:15 EST"
+    "updated": "2026-12-06 23:28 EST"
    },
    "usual": {
     "south": [
@@ -239,7 +239,7 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 11:17 pm EST",
+    "updated": "At 11:27 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 11:17 pm EST",
+    "updated": "At 11:27 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -422,7 +422,7 @@
      2,
      3,
      3,
-     4
+     3
     ],
     "north": [
      0,
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "23:28:23",
+    "updated": "23:33:24",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1097,7 +1097,7 @@
      9,
      12,
      13,
-     16
+     15
     ],
     "north": [
      0,
@@ -1282,7 +1282,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Lanes Closed",
-    "updated": "20:28:23",
+    "updated": "20:33:24",
     "hours": "24 hrs/day"
    },
    "north": {
