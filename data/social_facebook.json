@@ -7914,14 +7914,14 @@
    "source": "Ontario Trucking Association",
    "dest": "https://haultimes.com/story/latest-globe-mail-report-underscores-urgent-need-to-close-chameleon-ca-71f0ec4cd4/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=71f0ec4cd4",
    "caption": "Latest Globe & Mail Report Underscores Urgent Need to Close ‘Chameleon Carrier’ Loopholes: CTA.\n\nReported by Ontario Trucking Association. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-07T01:41:50.065583+00:00",
    "published": "2026-12-06T17:58:38+00:00",
    "score": 61,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122117143119544428",
+   "posted_at": "2026-12-07T02:01:34.636957+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "Latest Globe & Mail Report Underscores Urgent Need to Close ‘Chameleon Carrier’ Loopholes: CTA | HaulTimes",
@@ -7932,7 +7932,9 @@
    "reason": "importance 61 (threshold 55), Industry, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-07T02:01:34.636957+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122117143119544428"
   }
  },
  "paused": null,
@@ -8617,6 +8619,10 @@
   {
    "at": "2026-12-06T15:51:39.414231+00:00",
    "msg": "credentials OK: connected to HaulTimes"
+  },
+  {
+   "at": "2026-12-07T02:01:34.636957+00:00",
+   "msg": "posted 71f0ec4cd4"
   }
  ],
  "decided": {
@@ -9759,7 +9765,7 @@
   "1572b3b95f": "skipped|importance 45 is below this platform's threshold (55)",
   "0ffa8d70be": "skipped|minor item (incident) or low-quality source",
   "4d23d01a51": "skipped|minor item (news) or low-quality source",
-  "71f0ec4cd4": "queued|importance 61 (threshold 55), Industry, trade publication"
+  "71f0ec4cd4": "posted|importance 61 (threshold 55), Industry, trade publication; waited 19 min in queue"
  },
  "decisions": [
   {
@@ -19526,6 +19532,13 @@
    "title": "Latest Globe & Mail Report Underscores Urgent Need to Close ‘Chameleon Carrier’ Loopholes: CTA",
    "action": "queued",
    "reason": "importance 61 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-07T02:01:34.636957+00:00",
+   "story_id": "71f0ec4cd4",
+   "title": "Latest Globe & Mail Report Underscores Urgent Need to Close ‘Chameleon Carrier’ Loopholes: CTA",
+   "action": "posted",
+   "reason": "importance 61 (threshold 55), Industry, trade publication; waited 19 min in queue"
   }
  ],
  "visibility": {

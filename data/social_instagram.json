@@ -1,5 +1,14 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "key": "s-71f0ec4cd4",
+   "kind": "photo",
+   "media": "ig/s-71f0ec4cd4.jpg",
+   "caption": "Latest Globe & Mail Report Underscores Urgent Need to Close ‘Chameleon Carrier’ Loopholes: CTA.\n\nReported by Ontario Trucking Association. Full story on haultimes.com (link in bio).\n\n#Trucking #TruckingNews #HaulTimes",
+   "story_id": "71f0ec4cd4",
+   "queued_at": "2026-12-07T02:01:41.377080+00:00"
+  }
+ ],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -260,6 +269,10 @@
   {
    "at": "2026-12-06T12:51:28.324556+00:00",
    "msg": "posted s-eac30dd8a8"
+  },
+  {
+   "at": "2026-12-07T02:01:41.377080+00:00",
+   "msg": "queued s-71f0ec4cd4 (posts once the picture is live)"
   }
  ],
  "last_posted_at": "2026-12-06T12:51:28.324556+00:00"
