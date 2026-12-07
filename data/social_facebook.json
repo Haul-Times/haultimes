@@ -8057,6 +8057,34 @@
     "created": "2026-12-07T09:51:23+0000",
     "at": "2026-12-07T10:01:40.052268+00:00"
    }
+  },
+  "3cf6078ab8": {
+   "story_id": "3cf6078ab8",
+   "title": "Catch It in the Shop, Not on the Shoulder: Winter Truck Checklists",
+   "url_key": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRi1QUnpDcGVzZXVFQ3R0YUdoVHNmQjFrV3Z0VmZIekRiWFdCZGN3NmYteVgxbnRYS1EzYk5DOUxXYUpqLW9LLVFtRFBtMVhvTXVnN0VqWXZEaUR3ZlZ3Yk1rX2FtMWtYeWg0dnM5Y05rZ0d1d0VlUFR5UTNBYWdzSHoxNnNQbHN1ZzRFNGtHQTFYZGRwVmdSOENoa0lxODMzNlZJc0kxSk9JanFQcDk3RFNTX3ptTU11",
+   "category": "other",
+   "source": "Truck News",
+   "dest": "https://haultimes.com/story/catch-it-in-the-shop-not-on-the-shoulder-winter-truck-checklists-3cf6078ab8/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=3cf6078ab8",
+   "caption": "Catch It in the Shop, Not on the Shoulder: Winter Truck Checklists.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-07T14:11:35.651014+00:00",
+   "published": "2026-12-07T14:05:35+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Catch It in the Shop, Not on the Shoulder: Winter Truck Checklists | HaulTimes",
+    "og:description": "Reported by Truck News. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/catch-it-in-the-shop-not-on-the-shoulder-winter-truck-checklists-3cf6078ab8/"
+   },
+   "reason": "importance 55 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -9907,7 +9935,8 @@
   "7759bc0d18": "posted|importance 55 (threshold 55), Rates & Market, trade publication; waited 69 min in queue",
   "aa412849ed": "skipped|importance 45 is below this platform's threshold (55)",
   "f88a7cdf7d": "skipped|importance 51 is below this platform's threshold (55)",
-  "9235764460": "skipped|importance 45 is below this platform's threshold (55)"
+  "9235764460": "skipped|importance 45 is below this platform's threshold (55)",
+  "3cf6078ab8": "queued|importance 55 (threshold 55), Industry, trade publication"
  },
  "decisions": [
   {
@@ -19758,6 +19787,13 @@
    "title": "Transnet Port Crisis: Security Breach Halts Cargo Movement and Paralyzes Truck Operations",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-07T14:11:35.651014+00:00",
+   "story_id": "3cf6078ab8",
+   "title": "Catch It in the Shop, Not on the Shoulder: Winter Truck Checklists",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Industry, trade publication"
   }
  ],
  "visibility": {
