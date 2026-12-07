@@ -10514,7 +10514,8 @@
   "4c54fd2eb1": "queued|importance 66 (threshold 55), Industry, trade publication",
   "a35fe8eb5e": "skipped|importance 50 is below this platform's threshold (55)",
   "54712887d8": "queued|importance 65 (threshold 55), Equipment, local/other outlet",
-  "4df22cb0f4": "queued|importance 55 (threshold 55), Industry, trade publication"
+  "4df22cb0f4": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "f0c4e5c74f": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
   {
@@ -20652,6 +20653,13 @@
    "title": "Trump Issues More Diesel Emissions Pardons",
    "action": "queued",
    "reason": "importance 55 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-07T21:01:34.594301+00:00",
+   "story_id": "f0c4e5c74f",
+   "title": "Truck drivers wait days at Lebombo border post",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
   }
  ],
  "visibility": {
