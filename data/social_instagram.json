@@ -1,5 +1,14 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "key": "s-eeed58e1d5",
+   "kind": "photo",
+   "media": "ig/s-eeed58e1d5.jpg",
+   "caption": "US takes over 5,000 truck drivers off the road in crackdown on improperly issued licenses.\n\nReported by Азия-Плюс. Full story on haultimes.com (link in bio).\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
+   "story_id": "eeed58e1d5",
+   "queued_at": "2026-12-07T07:51:23.870895+00:00"
+  }
+ ],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -274,6 +283,10 @@
   {
    "at": "2026-12-07T02:11:32.673396+00:00",
    "msg": "posted s-71f0ec4cd4"
+  },
+  {
+   "at": "2026-12-07T07:51:23.870895+00:00",
+   "msg": "queued s-eeed58e1d5 (posts once the picture is live)"
   }
  ],
  "last_posted_at": "2026-12-07T02:11:32.673396+00:00"

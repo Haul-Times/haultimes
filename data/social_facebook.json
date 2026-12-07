@@ -7943,6 +7943,34 @@
     "created": "2026-12-07T02:01:34+0000",
     "at": "2026-12-07T02:11:31.881725+00:00"
    }
+  },
+  "eeed58e1d5": {
+   "story_id": "eeed58e1d5",
+   "title": "US takes over 5,000 truck drivers off the road in crackdown on improperly issued licenses",
+   "url_key": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeUJ2T3RuUTh3Rk11STkzSW1WRDJQR0JyWTI0RWRVLUFfVHFVV3RDSGMtUkRKQ2NOQ0FGaGxwYVFicUVKYVY3WjFTZ3luMjljb2tKd1V3Y0o3cy1VQ0YwNmhpYzdFSnNMUGRaSE10emM1b2d6MGdzRTh2TGE0eXFOMk9nc29iUkNaRU9MZmhIRlRfZ0gxRVRFd29mZXVMdFdieHowVVJMRG9ZcDFMQWlLc1czdFp5dmFJSHNDUVFnMzhCR2c",
+   "category": "regs",
+   "source": "Азия-Плюс",
+   "dest": "https://haultimes.com/story/us-takes-over-5-000-truck-drivers-off-the-road-in-crackdown-on-imprope-eeed58e1d5/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=eeed58e1d5",
+   "caption": "US takes over 5,000 truck drivers off the road in crackdown on improperly issued licenses.\n\nReported by Азия-Плюс. The link has the details and the original article.\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-07T07:51:23.767587+00:00",
+   "published": "2026-12-07T05:36:27+00:00",
+   "score": 62,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "US takes over 5,000 truck drivers off the road in crackdown on improperly issued licenses | HaulTimes",
+    "og:description": "Reported by Азия-Плюс. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/990b13e97c.png",
+    "og:url": "https://haultimes.com/story/us-takes-over-5-000-truck-drivers-off-the-road-in-crackdown-on-imprope-eeed58e1d5/"
+   },
+   "reason": "importance 62 (threshold 55), Regulations, local/other outlet",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -9774,7 +9802,9 @@
   "0ffa8d70be": "skipped|minor item (incident) or low-quality source",
   "4d23d01a51": "skipped|minor item (news) or low-quality source",
   "71f0ec4cd4": "posted|importance 61 (threshold 55), Industry, trade publication; waited 19 min in queue",
-  "107cf71336": "skipped|minor item (feature) or low-quality source"
+  "107cf71336": "skipped|minor item (feature) or low-quality source",
+  "eeed58e1d5": "queued|importance 62 (threshold 55), Regulations, local/other outlet",
+  "9c4c513654": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
   {
@@ -19555,6 +19585,20 @@
    "title": "More trucks needed for Wreaths Across America deliveries",
    "action": "skipped",
    "reason": "minor item (feature) or low-quality source"
+  },
+  {
+   "at": "2026-12-07T07:51:23.767587+00:00",
+   "story_id": "eeed58e1d5",
+   "title": "US takes over 5,000 truck drivers off the road in crackdown on improperly issued licenses",
+   "action": "queued",
+   "reason": "importance 62 (threshold 55), Regulations, local/other outlet"
+  },
+  {
+   "at": "2026-12-07T07:51:23.767587+00:00",
+   "story_id": "9c4c513654",
+   "title": "Stranded Truck Drivers Face Border Delays in Gauteng",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
   }
  ],
  "visibility": {
