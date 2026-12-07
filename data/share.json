@@ -291,5 +291,22 @@
   },
   "target": "/freight-market/#chk",
   "created": "2026-12-04T15:41:31.776621+00:00"
+ },
+ "promo-20261207": {
+  "title": "HaulTimes Freight Market: How's your market this week?",
+  "desc": "How's your market this week? Tell us in one tap: Hot, Normal or Slow. Every answer adds to a live load-market map for the US and Canada. No name, no email.",
+  "card": {
+   "type": "promo",
+   "kicker": "Freight Market",
+   "headline": "How's your market this week?",
+   "sub": "Hot, normal or slow? One tap adds to the live load-market map.",
+   "chips": [
+    "Hot",
+    "Normal",
+    "Slow"
+   ]
+  },
+  "target": "/freight-market/#poll",
+  "created": "2026-12-07T15:41:47.146752+00:00"
  }
 }
