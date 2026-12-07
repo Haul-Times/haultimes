@@ -1,5 +1,14 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "key": "s-4bff3f21f5",
+   "kind": "photo",
+   "media": "ig/s-4bff3f21f5.jpg",
+   "caption": "Carrier vetting importance surges; one broker discloses its guidelines.\n\nReported by FreightWaves. Full story on haultimes.com (link in bio).\n\n#Trucking #Freight #FreightBrokers #HaulTimes",
+   "story_id": "4bff3f21f5",
+   "queued_at": "2026-12-07T16:01:47.671525+00:00"
+  }
+ ],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -344,6 +353,10 @@
   {
    "at": "2026-12-07T14:21:48.651698+00:00",
    "msg": "posted s-3cf6078ab8"
+  },
+  {
+   "at": "2026-12-07T16:01:47.671525+00:00",
+   "msg": "queued s-4bff3f21f5 (posts once the picture is live)"
   }
  ],
  "last_posted_at": "2026-12-07T14:21:48.651698+00:00"

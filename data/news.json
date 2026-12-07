@@ -89,6 +89,35 @@
   "sum_pending": false
  },
  {
+  "id": "63d51a4734",
+  "slug": "audi-wins-board-support-for-first-u-s-factory-63d51a4734",
+  "title": "Audi wins board support for first U.S. factory",
+  "orig_title": "Audi wins board support for first U.S. factory",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 30,
+  "source": "Transport Topics",
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBlQ0RfUktyQkoxLXZVQ19EZUdfakhjWTlTajhUd1VYakVMYmpoTEdUdk03d3F4emJoaDhDR21wdzA5SnpnNEZUY0ZOR05TbnpQX0x6ck1nX1lkVDdqNnpZTDNB?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBlQ0RfUktyQkoxLXZVQ19EZUdfakhjWTlTajhUd1VYakVMYmpoTEdUdk03d3F4emJoaDhDR21wdzA5SnpnNEZUY0ZOR05TbnpQX0x6ck1nX1lkVDdqNnpZTDNB",
+  "snippet": "Audi wins board support for first U.S. factory Transport Topics",
+  "published": "2026-12-07T15:33:44+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-07T16:01:08.505330+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "review",
+  "reasons": [
+   "trade-press story with no clear trucking keyword"
+  ],
+  "labels": [],
+  "kind": "review",
+  "sum_pending": false
+ },
+ {
   "id": "df8dda1eaf",
   "slug": "first-shift-tight-capacity-and-rising-costs-df8dda1eaf",
   "title": "First Shift: Tight capacity and rising costs",
@@ -468,6 +497,69 @@
   "labels": [],
   "kind": "review",
   "sum_pending": false
+ },
+ {
+  "id": "ced774542e",
+  "slug": "mark-colson-s-visions-for-ata-and-trucking-s-future-ced774542e",
+  "title": "Mark Colson's Visions for ATA and Trucking’s Future",
+  "orig_title": "Mark Colson's Visions for ATA and Trucking’s Future",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "US",
+  "importance": 55,
+  "source": "Transport Topics",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9COTl1ZlJjT3l2V1FaXzdib0c2RHdtWUlKblRnTDlTXy1JV2luanBFM2dzcFVlRU9kOUVxUjd2UFlMU1pBMkliOHBxOEsydkpIWXVoSWpxQVFWQ2NsVG45YnZLeERSSHB0ZDJPTkkxZEU?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9COTl1ZlJjT3l2V1FaXzdib0c2RHdtWUlKblRnTDlTXy1JV2luanBFM2dzcFVlRU9kOUVxUjd2UFlMU1pBMkliOHBxOEsydkpIWXVoSWpxQVFWQ2NsVG45YnZLeERSSHB0ZDJPTkkxZEU",
+  "snippet": "Mark Colson's Visions for ATA and Trucking’s Future Transport Topics",
+  "published": "2026-12-07T14:25:15+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-07T16:01:08.505330+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "ok",
+  "reasons": [],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": false,
+  "sum_tries": 1,
+  "pub_url": "https://pages.ttnews.com/mark-colson-vision-ata-trucking-future",
+  "source_note": "ok · 250 words",
+  "sum_done": true,
+  "sum_status": "review",
+  "source_fp": "05239a6af58681f8",
+  "source_scope": "full_article",
+  "sum_at": "2026-12-07T16:01:08.505330+00:00",
+  "sum_version": 1,
+  "sum_model": "claude-haiku-5-5",
+  "sum_evidence": [
+   {
+    "sentence": "1",
+    "quote": "In this episode of TT Newsmakers, Colson joins Seth Clevenger"
+   },
+   {
+    "sentence": "2",
+    "quote": "build bipartisan support for trucking priorities in Washington"
+   },
+   {
+    "sentence": "3",
+    "quote": "regulatory enforcement against unsafe carriers, unqualified drivers and CDL mills"
+   },
+   {
+    "sentence": "4",
+    "quote": "December 7, 2026 | 2 PM ET / 11 AM PT"
+   }
+  ],
+  "sum_problems": [
+   "Event promotion with sponsor copy; limited news value",
+   "Source describes planned discussion topics, not reported outcomes"
+  ],
+  "ai_category": "other",
+  "ai_importance": 25,
+  "pending_summary": "Transport Topics is promoting an upcoming TT Newsmakers episode in which Mark Colson, president and CEO of American Trucking Associations, speaks with Seth Clevenger. The conversation is set to cover his priorities for his first year at ATA, including ties between national and state associations and bipartisan support for trucking priorities in Washington. Listed topics also include enforcement against unsafe carriers, unqualified drivers and CDL mills, lawsuit abuse, cargo theft, truck parking and emissions regulations. The session is scheduled for December 7, 2026, at 2 PM ET, and readers are invited to register.",
+  "pending_why": ""
  },
  {
   "id": "652ea5688c",
@@ -7027,6 +7119,35 @@
   "ai_category": "drivers",
   "ai_importance": 85,
   "dup_of": "4e38132a1b"
+ },
+ {
+  "id": "e3a1ec0fbb",
+  "slug": "ohio-dewine1-e3a1ec0fbb",
+  "title": "Ohio Dewine1",
+  "orig_title": "Ohio Dewine1",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "Truck News",
+  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWjJtbTRGb29fNDQxVUI4UWVhMDQ0TEtVRVRITkJXRENDbDRFeU9ISFBBOVZ0dTBIVVNFc1BDdjhqRWxkMHh5UXhLUG9jbm1VcUJRdmt4ZGZISHNoVXNwN1ZnQnlqMXgxdlc1WHdIRGs5bjhBV3ZxWHhiOFgzMFlDNU5HWFlPOFl0QWVQbm95d0JlR0xTTlZqeDZlVTQ2VzZjaDNPUGo0RFRTcWVOemxGTnVnLWdab2FNUWQ2eE9GTWd6XzA4R2tnTFhIUE81aE12OWYyTWtjWi1DUnI2N0Jj?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWjJtbTRGb29fNDQxVUI4UWVhMDQ0TEtVRVRITkJXRENDbDRFeU9ISFBBOVZ0dTBIVVNFc1BDdjhqRWxkMHh5UXhLUG9jbm1VcUJRdmt4ZGZISHNoVXNwN1ZnQnlqMXgxdlc1WHdIRGs5bjhBV3ZxWHhiOFgzMFlDNU5HWFlPOFl0QWVQbm95d0JlR0xTTlZqeDZlVTQ2VzZjaDNPUGo0RFRTcWVOemxGTnVnLWdab2FNUWQ2eE9GTWd6XzA4R2tnTFhIUE81aE12OWYyTWtjWi1DUnI2N0Jj",
+  "snippet": "Ohio Dewine1 Truck News",
+  "published": "2026-12-05T06:18:28+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-07T16:01:08.505330+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "broken or publisher-only headline"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
  },
  {
   "id": "16a567fdd0",
@@ -24446,36 +24567,6 @@
   "sum_pending": false
  },
  {
-  "id": "66a9ec27e5",
-  "slug": "cvsa-links-eld-tampering-to-higher-crash-rates-66a9ec27e5",
-  "title": "CVSA links ELD tampering to higher crash rates",
-  "orig_title": "CVSA links ELD tampering to higher crash rates",
-  "summary": "",
-  "why": "",
-  "category": "regs",
-  "region": "",
-  "importance": 55,
-  "source": "Transport Topics",
-  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3eWs3MUdKWEFyN0VTWDlVOVh6TXkyWHJqNXZMRDR2VmlQdEp1WjMwZVRhR2Zfa3dHZENLak42WmxoVDJDUVpEeDlOTUVxU0lwOVB0ZTNmV2xvX2VhYWdDa2N4d180dw?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3eWs3MUdKWEFyN0VTWDlVOVh6TXkyWHJqNXZMRDR2VmlQdEp1WjMwZVRhR2Zfa3dHZENLak42WmxoVDJDUVpEeDlOTUVxU0lwOVB0ZTNmV2xvX2VhYWdDa2N4d180dw",
-  "snippet": "CVSA links ELD tampering to higher crash rates Transport Topics",
-  "published": "2026-12-03T15:57:42+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-03T16:01:05.348085+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "duplicate",
-  "reasons": [
-   "same story as: ELD Tampering Associated With Higher Crash Rates and Out of Service Rates"
-  ],
-  "labels": [],
-  "kind": "news",
-  "sum_pending": false,
-  "dup_of": "7e471086db"
- },
- {
   "id": "8935547268",
   "slug": "holiday-shoplifting-targeted-in-major-quebec-police-operation-8935547268",
   "title": "Holiday shoplifting targeted in major Quebec police operation",
@@ -24503,38 +24594,6 @@
   "labels": [],
   "kind": "rejected",
   "sum_pending": false
- },
- {
-  "id": "b7cc16278a",
-  "slug": "old-dominion-launches-od-critical-freight-service-b7cc16278a",
-  "title": "Old Dominion Launches OD Critical Freight Service",
-  "orig_title": "Old Dominion Launches OD Critical Freight Service",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 35,
-  "source": "Wisevoter",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWGE2VFRRRmI4WURfT0VzRkRfWDJIa2k4bG1JUmM5aTVyTFdQVXF2bmxOTHRBTWtfUkN0aktOSHRWenpVZmcybWNvYVUtQ1hhZV91YVVOd2luSWV5NHNrVy1NdGNPQnhKU1J3U2JtMThLclBxOEFDVjJReW1vZ0s3ZFhBQUZKdk5relE?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWGE2VFRRRmI4WURfT0VzRkRfWDJIa2k4bG1JUmM5aTVyTFdQVXF2bmxOTHRBTWtfUkN0aktOSHRWenpVZmcybWNvYVUtQ1hhZV91YVVOd2luSWV5NHNrVy1NdGNPQnhKU1J3U2JtMThLclBxOEFDVjJReW1vZ0s3ZFhBQUZKdk5relE",
-  "snippet": "Old Dominion Launches OD Critical Freight Service Wisevoter",
-  "published": "2026-12-03T15:55:20+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-03T16:01:05.348085+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "duplicate",
-  "reasons": [
-   "same story as: Old Dominion Freight Line Launches Service for Demanding, Time-Sensitive Loads"
-  ],
-  "labels": [
-   "Company announcement"
-  ],
-  "kind": "announcement",
-  "sum_pending": false,
-  "dup_of": "5d08260427"
  },
  {
   "id": "be2a7a9978",
@@ -24611,35 +24670,6 @@
   "published": "2026-12-03T15:52:19+00:00",
   "date_known": true,
   "first_seen": "2026-12-04T04:11:09.876350+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
- },
- {
-  "id": "e7da3fc1f1",
-  "slug": "new-logistics-hub-for-luxury-packaging-isem-packaging-group-puts-treca-e7da3fc1f1",
-  "title": "New logistics hub for luxury packaging: ISEM Packaging Group puts Trecate site into operation with Jungheinrich",
-  "orig_title": "New logistics hub for luxury packaging: ISEM Packaging Group puts Trecate site into operation with Jungheinrich",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "American Journal of Transportation",
-  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWFowZ3YtQUpjSXJOME5QUHNPNGdHZnFkTmctc3FhU2lKaGliRUFFeWgtNHBwREVqUVhKM3lEb0c4aXY2TEF6S0RiSVBtMEV0cG8xcWxwUFNNa3J6SlJZTHZtWjhpak1KekswcjIxZmcwR216T0ZHMVkwV0hVX3hEbGw1aUVkUGtsOF80N3ZLeGZObDkxb2VCa185c0hUa1YzWjV2UFg4bm5jZXdyODN0bEdncXM0b3VnZWJ2VHhzQ2JNUkVvVGNFcTVnblRCMGdVOUE?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWFowZ3YtQUpjSXJOME5QUHNPNGdHZnFkTmctc3FhU2lKaGliRUFFeWgtNHBwREVqUVhKM3lEb0c4aXY2TEF6S0RiSVBtMEV0cG8xcWxwUFNNa3J6SlJZTHZtWjhpak1KekswcjIxZmcwR216T0ZHMVkwV0hVX3hEbGw1aUVkUGtsOF80N3ZLeGZObDkxb2VCa185c0hUa1YzWjV2UFg4bm5jZXdyODN0bEdncXM0b3VnZWJ2VHhzQ2JNUkVvVGNFcTVnblRCMGdVOUE",
-  "snippet": "New logistics hub for luxury packaging: ISEM Packaging Group puts Trecate site into operation with Jungheinrich American Journal of Transportation",
-  "published": "2026-12-03T15:47:00+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-03T16:01:05.348085+00:00",
   "image": "",
   "ai": false,
   "lang": "en",

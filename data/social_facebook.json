@@ -8238,6 +8238,34 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "ced774542e": {
+   "story_id": "ced774542e",
+   "title": "Mark Colson's Visions for ATA and Trucking’s Future",
+   "url_key": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9COTl1ZlJjT3l2V1FaXzdib0c2RHdtWUlKblRnTDlTXy1JV2luanBFM2dzcFVlRU9kOUVxUjd2UFlMU1pBMkliOHBxOEsydkpIWXVoSWpxQVFWQ2NsVG45YnZLeERSSHB0ZDJPTkkxZEU",
+   "category": "other",
+   "source": "Transport Topics",
+   "dest": "https://haultimes.com/story/mark-colson-s-visions-for-ata-and-trucking-s-future-ced774542e/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=ced774542e",
+   "caption": "Mark Colson's Visions for ATA and Trucking’s Future.\n\nReported by Transport Topics. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-07T16:01:47.470509+00:00",
+   "published": "2026-12-07T14:25:15+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Mark Colson's Visions for ATA and Trucking’s Future | HaulTimes",
+    "og:description": "Reported by Transport Topics. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/mark-colson-s-visions-for-ata-and-trucking-s-future-ced774542e/"
+   },
+   "reason": "importance 55 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -10111,7 +10139,8 @@
   "68b08787e4": "skipped|minor item (announcement) or low-quality source",
   "promo-20261207": "queued|HaulTimes update",
   "4e2823346b": "queued|importance 72 (threshold 55), Regulations, trade publication",
-  "0a497b8d9f": "skipped|minor item (announcement) or low-quality source"
+  "0a497b8d9f": "skipped|minor item (announcement) or low-quality source",
+  "ced774542e": "queued|importance 55 (threshold 55), Industry, trade publication"
  },
  "decisions": [
   {
@@ -20053,6 +20082,13 @@
    "title": "Kenworth adds optional extended warranty for certified used trucks",
    "action": "skipped",
    "reason": "minor item (announcement) or low-quality source"
+  },
+  {
+   "at": "2026-12-07T16:01:47.470509+00:00",
+   "story_id": "ced774542e",
+   "title": "Mark Colson's Visions for ATA and Trucking’s Future",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Industry, trade publication"
   }
  ],
  "visibility": {
