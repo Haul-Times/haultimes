@@ -1,5 +1,63 @@
 [
  {
+  "id": "0758edf854",
+  "slug": "waste-hauling-archives-0758edf854",
+  "title": "Waste hauling Archives",
+  "orig_title": "Waste hauling Archives",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "Truck News",
+  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1TMlZzOXZTLUQwVFpSbnljU010aHFsNmpjV1NwTTdhdGN6Z080N3c1aG81TVE1OVlicG5SN1VtMlpXUy1ZMm0xakpxNDdNX3AteVFFdmxWR1lDY0N3?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1TMlZzOXZTLUQwVFpSbnljU010aHFsNmpjV1NwTTdhdGN6Z080N3c1aG81TVE1OVlicG5SN1VtMlpXUy1ZMm0xakpxNDdNX3AteVFFdmxWR1lDY0N3",
+  "snippet": "Waste hauling Archives Truck News",
+  "published": "2026-12-07T22:39:37+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-07T22:41:04.568573+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "broken or publisher-only headline"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
+  "id": "1b51350577",
+  "slug": "truck-driving-tips-archives-1b51350577",
+  "title": "truck driving tips Archives",
+  "orig_title": "truck driving tips Archives",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "Truck News",
+  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBaZFFIS0pPZWR0Z2ljWDdHaEpQdGhNcml2dTR3ZVoyNmtwVjk3RHdOV29MQUxxNGxPcndEbV9Fa0FZcDhnQ2RIZWpySjA0UHlBelRzNkpfeng1SUw4QTdNemZfQQ?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBaZFFIS0pPZWR0Z2ljWDdHaEpQdGhNcml2dTR3ZVoyNmtwVjk3RHdOV29MQUxxNGxPcndEbV9Fa0FZcDhnQ2RIZWpySjA0UHlBelRzNkpfeng1SUw4QTdNemZfQQ",
+  "snippet": "truck driving tips Archives Truck News",
+  "published": "2026-12-07T22:39:36+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-07T22:41:04.568573+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "broken or publisher-only headline"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
   "id": "c001d25881",
   "slug": "bluecore-floating-nuclear-plant-for-port-power-nears-testing-and-nrc-r-c001d25881",
   "title": "Bluecore floating nuclear plant for port power nears testing and NRC regulatory review",
@@ -8369,12 +8427,12 @@
   "source_type": "reporting",
   "status": "duplicate",
   "reasons": [
-   "same story as: Federal Enforcement Sweep Removes Tens Of Thousands Of Commercial Truck Drivers From U.S. "
+   "same story as: Trump administration pulls 5,188 commercial truck drivers from America’s roads"
   ],
   "labels": [],
   "kind": "news",
   "sum_pending": false,
-  "dup_of": "45ee906234"
+  "dup_of": "4e38132a1b"
  },
  {
   "id": "3c6bdcddc9",
@@ -11742,7 +11800,7 @@
   "source_type": "reporting",
   "status": "duplicate",
   "reasons": [
-   "same story as: Exclusive | More than 5,000 illegal migrants with commercial trucking licenses ‘taken off "
+   "same story as: Trump administration pulls 5,188 commercial truck drivers from America’s roads"
   ],
   "labels": [],
   "kind": "news",
@@ -17279,8 +17337,10 @@
   "ai": false,
   "lang": "en",
   "source_type": "reporting",
-  "status": "ok",
-  "reasons": [],
+  "status": "duplicate",
+  "reasons": [
+   "same story as: CDL arrests top 5,100 as feds ramp up trucking enforcement"
+  ],
   "labels": [],
   "kind": "crime",
   "sum_pending": false,
@@ -17321,7 +17381,7 @@
   ],
   "ai_category": "drivers",
   "ai_importance": 72,
-  "followup_of": "b0d6216678"
+  "dup_of": "4e38132a1b"
  },
  {
   "id": "efd645bdcf",
@@ -17497,7 +17557,7 @@
   "source_type": "reporting",
   "status": "duplicate",
   "reasons": [
-   "same story as: Exclusive | More than 5,000 illegal migrants with commercial trucking licenses ‘taken off "
+   "same story as: CDL arrests top 5,100 as feds ramp up trucking enforcement"
   ],
   "labels": [],
   "kind": "news",
@@ -18198,7 +18258,7 @@
   "source_type": "reporting",
   "status": "duplicate",
   "reasons": [
-   "same story as: Exclusive | More than 5,000 illegal migrants with commercial trucking licenses ‘taken off "
+   "same story as: CDL arrests top 5,100 as feds ramp up trucking enforcement"
   ],
   "labels": [],
   "kind": "news",
@@ -24665,7 +24725,7 @@
   "source_type": "reporting",
   "status": "duplicate",
   "reasons": [
-   "same story as: Exclusive | More than 5,000 illegal migrants with commercial trucking licenses ‘taken off "
+   "same story as: CDL arrests top 5,100 as feds ramp up trucking enforcement"
   ],
   "labels": [],
   "kind": "news",
