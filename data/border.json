@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T17:11:09.642626+00:00",
+ "updated": "2026-12-07T17:21:06.220026+00:00",
  "hour_now": 12,
  "have_us": true,
  "have_ca": true,
@@ -10,11 +10,11 @@
    "ports": "Detroit, MI ↔ Windsor, ON",
    "region": "on-mi",
    "south": {
-    "wait": 10,
-    "fast_wait": 5,
+    "wait": 20,
+    "fast_wait": 10,
     "lanes": "5",
     "status": "delay",
-    "updated": "At 11:00 am EST",
+    "updated": "At Noon EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -36,7 +36,7 @@
      10,
      9,
      6,
-     6,
+     7,
      3,
      8,
      4,
@@ -111,7 +111,7 @@
      5,
      27,
      30,
-     33,
+     32,
      35,
      34,
      33,
@@ -235,11 +235,11 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 11,
+    "wait": 0,
     "fast_wait": null,
     "lanes": "4",
-    "status": "delay",
-    "updated": "At Noon EST",
+    "status": "no delay",
+    "updated": "At 12:07 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At Noon EST",
+    "updated": "At 12:07 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -389,7 +389,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "12:09:50",
+    "updated": "12:19:51",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -614,7 +614,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At Noon CST",
+    "updated": "At 1:00 pm CST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -689,7 +689,7 @@
     "fast_wait": 0,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At Noon EST",
+    "updated": "At 1:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "12:09:50",
+    "updated": "12:19:51",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1278,11 +1278,11 @@
    "ports": "Blaine, WA ↔ Surrey, BC",
    "region": "bc",
    "south": {
-    "wait": 40,
+    "wait": 30,
     "fast_wait": null,
     "lanes": "3",
     "status": "delay",
-    "updated": "At 8:00 am PST",
+    "updated": "At 9:00 am PST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1462,8 +1462,8 @@
    },
    {
     "name": "Detroit Windsor Tunnel",
-    "wait": 0,
-    "status": "no delay"
+    "wait": 10,
+    "status": "delay"
    },
    {
     "name": "Jackman",
