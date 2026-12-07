@@ -8408,6 +8408,34 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "d4a083919a": {
+   "story_id": "d4a083919a",
+   "title": "Keeping truck drivers safe through the holiday rush",
+   "url_key": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaGh2aHZmTGxyNHo2Qkc2SGRFQU1aLU5FZUJ5ZWdyX0ZXU2YxeXBpSDNvYlRackhUN1VoQlFLaEEyR0R5b2xyMDk2QXVtNGRiaHA2OElXUU5DdUVrQUFnZnhtNjBFQ2JMMHlSdDFVRnFiZXEzd3EyQ01tUWtXdE5qZ2dSVklWNUdvbnlCT2VMWFFFbDZLSGxkZUc5T3JYTGY5cUM4aEtqOA",
+   "category": "other",
+   "source": "Truck News",
+   "dest": "https://haultimes.com/story/keeping-truck-drivers-safe-through-the-holiday-rush-d4a083919a/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=d4a083919a",
+   "caption": "Keeping truck drivers safe through the holiday rush.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckDrivers #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-07T18:11:30.377637+00:00",
+   "published": "2026-12-07T18:00:36+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Keeping truck drivers safe through the holiday rush | HaulTimes",
+    "og:description": "Reported by Truck News. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/keeping-truck-drivers-safe-through-the-holiday-rush-d4a083919a/"
+   },
+   "reason": "importance 55 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -10303,7 +10331,9 @@
   "0be3b93eda": "posted|importance 78 (threshold 55), Industry, trade publication; waited 50 min in queue",
   "e6360781c8": "skipped|minor item (announcement) or low-quality source",
   "12d2353dd2": "queued|importance 55 (threshold 55), Industry, trade publication",
-  "ff3027ac36": "queued|importance 67 (threshold 55), Regulations, trade publication"
+  "ff3027ac36": "queued|importance 67 (threshold 55), Regulations, trade publication",
+  "d4a083919a": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "5ee370cc9e": "skipped|minor item (announcement) or low-quality source"
  },
  "decisions": [
   {
@@ -20336,6 +20366,20 @@
    "title": "U.S. Cargo Theft Losses Hit $725M Amid AI Scams, DOT Report Warns",
    "action": "posted",
    "reason": "importance 78 (threshold 55), Industry, trade publication; waited 50 min in queue"
+  },
+  {
+   "at": "2026-12-07T18:11:30.377637+00:00",
+   "story_id": "d4a083919a",
+   "title": "Keeping truck drivers safe through the holiday rush",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-07T18:11:30.377637+00:00",
+   "story_id": "5ee370cc9e",
+   "title": "Sedgwick Expands Marine Cargo Theft Capabilities Through Assessments, Investigations, and Mitigation Strategies (AIMS)",
+   "action": "skipped",
+   "reason": "minor item (announcement) or low-quality source"
   }
  ],
  "visibility": {
