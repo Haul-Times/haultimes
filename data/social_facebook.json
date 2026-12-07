@@ -10424,7 +10424,8 @@
   "0013360ebf": "queued|importance 55 (threshold 55), Industry, trade publication",
   "157e048b86": "skipped|importance 45 is below this platform's threshold (55)",
   "03278bd236": "queued|importance 67 (threshold 55), Cross-Border, trade publication",
-  "5e77fa567d": "skipped|minor item (news) or low-quality source"
+  "5e77fa567d": "skipped|minor item (news) or low-quality source",
+  "b3ae007067": "skipped|minor item (news) or low-quality source"
  },
  "decisions": [
   {
@@ -20518,6 +20519,13 @@
    "at": "2026-12-07T19:34:36.454487+00:00",
    "story_id": "5e77fa567d",
    "title": "Truckers want restroom access. Is a senator standing in their way?",
+   "action": "skipped",
+   "reason": "minor item (news) or low-quality source"
+  },
+  {
+   "at": "2026-12-07T19:41:37.285187+00:00",
+   "story_id": "b3ae007067",
+   "title": "Watch this unhooked trailer park itself on the shoulder after cutting off a trucker",
    "action": "skipped",
    "reason": "minor item (news) or low-quality source"
   }
