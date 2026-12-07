@@ -1,5 +1,14 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "key": "s-0be3b93eda",
+   "kind": "photo",
+   "media": "ig/s-0be3b93eda.jpg",
+   "caption": "U.S. Cargo Theft Losses Hit $725M Amid AI Scams, DOT Report Warns.\n\nReported by Commercial Carrier Journal. Full story on haultimes.com (link in bio).\n\n#Trucking #Freight #CargoTheft #HaulTimes",
+   "story_id": "0be3b93eda",
+   "queued_at": "2026-12-07T17:51:42.173171+00:00"
+  }
+ ],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -357,6 +366,10 @@
   {
    "at": "2026-12-07T16:21:35.489502+00:00",
    "msg": "posted s-4bff3f21f5"
+  },
+  {
+   "at": "2026-12-07T17:51:42.173171+00:00",
+   "msg": "queued s-0be3b93eda (posts once the picture is live)"
   }
  ],
  "last_posted_at": "2026-12-07T16:21:35.489502+00:00"
