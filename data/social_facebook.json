@@ -8520,6 +8520,34 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "4c54fd2eb1": {
+   "story_id": "4c54fd2eb1",
+   "title": "High US diesel costs sharpen divide between shippers, truckers",
+   "url_key": "https://news.google.com/rss/articles/CBMingFBVV95cUxPa1h6Mk44UXdxX1ltc1hFQUVxV0pueEw4Q1VGS3lmdkFELTAzVHFKc2lUTUdjVmk5X21xMkJxUkxScERhVEs0ZllBU2Joa2Y5LVduWkRfTnp0ZlY2Z3M4U0h1bmszb1dVLW9xOHhJbk5HVjhmQzBaLTItUUd4U1JaMVpBVnRuUGd3VjFFcm9rdU5LX2E2QzR0ZktKeVMxdw",
+   "category": "other",
+   "source": "Journal of Commerce",
+   "dest": "https://haultimes.com/story/high-us-diesel-costs-sharpen-divide-between-shippers-truckers-4c54fd2eb1/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=4c54fd2eb1",
+   "caption": "High US diesel costs sharpen divide between shippers, truckers.\n\nReported by Journal of Commerce. The link has the details and the original article.\n\n#Trucking #TruckDrivers #Diesel #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-07T20:01:42.955576+00:00",
+   "published": "2026-12-07T19:53:00+00:00",
+   "score": 66,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "High US diesel costs sharpen divide between shippers, truckers | HaulTimes",
+    "og:description": "Reported by Journal of Commerce. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/e639ef083d.png",
+    "og:url": "https://haultimes.com/story/high-us-diesel-costs-sharpen-divide-between-shippers-truckers-4c54fd2eb1/"
+   },
+   "reason": "importance 66 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": true
   }
  },
  "paused": null,
@@ -10426,7 +10454,9 @@
   "03278bd236": "queued|importance 67 (threshold 55), Cross-Border, trade publication",
   "5e77fa567d": "skipped|minor item (news) or low-quality source",
   "b3ae007067": "skipped|minor item (news) or low-quality source",
-  "c4bd792e18": "skipped|importance 45 is below this platform's threshold (55)"
+  "c4bd792e18": "skipped|importance 45 is below this platform's threshold (55)",
+  "4c54fd2eb1": "queued|importance 66 (threshold 55), Industry, trade publication",
+  "a35fe8eb5e": "skipped|importance 50 is below this platform's threshold (55)"
  },
  "decisions": [
   {
@@ -20536,6 +20566,20 @@
    "title": "Trump Pulls 35,000 Truck Drivers Over Failed English Tests",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-07T20:01:42.955576+00:00",
+   "story_id": "4c54fd2eb1",
+   "title": "High US diesel costs sharpen divide between shippers, truckers",
+   "action": "queued",
+   "reason": "importance 66 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-07T20:01:42.955576+00:00",
+   "story_id": "a35fe8eb5e",
+   "title": "Chameleon carriers: A dangerous loophole lets unsafe trucking companies return to the road",
+   "action": "skipped",
+   "reason": "importance 50 is below this platform's threshold (55)"
   }
  ],
  "visibility": {
