@@ -7981,6 +7981,62 @@
     "created": "2026-12-07T08:11:37+0000",
     "at": "2026-12-07T08:21:28.472866+00:00"
    }
+  },
+  "cebd0f3c40": {
+   "story_id": "cebd0f3c40",
+   "title": "Top 250 Carriers Show 8% Driver Drop in 2026",
+   "url_key": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUDBnUXVhQ1RNbUg5dVV5bWJXellxNWJFRzdZcG1ReXA0RUJ1WFVSc1JKRmZ0Mlo2MFN0T1MzSTN4ZGF1VzVvTjJsYzYySnU0MnRjX1ZqU29weDBvSU83SHhBblVXUElKd3dnSE1XeVdOOFNseDBCN3dOeXZILWYxRg",
+   "category": "other",
+   "source": "Wisevoter",
+   "dest": "https://haultimes.com/story/top-250-carriers-show-8-driver-drop-in-2026-cebd0f3c40/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=cebd0f3c40",
+   "caption": "Top 250 Carriers Show 8% Driver Drop in 2026.\n\nReported by Wisevoter. The link has the details and the original article.\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-07T08:41:57.365154+00:00",
+   "published": "2026-12-07T08:08:00+00:00",
+   "score": 56,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Top 250 Carriers Show 8% Driver Drop in 2026 | HaulTimes",
+    "og:description": "Reported by Wisevoter. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/top-250-carriers-show-8-driver-drop-in-2026-cebd0f3c40/"
+   },
+   "reason": "importance 56 (threshold 55), Industry, local/other outlet",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "7759bc0d18": {
+   "story_id": "7759bc0d18",
+   "title": "Closures, M&A and Freight Recession Reshape the CCJ Top 250",
+   "url_key": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTHNvUWlfU3BHMXZMdTNqZlNqTldCTThCRjVXalJsanJudDQ1eTY5MlFwbjhuQ01xZng2RzJ1aG5FSXRJczdFUXFra0NaeXNCaE04WEJISVhHMThvX28xcTN6cUFyeXhPSHIzTFc3T2M0eWktaTFtOWhNNWVhV0R2MGtxX2drcnVlTzY0OFhsS0IyX2s2UFZHMTh6RlBhd21VdUdaSVI3NGF0SFkzb1pUNWN2UQ",
+   "category": "rates",
+   "source": "Commercial Carrier Journal",
+   "dest": "https://haultimes.com/story/closures-m-a-and-freight-recession-reshape-the-ccj-top-250-7759bc0d18/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=7759bc0d18",
+   "caption": "Closures, M&A and Freight Recession Reshape the CCJ Top 250.\n\nReported by Commercial Carrier Journal. The link has the details and the original article.\n\n#Trucking #Freight #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-07T08:41:57.365154+00:00",
+   "published": "2026-12-07T08:19:09+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Closures, M&A and Freight Recession Reshape the CCJ Top 250 | HaulTimes",
+    "og:description": "Reported by Commercial Carrier Journal. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/closures-m-a-and-freight-recession-reshape-the-ccj-top-250-7759bc0d18/"
+   },
+   "reason": "importance 55 (threshold 55), Rates & Market, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -9818,7 +9874,9 @@
   "71f0ec4cd4": "posted|importance 61 (threshold 55), Industry, trade publication; waited 19 min in queue",
   "107cf71336": "skipped|minor item (feature) or low-quality source",
   "eeed58e1d5": "posted|importance 62 (threshold 55), Regulations, local/other outlet; waited 20 min in queue",
-  "9c4c513654": "skipped|importance 45 is below this platform's threshold (55)"
+  "9c4c513654": "skipped|importance 45 is below this platform's threshold (55)",
+  "cebd0f3c40": "queued|importance 56 (threshold 55), Industry, local/other outlet",
+  "7759bc0d18": "queued|importance 55 (threshold 55), Rates & Market, trade publication"
  },
  "decisions": [
   {
@@ -19620,6 +19678,20 @@
    "title": "US takes over 5,000 truck drivers off the road in crackdown on improperly issued licenses",
    "action": "posted",
    "reason": "importance 62 (threshold 55), Regulations, local/other outlet; waited 20 min in queue"
+  },
+  {
+   "at": "2026-12-07T08:41:57.365154+00:00",
+   "story_id": "cebd0f3c40",
+   "title": "Top 250 Carriers Show 8% Driver Drop in 2026",
+   "action": "queued",
+   "reason": "importance 56 (threshold 55), Industry, local/other outlet"
+  },
+  {
+   "at": "2026-12-07T08:41:57.365154+00:00",
+   "story_id": "7759bc0d18",
+   "title": "Closures, M&A and Freight Recession Reshape the CCJ Top 250",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Rates & Market, trade publication"
   }
  ],
  "visibility": {
