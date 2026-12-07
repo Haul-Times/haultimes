@@ -8190,7 +8190,15 @@
    "edited": false,
    "wait_summary": false,
    "last_attempt_at": "2026-12-07T17:01:24.877465+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122117424417544428"
+   "post_url": "https://www.facebook.com/1476615495528085_122117424417544428",
+   "fb_check": {
+    "is_published": true,
+    "is_hidden": false,
+    "privacy": "EVERYONE",
+    "permalink": "https://www.facebook.com/122100287007544428/posts/122117424417544428",
+    "created": "2026-12-07T17:01:25+0000",
+    "at": "2026-12-07T17:11:33.257099+00:00"
+   }
   },
   "promo-20261207": {
    "story_id": "promo-20261207",
@@ -10222,7 +10230,8 @@
   "070d90a40f": "skipped|importance 45 is below this platform's threshold (55)",
   "c5f692e3d3": "skipped|minor item (press_release) or low-quality source",
   "0e0ba756c1": "skipped|importance 50 is below this platform's threshold (55)",
-  "0be3b93eda": "queued|importance 78 (threshold 55), Industry, trade publication"
+  "0be3b93eda": "queued|importance 78 (threshold 55), Industry, trade publication",
+  "e6360781c8": "skipped|minor item (announcement) or low-quality source"
  },
  "decisions": [
   {
@@ -20227,16 +20236,23 @@
    "title": "US diesel prices fall below $5.50 a gallon",
    "action": "posted",
    "reason": "importance 72 (threshold 55), Fuel, trade publication; waited 89 min in queue"
+  },
+  {
+   "at": "2026-12-07T17:11:33.257099+00:00",
+   "story_id": "e6360781c8",
+   "title": "Volvo opens $700M Class 8 truck plant in Mexico",
+   "action": "skipped",
+   "reason": "minor item (announcement) or low-quality source"
   }
  ],
  "visibility": {
-  "post": "1476615495528085_122117413665544428",
+  "post": "1476615495528085_122117424417544428",
   "is_published": true,
   "is_hidden": false,
   "privacy": "EVERYONE",
-  "permalink": "https://www.facebook.com/122100287007544428/posts/122117413665544428",
-  "created": "2026-12-07T16:11:32+0000",
-  "at": "2026-12-07T16:21:35.057873+00:00"
+  "permalink": "https://www.facebook.com/122100287007544428/posts/122117424417544428",
+  "created": "2026-12-07T17:01:25+0000",
+  "at": "2026-12-07T17:11:33.257099+00:00"
  },
  "promo_i": 2
 }

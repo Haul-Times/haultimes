@@ -31,6 +31,35 @@
   "sum_status": "no source text (publisher refused (403))"
  },
  {
+  "id": "e6360781c8",
+  "slug": "volvo-opens-700m-class-8-truck-plant-in-mexico-e6360781c8",
+  "title": "Volvo opens $700M Class 8 truck plant in Mexico",
+  "orig_title": "Volvo opens $700M Class 8 truck plant in Mexico",
+  "summary": "",
+  "why": "",
+  "category": "equip",
+  "region": "",
+  "importance": 45,
+  "source": "FreightWaves",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOODhDeC11akFTTXRieE9MRlVsc3Njb1NhbnZQS2Y2WXZMbk0wTllfNl9IVE82WUxaSHoxTGRGejVTczduNmZXU3VONW54ZXVYNUQ1UjZOVzJyTi1WanBnaUVQSHJkWGlkSUdHQVcwQUROZGpRLUloSXZFcjZ1UEc4MDJJN0VLLTg?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOODhDeC11akFTTXRieE9MRlVsc3Njb1NhbnZQS2Y2WXZMbk0wTllfNl9IVE82WUxaSHoxTGRGejVTczduNmZXU3VONW54ZXVYNUQ1UjZOVzJyTi1WanBnaUVQSHJkWGlkSUdHQVcwQUROZGpRLUloSXZFcjZ1UEc4MDJJN0VLLTg",
+  "snippet": "Volvo opens $700M Class 8 truck plant in Mexico FreightWaves",
+  "published": "2026-12-07T16:56:07+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-07T17:11:09.796824+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "ok",
+  "reasons": [],
+  "labels": [
+   "Company announcement"
+  ],
+  "kind": "announcement",
+  "sum_pending": false
+ },
+ {
   "id": "ad72449dc2",
   "slug": "iranian-truckers-persist-as-strike-enters-third-week-and-inflation-ris-ad72449dc2",
   "title": "Iranian Truckers Persist as Strike Enters Third Week and Inflation Rises",
@@ -659,6 +688,38 @@
   "labels": [],
   "kind": "review",
   "sum_pending": false
+ },
+ {
+  "id": "840694e1e5",
+  "slug": "penske-adds-natural-gas-class-8-trucks-to-leasing-fleet-840694e1e5",
+  "title": "Penske Adds Natural Gas Class 8 Trucks to Leasing Fleet",
+  "orig_title": "Penske Adds Natural Gas Class 8 Trucks to Leasing Fleet",
+  "summary": "",
+  "why": "",
+  "category": "equip",
+  "region": "",
+  "importance": 35,
+  "source": "Wisevoter",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORC1JUEJhdnpYTnhpR19HekZWaXY2Qi1KclZmMVBsMDRJeFpZX1lHVmVsd2JYYnloWUFwTFJFcXA1Z0VaeXdrbm5RaDkwbWlwMjd4Q1VhcWlLOEgxLXV5OXdpNjd3cmprOWpVejU2OEdzRWtaY01haU9RTFluVUwzTg?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORC1JUEJhdnpYTnhpR19HekZWaXY2Qi1KclZmMVBsMDRJeFpZX1lHVmVsd2JYYnloWUFwTFJFcXA1Z0VaeXdrbm5RaDkwbWlwMjd4Q1VhcWlLOEgxLXV5OXdpNjd3cmprOWpVejU2OEdzRWtaY01haU9RTFluVUwzTg",
+  "snippet": "Penske Adds Natural Gas Class 8 Trucks to Leasing Fleet Wisevoter",
+  "published": "2026-12-07T15:26:00+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-07T17:11:09.796824+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "duplicate",
+  "reasons": [
+   "same story as: Penske Truck Leasing adds X15N-powered trucks, partners with Clean Energy"
+  ],
+  "labels": [
+   "Company announcement"
+  ],
+  "kind": "announcement",
+  "sum_pending": false,
+  "dup_of": "9216914659"
  },
  {
   "id": "df8dda1eaf",
@@ -25951,35 +26012,6 @@
   "status": "rejected",
   "reasons": [
    "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
- },
- {
-  "id": "29caf8fb67",
-  "slug": "descartes-dsgx-q3-2027-earnings-call-transcript-29caf8fb67",
-  "title": "Descartes (DSGX) Q3 2027 Earnings Call Transcript",
-  "orig_title": "Descartes (DSGX) Q3 2027 Earnings Call Transcript",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "The Globe and Mail",
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONlBtZXNSc2JOUzB1cWVhdjd3cUt1R1hhOUIxRVVFLWN3MUFBNy01SE9VT3ZUT0N2MG4tMWhUZmhoRFl4LWQ0QlZ6NFZPdDJqRTY2YVA0bWhjeWIyTk5sODRiR0x1bTVoZXdtMHdLcTVrY09ubDdtajdFaldGeFpjUVhoc1NhWkZmS2xOOTljSmN3emlRYjJyeFByVDFYbjJiQkZkT1ZacTE1eDdXRGQxMnhfQTQ4LW1WV2l4S21sY05mRlZW?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONlBtZXNSc2JOUzB1cWVhdjd3cUt1R1hhOUIxRVVFLWN3MUFBNy01SE9VT3ZUT0N2MG4tMWhUZmhoRFl4LWQ0QlZ6NFZPdDJqRTY2YVA0bWhjeWIyTk5sODRiR0x1bTVoZXdtMHdLcTVrY09ubDdtajdFaldGeFpjUVhoc1NhWkZmS2xOOTljSmN3emlRYjJyeFByVDFYbjJiQkZkT1ZacTE1eDdXRGQxMnhfQTQ4LW1WV2l4S21sY05mRlZW",
-  "snippet": "Descartes (DSGX) Q3 2027 Earnings Call Transcript The Globe and Mail",
-  "published": "2026-12-03T14:43:25+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-03T17:11:09.135640+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "stock commentary, no trucking development"
   ],
   "labels": [],
   "kind": "rejected",
