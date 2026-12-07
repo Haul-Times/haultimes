@@ -9729,7 +9729,8 @@
   "c5cb0cbba9": "skipped|importance 50 is below this platform's threshold (55)",
   "eac30dd8a8": "posted|importance 55 (threshold 55), Cross-Border, trade publication; waited 39 min in queue",
   "1572b3b95f": "skipped|importance 45 is below this platform's threshold (55)",
-  "0ffa8d70be": "skipped|minor item (incident) or low-quality source"
+  "0ffa8d70be": "skipped|minor item (incident) or low-quality source",
+  "4d23d01a51": "skipped|minor item (news) or low-quality source"
  },
  "decisions": [
   {
@@ -19482,6 +19483,13 @@
    "title": "Tow truck driver struck by passing vehicle while working on Highway 7 in Mission",
    "action": "skipped",
    "reason": "minor item (incident) or low-quality source"
+  },
+  {
+   "at": "2026-12-07T00:21:33.329118+00:00",
+   "story_id": "4d23d01a51",
+   "title": "Florida Truckers Swear These 7 24-Hour Diners Serve The Best Breakfast After Midnight",
+   "action": "skipped",
+   "reason": "minor item (news) or low-quality source"
   }
  ],
  "visibility": {
