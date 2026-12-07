@@ -7952,14 +7952,14 @@
    "source": "Азия-Плюс",
    "dest": "https://haultimes.com/story/us-takes-over-5-000-truck-drivers-off-the-road-in-crackdown-on-imprope-eeed58e1d5/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=eeed58e1d5",
    "caption": "US takes over 5,000 truck drivers off the road in crackdown on improperly issued licenses.\n\nReported by Азия-Плюс. The link has the details and the original article.\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-07T07:51:23.767587+00:00",
    "published": "2026-12-07T05:36:27+00:00",
    "score": 62,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122117272329544428",
+   "posted_at": "2026-12-07T08:11:36.987986+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "US takes over 5,000 truck drivers off the road in crackdown on improperly issued licenses | HaulTimes",
@@ -7970,7 +7970,9 @@
    "reason": "importance 62 (threshold 55), Regulations, local/other outlet",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-07T08:11:36.987986+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122117272329544428"
   }
  },
  "paused": null,
@@ -8659,6 +8661,10 @@
   {
    "at": "2026-12-07T02:01:34.636957+00:00",
    "msg": "posted 71f0ec4cd4"
+  },
+  {
+   "at": "2026-12-07T08:11:36.987986+00:00",
+   "msg": "posted eeed58e1d5"
   }
  ],
  "decided": {
@@ -9803,7 +9809,7 @@
   "4d23d01a51": "skipped|minor item (news) or low-quality source",
   "71f0ec4cd4": "posted|importance 61 (threshold 55), Industry, trade publication; waited 19 min in queue",
   "107cf71336": "skipped|minor item (feature) or low-quality source",
-  "eeed58e1d5": "queued|importance 62 (threshold 55), Regulations, local/other outlet",
+  "eeed58e1d5": "posted|importance 62 (threshold 55), Regulations, local/other outlet; waited 20 min in queue",
   "9c4c513654": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
@@ -19599,6 +19605,13 @@
    "title": "Stranded Truck Drivers Face Border Delays in Gauteng",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-07T08:11:36.987986+00:00",
+   "story_id": "eeed58e1d5",
+   "title": "US takes over 5,000 truck drivers off the road in crackdown on improperly issued licenses",
+   "action": "posted",
+   "reason": "importance 62 (threshold 55), Regulations, local/other outlet; waited 20 min in queue"
   }
  ],
  "visibility": {
