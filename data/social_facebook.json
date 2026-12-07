@@ -8170,14 +8170,14 @@
    "source": "Transport Topics",
    "dest": "https://haultimes.com/story/us-diesel-prices-fall-below-5-50-a-gallon-3ed5d75d36/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=3ed5d75d36",
    "caption": "US diesel prices fall below $5.50 a gallon.\n\nReported by Transport Topics. The link has the details and the original article.\n\n#Trucking #Diesel #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-07T15:31:54.610166+00:00",
    "published": "2026-12-07T15:09:11+00:00",
    "score": 72,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122117424417544428",
+   "posted_at": "2026-12-07T17:01:24.877465+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "US diesel prices fall below $5.50 a gallon | HaulTimes",
@@ -8188,7 +8188,9 @@
    "reason": "importance 72 (threshold 55), Fuel, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-07T17:01:24.877465+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122117424417544428"
   },
   "promo-20261207": {
    "story_id": "promo-20261207",
@@ -8301,6 +8303,34 @@
     "og:url": "https://haultimes.com/story/john-deere-to-test-b100-biodiesel-in-penske-leased-trucks-810b56802e/"
    },
    "reason": "importance 55 (threshold 55), Fuel, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "0be3b93eda": {
+   "story_id": "0be3b93eda",
+   "title": "U.S. Cargo Theft Losses Hit $725M Amid AI Scams, DOT Report Warns",
+   "url_key": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOanprVE5NaGNUQ2dhejBCcTM0Ym1xemNNbGJ1YVdmTFN2bmNERFFHdS0tYXN5QXk5dTBxWnk0VlpXVXk2alFFV1AybWhjNi1KQTM5Rllkb2lId3lXYTc1STFYMk1xM0RYbFVmZmRnc2V2WEpLb0JGNXR3UWlrQkJqbDhWdEIzLVVLYjZlbGtwOTJzY3BHV1RYZENDWWRHblR2SXhxM1QyNnVhQ1FzMm5wY1Z2TEtubDdsS3hrRzE4QU5JcU5PWjl2YW5ZdVBRQnhvZjVMbEdLbw",
+   "category": "other",
+   "source": "Commercial Carrier Journal",
+   "dest": "https://haultimes.com/story/u-s-cargo-theft-losses-hit-725m-amid-ai-scams-dot-report-warns-0be3b93eda/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=0be3b93eda",
+   "caption": "U.S. Cargo Theft Losses Hit $725M Amid AI Scams, DOT Report Warns.\n\nReported by Commercial Carrier Journal. The link has the details and the original article.\n\n#Trucking #Freight #CargoTheft #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-07T17:01:24.877465+00:00",
+   "published": "2026-12-07T16:59:13+00:00",
+   "score": 78,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "U.S. Cargo Theft Losses Hit $725M Amid AI Scams, DOT Report Warns | HaulTimes",
+    "og:description": "Reported by Commercial Carrier Journal. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/d2f40bc219.png",
+    "og:url": "https://haultimes.com/story/u-s-cargo-theft-losses-hit-725m-amid-ai-scams-dot-report-warns-0be3b93eda/"
+   },
+   "reason": "importance 78 (threshold 55), Industry, trade publication",
    "breaking": null,
    "edited": false,
    "wait_summary": false
@@ -9020,6 +9050,10 @@
   {
    "at": "2026-12-07T16:11:32.825309+00:00",
    "msg": "posted 4e2823346b"
+  },
+  {
+   "at": "2026-12-07T17:01:24.877465+00:00",
+   "msg": "posted 3ed5d75d36"
   }
  ],
  "decided": {
@@ -10177,7 +10211,7 @@
   "5eaac2ae8a": "skipped|importance 51 is below this platform's threshold (55)",
   "9216914659": "skipped|minor item (announcement) or low-quality source",
   "227d6bb311": "skipped|importance 45 is below this platform's threshold (55)",
-  "3ed5d75d36": "queued|importance 72 (threshold 55), Fuel, trade publication",
+  "3ed5d75d36": "posted|importance 72 (threshold 55), Fuel, trade publication; waited 89 min in queue",
   "68b08787e4": "skipped|minor item (announcement) or low-quality source",
   "promo-20261207": "queued|HaulTimes update",
   "4e2823346b": "posted|importance 72 (threshold 55), Regulations, trade publication; waited 19 min in queue",
@@ -10187,7 +10221,8 @@
   "ace1ec21b0": "skipped|importance 50 is below this platform's threshold (55)",
   "070d90a40f": "skipped|importance 45 is below this platform's threshold (55)",
   "c5f692e3d3": "skipped|minor item (press_release) or low-quality source",
-  "0e0ba756c1": "skipped|importance 50 is below this platform's threshold (55)"
+  "0e0ba756c1": "skipped|importance 50 is below this platform's threshold (55)",
+  "0be3b93eda": "queued|importance 78 (threshold 55), Industry, trade publication"
  },
  "decisions": [
   {
@@ -20178,6 +20213,20 @@
    "title": "DAT: Reefer linehaul rate hits 2026 high",
    "action": "skipped",
    "reason": "importance 50 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-07T17:01:24.877465+00:00",
+   "story_id": "0be3b93eda",
+   "title": "U.S. Cargo Theft Losses Hit $725M Amid AI Scams, DOT Report Warns",
+   "action": "queued",
+   "reason": "importance 78 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-07T17:01:24.877465+00:00",
+   "story_id": "3ed5d75d36",
+   "title": "US diesel prices fall below $5.50 a gallon",
+   "action": "posted",
+   "reason": "importance 72 (threshold 55), Fuel, trade publication; waited 89 min in queue"
   }
  ],
  "visibility": {
