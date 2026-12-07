@@ -8464,6 +8464,34 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "0013360ebf": {
+   "story_id": "0013360ebf",
+   "title": "Driver abandons box truck carrying nearly $168K in stolen Adidas shoes",
+   "url_key": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdEJKT3dZWjFZQzBxT3RFYWxzSGJnS2JqQ3prRzhVR0stWnpJSlFiamZVNktvdm1PUkVZLWFiaW5iNXcxQWRKVndIVVRfMkttbzdwWmJhai1QNVRMMnU3T3BqRUZUOUJtcDF2Q3lUZHI0WnI2cjhkenRvMVRmNWdxSmFsRlpiVnZDQ2N2NXRid1JiYWNlNWlPbnAtSW5kUU0wbVk4MnZB",
+   "category": "other",
+   "source": "FreightWaves",
+   "dest": "https://haultimes.com/story/driver-abandons-box-truck-carrying-nearly-168k-in-stolen-adidas-shoes-0013360ebf/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=0013360ebf",
+   "caption": "Driver abandons box truck carrying nearly $168K in stolen Adidas shoes.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-07T19:11:39.679519+00:00",
+   "published": "2026-12-07T19:00:02+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Driver abandons box truck carrying nearly $168K in stolen Adidas shoes | HaulTimes",
+    "og:description": "Reported by FreightWaves. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/driver-abandons-box-truck-carrying-nearly-168k-in-stolen-adidas-shoes-0013360ebf/"
+   },
+   "reason": "importance 55 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -10364,7 +10392,9 @@
   "5ee370cc9e": "skipped|minor item (announcement) or low-quality source",
   "f3fe0ea8ad": "queued|importance 62 (threshold 55), Regulations, local/other outlet",
   "eac76a1f8e": "skipped|importance 50 is below this platform's threshold (55)",
-  "2616906190": "skipped|importance 50 is below this platform's threshold (55)"
+  "2616906190": "skipped|importance 50 is below this platform's threshold (55)",
+  "0013360ebf": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "157e048b86": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
   {
@@ -20432,6 +20462,20 @@
    "title": "Truckstop, FTR: Van rates rise sharply during the week after Thanksgiving",
    "action": "skipped",
    "reason": "importance 50 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-07T19:11:39.679519+00:00",
+   "story_id": "0013360ebf",
+   "title": "Driver abandons box truck carrying nearly $168K in stolen Adidas shoes",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-07T19:11:39.679519+00:00",
+   "story_id": "157e048b86",
+   "title": "The six key insurance risks facing fleet operators in today’s changing transport landscape",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
   }
  ],
  "visibility": {
