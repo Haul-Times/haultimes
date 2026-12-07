@@ -8104,14 +8104,14 @@
    "source": "FreightWaves",
    "dest": "https://haultimes.com/story/carrier-vetting-importance-surges-one-broker-discloses-its-guidelines-4bff3f21f5/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=4bff3f21f5",
    "caption": "Carrier vetting importance surges; one broker discloses its guidelines.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #Freight #FreightBrokers #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-07T15:11:40.036019+00:00",
    "published": "2026-12-07T14:58:31+00:00",
    "score": 55,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122117402817544428",
+   "posted_at": "2026-12-07T15:21:51.466313+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "Carrier vetting importance surges; one broker discloses its guidelines | HaulTimes",
@@ -8120,6 +8120,36 @@
     "og:url": "https://haultimes.com/story/carrier-vetting-importance-surges-one-broker-discloses-its-guidelines-4bff3f21f5/"
    },
    "reason": "importance 55 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-07T15:21:51.466313+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122117402817544428"
+  },
+  "f74e1edf1a": {
+   "story_id": "f74e1edf1a",
+   "title": "Diesel prices ease in November but remain 54.5% above year-ago levels",
+   "url_key": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd0U3Tm9MMFVLZl9RenRMS2RxVlNFUGFlVnl1S044QWExbkFucWxTY3N6RkkxMkpNdGdycFFyRXh1Z0cwVG5RRE5EOElSS3hwc0F2ZzlMc1U4aV9od0NvZldXcFpvYjRDSXBTM3k5VF92T2o3SnRIUDFidzh5cjMzZnp4TWNWU3JsSzB3b1lDZDJ0ZUpPY2JHbnZELXlTMFhodHRiczh5ZzRuQ3FLWE91dVJhaDg2NGM2TWc",
+   "category": "fuel",
+   "source": "TheTrucker.com",
+   "dest": "https://haultimes.com/story/diesel-prices-ease-in-november-but-remain-54-5-above-year-ago-levels-f74e1edf1a/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=f74e1edf1a",
+   "caption": "Diesel prices ease in November but remain 54.5% above year-ago levels.\n\nDiesel prices fell in November from October but remained well above a year earlier, according to data the U.S. Department of Transportation's Bureau of Transportation Statistics released Dec. 1.\n\nReported by TheTrucker. The link has the details and the original article.\n\n#Trucking #Diesel #TruckDrivers #FreightRates #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-07T15:21:51.466313+00:00",
+   "published": "2026-12-07T15:17:09+00:00",
+   "score": 68,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Diesel prices ease in November but remain 54.5% above year-ago levels | HaulTimes",
+    "og:description": "Reported by TheTrucker.com. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/da0c330ee3.png",
+    "og:url": "https://haultimes.com/story/diesel-prices-ease-in-november-but-remain-54-5-above-year-ago-levels-f74e1edf1a/"
+   },
+   "reason": "importance 68 (threshold 55), Fuel, established outlet",
    "breaking": null,
    "edited": false,
    "wait_summary": false
@@ -8827,6 +8857,10 @@
   {
    "at": "2026-12-07T14:21:43.885973+00:00",
    "msg": "posted 3cf6078ab8"
+  },
+  {
+   "at": "2026-12-07T15:21:51.466313+00:00",
+   "msg": "posted 4bff3f21f5"
   }
  ],
  "decided": {
@@ -9979,7 +10013,11 @@
   "f88a7cdf7d": "skipped|importance 51 is below this platform's threshold (55)",
   "9235764460": "skipped|importance 45 is below this platform's threshold (55)",
   "3cf6078ab8": "posted|importance 55 (threshold 55), Industry, trade publication; waited 10 min in queue",
-  "4bff3f21f5": "queued|importance 55 (threshold 55), Industry, trade publication"
+  "4bff3f21f5": "posted|importance 55 (threshold 55), Industry, trade publication; waited 10 min in queue",
+  "f74e1edf1a": "queued|importance 68 (threshold 55), Fuel, established outlet",
+  "5eaac2ae8a": "skipped|importance 51 is below this platform's threshold (55)",
+  "9216914659": "skipped|minor item (announcement) or low-quality source",
+  "227d6bb311": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
   {
@@ -19851,6 +19889,41 @@
    "title": "Carrier vetting importance surges; one broker discloses its guidelines",
    "action": "queued",
    "reason": "importance 55 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-07T15:21:51.466313+00:00",
+   "story_id": "f74e1edf1a",
+   "title": "Diesel prices ease in November but remain 54.5% above year-ago levels",
+   "action": "queued",
+   "reason": "importance 68 (threshold 55), Fuel, established outlet"
+  },
+  {
+   "at": "2026-12-07T15:21:51.466313+00:00",
+   "story_id": "5eaac2ae8a",
+   "title": "Ohio Turnpike recovers more than $1 million in unpaid trucking tolls",
+   "action": "skipped",
+   "reason": "importance 51 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-07T15:21:51.466313+00:00",
+   "story_id": "9216914659",
+   "title": "Penske Truck Leasing adds X15N-powered trucks, partners with Clean Energy",
+   "action": "skipped",
+   "reason": "minor item (announcement) or low-quality source"
+  },
+  {
+   "at": "2026-12-07T15:21:51.466313+00:00",
+   "story_id": "227d6bb311",
+   "title": "Van Spot Rate Climbs to $3.23 Per Mile",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-07T15:21:51.466313+00:00",
+   "story_id": "4bff3f21f5",
+   "title": "Carrier vetting importance surges; one broker discloses its guidelines",
+   "action": "posted",
+   "reason": "importance 55 (threshold 55), Industry, trade publication; waited 10 min in queue"
   }
  ],
  "visibility": {
