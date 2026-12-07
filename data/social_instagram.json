@@ -1,5 +1,14 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "key": "s-4e2823346b",
+   "kind": "photo",
+   "media": "ig/s-4e2823346b.jpg",
+   "caption": "U.S. sidelines 35,000 drivers, cancels 31,000 commercial licenses in trucking crackdown.\n\nReported by Truck News. Full story on haultimes.com (link in bio).\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
+   "story_id": "4e2823346b",
+   "queued_at": "2026-12-07T21:31:34.778436+00:00"
+  }
+ ],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -383,6 +392,10 @@
   {
    "at": "2026-12-07T19:51:44.744009+00:00",
    "msg": "posted s-3ed5d75d36"
+  },
+  {
+   "at": "2026-12-07T21:31:34.778436+00:00",
+   "msg": "queued s-4e2823346b (posts once the picture is live)"
   }
  ],
  "last_posted_at": "2026-12-07T19:51:44.744009+00:00"

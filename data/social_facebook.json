@@ -10602,7 +10602,9 @@
   "f0c4e5c74f": "skipped|importance 45 is below this platform's threshold (55)",
   "9625b97417": "queued|importance 55 (threshold 55), Regulations, trade publication",
   "e781dd7658": "queued|importance 61 (threshold 55), Regulations, trade publication",
-  "c9aa7e55b5": "queued|importance 55 (threshold 55), Industry, trade publication"
+  "c9aa7e55b5": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "3e6fa92f37": "skipped|importance 45 is below this platform's threshold (55)",
+  "62a134133b": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
   {
@@ -20768,6 +20770,20 @@
    "title": "Volvo Group’s Monterrey plant to begin cab production in Q1",
    "action": "queued",
    "reason": "importance 55 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-07T21:31:34.572877+00:00",
+   "story_id": "3e6fa92f37",
+   "title": "‘That Could Be Me’: Mangled Semis, Stranded Truckers Littered I-80 Through Wyoming",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-07T21:31:34.572877+00:00",
+   "story_id": "62a134133b",
+   "title": "My First Electric Truck: Lower Freight Prices, Stronger Businesses, and Cleaner Air in Our Ports",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
   }
  ],
  "visibility": {
