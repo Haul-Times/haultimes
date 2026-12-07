@@ -10604,7 +10604,8 @@
   "e781dd7658": "queued|importance 61 (threshold 55), Regulations, trade publication",
   "c9aa7e55b5": "queued|importance 55 (threshold 55), Industry, trade publication",
   "3e6fa92f37": "skipped|importance 45 is below this platform's threshold (55)",
-  "62a134133b": "skipped|importance 45 is below this platform's threshold (55)"
+  "62a134133b": "skipped|importance 45 is below this platform's threshold (55)",
+  "5baeb2fa24": "skipped|minor item (incident) or low-quality source"
  },
  "decisions": [
   {
@@ -20784,6 +20785,13 @@
    "title": "My First Electric Truck: Lower Freight Prices, Stronger Businesses, and Cleaner Air in Our Ports",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-07T22:01:22.785118+00:00",
+   "story_id": "5baeb2fa24",
+   "title": "Troopers seek commercial vehicle driver after runaway dual tires cause fatal crash on Ohio Turnpike",
+   "action": "skipped",
+   "reason": "minor item (incident) or low-quality source"
   }
  ],
  "visibility": {
