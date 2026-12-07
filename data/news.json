@@ -1,5 +1,78 @@
 [
  {
+  "id": "4df22cb0f4",
+  "slug": "trump-issues-more-diesel-emissions-pardons-4df22cb0f4",
+  "title": "Trump Issues More Diesel Emissions Pardons",
+  "orig_title": "Trump Issues More Diesel Emissions Pardons",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "US",
+  "importance": 55,
+  "source": "Heavy Duty Trucking",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMU43dG1BRHdpN1BMVWFMWTdmaG5WNFhQRndiMDhjVjQwSGE5UG5aSko1QkEya0puWlAzdHI5RXRNR0pDQzRDb1BsZmkwUTRyT2U4YTFQU3YzZnB4NTdaRjVsTFFMRWN4UTQ3MHY3UUVqZzQ4ZkU0aVZ3RmtVY3J2MjJR?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMU43dG1BRHdpN1BMVWFMWTdmaG5WNFhQRndiMDhjVjQwSGE5UG5aSko1QkEya0puWlAzdHI5RXRNR0pDQzRDb1BsZmkwUTRyT2U4YTFQU3YzZnB4NTdaRjVsTFFMRWN4UTQ3MHY3UUVqZzQ4ZkU0aVZ3RmtVY3J2MjJR",
+  "snippet": "Trump Issues More Diesel Emissions Pardons Heavy Duty Trucking",
+  "published": "2026-12-07T20:32:10+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-07T20:41:12.408081+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "ok",
+  "reasons": [],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": false,
+  "sum_tries": 1,
+  "pub_url": "https://www.truckinginfo.com/news/trump-issues-more-diesel-emissions-pardons",
+  "source_note": "ok · 820 words",
+  "sum_done": true,
+  "sum_status": "withheld",
+  "source_fp": "8e10699e74966968",
+  "source_scope": "full_article",
+  "sum_at": "2026-12-07T20:41:12.408081+00:00",
+  "sum_version": 1,
+  "sum_model": "claude-haiku-5-5",
+  "sum_evidence": [
+   {
+    "sentence": "1",
+    "quote": "pardoned nine people and a company owned by one of the nine"
+   },
+   {
+    "sentence": "2",
+    "quote": "stop bringing criminal charges under the Clean Air Act for tampering with vehicles’ onboard diagnostic systems"
+   },
+   {
+    "sentence": "3",
+    "quote": "Willis said the company tuned more than 175,000 vehicles"
+   },
+   {
+    "sentence": "4",
+    "quote": "the company to five years’ probation"
+   },
+   {
+    "sentence": "5",
+    "quote": "Including civil penalties, the government put the total at $3.1 million"
+   },
+   {
+    "sentence": "6",
+    "quote": "The Sierra Club says Trump has granted clemency to 40 people"
+   },
+   {
+    "sentence": "7",
+    "quote": "disabling emissions controls is still illegal under federal law"
+   }
+  ],
+  "sum_problems": [
+   "summary longer than 160 words",
+   "copies a 12-word run from the source: 'had pleaded guilty to violating and conspiring to violate the clean ai'"
+  ],
+  "ai_category": "regs",
+  "ai_importance": 55
+ },
+ {
   "id": "2b632b5acc",
   "slug": "preliminary-class-8-truck-net-orders-see-strong-november-numbers-2b632b5acc",
   "title": "Preliminary Class 8 truck net orders see strong November numbers",
@@ -21613,35 +21686,6 @@
   "sum_pending": false
  },
  {
-  "id": "b4ae10ac14",
-  "slug": "number-of-billionaires-tops-3-000-with-collective-wealth-nearly-20-tri-b4ae10ac14",
-  "title": "Number of billionaires tops 3,000 with collective wealth nearly $20-trillion, report shows",
-  "orig_title": "Number of billionaires tops 3,000 with collective wealth nearly $20-trillion, report shows",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "The Globe and Mail",
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMmFtWTNuR3VYRGlPMGdlQ1VQVEh5N0dRWEVhaThtQmVTN2RQSnhRazJjUkptWVF1T0FmRXA2UHRTdlNnLWZiU0NZSzRrc0Jzem9PcXctZWtvV0p6ckJJcllqZVlTZUdPQmJQQzh0YlJPLUxWNVRlREYwOExnNjdfV1BjQTRIcmJSZmQ4?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMmFtWTNuR3VYRGlPMGdlQ1VQVEh5N0dRWEVhaThtQmVTN2RQSnhRazJjUkptWVF1T0FmRXA2UHRTdlNnLWZiU0NZSzRrc0Jzem9PcXctZWtvV0p6ckJJcllqZVlTZUdPQmJQQzh0YlJPLUxWNVRlREYwOExnNjdfV1BjQTRIcmJSZmQ4",
-  "snippet": "Number of billionaires tops 3,000 with collective wealth nearly $20-trillion, report shows The Globe and Mail",
-  "published": "2026-12-03T20:26:37+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-03T20:31:13.499289+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
- },
- {
   "id": "b1a98d380f",
   "slug": "winnipeg-police-arrest-man-after-70k-worth-of-pok-mon-cards-stolen-in-b1a98d380f",
   "title": "Winnipeg police arrest man after $70k worth of Pokémon cards stolen in September",
@@ -21790,35 +21834,6 @@
   "sum_pending": false
  },
  {
-  "id": "76990d5ade",
-  "slug": "super-el-ni-o-triggers-6-66-inches-rain-in-socal-76990d5ade",
-  "title": "Super El Niño Triggers 6.66 Inches Rain in SoCal",
-  "orig_title": "Super El Niño Triggers 6.66 Inches Rain in SoCal",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 30,
-  "source": "FreightWaves",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSWxJRGY0WmVRYjd4Q3dLSlZzSlZVVnNLM1V2NmxhT1FuVzlsWWtNSDdacTV2dVVsN3pKVHlCMS1nai1RY2ZLQjFCUEhLT2poYjJYWkIzWEJxSzFxUG0wWEVja3BMcmlmMTJ5N1c1QmU4Yk11bE55cTBZU1B1MjZSbEN5dG9XMGFSOVE?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSWxJRGY0WmVRYjd4Q3dLSlZzSlZVVnNLM1V2NmxhT1FuVzlsWWtNSDdacTV2dVVsN3pKVHlCMS1nai1RY2ZLQjFCUEhLT2poYjJYWkIzWEJxSzFxUG0wWEVja3BMcmlmMTJ5N1c1QmU4Yk11bE55cTBZU1B1MjZSbEN5dG9XMGFSOVE",
-  "snippet": "Super El Niño Triggers 6.66 Inches Rain in SoCal FreightWaves",
-  "published": "2026-12-03T20:19:15+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-03T20:31:13.499289+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "review",
-  "reasons": [
-   "trade-press story with no clear trucking keyword"
-  ],
-  "labels": [],
-  "kind": "review",
-  "sum_pending": false
- },
- {
   "id": "0faf796450",
   "slug": "why-trucking-capacity-is-breaking-right-now-0faf796450",
   "title": "Why Trucking Capacity Is Breaking Right Now",
@@ -21878,36 +21893,6 @@
   "labels": [],
   "kind": "rejected",
   "sum_pending": false
- },
- {
-  "id": "997c2de5c9",
-  "slug": "why-freight-spot-rates-will-drop-30-by-2027-997c2de5c9",
-  "title": "Why Freight Spot Rates Will Drop 30% by 2027",
-  "orig_title": "Why Freight Spot Rates Will Drop 30% by 2027",
-  "summary": "",
-  "why": "",
-  "category": "rates",
-  "region": "",
-  "importance": 73,
-  "source": "FreightWaves",
-  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONXFhTFpYYVppNENrUjFVbE1VWTBSVlk4RmpudDEwTk5iS3ZCdkREdHZEbUxkSUpiUzZlazAyS204RkJWTlduZ0ZvdTJUWER6YnNHVUswb2Qxc0x6QmtaSTExNjQ5T05sUzlzZngwV2VaazJuNkVoOHk3eHVIR3NZRHhfOA?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONXFhTFpYYVppNENrUjFVbE1VWTBSVlk4RmpudDEwTk5iS3ZCdkREdHZEbUxkSUpiUzZlazAyS204RkJWTlduZ0ZvdTJUWER6YnNHVUswb2Qxc0x6QmtaSTExNjQ5T05sUzlzZngwV2VaazJuNkVoOHk3eHVIR3NZRHhfOA",
-  "snippet": "Why Freight Spot Rates Will Drop 30% by 2027 FreightWaves",
-  "published": "2026-12-03T20:17:42+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-03T20:31:13.499289+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "duplicate",
-  "reasons": [
-   "same story as: Freight Spot Rates: Why Diesel’s Drop Isn’t Lowering Costs"
-  ],
-  "labels": [],
-  "kind": "news",
-  "sum_pending": false,
-  "dup_of": "c6fa0fe720"
  },
  {
   "id": "657e1b4d9f",

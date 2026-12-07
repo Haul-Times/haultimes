@@ -8576,6 +8576,34 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "4df22cb0f4": {
+   "story_id": "4df22cb0f4",
+   "title": "Trump Issues More Diesel Emissions Pardons",
+   "url_key": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMU43dG1BRHdpN1BMVWFMWTdmaG5WNFhQRndiMDhjVjQwSGE5UG5aSko1QkEya0puWlAzdHI5RXRNR0pDQzRDb1BsZmkwUTRyT2U4YTFQU3YzZnB4NTdaRjVsTFFMRWN4UTQ3MHY3UUVqZzQ4ZkU0aVZ3RmtVY3J2MjJR",
+   "category": "other",
+   "source": "Heavy Duty Trucking",
+   "dest": "https://haultimes.com/story/trump-issues-more-diesel-emissions-pardons-4df22cb0f4/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=4df22cb0f4",
+   "caption": "Trump Issues More Diesel Emissions Pardons.\n\nReported by Heavy Duty Trucking. The link has the details and the original article.\n\n#Trucking #Diesel #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-07T20:41:59.104981+00:00",
+   "published": "2026-12-07T20:32:10+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Trump Issues More Diesel Emissions Pardons | HaulTimes",
+    "og:description": "Reported by Heavy Duty Trucking. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/trump-issues-more-diesel-emissions-pardons-4df22cb0f4/"
+   },
+   "reason": "importance 55 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -10485,7 +10513,8 @@
   "c4bd792e18": "skipped|importance 45 is below this platform's threshold (55)",
   "4c54fd2eb1": "queued|importance 66 (threshold 55), Industry, trade publication",
   "a35fe8eb5e": "skipped|importance 50 is below this platform's threshold (55)",
-  "54712887d8": "queued|importance 65 (threshold 55), Equipment, local/other outlet"
+  "54712887d8": "queued|importance 65 (threshold 55), Equipment, local/other outlet",
+  "4df22cb0f4": "queued|importance 55 (threshold 55), Industry, trade publication"
  },
  "decisions": [
   {
@@ -20616,6 +20645,13 @@
    "title": "Recall alert: 82K Ram trucks recalled over ABS module software issue",
    "action": "queued",
    "reason": "importance 65 (threshold 55), Equipment, local/other outlet"
+  },
+  {
+   "at": "2026-12-07T20:41:59.104981+00:00",
+   "story_id": "4df22cb0f4",
+   "title": "Trump Issues More Diesel Emissions Pardons",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Industry, trade publication"
   }
  ],
  "visibility": {
