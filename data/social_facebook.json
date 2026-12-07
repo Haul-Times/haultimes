@@ -9773,7 +9773,8 @@
   "1572b3b95f": "skipped|importance 45 is below this platform's threshold (55)",
   "0ffa8d70be": "skipped|minor item (incident) or low-quality source",
   "4d23d01a51": "skipped|minor item (news) or low-quality source",
-  "71f0ec4cd4": "posted|importance 61 (threshold 55), Industry, trade publication; waited 19 min in queue"
+  "71f0ec4cd4": "posted|importance 61 (threshold 55), Industry, trade publication; waited 19 min in queue",
+  "107cf71336": "skipped|minor item (feature) or low-quality source"
  },
  "decisions": [
   {
@@ -19547,6 +19548,13 @@
    "title": "Latest Globe & Mail Report Underscores Urgent Need to Close ‘Chameleon Carrier’ Loopholes: CTA",
    "action": "posted",
    "reason": "importance 61 (threshold 55), Industry, trade publication; waited 19 min in queue"
+  },
+  {
+   "at": "2026-12-07T06:51:22.153213+00:00",
+   "story_id": "107cf71336",
+   "title": "More trucks needed for Wreaths Across America deliveries",
+   "action": "skipped",
+   "reason": "minor item (feature) or low-quality source"
   }
  ],
  "visibility": {
