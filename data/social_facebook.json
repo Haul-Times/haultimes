@@ -7990,14 +7990,14 @@
    "source": "Wisevoter",
    "dest": "https://haultimes.com/story/top-250-carriers-show-8-driver-drop-in-2026-cebd0f3c40/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=cebd0f3c40",
    "caption": "Top 250 Carriers Show 8% Driver Drop in 2026.\n\nReported by Wisevoter. The link has the details and the original article.\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-07T08:41:57.365154+00:00",
    "published": "2026-12-07T08:08:00+00:00",
    "score": 56,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122117299269544428",
+   "posted_at": "2026-12-07T09:01:49.881097+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "Top 250 Carriers Show 8% Driver Drop in 2026 | HaulTimes",
@@ -8008,7 +8008,9 @@
    "reason": "importance 56 (threshold 55), Industry, local/other outlet",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-07T09:01:49.881097+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122117299269544428"
   },
   "7759bc0d18": {
    "story_id": "7759bc0d18",
@@ -8729,6 +8731,10 @@
   {
    "at": "2026-12-07T08:11:36.987986+00:00",
    "msg": "posted eeed58e1d5"
+  },
+  {
+   "at": "2026-12-07T09:01:49.881097+00:00",
+   "msg": "posted cebd0f3c40"
   }
  ],
  "decided": {
@@ -9875,7 +9881,7 @@
   "107cf71336": "skipped|minor item (feature) or low-quality source",
   "eeed58e1d5": "posted|importance 62 (threshold 55), Regulations, local/other outlet; waited 20 min in queue",
   "9c4c513654": "skipped|importance 45 is below this platform's threshold (55)",
-  "cebd0f3c40": "queued|importance 56 (threshold 55), Industry, local/other outlet",
+  "cebd0f3c40": "posted|importance 56 (threshold 55), Industry, local/other outlet; waited 19 min in queue",
   "7759bc0d18": "queued|importance 55 (threshold 55), Rates & Market, trade publication"
  },
  "decisions": [
@@ -19692,6 +19698,13 @@
    "title": "Closures, M&A and Freight Recession Reshape the CCJ Top 250",
    "action": "queued",
    "reason": "importance 55 (threshold 55), Rates & Market, trade publication"
+  },
+  {
+   "at": "2026-12-07T09:01:49.881097+00:00",
+   "story_id": "cebd0f3c40",
+   "title": "Top 250 Carriers Show 8% Driver Drop in 2026",
+   "action": "posted",
+   "reason": "importance 56 (threshold 55), Industry, local/other outlet; waited 19 min in queue"
   }
  ],
  "visibility": {

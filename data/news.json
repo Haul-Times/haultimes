@@ -121,8 +121,8 @@
   "sum_status": "withheld",
   "source_fp": "68aea4ffa92aedb6",
   "source_scope": "full_article",
-  "sum_at": "2026-12-07T08:51:04.940444+00:00",
-  "sum_version": 2,
+  "sum_at": "2026-12-07T09:01:07.954964+00:00",
+  "sum_version": 3,
   "sum_model": "claude-haiku-5-5",
   "sum_evidence": [
    {
@@ -131,32 +131,32 @@
    },
    {
     "sentence": "2",
-    "quote": "a third straight year of depressed freight volume and rates in 2025"
+    "quote": "Driver headcount fell to 730,491 from 793,945"
    },
    {
     "sentence": "3",
-    "quote": "a net reduction of 63,454"
+    "quote": "Combined straight trucks and tractors declined 3.2%"
    },
    {
     "sentence": "4",
-    "quote": "combined straight trucks and tractors of 703,885 in 2026"
+    "quote": "third straight year of depressed freight volume and rates in 2025"
    },
    {
     "sentence": "5",
-    "quote": "combined revenue rose 1.15%, from $237.71 billion to $240.44 billion"
+    "quote": "including 10 Roads Express, Jack Cooper Transport and Paladin Capital"
    },
    {
     "sentence": "6",
-    "quote": "TFI International posted the largest raw driver headcount reductions"
+    "quote": "combined reported revenue across the 96 disclosing carriers totaled $242.38 billion"
    }
   ],
   "sum_problems": [
-   "name \"FedEx's\" is not in the source",
-   "copies a 12-word run from the source: 'of for-hire carriers, published dec. 7, shows an 8% drop in total'"
+   "copies a 12-word run from the source: \"commercial carrier journal's 2026 top 250 ranking of for-hire carriers\""
   ],
-  "ai_importance": 55,
+  "ai_importance": 60,
   "sum_v4": true,
-  "ai_category": "drivers"
+  "ai_category": "drivers",
+  "sum_v3": true
  },
  {
   "id": "7c034fe296",
