@@ -1,14 +1,5 @@
 {
- "pending": [
-  {
-   "key": "s-eeed58e1d5",
-   "kind": "photo",
-   "media": "ig/s-eeed58e1d5.jpg",
-   "caption": "US takes over 5,000 truck drivers off the road in crackdown on improperly issued licenses.\n\nReported by Азия-Плюс. Full story on haultimes.com (link in bio).\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
-   "story_id": "eeed58e1d5",
-   "queued_at": "2026-12-07T07:51:23.870895+00:00"
-  }
- ],
+ "pending": [],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -123,6 +114,12 @@
    "posted_at": "2026-12-07T02:11:32.673396+00:00",
    "media_id": "18079878389742741",
    "media": "ig/s-71f0ec4cd4.jpg"
+  },
+  "s-eeed58e1d5": {
+   "kind": "photo",
+   "posted_at": "2026-12-07T08:01:23.727646+00:00",
+   "media_id": "18135810010698416",
+   "media": "ig/s-eeed58e1d5.jpg"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
@@ -287,7 +284,11 @@
   {
    "at": "2026-12-07T07:51:23.870895+00:00",
    "msg": "queued s-eeed58e1d5 (posts once the picture is live)"
+  },
+  {
+   "at": "2026-12-07T08:01:23.727646+00:00",
+   "msg": "posted s-eeed58e1d5"
   }
  ],
- "last_posted_at": "2026-12-07T02:11:32.673396+00:00"
+ "last_posted_at": "2026-12-07T08:01:23.727646+00:00"
 }
