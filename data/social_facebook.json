@@ -8124,7 +8124,15 @@
    "edited": false,
    "wait_summary": false,
    "last_attempt_at": "2026-12-07T15:21:51.466313+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122117402817544428"
+   "post_url": "https://www.facebook.com/1476615495528085_122117402817544428",
+   "fb_check": {
+    "is_published": true,
+    "is_hidden": false,
+    "privacy": "EVERYONE",
+    "permalink": "https://www.facebook.com/122100287007544428/posts/122117402817544428",
+    "created": "2026-12-07T15:21:51+0000",
+    "at": "2026-12-07T15:31:54.610166+00:00"
+   }
   },
   "f74e1edf1a": {
    "story_id": "f74e1edf1a",
@@ -8150,6 +8158,34 @@
     "og:url": "https://haultimes.com/story/diesel-prices-ease-in-november-but-remain-54-5-above-year-ago-levels-f74e1edf1a/"
    },
    "reason": "importance 68 (threshold 55), Fuel, established outlet",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "3ed5d75d36": {
+   "story_id": "3ed5d75d36",
+   "title": "US diesel prices fall below $5.50 a gallon",
+   "url_key": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NR1JBSFJ2THItY2JKTElObWktY1p0cjB6QmtRYTZucW1MWDNiVGlmd3JWaVRBSjc5N2tqWTJyZXVhUmdFR0NXUDdqb0xMWVlWbThYMW1VUExJY2NucFI5VFBHX19hYUE",
+   "category": "fuel",
+   "source": "Transport Topics",
+   "dest": "https://haultimes.com/story/us-diesel-prices-fall-below-5-50-a-gallon-3ed5d75d36/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=3ed5d75d36",
+   "caption": "US diesel prices fall below $5.50 a gallon.\n\nReported by Transport Topics. The link has the details and the original article.\n\n#Trucking #Diesel #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-07T15:31:54.610166+00:00",
+   "published": "2026-12-07T15:09:11+00:00",
+   "score": 72,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "US diesel prices fall below $5.50 a gallon | HaulTimes",
+    "og:description": "Reported by Transport Topics. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/37f0df5a59.png",
+    "og:url": "https://haultimes.com/story/us-diesel-prices-fall-below-5-50-a-gallon-3ed5d75d36/"
+   },
+   "reason": "importance 72 (threshold 55), Fuel, trade publication",
    "breaking": null,
    "edited": false,
    "wait_summary": false
@@ -10017,7 +10053,8 @@
   "f74e1edf1a": "queued|importance 68 (threshold 55), Fuel, established outlet",
   "5eaac2ae8a": "skipped|importance 51 is below this platform's threshold (55)",
   "9216914659": "skipped|minor item (announcement) or low-quality source",
-  "227d6bb311": "skipped|importance 45 is below this platform's threshold (55)"
+  "227d6bb311": "skipped|importance 45 is below this platform's threshold (55)",
+  "3ed5d75d36": "queued|importance 72 (threshold 55), Fuel, trade publication"
  },
  "decisions": [
   {
@@ -19924,16 +19961,23 @@
    "title": "Carrier vetting importance surges; one broker discloses its guidelines",
    "action": "posted",
    "reason": "importance 55 (threshold 55), Industry, trade publication; waited 10 min in queue"
+  },
+  {
+   "at": "2026-12-07T15:31:54.610166+00:00",
+   "story_id": "3ed5d75d36",
+   "title": "US diesel prices fall below $5.50 a gallon",
+   "action": "queued",
+   "reason": "importance 72 (threshold 55), Fuel, trade publication"
   }
  ],
  "visibility": {
-  "post": "1476615495528085_122117388795544428",
+  "post": "1476615495528085_122117402817544428",
   "is_published": true,
   "is_hidden": false,
   "privacy": "EVERYONE",
-  "permalink": "https://www.facebook.com/122100287007544428/posts/122117388795544428",
-  "created": "2026-12-07T14:21:44+0000",
-  "at": "2026-12-07T14:31:33.623970+00:00"
+  "permalink": "https://www.facebook.com/122100287007544428/posts/122117402817544428",
+  "created": "2026-12-07T15:21:51+0000",
+  "at": "2026-12-07T15:31:54.610166+00:00"
  },
  "promo_i": 1
 }
