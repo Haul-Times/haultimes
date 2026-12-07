@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T14:31:05.659694+00:00",
+ "updated": "2026-12-07T14:41:07.363462+00:00",
  "hour_now": 9,
  "have_us": true,
  "have_ca": true,
@@ -33,7 +33,7 @@
      4,
      5,
      6,
-     9,
+     10,
      5,
      4,
      6,
@@ -108,7 +108,7 @@
      0,
      0,
      4,
-     2,
+     3,
      18,
      29,
      36,
@@ -239,7 +239,7 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 9:17 am EST",
+    "updated": "At 9:27 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -284,7 +284,7 @@
      5,
      3,
      4,
-     3,
+     4,
      2,
      2,
      2,
@@ -310,11 +310,11 @@
    "ports": "Lewiston, NY ↔ Queenston, ON",
    "region": "on-ny",
    "south": {
-    "wait": 22,
+    "wait": 10,
     "fast_wait": null,
     "lanes": "2",
     "status": "delay",
-    "updated": "At 9:17 am EST",
+    "updated": "At 9:27 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -389,7 +389,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "09:24:32",
+    "updated": "09:34:33",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -614,7 +614,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 8:00 am CST",
+    "updated": "At 10:00 am CST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -708,7 +708,7 @@
      null,
      0,
      0,
-     3,
+     2,
      3,
      3,
      0,
@@ -764,7 +764,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "09:24:32",
+    "updated": "09:34:33",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -839,7 +839,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 8:00 am EST",
+    "updated": "At 9:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "09:24:32",
+    "updated": "09:34:33",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1083,7 +1083,7 @@
      0,
      2,
      21,
-     25,
+     24,
      26,
      29,
      33,
@@ -1226,7 +1226,7 @@
      0,
      0,
      2,
-     10,
+     9,
      14,
      10,
      10,
@@ -1301,7 +1301,7 @@
      11,
      25,
      35,
-     33,
+     34,
      27,
      18,
      12,
@@ -1345,7 +1345,7 @@
     ]
    },
    "best_south": "Usually fastest around 12 AM",
-   "best_north": "Usually fastest around 11 PM"
+   "best_north": "Usually fastest around 9 AM"
   },
   {
    "id": "sumas",
