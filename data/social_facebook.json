@@ -9905,7 +9905,9 @@
   "9c4c513654": "skipped|importance 45 is below this platform's threshold (55)",
   "cebd0f3c40": "posted|importance 56 (threshold 55), Industry, local/other outlet; waited 19 min in queue",
   "7759bc0d18": "posted|importance 55 (threshold 55), Rates & Market, trade publication; waited 69 min in queue",
-  "aa412849ed": "skipped|importance 45 is below this platform's threshold (55)"
+  "aa412849ed": "skipped|importance 45 is below this platform's threshold (55)",
+  "f88a7cdf7d": "skipped|importance 51 is below this platform's threshold (55)",
+  "9235764460": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
   {
@@ -19740,6 +19742,20 @@
    "at": "2026-12-07T12:01:38.019096+00:00",
    "story_id": "aa412849ed",
    "title": "Man kills two truck drivers over wife’s harassment",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-07T13:31:33.775193+00:00",
+   "story_id": "f88a7cdf7d",
+   "title": "DAT spot truckload data for Nov. 28-Dec. 4, 2026 (Week 49)",
+   "action": "skipped",
+   "reason": "importance 51 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-07T13:31:33.775193+00:00",
+   "story_id": "9235764460",
+   "title": "Transnet Port Crisis: Security Breach Halts Cargo Movement and Paralyzes Truck Operations",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (55)"
   }
