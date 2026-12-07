@@ -9904,7 +9904,8 @@
   "eeed58e1d5": "posted|importance 62 (threshold 55), Regulations, local/other outlet; waited 20 min in queue",
   "9c4c513654": "skipped|importance 45 is below this platform's threshold (55)",
   "cebd0f3c40": "posted|importance 56 (threshold 55), Industry, local/other outlet; waited 19 min in queue",
-  "7759bc0d18": "posted|importance 55 (threshold 55), Rates & Market, trade publication; waited 69 min in queue"
+  "7759bc0d18": "posted|importance 55 (threshold 55), Rates & Market, trade publication; waited 69 min in queue",
+  "aa412849ed": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
   {
@@ -19734,6 +19735,13 @@
    "title": "Closures, M&A and Freight Recession Reshape the CCJ Top 250",
    "action": "posted",
    "reason": "importance 55 (threshold 55), Rates & Market, trade publication; waited 69 min in queue"
+  },
+  {
+   "at": "2026-12-07T12:01:38.019096+00:00",
+   "story_id": "aa412849ed",
+   "title": "Man kills two truck drivers over wife’s harassment",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
   }
  ],
  "visibility": {
