@@ -1,14 +1,5 @@
 {
- "pending": [
-  {
-   "key": "s-7759bc0d18",
-   "kind": "photo",
-   "media": "ig/s-7759bc0d18.jpg",
-   "caption": "Closures, M&A and Freight Recession Reshape the CCJ Top 250.\n\nReported by Commercial Carrier Journal. Full story on haultimes.com (link in bio).\n\n#Trucking #Freight #TruckingNews #HaulTimes",
-   "story_id": "7759bc0d18",
-   "queued_at": "2026-12-07T11:21:39.544048+00:00"
-  }
- ],
+ "pending": [],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -135,6 +126,12 @@
    "posted_at": "2026-12-07T09:51:31.211153+00:00",
    "media_id": "17970080777983809",
    "media": "ig/s-cebd0f3c40.jpg"
+  },
+  "s-7759bc0d18": {
+   "kind": "photo",
+   "posted_at": "2026-12-07T11:31:34.719181+00:00",
+   "media_id": "18174572005464024",
+   "media": "ig/s-7759bc0d18.jpg"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
@@ -315,7 +312,11 @@
   {
    "at": "2026-12-07T11:21:39.544048+00:00",
    "msg": "queued s-7759bc0d18 (posts once the picture is live)"
+  },
+  {
+   "at": "2026-12-07T11:31:34.719181+00:00",
+   "msg": "posted s-7759bc0d18"
   }
  ],
- "last_posted_at": "2026-12-07T09:51:31.211153+00:00"
+ "last_posted_at": "2026-12-07T11:31:34.719181+00:00"
 }
