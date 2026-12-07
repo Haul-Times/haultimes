@@ -10183,7 +10183,9 @@
   "4e2823346b": "posted|importance 72 (threshold 55), Regulations, trade publication; waited 19 min in queue",
   "0a497b8d9f": "skipped|minor item (announcement) or low-quality source",
   "ced774542e": "queued|importance 55 (threshold 55), Industry, trade publication",
-  "810b56802e": "queued|importance 55 (threshold 55), Fuel, trade publication"
+  "810b56802e": "queued|importance 55 (threshold 55), Fuel, trade publication",
+  "ace1ec21b0": "skipped|importance 50 is below this platform's threshold (55)",
+  "070d90a40f": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
   {
@@ -20146,6 +20148,20 @@
    "title": "U.S. sidelines 35,000 drivers, cancels 31,000 commercial licenses in trucking crackdown",
    "action": "posted",
    "reason": "importance 72 (threshold 55), Regulations, trade publication; waited 19 min in queue"
+  },
+  {
+   "at": "2026-12-07T16:31:42.282608+00:00",
+   "story_id": "ace1ec21b0",
+   "title": "Video: How shady trucking companies dodge the law",
+   "action": "skipped",
+   "reason": "importance 50 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-07T16:31:42.282608+00:00",
+   "story_id": "070d90a40f",
+   "title": "2,000 Trucks Daily: BMA Urges Patience as Lebombo Struggles With Festive Traffic",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
   }
  ],
  "visibility": {
