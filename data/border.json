@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T13:31:08.920049+00:00",
+ "updated": "2026-12-07T13:41:11.622286+00:00",
  "hour_now": 8,
  "have_us": true,
  "have_ca": true,
@@ -10,11 +10,11 @@
    "ports": "Detroit, MI ↔ Windsor, ON",
    "region": "on-mi",
    "south": {
-    "wait": 0,
-    "fast_wait": 5,
+    "wait": 15,
+    "fast_wait": 10,
     "lanes": "5",
-    "status": "no delay",
-    "updated": "At 7:00 am EST",
+    "status": "delay",
+    "updated": "At 8:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -107,7 +107,7 @@
      0,
      0,
      0,
-     3,
+     4,
      0,
      18,
      29,
@@ -239,7 +239,7 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 8:17 am EST",
+    "updated": "At 8:27 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -310,11 +310,11 @@
    "ports": "Lewiston, NY ↔ Queenston, ON",
    "region": "on-ny",
    "south": {
-    "wait": 17,
+    "wait": 11,
     "fast_wait": null,
     "lanes": "2",
     "status": "delay",
-    "updated": "At 8:17 am EST",
+    "updated": "At 8:27 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -358,7 +358,7 @@
      0,
      1,
      1,
-     1,
+     2,
      1,
      1,
      1,
@@ -389,7 +389,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "08:29:24",
+    "updated": "08:39:27",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -464,7 +464,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 8:00 am EST",
+    "updated": "At 10:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -764,7 +764,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "08:29:24",
+    "updated": "08:39:27",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "08:29:24",
+    "updated": "08:39:27",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1082,7 +1082,7 @@
      0,
      0,
      2,
-     23,
+     22,
      28,
      26,
      29,
@@ -1225,7 +1225,7 @@
      0,
      0,
      0,
-     1,
+     2,
      12,
      14,
      10,
@@ -1300,7 +1300,7 @@
      5,
      11,
      25,
-     32,
+     34,
      26,
      27,
      18,
@@ -1457,13 +1457,13 @@
    },
    {
     "name": "Detroit Gordie Howe International Bridge",
-    "wait": 0,
-    "status": "no delay"
+    "wait": 10,
+    "status": "delay"
    },
    {
     "name": "Detroit Windsor Tunnel",
-    "wait": 0,
-    "status": "no delay"
+    "wait": 10,
+    "status": "delay"
    },
    {
     "name": "Jackman",
