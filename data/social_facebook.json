@@ -8436,6 +8436,34 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "f3fe0ea8ad": {
+   "story_id": "f3fe0ea8ad",
+   "title": "Federal CDL Crackdown Results in Nearly 5,200 Driver Arrests Since September",
+   "url_key": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaVRremFiR0k2enE3R0hDYnQ5djV0bllfaE0tMjhRQVNYTWItaUhZWXpOVHdqRnZsM3pVMWkwLW96UXQwTkJCQ3hMaXY3SnlYU2JEMlNEeU9HWXFBZlRhUXJJV2txYm9lc1g5WGtQQmxpaXBFeXp6dWpXNGo4bW9nUzVrWXhDUV9rV0lqYVdaRjFualkzNmFURDBzdDl2T3RMbGExOFlGbWxMdk9jdDRLd2hObFJGWkpKbVRlS01Qb3c4LXM",
+   "category": "regs",
+   "source": "WWD",
+   "dest": "https://haultimes.com/story/federal-cdl-crackdown-results-in-nearly-5-200-driver-arrests-since-sep-f3fe0ea8ad/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=f3fe0ea8ad",
+   "caption": "Federal CDL Crackdown Results in Nearly 5,200 Driver Arrests Since September.\n\nReported by WWD. The link has the details and the original article.\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-07T18:41:31.066789+00:00",
+   "published": "2026-12-07T18:32:19+00:00",
+   "score": 62,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Federal CDL Crackdown Results in Nearly 5,200 Driver Arrests Since September | HaulTimes",
+    "og:description": "Reported by WWD. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/7a11db24d9.png",
+    "og:url": "https://haultimes.com/story/federal-cdl-crackdown-results-in-nearly-5-200-driver-arrests-since-sep-f3fe0ea8ad/"
+   },
+   "reason": "importance 62 (threshold 55), Regulations, local/other outlet",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -10333,7 +10361,10 @@
   "12d2353dd2": "queued|importance 55 (threshold 55), Industry, trade publication",
   "ff3027ac36": "queued|importance 67 (threshold 55), Regulations, trade publication",
   "d4a083919a": "queued|importance 55 (threshold 55), Industry, trade publication",
-  "5ee370cc9e": "skipped|minor item (announcement) or low-quality source"
+  "5ee370cc9e": "skipped|minor item (announcement) or low-quality source",
+  "f3fe0ea8ad": "queued|importance 62 (threshold 55), Regulations, local/other outlet",
+  "eac76a1f8e": "skipped|importance 50 is below this platform's threshold (55)",
+  "2616906190": "skipped|importance 50 is below this platform's threshold (55)"
  },
  "decisions": [
   {
@@ -20380,6 +20411,27 @@
    "title": "Sedgwick Expands Marine Cargo Theft Capabilities Through Assessments, Investigations, and Mitigation Strategies (AIMS)",
    "action": "skipped",
    "reason": "minor item (announcement) or low-quality source"
+  },
+  {
+   "at": "2026-12-07T18:41:31.066789+00:00",
+   "story_id": "f3fe0ea8ad",
+   "title": "Federal CDL Crackdown Results in Nearly 5,200 Driver Arrests Since September",
+   "action": "queued",
+   "reason": "importance 62 (threshold 55), Regulations, local/other outlet"
+  },
+  {
+   "at": "2026-12-07T18:41:31.066789+00:00",
+   "story_id": "eac76a1f8e",
+   "title": "Old Dominion Freight Line issues November operating update",
+   "action": "skipped",
+   "reason": "importance 50 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-07T18:41:31.066789+00:00",
+   "story_id": "2616906190",
+   "title": "Truckstop, FTR: Van rates rise sharply during the week after Thanksgiving",
+   "action": "skipped",
+   "reason": "importance 50 is below this platform's threshold (55)"
   }
  ],
  "visibility": {
