@@ -1,14 +1,5 @@
 {
- "pending": [
-  {
-   "key": "s-3cf6078ab8",
-   "kind": "photo",
-   "media": "ig/s-3cf6078ab8.jpg",
-   "caption": "Catch It in the Shop, Not on the Shoulder: Winter Truck Checklists.\n\nReported by Truck News. Full story on haultimes.com (link in bio).\n\n#CanadianTrucking #Trucking #TruckingNews #HaulTimes",
-   "story_id": "3cf6078ab8",
-   "queued_at": "2026-12-07T14:11:35.801625+00:00"
-  }
- ],
+ "pending": [],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -147,6 +138,12 @@
    "posted_at": "2026-12-07T12:11:39.323230+00:00",
    "media_id": "18401959390160050",
    "media": "ig/reel-2026-12-07.mp4"
+  },
+  "s-3cf6078ab8": {
+   "kind": "photo",
+   "posted_at": "2026-12-07T14:21:48.651698+00:00",
+   "media_id": "18004267746044852",
+   "media": "ig/s-3cf6078ab8.jpg"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
@@ -343,7 +340,11 @@
   {
    "at": "2026-12-07T14:11:35.801625+00:00",
    "msg": "queued s-3cf6078ab8 (posts once the picture is live)"
+  },
+  {
+   "at": "2026-12-07T14:21:48.651698+00:00",
+   "msg": "posted s-3cf6078ab8"
   }
  ],
- "last_posted_at": "2026-12-07T11:31:34.719181+00:00"
+ "last_posted_at": "2026-12-07T14:21:48.651698+00:00"
 }

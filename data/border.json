@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T14:11:10.889329+00:00",
+ "updated": "2026-12-07T14:21:15.777101+00:00",
  "hour_now": 9,
  "have_us": true,
  "have_ca": true,
@@ -10,11 +10,11 @@
    "ports": "Detroit, MI ↔ Windsor, ON",
    "region": "on-mi",
    "south": {
-    "wait": 15,
-    "fast_wait": 10,
-    "lanes": "5",
+    "wait": 20,
+    "fast_wait": 15,
+    "lanes": "4",
     "status": "delay",
-    "updated": "At 8:00 am EST",
+    "updated": "At 9:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -33,7 +33,7 @@
      4,
      5,
      6,
-     8,
+     9,
      5,
      4,
      6,
@@ -108,7 +108,7 @@
      0,
      0,
      4,
-     1,
+     2,
      18,
      29,
      36,
@@ -239,7 +239,7 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 8:57 am EST",
+    "updated": "At 9:07 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -310,11 +310,11 @@
    "ports": "Lewiston, NY ↔ Queenston, ON",
    "region": "on-ny",
    "south": {
-    "wait": 28,
+    "wait": 27,
     "fast_wait": null,
     "lanes": "2",
     "status": "delay",
-    "updated": "At 8:57 am EST",
+    "updated": "At 9:07 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -333,7 +333,7 @@
      0,
      3,
      9,
-     3,
+     4,
      0,
      0,
      1,
@@ -389,7 +389,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "09:04:30",
+    "updated": "09:14:31",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -764,7 +764,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "09:04:30",
+    "updated": "09:14:31",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "09:04:30",
+    "updated": "09:14:31",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1083,7 +1083,7 @@
      0,
      2,
      21,
-     26,
+     25,
      26,
      29,
      33,
@@ -1226,7 +1226,7 @@
      0,
      0,
      2,
-     11,
+     10,
      14,
      10,
      10,
@@ -1301,7 +1301,7 @@
      11,
      25,
      35,
-     30,
+     31,
      27,
      18,
      12,
@@ -1357,7 +1357,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 3:00 am PST",
+    "updated": "At 7:00 am PST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1462,7 +1462,7 @@
    },
    {
     "name": "Detroit Windsor Tunnel",
-    "wait": 10,
+    "wait": 15,
     "status": "delay"
    },
    {

@@ -8066,14 +8066,14 @@
    "source": "Truck News",
    "dest": "https://haultimes.com/story/catch-it-in-the-shop-not-on-the-shoulder-winter-truck-checklists-3cf6078ab8/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=3cf6078ab8",
    "caption": "Catch It in the Shop, Not on the Shoulder: Winter Truck Checklists.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-07T14:11:35.651014+00:00",
    "published": "2026-12-07T14:05:35+00:00",
    "score": 55,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122117388795544428",
+   "posted_at": "2026-12-07T14:21:43.885973+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "Catch It in the Shop, Not on the Shoulder: Winter Truck Checklists | HaulTimes",
@@ -8084,7 +8084,9 @@
    "reason": "importance 55 (threshold 55), Industry, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-07T14:21:43.885973+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122117388795544428"
   }
  },
  "paused": null,
@@ -8785,6 +8787,10 @@
   {
    "at": "2026-12-07T09:51:23.470274+00:00",
    "msg": "posted 7759bc0d18"
+  },
+  {
+   "at": "2026-12-07T14:21:43.885973+00:00",
+   "msg": "posted 3cf6078ab8"
   }
  ],
  "decided": {
@@ -9936,7 +9942,7 @@
   "aa412849ed": "skipped|importance 45 is below this platform's threshold (55)",
   "f88a7cdf7d": "skipped|importance 51 is below this platform's threshold (55)",
   "9235764460": "skipped|importance 45 is below this platform's threshold (55)",
-  "3cf6078ab8": "queued|importance 55 (threshold 55), Industry, trade publication"
+  "3cf6078ab8": "posted|importance 55 (threshold 55), Industry, trade publication; waited 10 min in queue"
  },
  "decisions": [
   {
@@ -19794,6 +19800,13 @@
    "title": "Catch It in the Shop, Not on the Shoulder: Winter Truck Checklists",
    "action": "queued",
    "reason": "importance 55 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-07T14:21:43.885973+00:00",
+   "story_id": "3cf6078ab8",
+   "title": "Catch It in the Shop, Not on the Shoulder: Winter Truck Checklists",
+   "action": "posted",
+   "reason": "importance 55 (threshold 55), Industry, trade publication; waited 10 min in queue"
   }
  ],
  "visibility": {
