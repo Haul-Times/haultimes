@@ -10185,7 +10185,8 @@
   "ced774542e": "queued|importance 55 (threshold 55), Industry, trade publication",
   "810b56802e": "queued|importance 55 (threshold 55), Fuel, trade publication",
   "ace1ec21b0": "skipped|importance 50 is below this platform's threshold (55)",
-  "070d90a40f": "skipped|importance 45 is below this platform's threshold (55)"
+  "070d90a40f": "skipped|importance 45 is below this platform's threshold (55)",
+  "c5f692e3d3": "skipped|minor item (press_release) or low-quality source"
  },
  "decisions": [
   {
@@ -20162,6 +20163,13 @@
    "title": "2,000 Trucks Daily: BMA Urges Patience as Lebombo Struggles With Festive Traffic",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-07T16:41:25.343274+00:00",
+   "story_id": "c5f692e3d3",
+   "title": "CBSA delivers more results for Canada's Border Plan in 2026",
+   "action": "skipped",
+   "reason": "minor item (press_release) or low-quality source"
   }
  ],
  "visibility": {
