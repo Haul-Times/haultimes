@@ -8688,6 +8688,34 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "e535cf1d8c": {
+   "story_id": "e535cf1d8c",
+   "title": "Judge tosses $714K lawsuit against Uber Freight over Lululemon and Urban Outfitters thefts",
+   "url_key": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMmxVaUhIR0I5OTZaU0ZTdlkzd0tfeDBCWEJFVF9fVjd3dTcwS2FIRENqNmJyMEdvN2Q1Z3Ata3A3TmZaM19LQmFaN1VDUUFZV29iZ0l6TWRqRTZlSmszc0VXUnYyYnFweWJMamhid2JxNU1OWjRVN3hTbDAzWHYwNGdpblROalJhWU9SWmhEdVdEV3p3NG5iTzdiUEd1dDk1dDUtSnY1bHBnQ2E0MFpEQUV5dnAzTXVqZlR0dWhXcGs",
+   "category": "regs",
+   "source": "FreightWaves",
+   "dest": "https://haultimes.com/story/judge-tosses-714k-lawsuit-against-uber-freight-over-lululemon-and-urba-e535cf1d8c/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=e535cf1d8c",
+   "caption": "Judge tosses $714K lawsuit against Uber Freight over Lululemon and Urban Outfitters thefts.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #TruckingInsurance #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-07T22:21:32.469684+00:00",
+   "published": "2026-12-07T22:06:23+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Judge tosses $714K lawsuit against Uber Freight over Lululemon and Urban Outfitters thefts | HaulTimes",
+    "og:description": "Reported by FreightWaves. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/judge-tosses-714k-lawsuit-against-uber-freight-over-lululemon-and-urba-e535cf1d8c/"
+   },
+   "reason": "importance 55 (threshold 55), Regulations, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -10605,7 +10633,9 @@
   "c9aa7e55b5": "queued|importance 55 (threshold 55), Industry, trade publication",
   "3e6fa92f37": "skipped|importance 45 is below this platform's threshold (55)",
   "62a134133b": "skipped|importance 45 is below this platform's threshold (55)",
-  "5baeb2fa24": "skipped|minor item (incident) or low-quality source"
+  "5baeb2fa24": "skipped|minor item (incident) or low-quality source",
+  "e535cf1d8c": "queued|importance 55 (threshold 55), Regulations, trade publication",
+  "b93c9bb409": "skipped|minor item (news) or low-quality source"
  },
  "decisions": [
   {
@@ -20792,6 +20822,20 @@
    "title": "Troopers seek commercial vehicle driver after runaway dual tires cause fatal crash on Ohio Turnpike",
    "action": "skipped",
    "reason": "minor item (incident) or low-quality source"
+  },
+  {
+   "at": "2026-12-07T22:21:32.469684+00:00",
+   "story_id": "e535cf1d8c",
+   "title": "Judge tosses $714K lawsuit against Uber Freight over Lululemon and Urban Outfitters thefts",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Regulations, trade publication"
+  },
+  {
+   "at": "2026-12-07T22:21:32.469684+00:00",
+   "story_id": "b93c9bb409",
+   "title": "Love’s opens Missouri location off I-70 with 100 truck parking spots",
+   "action": "skipped",
+   "reason": "minor item (news) or low-quality source"
   }
  ],
  "visibility": {
