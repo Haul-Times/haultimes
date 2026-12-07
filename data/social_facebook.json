@@ -8744,6 +8744,34 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "d6c93fd6bc": {
+   "story_id": "d6c93fd6bc",
+   "title": "Giving VIA Rail priority over freight costs far more than it gains, Transport Canada study found",
+   "url_key": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMkR1b0Y1SEFLMkd3NHI5Ql9WbnJKUWdCeDc1TEtCeVM0c2xubll6R0lHeW9DcDJHZEZQQlNHRjRFaTNnR0sza25KZXJzN0U2ZEZhdDF0em1vRUFRWW1PYmhQSmFBUmE3ajA3V1l6c0tlRjBtR2NxUEoyT3hWUEJvZjVYNF9wX25vcGhlRTZmNG9XWDVsNHlqNDVrRnJ2NmJRN1dvVURfMDMxX0ZKWVhKUFZIZzliUjlWVjJ5VmpB",
+   "category": "regs",
+   "source": "Rebel News",
+   "dest": "https://haultimes.com/story/giving-via-rail-priority-over-freight-costs-far-more-than-it-gains-tra-d6c93fd6bc/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=d6c93fd6bc",
+   "caption": "Giving VIA Rail priority over freight costs far more than it gains, Transport Canada study found.\n\nReported by Rebel News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #Logistics #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-07T23:51:47.320952+00:00",
+   "published": "2026-12-07T19:42:30+00:00",
+   "score": 68,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Giving VIA Rail priority over freight costs far more than it gains, Transport Canada study found | HaulTimes",
+    "og:description": "Reported by Rebel News. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/afc544c9f0.png",
+    "og:url": "https://haultimes.com/story/giving-via-rail-priority-over-freight-costs-far-more-than-it-gains-tra-d6c93fd6bc/"
+   },
+   "reason": "importance 68 (threshold 55), Regulations, local/other outlet",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -10665,7 +10693,9 @@
   "e535cf1d8c": "queued|importance 55 (threshold 55), Regulations, trade publication",
   "b93c9bb409": "skipped|minor item (news) or low-quality source",
   "22ba0450a6": "skipped|minor item (news) or low-quality source",
-  "df2666ce6a": "queued|importance 73 (threshold 55), Regulations, trade publication"
+  "df2666ce6a": "queued|importance 73 (threshold 55), Regulations, trade publication",
+  "d6c93fd6bc": "queued|importance 68 (threshold 55), Regulations, local/other outlet",
+  "82f6ae91f7": "merged|same event already posted"
  },
  "decisions": [
   {
@@ -20880,6 +20910,20 @@
    "title": "DOT calls out double-brokering, organized crime in cargo theft report to Congress",
    "action": "queued",
    "reason": "importance 73 (threshold 55), Regulations, trade publication"
+  },
+  {
+   "at": "2026-12-07T23:51:47.320952+00:00",
+   "story_id": "d6c93fd6bc",
+   "title": "Giving VIA Rail priority over freight costs far more than it gains, Transport Canada study found",
+   "action": "queued",
+   "reason": "importance 68 (threshold 55), Regulations, local/other outlet"
+  },
+  {
+   "at": "2026-12-07T23:51:47.320952+00:00",
+   "story_id": "82f6ae91f7",
+   "title": "U.S. Removes 33,000 Truck Drivers From Roads in Immigration Crackdown",
+   "action": "merged",
+   "reason": "same event already posted: US takes over 5,000 truck drivers off the road in crackdown on improperly issued"
   }
  ],
  "visibility": {

@@ -29,6 +29,75 @@
   "sum_pending": false
  },
  {
+  "id": "82f6ae91f7",
+  "slug": "u-s-removes-33-000-truck-drivers-from-roads-in-immigration-crackdown-82f6ae91f7",
+  "title": "U.S. Removes 33,000 Truck Drivers From Roads in Immigration Crackdown",
+  "orig_title": "U.S. Removes 33,000 Truck Drivers From Roads in Immigration Crackdown",
+  "summary": "",
+  "why": "",
+  "category": "regs",
+  "region": "US",
+  "importance": 62,
+  "source": "www.tokenpost.com",
+  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pSlRyaU1DM0diRFBqMmM2Wm81S2ZZaHMtV2NuRGEzZHJzN1dxUG5ZMWtIajFnWVVSWi1nMlpJMHRzWnFYeUJpZmpsTlhBMlBRY01yNFpTa3ZqaVE?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pSlRyaU1DM0diRFBqMmM2Wm81S2ZZaHMtV2NuRGEzZHJzN1dxUG5ZMWtIajFnWVVSWi1nMlpJMHRzWnFYeUJpZmpsTlhBMlBRY01yNFpTa3ZqaVE",
+  "snippet": "U.S. Removes 33,000 Truck Drivers From Roads in Immigration Crackdown www.tokenpost.com",
+  "published": "2026-12-07T23:33:00+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-07T23:51:04.930354+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "ok",
+  "reasons": [],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": false,
+  "sum_tries": 1,
+  "pub_url": "https://www.tokenpost.com/news/regulation/70759",
+  "source_note": "ok · 275 words",
+  "sum_done": true,
+  "sum_status": "withheld",
+  "source_fp": "3de95913d3d92335",
+  "source_scope": "full_article",
+  "sum_at": "2026-12-07T23:51:04.930354+00:00",
+  "sum_version": 1,
+  "sum_model": "claude-haiku-5-5",
+  "sum_evidence": [
+   {
+    "sentence": "1",
+    "quote": "removed more than 33,000 commercial drivers from the roads since April 2025"
+   },
+   {
+    "sentence": "2",
+    "quote": "arrested 5,200 immigrants with commercial driver’s licenses"
+   },
+   {
+    "sentence": "3",
+    "quote": "executive order President Donald Trump signed in April 2025"
+   },
+   {
+    "sentence": "4",
+    "quote": "out-of-service violation"
+   },
+   {
+    "sentence": "5",
+    "quote": "average turnover reached 48% in 2024"
+   },
+   {
+    "sentence": "6",
+    "quote": "reached $3.77 per mile earlier this month"
+   }
+  ],
+  "sum_problems": [
+   "summary longer than 160 words",
+   "copies a 12-word run from the source: 'has removed more than 33,000 commercial drivers from the roads since a'"
+  ],
+  "ai_category": "drivers",
+  "ai_importance": 80
+ },
+ {
   "id": "9e8ade3dfc",
   "slug": "lone-star-hos-exemption-denied-hazmat-return-trip-rules-9e8ade3dfc",
   "title": "Lone Star HOS Exemption Denied: Hazmat Return-Trip Rules",
@@ -1014,6 +1083,37 @@
   "labels": [],
   "kind": "rejected",
   "sum_pending": false
+ },
+ {
+  "id": "d6c93fd6bc",
+  "slug": "giving-via-rail-priority-over-freight-costs-far-more-than-it-gains-tra-d6c93fd6bc",
+  "title": "Giving VIA Rail priority over freight costs far more than it gains, Transport Canada study found",
+  "orig_title": "Giving VIA Rail priority over freight costs far more than it gains, Transport Canada study found",
+  "summary": "",
+  "why": "",
+  "category": "regs",
+  "region": "",
+  "importance": 68,
+  "source": "Rebel News",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMkR1b0Y1SEFLMkd3NHI5Ql9WbnJKUWdCeDc1TEtCeVM0c2xubll6R0lHeW9DcDJHZEZQQlNHRjRFaTNnR0sza25KZXJzN0U2ZEZhdDF0em1vRUFRWW1PYmhQSmFBUmE3ajA3V1l6c0tlRjBtR2NxUEoyT3hWUEJvZjVYNF9wX25vcGhlRTZmNG9XWDVsNHlqNDVrRnJ2NmJRN1dvVURfMDMxX0ZKWVhKUFZIZzliUjlWVjJ5VmpB?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMkR1b0Y1SEFLMkd3NHI5Ql9WbnJKUWdCeDc1TEtCeVM0c2xubll6R0lHeW9DcDJHZEZQQlNHRjRFaTNnR0sza25KZXJzN0U2ZEZhdDF0em1vRUFRWW1PYmhQSmFBUmE3ajA3V1l6c0tlRjBtR2NxUEoyT3hWUEJvZjVYNF9wX25vcGhlRTZmNG9XWDVsNHlqNDVrRnJ2NmJRN1dvVURfMDMxX0ZKWVhKUFZIZzliUjlWVjJ5VmpB",
+  "snippet": "Giving VIA Rail priority over freight costs far more than it gains, Transport Canada study found Rebel News",
+  "published": "2026-12-07T19:42:30+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-07T23:51:04.930354+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "ok",
+  "reasons": [],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": false,
+  "sum_tries": 1,
+  "source_note": "publisher refused (403)",
+  "sum_done": true,
+  "sum_status": "no source text (publisher refused (403))"
  },
  {
   "id": "3618e2da5b",
@@ -3047,6 +3147,35 @@
   "status": "rejected",
   "reasons": [
    "non-North American source"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
+  "id": "7ad2aa2248",
+  "slug": "transport-canada-faa-issue-new-restrictions-on-freezing-fog-takeoffs-7ad2aa2248",
+  "title": "Transport Canada, FAA issue new restrictions on freezing fog takeoffs",
+  "orig_title": "Transport Canada, FAA issue new restrictions on freezing fog takeoffs",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "The Weather Network",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSmhPMWl3dElVaEQ0NlYyZzlBamNReDN1cnJyUEtIb1pUOUVacTVPT2RIM2pkeGhXUk9zcXNWdzNvcUFZdGZvUS1IbW5tSXFRZUFTODgxby1mZmY5Ukc4Vk1qT25Ub0xhUGkyNUpmRHZSb0tsaDZiUjRUQjNuRVowTFBCT3FWYlpoX3E2UUNfbm9SMW9BdXV3cFdxLXVfTG42V25yUVhhS0UtdktlT2x5QkxtVlJTODFCcWpBZmI3WFF3MHc?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSmhPMWl3dElVaEQ0NlYyZzlBamNReDN1cnJyUEtIb1pUOUVacTVPT2RIM2pkeGhXUk9zcXNWdzNvcUFZdGZvUS1IbW5tSXFRZUFTODgxby1mZmY5Ukc4Vk1qT25Ub0xhUGkyNUpmRHZSb0tsaDZiUjRUQjNuRVowTFBCT3FWYlpoX3E2UUNfbm9SMW9BdXV3cFdxLXVfTG42V25yUVhhS0UtdktlT2x5QkxtVlJTODFCcWpBZmI3WFF3MHc",
+  "snippet": "Transport Canada, FAA issue new restrictions on freezing fog takeoffs The Weather Network",
+  "published": "2026-12-07T14:43:00+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-07T23:51:04.930354+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
   ],
   "labels": [],
   "kind": "rejected",
