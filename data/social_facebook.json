@@ -8632,6 +8632,62 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "e781dd7658": {
+   "story_id": "e781dd7658",
+   "title": "Truckers cited for ELD tampering have 56% higher crash rate, study finds",
+   "url_key": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOanV5ZHhDY2lfSzdWNkNSTmkyXzVSV1R1OWlocDV3aHNQeFlEOG9Cc0g4TGYxRGdBQlFSX0NFU0JGdWV0c2Z3SEZFWjNuUU5kU2Jnel9NUWNqajZKVHNjLUp1TGRtZmxuMEkxZkRtSWhPaWhjQkpvU0haUXdieVgzNWExSnd5S1ZXcjVBYnlYZWl0ZEV4MVlCUkpwU0E0RUNTMWZRYjdDcw",
+   "category": "regs",
+   "source": "FreightWaves",
+   "dest": "https://haultimes.com/story/truckers-cited-for-eld-tampering-have-56-higher-crash-rate-study-finds-e781dd7658/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=e781dd7658",
+   "caption": "Truckers cited for ELD tampering have 56% higher crash rate, study finds.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #TruckDrivers #ELD #TruckSafety #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-07T21:21:41.044523+00:00",
+   "published": "2026-12-07T21:03:28+00:00",
+   "score": 61,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Truckers cited for ELD tampering have 56% higher crash rate, study finds | HaulTimes",
+    "og:description": "Reported by FreightWaves. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/729f9d1893.png",
+    "og:url": "https://haultimes.com/story/truckers-cited-for-eld-tampering-have-56-higher-crash-rate-study-finds-e781dd7658/"
+   },
+   "reason": "importance 61 (threshold 55), Regulations, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "c9aa7e55b5": {
+   "story_id": "c9aa7e55b5",
+   "title": "Volvo Group’s Monterrey plant to begin cab production in Q1",
+   "url_key": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YS1JqLUxJbFFQWWUwVm1Ecjd5YzZTdWNlQWg0Q0NwTEl4a2taN203dE9mVUZMdUt6bU1GSkpYOGEzQVNLdUtXaXpwNTByYm4ycDk3VHJYM25oekpfTkd3MHlnRnVBdmt6VXZXRzQ5Szl1Zw",
+   "category": "other",
+   "source": "Transport Topics",
+   "dest": "https://haultimes.com/story/volvo-group-s-monterrey-plant-to-begin-cab-production-in-q1-c9aa7e55b5/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=c9aa7e55b5",
+   "caption": "Volvo Group’s Monterrey plant to begin cab production in Q1.\n\nReported by Transport Topics. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-07T21:21:41.044523+00:00",
+   "published": "2026-12-07T21:00:00+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Volvo Group’s Monterrey plant to begin cab production in Q1 | HaulTimes",
+    "og:description": "Reported by Transport Topics. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/volvo-group-s-monterrey-plant-to-begin-cab-production-in-q1-c9aa7e55b5/"
+   },
+   "reason": "importance 55 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -10544,7 +10600,9 @@
   "54712887d8": "queued|importance 65 (threshold 55), Equipment, local/other outlet",
   "4df22cb0f4": "queued|importance 55 (threshold 55), Industry, trade publication",
   "f0c4e5c74f": "skipped|importance 45 is below this platform's threshold (55)",
-  "9625b97417": "queued|importance 55 (threshold 55), Regulations, trade publication"
+  "9625b97417": "queued|importance 55 (threshold 55), Regulations, trade publication",
+  "e781dd7658": "queued|importance 61 (threshold 55), Regulations, trade publication",
+  "c9aa7e55b5": "queued|importance 55 (threshold 55), Industry, trade publication"
  },
  "decisions": [
   {
@@ -20696,6 +20754,20 @@
    "title": "ATA says EPA has finalized refrigerant leak repair exemption for road, intermodal units",
    "action": "queued",
    "reason": "importance 55 (threshold 55), Regulations, trade publication"
+  },
+  {
+   "at": "2026-12-07T21:21:41.044523+00:00",
+   "story_id": "e781dd7658",
+   "title": "Truckers cited for ELD tampering have 56% higher crash rate, study finds",
+   "action": "queued",
+   "reason": "importance 61 (threshold 55), Regulations, trade publication"
+  },
+  {
+   "at": "2026-12-07T21:21:41.044523+00:00",
+   "story_id": "c9aa7e55b5",
+   "title": "Volvo Group’s Monterrey plant to begin cab production in Q1",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Industry, trade publication"
   }
  ],
  "visibility": {

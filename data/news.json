@@ -29,6 +29,70 @@
   "sum_pending": false
  },
  {
+  "id": "e781dd7658",
+  "slug": "truckers-cited-for-eld-tampering-have-56-higher-crash-rate-study-finds-e781dd7658",
+  "title": "Truckers cited for ELD tampering have 56% higher crash rate, study finds",
+  "orig_title": "Truckers cited for ELD tampering have 56% higher crash rate, study finds",
+  "summary": "",
+  "why": "",
+  "category": "regs",
+  "region": "",
+  "importance": 61,
+  "source": "FreightWaves",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOanV5ZHhDY2lfSzdWNkNSTmkyXzVSV1R1OWlocDV3aHNQeFlEOG9Cc0g4TGYxRGdBQlFSX0NFU0JGdWV0c2Z3SEZFWjNuUU5kU2Jnel9NUWNqajZKVHNjLUp1TGRtZmxuMEkxZkRtSWhPaWhjQkpvU0haUXdieVgzNWExSnd5S1ZXcjVBYnlYZWl0ZEV4MVlCUkpwU0E0RUNTMWZRYjdDcw?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOanV5ZHhDY2lfSzdWNkNSTmkyXzVSV1R1OWlocDV3aHNQeFlEOG9Cc0g4TGYxRGdBQlFSX0NFU0JGdWV0c2Z3SEZFWjNuUU5kU2Jnel9NUWNqajZKVHNjLUp1TGRtZmxuMEkxZkRtSWhPaWhjQkpvU0haUXdieVgzNWExSnd5S1ZXcjVBYnlYZWl0ZEV4MVlCUkpwU0E0RUNTMWZRYjdDcw",
+  "snippet": "Truckers cited for ELD tampering have 56% higher crash rate, study finds FreightWaves",
+  "published": "2026-12-07T21:03:28+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-07T21:21:09.310365+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "ok",
+  "reasons": [],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": false,
+  "sum_tries": 1,
+  "pub_url": "https://www.freightwaves.com/news/truckers-cited-for-eld-tampering-have-56-higher-crash-rate-study-finds",
+  "source_note": "paywalled: excerpt only · 29 words",
+  "sum_done": true,
+  "sum_status": "excerpt too short to summarize"
+ },
+ {
+  "id": "c9aa7e55b5",
+  "slug": "volvo-group-s-monterrey-plant-to-begin-cab-production-in-q1-c9aa7e55b5",
+  "title": "Volvo Group’s Monterrey plant to begin cab production in Q1",
+  "orig_title": "Volvo Group’s Monterrey plant to begin cab production in Q1",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 55,
+  "source": "Transport Topics",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YS1JqLUxJbFFQWWUwVm1Ecjd5YzZTdWNlQWg0Q0NwTEl4a2taN203dE9mVUZMdUt6bU1GSkpYOGEzQVNLdUtXaXpwNTByYm4ycDk3VHJYM25oekpfTkd3MHlnRnVBdmt6VXZXRzQ5Szl1Zw?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YS1JqLUxJbFFQWWUwVm1Ecjd5YzZTdWNlQWg0Q0NwTEl4a2taN203dE9mVUZMdUt6bU1GSkpYOGEzQVNLdUtXaXpwNTByYm4ycDk3VHJYM25oekpfTkd3MHlnRnVBdmt6VXZXRzQ5Szl1Zw",
+  "snippet": "Volvo Group’s Monterrey plant to begin cab production in Q1 Transport Topics",
+  "published": "2026-12-07T21:00:00+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-07T21:21:09.310365+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "ok",
+  "reasons": [],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": false,
+  "sum_tries": 1,
+  "pub_url": "https://www.ttnews.com/articles/volvo-monterrey-plant-production",
+  "source_note": "excerpt only · 26 words",
+  "sum_done": true,
+  "sum_status": "excerpt too short to summarize"
+ },
+ {
   "id": "9625b97417",
   "slug": "ata-says-epa-has-finalized-refrigerant-leak-repair-exemption-for-road-9625b97417",
   "title": "ATA says EPA has finalized refrigerant leak repair exemption for road, intermodal units",
@@ -763,6 +827,35 @@
   "published": "2026-12-07T18:13:20+00:00",
   "date_known": true,
   "first_seen": "2026-12-07T18:31:06.093356+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
+  "id": "b56356c096",
+  "slug": "meyer-distributing-announces-new-partnership-with-trio-flatmount-b56356c096",
+  "title": "Meyer Distributing Announces New Partnership With TRIO Flatmount",
+  "orig_title": "Meyer Distributing Announces New Partnership With TRIO Flatmount",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "THE SHOP",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQREtMSzBXUEZGam5oVzFoNG9MWGMzNEthOGlwSXdNZGdoNXF2dUZzbFhJT3VacmtoUEZFNl9XcVRrQTRQOFpBYzBZVkh6UUJLb1BqTndKYUpUdF9wbUVScnZPOEVlMHEwMkJiN2NQYWFubTAtSlpMME1KYks2WmlfTEFydUZUY0JuaTZoWkl5ZGN4ai110gGcAUFVX3lxTFBNWmx2WGxRcWEyMm53NDdFMGtLUVdSMkd2RDVoSlVxOHRjTW5scTNlcnRSQWdaZkxvUTBybUszdzNJS2V1UVRvRy1vTXFpMnU1UmVneW9LaWFYMEFqcjdlN0xBQ0VhZ1pyQ0tTSFV3cDE4eDllR3NLN3dlZ040VDA2SVJubkhrZkxTVFZCMTJWdkpTdTMwV09jck4xNw?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQREtMSzBXUEZGam5oVzFoNG9MWGMzNEthOGlwSXdNZGdoNXF2dUZzbFhJT3VacmtoUEZFNl9XcVRrQTRQOFpBYzBZVkh6UUJLb1BqTndKYUpUdF9wbUVScnZPOEVlMHEwMkJiN2NQYWFubTAtSlpMME1KYks2WmlfTEFydUZUY0JuaTZoWkl5ZGN4ai110gGcAUFVX3lxTFBNWmx2WGxRcWEyMm53NDdFMGtLUVdSMkd2RDVoSlVxOHRjTW5scTNlcnRSQWdaZkxvUTBybUszdzNJS2V1UVRvRy1vTXFpMnU1UmVneW9LaWFYMEFqcjdlN0xBQ0VhZ1pyQ0tTSFV3cDE4eDllR3NLN3dlZ040VDA2SVJubkhrZkxTVFZCMTJWdkpTdTMwV09jck4xNw",
+  "snippet": "Meyer Distributing Announces New Partnership With TRIO Flatmount | THE SHOP THE SHOP",
+  "published": "2026-12-07T18:02:40+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-07T21:21:09.310365+00:00",
   "image": "",
   "ai": false,
   "lang": "en",
@@ -2561,7 +2654,7 @@
   "labels": [],
   "kind": "news",
   "sum_pending": false,
-  "dup_of": "4ca01870a8"
+  "dup_of": "f6d36c076b"
  },
  {
   "id": "e3cd01f78f",
@@ -6511,7 +6604,7 @@
   "labels": [],
   "kind": "news",
   "sum_pending": false,
-  "dup_of": "4e38132a1b"
+  "dup_of": "f6d36c076b"
  },
  {
   "id": "dc3b58c32a",
@@ -6793,8 +6886,10 @@
   "ai": false,
   "lang": "en",
   "source_type": "reporting",
-  "status": "ok",
-  "reasons": [],
+  "status": "duplicate",
+  "reasons": [
+   "same story as: US says English rule has pulled 35,000 truck drivers off the road"
+  ],
   "labels": [],
   "kind": "news",
   "sum_pending": false,
@@ -6815,7 +6910,8 @@
   "ai_importance": 57,
   "sum_v4": true,
   "ai_category": "drivers",
-  "sum_v3": true
+  "sum_v3": true,
+  "dup_of": "f6d36c076b"
  },
  {
   "id": "1978355745",
@@ -7728,7 +7824,7 @@
   "labels": [],
   "kind": "news",
   "sum_pending": false,
-  "dup_of": "4e38132a1b"
+  "dup_of": "43df3c8258"
  },
  {
   "id": "7c5edcaa7c",
@@ -9020,12 +9116,12 @@
   "source_type": "reporting",
   "status": "duplicate",
   "reasons": [
-   "same story as: '31,000 illegal non-domiciled CDLs' canceled, 5K drivers arrested: DOT, DHS"
+   "same story as: Trump cracks down on foreign truck drivers, cancels 31,000 commercial licences in US"
   ],
   "labels": [],
   "kind": "news",
   "sum_pending": false,
-  "dup_of": "4e38132a1b"
+  "dup_of": "43df3c8258"
  },
  {
   "id": "2764b1e9c7",
@@ -9736,14 +9832,11 @@
   "ai": false,
   "lang": "en",
   "source_type": "reporting",
-  "status": "duplicate",
-  "reasons": [
-   "same story as: CDL arrests top 5,100 as feds ramp up trucking enforcement"
-  ],
+  "status": "ok",
+  "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": false,
-  "dup_of": "4e38132a1b"
+  "sum_pending": false
  },
  {
   "id": "6bd2ab0db4",
@@ -11149,18 +11242,15 @@
   "ai": false,
   "lang": "en",
   "source_type": "reporting",
-  "status": "duplicate",
-  "reasons": [
-   "same story as: CDL arrests top 5,100 as feds ramp up trucking enforcement"
-  ],
+  "status": "ok",
+  "reasons": [],
   "labels": [],
   "kind": "news",
   "sum_pending": false,
   "sum_tries": 1,
   "source_note": "publisher refused (403)",
   "sum_done": true,
-  "sum_status": "no source text (publisher refused (403))",
-  "dup_of": "4e38132a1b"
+  "sum_status": "no source text (publisher refused (403))"
  },
  {
   "id": "ccc906cfd0",
@@ -18718,7 +18808,7 @@
   "source_type": "reporting",
   "status": "duplicate",
   "reasons": [
-   "same story as: '31,000 illegal non-domiciled CDLs' canceled, 5K drivers arrested: DOT, DHS"
+   "same story as: CDL arrests top 5,100 as feds ramp up trucking enforcement"
   ],
   "labels": [],
   "kind": "news",
@@ -21586,14 +21676,11 @@
   "ai": false,
   "lang": "en",
   "source_type": "reporting",
-  "status": "duplicate",
-  "reasons": [
-   "same story as: '31,000 illegal non-domiciled CDLs' canceled, 5K drivers arrested: DOT, DHS"
-  ],
+  "status": "ok",
+  "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": false,
-  "dup_of": "4e38132a1b"
+  "sum_pending": false
  },
  {
   "id": "ca3c875f64",
