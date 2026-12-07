@@ -8547,7 +8547,35 @@
    "reason": "importance 66 (threshold 55), Industry, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": true
+   "wait_summary": false
+  },
+  "54712887d8": {
+   "story_id": "54712887d8",
+   "title": "Recall alert: 82K Ram trucks recalled over ABS module software issue",
+   "url_key": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOb0NaZjU1QXY1OW4xSjFUaVZudUxGT05yUHE2QUd2a0xwWGlZVktGYjhXTEtGLU1TbHFBTThfMjRvTXJieWdoTzB6NVhqYVFfamp1VHZ0bjZRRWRmZjU5RU1IZ29hckI1ek1PZVgzTzJKNV9KQzhVbFpSQW54QXQ3YmRzWDA1eS03cEtSSVNTSkVRRDR1ZE9vbTZJZkxSZG5Jd2ttcXg3enlfY3ZPWVRxUVFqZEp5SDdYSDY2bUxRWjRxUEYxY3lHZW9JbTU1RU5LT3J6ZNIB6AFBVV95cUxQeDVkbHA3Tk1IZmFTdms0R3ZoZmxCMkR6XzZGTWE3NnAwQkJaREhiSWl3SkZ4VEFCX1ZFdGpUV3RueGhKWkN0MlBZZ3VZNWdub2V1eGRhbEkzU1Z4d0Q3N3B2cXJvM19MdTFyMW1NVkdJMlEyMnNJTVlZSjlUa2NOX21rbnYxYkx1aWlaTUZkZ01zQlJON3QzSVFLdVNrcFNMVWhScEEtMkFOVzBUNkVtY085bmFoWXJRNDdVbDU1LW5aYThFcEV4LWM3bXM4dlFjdWRnaUhRODJaVEFLUkhqazR5bEtzQUw4",
+   "category": "equip",
+   "source": "Boston 25 News",
+   "dest": "https://haultimes.com/story/recall-alert-82k-ram-trucks-recalled-over-abs-module-software-issue-54712887d8/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=54712887d8",
+   "caption": "Recall alert: 82K Ram trucks recalled over ABS module software issue.\n\nReported by Boston 25 News. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-07T20:11:26.030092+00:00",
+   "published": "2026-12-07T19:55:24+00:00",
+   "score": 65,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Recall alert: 82K Ram trucks recalled over ABS module software issue | HaulTimes",
+    "og:description": "Reported by Boston 25 News. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/e675d64ad8.png",
+    "og:url": "https://haultimes.com/story/recall-alert-82k-ram-trucks-recalled-over-abs-module-software-issue-54712887d8/"
+   },
+   "reason": "importance 65 (threshold 55), Equipment, local/other outlet",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -10456,7 +10484,8 @@
   "b3ae007067": "skipped|minor item (news) or low-quality source",
   "c4bd792e18": "skipped|importance 45 is below this platform's threshold (55)",
   "4c54fd2eb1": "queued|importance 66 (threshold 55), Industry, trade publication",
-  "a35fe8eb5e": "skipped|importance 50 is below this platform's threshold (55)"
+  "a35fe8eb5e": "skipped|importance 50 is below this platform's threshold (55)",
+  "54712887d8": "queued|importance 65 (threshold 55), Equipment, local/other outlet"
  },
  "decisions": [
   {
@@ -20580,6 +20609,13 @@
    "title": "Chameleon carriers: A dangerous loophole lets unsafe trucking companies return to the road",
    "action": "skipped",
    "reason": "importance 50 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-07T20:11:26.030092+00:00",
+   "story_id": "54712887d8",
+   "title": "Recall alert: 82K Ram trucks recalled over ABS module software issue",
+   "action": "queued",
+   "reason": "importance 65 (threshold 55), Equipment, local/other outlet"
   }
  ],
  "visibility": {
