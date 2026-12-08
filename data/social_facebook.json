@@ -10765,7 +10765,9 @@
   "e931832206": "skipped|importance 45 is below this platform's threshold (55)",
   "06956a84d5": "queued|importance 55 (threshold 55), Industry, established outlet",
   "ba0b183078": "skipped|minor item (news) or low-quality source",
-  "border-peace-south-2026120722": "posted|unusual border delay; waited 100 min in queue"
+  "border-peace-south-2026120722": "posted|unusual border delay; waited 100 min in queue",
+  "4fec7b8228": "skipped|importance 45 is below this platform's threshold (55)",
+  "a8092e2c95": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
   {
@@ -21071,6 +21073,20 @@
    "title": "ArcBest sees slowdown in LTL growth rates during November",
    "action": "expired",
    "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-08T05:41:33.125637+00:00",
+   "story_id": "4fec7b8228",
+   "title": "Maximizing Fleet Efficiency with SDCT Professional Forklift Boom Attachment Solutions",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-08T05:41:33.125637+00:00",
+   "story_id": "a8092e2c95",
+   "title": "In the USA, more than 5,000 truck drivers were detained, among them are Kyrgyzstani citizens.",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
   }
  ],
  "visibility": {
