@@ -1,14 +1,5 @@
 {
- "pending": [
-  {
-   "key": "s-06956a84d5",
-   "kind": "photo",
-   "media": "ig/s-06956a84d5.jpg",
-   "caption": "National trucking association calls for public registry to curb chameleon carriers.\n\nReported by The Globe and Mail. Full story on haultimes.com (link in bio).\n\n#CanadianTrucking #Trucking #TruckingNews #HaulTimes",
-   "story_id": "06956a84d5",
-   "queued_at": "2026-12-08T14:03:42.017251+00:00"
-  }
- ],
+ "pending": [],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -202,6 +193,12 @@
    "posted_at": "2026-12-08T12:31:27.693859+00:00",
    "media_id": "18086007296359268",
    "media": "ig/s-decbf3d103.jpg"
+  },
+  "s-06956a84d5": {
+   "kind": "photo",
+   "posted_at": "2026-12-08T14:11:28.609614+00:00",
+   "media_id": "18150407233590811",
+   "media": "ig/s-06956a84d5.jpg"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
@@ -486,7 +483,11 @@
   {
    "at": "2026-12-08T14:03:42.017251+00:00",
    "msg": "queued s-06956a84d5 (posts once the picture is live)"
+  },
+  {
+   "at": "2026-12-08T14:11:28.609614+00:00",
+   "msg": "posted s-06956a84d5"
   }
  ],
- "last_posted_at": "2026-12-08T12:31:27.693859+00:00"
+ "last_posted_at": "2026-12-08T14:11:28.609614+00:00"
 }
