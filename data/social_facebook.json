@@ -9707,6 +9707,34 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "415c0f8f4a": {
+   "story_id": "415c0f8f4a",
+   "title": "Amid ELD crackdown, provider seeks exemption",
+   "url_key": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yaWdOS2xodnplMmVkMTU2MGRqNlRkVmhBYk5LZFl3Z0JhMGdGRGdRVW8yTWV6TXF3T3RiWXlWSXRfVkZaNDVkc1NmX09JcVg3b216T3VZVlgwXzQwOUxfMEZWSWotQTdWekt1eDNtdl9VUVVmZXc",
+   "category": "regs",
+   "source": "Land Line Media",
+   "dest": "https://haultimes.com/story/amid-eld-crackdown-provider-seeks-exemption-415c0f8f4a/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=415c0f8f4a",
+   "caption": "Amid ELD crackdown, provider seeks exemption.\n\nReported by Land Line Media. The link has the details and the original article.\n\n#Trucking #ELD #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-08T20:21:33.655735+00:00",
+   "published": "2026-12-08T19:13:40+00:00",
+   "score": 67,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Amid ELD crackdown, provider seeks exemption | HaulTimes",
+    "og:description": "Reported by Land Line Media. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/11b4bea252.png",
+    "og:url": "https://haultimes.com/story/amid-eld-crackdown-provider-seeks-exemption-415c0f8f4a/"
+   },
+   "reason": "importance 67 (threshold 55), Regulations, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -11725,16 +11753,10 @@
   "a73e446da1": "queued|importance 62 (threshold 55), Fuel, established outlet",
   "d2fccb83ea": "queued|importance 62 (threshold 55), Regulations, established outlet",
   "cd9b1bb524": "queued|importance 55 (threshold 55), Industry, trade publication",
-  "fe8c62f087": "skipped|minor item (announcement) or low-quality source"
+  "fe8c62f087": "skipped|minor item (announcement) or low-quality source",
+  "415c0f8f4a": "queued|importance 67 (threshold 55), Regulations, trade publication"
  },
  "decisions": [
-  {
-   "at": "2026-11-09T17:41:17.406317+00:00",
-   "story_id": "a5ae074b94",
-   "title": "TRAFFIX November NAX Index signals easing cross-border freight conditions amid peak season capacity and fuel pressures",
-   "action": "skipped",
-   "reason": "importance 63 is below this platform's threshold (65)"
-  },
   {
    "at": "2026-11-09T17:41:17.406317+00:00",
    "story_id": "708c2ac4b9",
@@ -22227,6 +22249,13 @@
    "title": "Kenworth expands certified used-truck warranty options | Class 8 new orders up twofold-plus in last month",
    "action": "skipped",
    "reason": "minor item (announcement) or low-quality source"
+  },
+  {
+   "at": "2026-12-08T20:21:33.655735+00:00",
+   "story_id": "415c0f8f4a",
+   "title": "Amid ELD crackdown, provider seeks exemption",
+   "action": "queued",
+   "reason": "importance 67 (threshold 55), Regulations, trade publication"
   }
  ],
  "visibility": {
