@@ -1,5 +1,14 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "key": "s-c4234157a8",
+   "kind": "photo",
+   "media": "ig/s-c4234157a8.jpg",
+   "caption": "US dry van spot rates surge as post-Thanksgiving gains exceed seasonal norms.\n\nReported by Truck News. Full story on haultimes.com (link in bio).\n\n#Trucking #Freight #FreightRates #HaulTimes",
+   "story_id": "c4234157a8",
+   "queued_at": "2026-12-08T15:41:51.611598+00:00"
+  }
+ ],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -486,6 +495,10 @@
   {
    "at": "2026-12-08T14:11:28.609614+00:00",
    "msg": "posted s-06956a84d5"
+  },
+  {
+   "at": "2026-12-08T15:41:51.611598+00:00",
+   "msg": "queued s-c4234157a8 (posts once the picture is live)"
   }
  ],
  "last_posted_at": "2026-12-08T14:11:28.609614+00:00"

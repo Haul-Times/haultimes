@@ -8208,7 +8208,7 @@
    "source": "HaulTimes",
    "dest": "https://haultimes.com/s/promo-20261207/?utm_source=facebook&utm_medium=organic_social&utm_campaign=freight_market",
    "caption": "How's your market this week? Tell us in one tap: Hot, Normal or Slow. Every answer adds to a live load-market map for the US and Canada. No name, no email.\n\n#Trucking #CanadianTrucking #Flatbed #Reefer",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-07T15:41:47.146752+00:00",
    "published": "2026-12-07T15:41:47.146752+00:00",
    "score": 55,
@@ -9207,6 +9207,90 @@
     "og:url": "https://haultimes.com/story/the-golden-age-of-freight-brokerage-is-dead-8fbeb393fa/"
    },
    "reason": "importance 55 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "c4bb0df306": {
+   "story_id": "c4bb0df306",
+   "title": "Giltner Transportation orders 100 Volvo VNL 860 sleepers",
+   "url_key": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQY3VKcS1nTDRicG1EWmVnQThFMk9vWDRvNXY4RlotRUdXM3czS2I2aEEyOURXeGhHSG93SkxqOHFOaG9pTU1HbnBTUnVHcGdLOVFwMm1CTzVyQ1VRaW0xMkJEZm1ITlR4Sy1OWU9oaTJubEZGNkNCS0Y3SGlZZnpob3QzZTFkUi13ZnVpZnlScmNpT1U3U1JnWTdONUxUc2NYd0hlaExrQ1VFN3A2Ync",
+   "category": "other",
+   "source": "Truck News",
+   "dest": "https://haultimes.com/story/giltner-transportation-orders-100-volvo-vnl-860-sleepers-c4bb0df306/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=c4bb0df306",
+   "caption": "Giltner Transportation orders 100 Volvo VNL 860 sleepers.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-08T15:41:51.493032+00:00",
+   "published": "2026-12-08T15:36:51+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Giltner Transportation orders 100 Volvo VNL 860 sleepers | HaulTimes",
+    "og:description": "Reported by Truck News. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/giltner-transportation-orders-100-volvo-vnl-860-sleepers-c4bb0df306/"
+   },
+   "reason": "importance 55 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "f435a20f62": {
+   "story_id": "f435a20f62",
+   "title": "Trucking’s optimism must translate into workforce planning",
+   "url_key": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSjFfbW1qS0EwcndNVXdJNzJ5eEhLMExCR0M5SVpON09kSXp6TWtLdEUwV2czNjc2QTY4ek1uRjFiLURxRlZhOTEweGZzaGc4aU9NNUI2bmNKcElya1JyY29zUmMxcEhaV2x5TW5jM21NZlFBMU9pRm5GYkNxVzBDVnNQelpyTVdfQ0ZsZGc3VmduaWc4",
+   "category": "other",
+   "source": "Truck News",
+   "dest": "https://haultimes.com/story/trucking-s-optimism-must-translate-into-workforce-planning-f435a20f62/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=f435a20f62",
+   "caption": "Trucking’s optimism must translate into workforce planning.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-08T15:41:51.493032+00:00",
+   "published": "2026-12-08T15:36:42+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Trucking’s optimism must translate into workforce planning | HaulTimes",
+    "og:description": "Reported by Truck News. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/trucking-s-optimism-must-translate-into-workforce-planning-f435a20f62/"
+   },
+   "reason": "importance 55 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "991fd7f586": {
+   "story_id": "991fd7f586",
+   "title": "The Road to Autonomy presses truck developers on driverless runs",
+   "url_key": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQa2pESnAtRlZfWTZYcHMzNWtqd3BHazV4ZlBSZkpLSGZZUFNEQ3ZwdlR6R2x2ODdBTERrRm9ZYTNod0tKWmxxOG51cDZLVE1kak9mUDdzel9rWk5GbGVOV3lNelJGS0dJejkxWTI3cUhuNFdwMjkwRUk1eGVYSmFSUDU3Wmw1RkxNSmc",
+   "category": "equip",
+   "source": "FreightWaves",
+   "dest": "https://haultimes.com/story/the-road-to-autonomy-presses-truck-developers-on-driverless-runs-991fd7f586/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=991fd7f586",
+   "caption": "The Road to Autonomy presses truck developers on driverless runs.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #TruckDrivers #AutonomousTrucks #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-08T15:41:51.493032+00:00",
+   "published": "2026-12-08T15:26:02+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "The Road to Autonomy presses truck developers on driverless runs | HaulTimes",
+    "og:description": "Reported by FreightWaves. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/the-road-to-autonomy-presses-truck-developers-on-driverless-runs-991fd7f586/"
+   },
+   "reason": "importance 55 (threshold 55), Equipment, trade publication",
    "breaking": null,
    "edited": false,
    "wait_summary": false
@@ -11125,7 +11209,7 @@
   "227d6bb311": "skipped|importance 45 is below this platform's threshold (55)",
   "3ed5d75d36": "posted|importance 72 (threshold 55), Fuel, trade publication; waited 89 min in queue",
   "68b08787e4": "skipped|minor item (announcement) or low-quality source",
-  "promo-20261207": "queued|HaulTimes update",
+  "promo-20261207": "expired|no slot opened in time",
   "4e2823346b": "posted|importance 72 (threshold 55), Regulations, trade publication; waited 19 min in queue",
   "0a497b8d9f": "skipped|minor item (announcement) or low-quality source",
   "ced774542e": "expired|stale before a slot opened (published 12h ago)",
@@ -11191,37 +11275,12 @@
   "2e876f1d03": "queued|importance 67 (threshold 55), Rates & Market, trade publication",
   "ad93b46bb3": "queued|importance 67 (threshold 55), Rates & Market, trade publication",
   "8fbeb393fa": "queued|importance 55 (threshold 55), Industry, trade publication",
-  "745b885559": "skipped|minor item (press_release) or low-quality source"
+  "745b885559": "skipped|minor item (press_release) or low-quality source",
+  "c4bb0df306": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "f435a20f62": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "991fd7f586": "queued|importance 55 (threshold 55), Equipment, trade publication"
  },
  "decisions": [
-  {
-   "at": "2026-11-09T01:23:04.452152+00:00",
-   "story_id": "ea7a69c6c6",
-   "title": "Third generation truck driver enjoys the open road and serving customers",
-   "action": "skipped",
-   "reason": "minor item (feature) or low-quality source"
-  },
-  {
-   "at": "2026-11-09T01:23:04.452152+00:00",
-   "story_id": "711e4a2a6d",
-   "title": "Freight truck runs off road in Camden, prompting traffic advisory",
-   "action": "skipped",
-   "reason": "minor item (incident) or low-quality source"
-  },
-  {
-   "at": "2026-11-09T01:23:30.626480+00:00",
-   "story_id": "f5faf34c5f",
-   "title": "Borderlands Mexico: US foreign-trade zones push to fix USMCA tariff obstacles",
-   "action": "expired",
-   "reason": "stale before a slot opened (published 13h ago)"
-  },
-  {
-   "at": "2026-11-09T01:23:30.626480+00:00",
-   "story_id": "7c4f39840c",
-   "title": "Nearly 85 percent of CMV brake inspections resulted in zero violations during CVSA Brake Safety Week",
-   "action": "skipped",
-   "reason": "importance 50 is below this platform's threshold (65)"
-  },
   {
    "at": "2026-11-09T02:37:31.618824+00:00",
    "story_id": "5d783a915f",
@@ -21693,6 +21752,34 @@
    "title": "A. Duie Pyle Opens New Service Center in North East, Maryland, Strengthening Direct LTL Network Along I-95 Corridor",
    "action": "skipped",
    "reason": "minor item (press_release) or low-quality source"
+  },
+  {
+   "at": "2026-12-08T15:41:51.493032+00:00",
+   "story_id": "promo-20261207",
+   "title": "Freight Market reminder",
+   "action": "expired",
+   "reason": "no slot opened in time"
+  },
+  {
+   "at": "2026-12-08T15:41:51.493032+00:00",
+   "story_id": "c4bb0df306",
+   "title": "Giltner Transportation orders 100 Volvo VNL 860 sleepers",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-08T15:41:51.493032+00:00",
+   "story_id": "f435a20f62",
+   "title": "Trucking’s optimism must translate into workforce planning",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-08T15:41:51.493032+00:00",
+   "story_id": "991fd7f586",
+   "title": "The Road to Autonomy presses truck developers on driverless runs",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Equipment, trade publication"
   }
  ],
  "visibility": {
