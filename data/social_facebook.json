@@ -11784,16 +11784,10 @@
   "fe8c62f087": "skipped|minor item (announcement) or low-quality source",
   "415c0f8f4a": "queued|importance 67 (threshold 55), Regulations, trade publication",
   "fac396237d": "skipped|minor item (announcement) or low-quality source",
-  "dd0562103e": "queued|importance 60 (threshold 55), Industry, trade publication"
+  "dd0562103e": "queued|importance 60 (threshold 55), Industry, trade publication",
+  "7435450fcf": "skipped|minor item (announcement) or low-quality source"
  },
  "decisions": [
-  {
-   "at": "2026-11-09T19:29:56.752075+00:00",
-   "story_id": "598d07d769",
-   "title": "FMCSA wants drivers to expose the bad in trucking",
-   "action": "queued",
-   "reason": "importance 67 (threshold 65), Regulations, trade publication"
-  },
   {
    "at": "2026-11-09T19:29:56.752075+00:00",
    "story_id": "4cecda89cb",
@@ -22286,6 +22280,13 @@
    "title": "Heavier truckload freight pushing up tonnage at US LTL carriers",
    "action": "queued",
    "reason": "importance 60 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-08T20:53:02.448438+00:00",
+   "story_id": "7435450fcf",
+   "title": "Battle Motors announces next generation truck body design ahead of Battle Machine debut",
+   "action": "skipped",
+   "reason": "minor item (announcement) or low-quality source"
   }
  ],
  "visibility": {
