@@ -10697,7 +10697,8 @@
   "d6c93fd6bc": "queued|importance 68 (threshold 55), Regulations, local/other outlet",
   "82f6ae91f7": "merged|same event already posted",
   "9adb072a15": "skipped|minor item (news) or low-quality source",
-  "71267c004c": "skipped|minor item (event) or low-quality source"
+  "71267c004c": "skipped|minor item (event) or low-quality source",
+  "e931832206": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
   {
@@ -20940,6 +20941,13 @@
    "title": "Truck drivers impacted by Florida's Turnpike closure for G20 summit",
    "action": "skipped",
    "reason": "minor item (event) or low-quality source"
+  },
+  {
+   "at": "2026-12-08T01:41:41.509444+00:00",
+   "story_id": "e931832206",
+   "title": "Truckers ignoring chain laws flagged as major factor in Saturday's hours long Interstate 70 shut down",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
   }
  ],
  "visibility": {

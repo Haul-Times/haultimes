@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T01:31:03.459743+00:00",
+ "updated": "2026-12-08T01:41:20.981390+00:00",
  "hour_now": 20,
  "have_us": true,
  "have_ca": true,
@@ -119,7 +119,7 @@
      21,
      19,
      20,
-     16,
+     17,
      6,
      7,
      1
@@ -235,11 +235,11 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 16,
+    "wait": 31,
     "fast_wait": null,
     "lanes": "4",
     "status": "delay",
-    "updated": "At 8:17 pm EST",
+    "updated": "At 8:27 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -269,7 +269,7 @@
      3,
      2,
      0,
-     7,
+     8,
      3,
      5,
      4
@@ -295,7 +295,7 @@
      4,
      5,
      5,
-     6,
+     5,
      6,
      3,
      4
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 8:17 pm EST",
+    "updated": "At 8:27 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -389,7 +389,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "20:25:20",
+    "updated": "20:35:22",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "20:25:21",
+    "updated": "20:35:22",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1094,7 +1094,7 @@
      33,
      28,
      37,
-     43,
+     40,
      50,
      21,
      15
@@ -1138,7 +1138,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-07 18:15 CST"
+    "updated": "2026-12-07 19:27 CST"
    },
    "usual": {
     "south": [
@@ -1519,8 +1519,8 @@
    },
    {
     "name": "Gordie Howe International Bridge",
-    "wait": 10,
-    "status": "10 minutes"
+    "wait": 15,
+    "status": "15 minutes"
    },
    {
     "name": "Aldergrove",
