@@ -8267,7 +8267,7 @@
    "source": "Transport Topics",
    "dest": "https://haultimes.com/story/mark-colson-s-visions-for-ata-and-trucking-s-future-ced774542e/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=ced774542e",
    "caption": "Mark Colson's Visions for ATA and Trucking’s Future.\n\nReported by Transport Topics. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-07T16:01:47.470509+00:00",
    "published": "2026-12-07T14:25:15+00:00",
    "score": 55,
@@ -10658,7 +10658,7 @@
   "promo-20261207": "queued|HaulTimes update",
   "4e2823346b": "posted|importance 72 (threshold 55), Regulations, trade publication; waited 19 min in queue",
   "0a497b8d9f": "skipped|minor item (announcement) or low-quality source",
-  "ced774542e": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "ced774542e": "expired|stale before a slot opened (published 12h ago)",
   "810b56802e": "queued|importance 55 (threshold 55), Fuel, trade publication",
   "ace1ec21b0": "skipped|importance 50 is below this platform's threshold (55)",
   "070d90a40f": "skipped|importance 45 is below this platform's threshold (55)",
@@ -20948,6 +20948,13 @@
    "title": "Truckers ignoring chain laws flagged as major factor in Saturday's hours long Interstate 70 shut down",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-08T02:31:27.817005+00:00",
+   "story_id": "ced774542e",
+   "title": "Mark Colson's Visions for ATA and Trucking’s Future",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
   }
  ],
  "visibility": {
