@@ -11190,16 +11190,10 @@
   "371a25b51a": "skipped|importance 45 is below this platform's threshold (55)",
   "2e876f1d03": "queued|importance 67 (threshold 55), Rates & Market, trade publication",
   "ad93b46bb3": "queued|importance 67 (threshold 55), Rates & Market, trade publication",
-  "8fbeb393fa": "queued|importance 55 (threshold 55), Industry, trade publication"
+  "8fbeb393fa": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "745b885559": "skipped|minor item (press_release) or low-quality source"
  },
  "decisions": [
-  {
-   "at": "2026-11-09T01:23:04.452152+00:00",
-   "story_id": "87809632d1",
-   "title": "Optimal Dynamics says cutting empty truck miles can shrink driver pay",
-   "action": "skipped",
-   "reason": "minor item (news) or low-quality source"
-  },
   {
    "at": "2026-11-09T01:23:04.452152+00:00",
    "story_id": "ea7a69c6c6",
@@ -21692,6 +21686,13 @@
    "title": "The Golden Age of Freight Brokerage is Dead",
    "action": "queued",
    "reason": "importance 55 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-08T14:31:46.730128+00:00",
+   "story_id": "745b885559",
+   "title": "A. Duie Pyle Opens New Service Center in North East, Maryland, Strengthening Direct LTL Network Along I-95 Corridor",
+   "action": "skipped",
+   "reason": "minor item (press_release) or low-quality source"
   }
  ],
  "visibility": {
