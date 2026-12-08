@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:31:10.885040+00:00",
+ "updated": "2026-12-08T17:41:06.364173+00:00",
  "hour_now": 12,
  "have_us": true,
  "have_ca": true,
@@ -111,7 +111,7 @@
      16,
      15,
      8,
-     13,
+     12,
      17,
      19,
      27,
@@ -239,7 +239,7 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 12:18 pm EST",
+    "updated": "At 12:28 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -302,7 +302,7 @@
     ]
    },
    "best_south": "Usually fastest around 6 PM",
-   "best_north": "Usually fastest around 12 PM"
+   "best_north": "Usually fastest around 12 AM"
   },
   {
    "id": "lewiston",
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 12:18 pm EST",
+    "updated": "At 12:28 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -362,7 +362,7 @@
      4,
      3,
      3,
-     4,
+     3,
      2,
      2,
      3,
@@ -936,7 +936,7 @@
      0,
      0,
      0,
-     2,
+     3,
      2,
      0,
      0,
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "12:22:17",
+    "updated": "12:32:18",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1086,7 +1086,7 @@
      16,
      23,
      20,
-     10,
+     9,
      14,
      6,
      0,
@@ -1229,7 +1229,7 @@
      6,
      9,
      9,
-     10,
+     9,
      12,
      12,
      12,
