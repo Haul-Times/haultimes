@@ -8295,7 +8295,7 @@
    "source": "Truck News",
    "dest": "https://haultimes.com/story/john-deere-to-test-b100-biodiesel-in-penske-leased-trucks-810b56802e/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=810b56802e",
    "caption": "John Deere to test B100 biodiesel in Penske-leased trucks.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #Diesel #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-07T16:11:32.825309+00:00",
    "published": "2026-12-07T16:00:35+00:00",
    "score": 55,
@@ -10709,7 +10709,7 @@
   "4e2823346b": "posted|importance 72 (threshold 55), Regulations, trade publication; waited 19 min in queue",
   "0a497b8d9f": "skipped|minor item (announcement) or low-quality source",
   "ced774542e": "expired|stale before a slot opened (published 12h ago)",
-  "810b56802e": "queued|importance 55 (threshold 55), Fuel, trade publication",
+  "810b56802e": "expired|stale before a slot opened (published 12h ago)",
   "ace1ec21b0": "skipped|importance 50 is below this platform's threshold (55)",
   "070d90a40f": "skipped|importance 45 is below this platform's threshold (55)",
   "c5f692e3d3": "skipped|minor item (press_release) or low-quality source",
@@ -21036,6 +21036,13 @@
    "title": "Long truck wait at the Peace Bridge (Buffalo, NY - Fort Erie, ON): about 1 hr 44 min for c",
    "action": "queued",
    "reason": "HaulTimes update: border"
+  },
+  {
+   "at": "2026-12-08T04:01:32.930140+00:00",
+   "story_id": "810b56802e",
+   "title": "John Deere to test B100 biodiesel in Penske-leased trucks",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
   }
  ],
  "visibility": {
