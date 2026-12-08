@@ -11457,16 +11457,10 @@
   "da6028144a": "skipped|importance 45 is below this platform's threshold (55)",
   "ab80ddc589": "skipped|minor item (feature) or low-quality source",
   "fa174d8bd9": "queued|importance 61 (threshold 55), Industry, trade publication",
-  "0968a89d7f": "skipped|importance 45 is below this platform's threshold (55)"
+  "0968a89d7f": "skipped|importance 45 is below this platform's threshold (55)",
+  "7bf07f7eed": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
-  {
-   "at": "2026-11-09T13:44:42.932439+00:00",
-   "story_id": "3b0436e4df",
-   "title": "BNSF Q3 earnings climb 19.3% as rail freight volumes rise",
-   "action": "skipped",
-   "reason": "importance 61 is below this platform's threshold (65)"
-  },
   {
    "at": "2026-11-09T13:44:42.932439+00:00",
    "story_id": "4cf0991dbf",
@@ -21957,6 +21951,13 @@
    "at": "2026-12-08T17:51:27.276208+00:00",
    "story_id": "0968a89d7f",
    "title": "Amazon trucks catch fire at Amazon warehouse in Fontana",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-08T18:01:40.550860+00:00",
+   "story_id": "7bf07f7eed",
+   "title": "More than 30,000 illegal immigrant truckers taken off the nation’s highways",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (55)"
   }
