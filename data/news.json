@@ -1,5 +1,63 @@
 [
  {
+  "id": "a9489362ad",
+  "slug": "kitchener-man-charged-after-alleged-assault-at-guelph-group-home-a9489362ad",
+  "title": "Kitchener man charged after alleged assault at Guelph group home",
+  "orig_title": "Kitchener man charged after alleged assault at Guelph group home",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "CTV News",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUmVlOTdXRFRqemlsSFV0YXg0Nl9remJVN1ZYeG1HV1ljTjc5NjF3aE5iWEV6RjlZZG1CU0NWVGlnZUNVdnFzQVk4ckpJRkozbnkwam9HOEI2cE1Kc2FnMllLVG1IaklmWmp1OG1vMXB0MXU4NDhyNF9yZ0xudWphMFFMUXdlamc2VTVOZDJwWXFLX1NnVUY4UnV3eFAxZ1VwYXNDSDhoUGl5Zw?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUmVlOTdXRFRqemlsSFV0YXg0Nl9remJVN1ZYeG1HV1ljTjc5NjF3aE5iWEV6RjlZZG1CU0NWVGlnZUNVdnFzQVk4ckpJRkozbnkwam9HOEI2cE1Kc2FnMllLVG1IaklmWmp1OG1vMXB0MXU4NDhyNF9yZ0xudWphMFFMUXdlamc2VTVOZDJwWXFLX1NnVUY4UnV3eFAxZ1VwYXNDSDhoUGl5Zw",
+  "snippet": "Kitchener man charged after alleged assault at Guelph group home CTV News",
+  "published": "2026-12-08T19:06:56+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-08T19:11:09.928664+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
+  "id": "98ad8defe0",
+  "slug": "7-injured-in-bus-crash-near-revelstoke-b-c-98ad8defe0",
+  "title": "7 injured in bus crash near Revelstoke, B.C.",
+  "orig_title": "7 injured in bus crash near Revelstoke, B.C.",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "CTV News",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNclI3dFVHMmRJYnpQRjJXNW9lZi1sbXBqQXRBMi1qTEVaRERpU1p1eGQ5QlZaWF9RZDZkdnpzbi1fSTZYaGsyVlA5X3hDU1JDN2Z2MzNMQzY4ZmY2WHVobmE3LTlhTjNJMWJuaEdQNGpmUWstV2k3UjluMzZxTkhEY25rNWFzUVlxcm5r?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNclI3dFVHMmRJYnpQRjJXNW9lZi1sbXBqQXRBMi1qTEVaRERpU1p1eGQ5QlZaWF9RZDZkdnpzbi1fSTZYaGsyVlA5X3hDU1JDN2Z2MzNMQzY4ZmY2WHVobmE3LTlhTjNJMWJuaEdQNGpmUWstV2k3UjluMzZxTkhEY25rNWFzUVlxcm5r",
+  "snippet": "7 injured in bus crash near Revelstoke, B.C. CTV News",
+  "published": "2026-12-08T19:02:30+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-08T19:11:09.928664+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
   "id": "5507a63f5c",
   "slug": "asia-west-coast-container-rates-higher-on-capacity-squeeze-ahead-of-lu-5507a63f5c",
   "title": "Asia-West Coast container rates higher on capacity squeeze ahead of Lunar New Year rush",
@@ -90,37 +148,16 @@
   "sum_status": "withheld",
   "source_fp": "e42b4fb9af208fc5",
   "source_scope": "full_article",
-  "sum_at": "2026-12-08T19:01:04.765692+00:00",
-  "sum_version": 1,
+  "sum_at": "2026-12-08T19:11:09.928664+00:00",
+  "sum_version": 2,
   "sum_model": "claude-haiku-5-5",
-  "sum_evidence": [
-   {
-    "sentence": "1",
-    "quote": "projected higher 2027 truckload rates"
-   },
-   {
-    "sentence": "2",
-    "quote": "a 7% increase in dry van spot rates, excluding fuel"
-   },
-   {
-    "sentence": "3",
-    "quote": "tight carrier capacity and fuel costs"
-   },
-   {
-    "sentence": "4",
-    "quote": "averaged 80% in November 2026"
-   },
-   {
-    "sentence": "5",
-    "quote": "put the national average at $6.529 per gallon"
-   }
-  ],
+  "sum_evidence": [],
   "sum_problems": [
-   "name 'Citing EIA' is not in the source",
-   "copies a 12-word run from the source: 'below the 90% to 94% range the company reported for 2023 through'"
+   "your answer could not be read as complete JSON (max_tokens: ); answer with the JSON object only, keep evidence quotes short"
   ],
   "ai_category": "rates",
-  "ai_importance": 72
+  "ai_importance": 56,
+  "sum_v3": true
  },
  {
   "id": "b328c28b6c",
@@ -360,6 +397,35 @@
   ],
   "labels": [],
   "kind": "rejected",
+  "sum_pending": false
+ },
+ {
+  "id": "8bb21be1c3",
+  "slug": "geotab-introduces-new-ai-powered-coaching-features-8bb21be1c3",
+  "title": "Geotab introduces new AI-powered coaching features",
+  "orig_title": "Geotab introduces new AI-powered coaching features",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 30,
+  "source": "Commercial Carrier Journal",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2laNlJyRGxCSUlLOEJjRUxDQ2JzSFUwaGEtMEp3RFZOWXJFeVNoTXVHMlY4MkRjNWZ5U2doUHZIVHdacFVIYnBWcG1zMXVvRUJ0eTBvbnIzWnR4WWIwT045X2FqdUNyR0NDdXE4WHQ0QzJzRVRWSG1Sb3FtRWIzNldXQ3NfZTgxNzRQU2FWNmxEUlI3cWV5QWtldUlJa2RxT05EZDlhV2hKZ1p1Y0NYVGRRV1VnRVBYSnZLREQ1NA?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2laNlJyRGxCSUlLOEJjRUxDQ2JzSFUwaGEtMEp3RFZOWXJFeVNoTXVHMlY4MkRjNWZ5U2doUHZIVHdacFVIYnBWcG1zMXVvRUJ0eTBvbnIzWnR4WWIwT045X2FqdUNyR0NDdXE4WHQ0QzJzRVRWSG1Sb3FtRWIzNldXQ3NfZTgxNzRQU2FWNmxEUlI3cWV5QWtldUlJa2RxT05EZDlhV2hKZ1p1Y0NYVGRRV1VnRVBYSnZLREQ1NA",
+  "snippet": "Geotab introduces new AI-powered coaching features Commercial Carrier Journal",
+  "published": "2026-12-08T18:00:03+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-08T19:11:09.928664+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "review",
+  "reasons": [
+   "trade-press story with no clear trucking keyword"
+  ],
+  "labels": [],
+  "kind": "review",
   "sum_pending": false
  },
  {
@@ -4584,6 +4650,35 @@
   "source_note": "paywalled: excerpt only · 29 words",
   "sum_done": true,
   "sum_status": "excerpt too short to summarize"
+ },
+ {
+  "id": "9a646bf6bf",
+  "slug": "police-swarm-arrest-barrie-home-invasion-suspects-in-drive-thru-9a646bf6bf",
+  "title": "Police swarm, arrest Barrie home invasion suspects in drive-thru",
+  "orig_title": "Police swarm, arrest Barrie home invasion suspects in drive-thru",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "CTV News",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWFMzRDZ5TTAwODJ4S3JkZ3B1NG5wcEVtaG4zUVhZRGNXaHV3amcxczdET0k3enB0dTFQOW5vOFhmOE5uYkZZTWtsVW5tUm1DckZpUkRaUkVDR3piXzl4YjNvcE51Q1FZMW9NTXlaTm41Q2ttYkEyNlN5aW5DNDEtYm8tSWlscjY5NXBuRUFUOXNzeUNuNnFtTjhwZjBGR0lNWWZmUEVuYlNHT1lYY05NOWE4aC1xNWs?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWFMzRDZ5TTAwODJ4S3JkZ3B1NG5wcEVtaG4zUVhZRGNXaHV3amcxczdET0k3enB0dTFQOW5vOFhmOE5uYkZZTWtsVW5tUm1DckZpUkRaUkVDR3piXzl4YjNvcE51Q1FZMW9NTXlaTm41Q2ttYkEyNlN5aW5DNDEtYm8tSWlscjY5NXBuRUFUOXNzeUNuNnFtTjhwZjBGR0lNWWZmUEVuYlNHT1lYY05NOWE4aC1xNWs",
+  "snippet": "Police swarm, arrest Barrie home invasion suspects in drive-thru CTV News",
+  "published": "2026-12-07T21:01:21+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-08T19:11:09.928664+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
  },
  {
   "id": "c9aa7e55b5",
