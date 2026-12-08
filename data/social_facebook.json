@@ -8389,7 +8389,7 @@
    "source": "Transport Topics",
    "dest": "https://haultimes.com/story/how-trump-s-immigration-crackdown-is-reshaping-trucking-ff3027ac36/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=ff3027ac36",
    "caption": "How Trump’s immigration crackdown is reshaping trucking.\n\nReported by Transport Topics. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-07T17:51:35.791647+00:00",
    "published": "2026-12-07T17:46:08+00:00",
    "score": 67,
@@ -8725,14 +8725,14 @@
    "source": "Overdrive Magazine",
    "dest": "https://haultimes.com/story/dot-calls-out-double-brokering-organized-crime-in-cargo-theft-report-t-df2666ce6a/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=df2666ce6a",
    "caption": "DOT calls out double-brokering, organized crime in cargo theft report to Congress.\n\nReported by Overdrive Magazine. The link has the details and the original article.\n\n#Trucking #CargoTheft #FreightFraud #FreightBrokers #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-07T23:31:31.105522+00:00",
    "published": "2026-12-07T23:18:48+00:00",
    "score": 73,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122117571981544428",
+   "posted_at": "2026-12-08T05:51:33.091955+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "DOT calls out double-brokering, organized crime in cargo theft report to Congress | HaulTimes",
@@ -8743,7 +8743,9 @@
    "reason": "importance 73 (threshold 55), Regulations, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-08T05:51:33.091955+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122117571981544428"
   },
   "d6c93fd6bc": {
    "story_id": "d6c93fd6bc",
@@ -9560,6 +9562,10 @@
   {
    "at": "2026-12-08T05:01:38.724382+00:00",
    "msg": "posted border-peace-south-2026120722"
+  },
+  {
+   "at": "2026-12-08T05:51:33.091955+00:00",
+   "msg": "posted df2666ce6a"
   }
  ],
  "decided": {
@@ -10731,7 +10737,7 @@
   "0be3b93eda": "posted|importance 78 (threshold 55), Industry, trade publication; waited 50 min in queue",
   "e6360781c8": "skipped|minor item (announcement) or low-quality source",
   "12d2353dd2": "expired|stale before a slot opened (published 12h ago)",
-  "ff3027ac36": "queued|importance 67 (threshold 55), Regulations, trade publication",
+  "ff3027ac36": "expired|stale before a slot opened (published 12h ago)",
   "d4a083919a": "queued|importance 55 (threshold 55), Industry, trade publication",
   "5ee370cc9e": "skipped|minor item (announcement) or low-quality source",
   "f3fe0ea8ad": "queued|importance 62 (threshold 55), Regulations, local/other outlet",
@@ -10757,7 +10763,7 @@
   "e535cf1d8c": "queued|importance 55 (threshold 55), Regulations, trade publication",
   "b93c9bb409": "skipped|minor item (news) or low-quality source",
   "22ba0450a6": "skipped|minor item (news) or low-quality source",
-  "df2666ce6a": "queued|importance 73 (threshold 55), Regulations, trade publication",
+  "df2666ce6a": "posted|importance 73 (threshold 55), Regulations, trade publication; waited 380 min in queue",
   "d6c93fd6bc": "queued|importance 68 (threshold 55), Regulations, local/other outlet",
   "82f6ae91f7": "merged|same event already posted",
   "9adb072a15": "skipped|minor item (news) or low-quality source",
@@ -21087,6 +21093,20 @@
    "title": "In the USA, more than 5,000 truck drivers were detained, among them are Kyrgyzstani citizens.",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-08T05:51:33.091955+00:00",
+   "story_id": "ff3027ac36",
+   "title": "How Trump’s immigration crackdown is reshaping trucking",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-08T05:51:33.091955+00:00",
+   "story_id": "df2666ce6a",
+   "title": "DOT calls out double-brokering, organized crime in cargo theft report to Congress",
+   "action": "posted",
+   "reason": "importance 73 (threshold 55), Regulations, trade publication; waited 380 min in queue"
   }
  ],
  "visibility": {
