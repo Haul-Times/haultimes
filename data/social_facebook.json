@@ -8142,7 +8142,7 @@
    "source": "TheTrucker.com",
    "dest": "https://haultimes.com/story/diesel-prices-ease-in-november-but-remain-54-5-above-year-ago-levels-f74e1edf1a/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=f74e1edf1a",
    "caption": "Diesel prices ease in November but remain 54.5% above year-ago levels.\n\nDiesel prices fell in November from October but remained well above a year earlier, according to data the U.S. Department of Transportation's Bureau of Transportation Statistics released Dec. 1.\n\nReported by TheTrucker. The link has the details and the original article.\n\n#Trucking #Diesel #TruckDrivers #FreightRates #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-07T15:21:51.466313+00:00",
    "published": "2026-12-07T15:17:09+00:00",
    "score": 68,
@@ -8800,6 +8800,28 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "border-peace-south-2026120722": {
+   "story_id": "border-peace-south-2026120722",
+   "title": "Long truck wait at the Peace Bridge (Buffalo, NY - Fort Erie, ON): about 1 hr 44 min for c",
+   "url_key": "border-peace-south-2026120722",
+   "category": "house:border",
+   "source": "HaulTimes",
+   "dest": "https://haultimes.com/s/border-peace-south-2026120722/?utm_source=facebook&utm_medium=organic_social&utm_campaign=border",
+   "caption": "Long truck wait at the Peace Bridge (Buffalo, NY - Fort Erie, ON): about 1 hr 44 min for commercial vehicles entering the US, per CBP, against a usual 19 min at this hour.\n\nLive waits at every crossing on HaulTimes.\n\n#CrossBorder #Trucking #CanadianTrucking #BorderWaitTimes #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-08T03:21:33.265087+00:00",
+   "published": "2026-12-08T03:21:33.265087+00:00",
+   "score": 85,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {},
+   "house": "border",
+   "reason": "HaulTimes update: border",
+   "breaking": "unusual border delay"
   }
  },
  "paused": null,
@@ -10677,7 +10699,7 @@
   "9235764460": "skipped|importance 45 is below this platform's threshold (55)",
   "3cf6078ab8": "posted|importance 55 (threshold 55), Industry, trade publication; waited 10 min in queue",
   "4bff3f21f5": "posted|importance 55 (threshold 55), Industry, trade publication; waited 10 min in queue",
-  "f74e1edf1a": "queued|importance 68 (threshold 55), Fuel, established outlet",
+  "f74e1edf1a": "expired|stale before a slot opened (published 12h ago)",
   "5eaac2ae8a": "skipped|importance 51 is below this platform's threshold (55)",
   "9216914659": "skipped|minor item (announcement) or low-quality source",
   "227d6bb311": "skipped|importance 45 is below this platform's threshold (55)",
@@ -10727,7 +10749,9 @@
   "9adb072a15": "skipped|minor item (news) or low-quality source",
   "71267c004c": "skipped|minor item (event) or low-quality source",
   "e931832206": "skipped|importance 45 is below this platform's threshold (55)",
-  "06956a84d5": "queued|importance 55 (threshold 55), Industry, established outlet"
+  "06956a84d5": "queued|importance 55 (threshold 55), Industry, established outlet",
+  "ba0b183078": "skipped|minor item (news) or low-quality source",
+  "border-peace-south-2026120722": "queued|HaulTimes update"
  },
  "decisions": [
   {
@@ -20991,6 +21015,27 @@
    "title": "National trucking association calls for public registry to curb chameleon carriers",
    "action": "queued",
    "reason": "importance 55 (threshold 55), Industry, established outlet"
+  },
+  {
+   "at": "2026-12-08T03:21:33.265087+00:00",
+   "story_id": "f74e1edf1a",
+   "title": "Diesel prices ease in November but remain 54.5% above year-ago levels",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-08T03:21:33.265087+00:00",
+   "story_id": "ba0b183078",
+   "title": "Multi-agency Transmountain commercial vehicle inspection blitz uncovers 707 violations",
+   "action": "skipped",
+   "reason": "minor item (news) or low-quality source"
+  },
+  {
+   "at": "2026-12-08T03:21:33.265087+00:00",
+   "story_id": "border-peace-south-2026120722",
+   "title": "Long truck wait at the Peace Bridge (Buffalo, NY - Fort Erie, ON): about 1 hr 44 min for c",
+   "action": "queued",
+   "reason": "HaulTimes update: border"
   }
  ],
  "visibility": {
