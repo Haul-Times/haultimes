@@ -8986,6 +8986,34 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "c5dec97683": {
+   "story_id": "c5dec97683",
+   "title": "2027 Fleet Fact Book Is Here: The Numbers that Drive Fleets",
+   "url_key": "https://news.google.com/rss/articles/CBMie0FVX3lxTE05dkNZRTJLUXEtRWVWajlGZkcyZTNZVjZWU2JQb0l6bmk2OVM3Qk94SmloYjRoWjVpZzVlRVJHdXFBZE5CMUpTd3FYaXE1VkdKb295X2tyLUlyM19ESGJpd1ZzaEtILVJZcjdiVkR6dE1YRVZhNkp4MVYyYw",
+   "category": "other",
+   "source": "Heavy Duty Trucking",
+   "dest": "https://haultimes.com/story/2027-fleet-fact-book-is-here-the-numbers-that-drive-fleets-c5dec97683/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=c5dec97683",
+   "caption": "2027 Fleet Fact Book Is Here: The Numbers that Drive Fleets.\n\nReported by Heavy Duty Trucking. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-08T12:21:53.139590+00:00",
+   "published": "2026-12-08T12:02:12+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "2027 Fleet Fact Book Is Here: The Numbers that Drive Fleets | HaulTimes",
+    "og:description": "Reported by Heavy Duty Trucking. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/2027-fleet-fact-book-is-here-the-numbers-that-drive-fleets-c5dec97683/"
+   },
+   "reason": "importance 55 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -10956,7 +10984,8 @@
   "2acd508b59": "skipped|importance 45 is below this platform's threshold (55)",
   "decbf3d103": "posted|importance 57 (threshold 55), Industry, local/other outlet; waited 10 min in queue",
   "0f251d0722": "queued|importance 55 (threshold 55), Industry, established outlet",
-  "461782e1f6": "queued|importance 55 (threshold 55), Equipment, trade publication"
+  "461782e1f6": "queued|importance 55 (threshold 55), Equipment, trade publication",
+  "c5dec97683": "queued|importance 55 (threshold 55), Industry, trade publication"
  },
  "decisions": [
   {
@@ -21437,6 +21466,13 @@
    "title": "Review of the new Cummins X10 engine",
    "action": "queued",
    "reason": "importance 55 (threshold 55), Equipment, trade publication"
+  },
+  {
+   "at": "2026-12-08T12:21:53.139590+00:00",
+   "story_id": "c5dec97683",
+   "title": "2027 Fleet Fact Book Is Here: The Numbers that Drive Fleets",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Industry, trade publication"
   }
  ],
  "visibility": {

@@ -1,5 +1,124 @@
 [
  {
+  "id": "6b61786c1f",
+  "slug": "penske-logistics-leader-career-event-october-21st-in-grand-prairie-tx-6b61786c1f",
+  "title": "Penske Logistics Leader Career Event October 21st in Grand Prairie, TX for Penske Truck Leasing",
+  "orig_title": "Penske Logistics Leader Career Event October 21st in Grand Prairie, TX for Penske Truck Leasing",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "US",
+  "importance": 55,
+  "source": "Transport Topics",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSXFZY2p0a2UtNkx3NXBUZFBONzRxTnZyXzhRUWZxd01BSVZVYWYzTmp3dDdsZ0JJSjFOTUw0NFEwNTZ2QlhzSU9hb2xScXFmbmNCa1Utd2o3VlRXcGtKaDdhVTJRb1lGNUljRGllNjA4ajQxY2hqSl9ZZnJCWTI3bzJJc3dvbDgwdkJSamJaNXlqV1p5S2ZUZlhB?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSXFZY2p0a2UtNkx3NXBUZFBONzRxTnZyXzhRUWZxd01BSVZVYWYzTmp3dDdsZ0JJSjFOTUw0NFEwNTZ2QlhzSU9hb2xScXFmbmNCa1Utd2o3VlRXcGtKaDdhVTJRb1lGNUljRGllNjA4ajQxY2hqSl9ZZnJCWTI3bzJJc3dvbDgwdkJSamJaNXlqV1p5S2ZUZlhB",
+  "snippet": "Penske Logistics Leader Career Event October 21st in Grand Prairie, TX for Penske Truck Leasing Transport Topics",
+  "published": "2026-12-08T12:11:45+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-08T12:21:18.746426+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "Claude judged it off-topic"
+  ],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": false,
+  "sum_tries": 1,
+  "pub_url": "https://careers.ttnews.com/jobs/rss/22797301/penske-logistics-leader-career-event-october-21st",
+  "source_note": "ok · 155 words",
+  "sum_done": true,
+  "sum_status": "irrelevant",
+  "source_fp": "d192b5908c0bae5d",
+  "source_scope": "full_article",
+  "sum_at": "2026-12-08T12:21:18.746426+00:00",
+  "sum_version": 1,
+  "sum_model": "claude-haiku-5-5",
+  "sum_evidence": [
+   {
+    "sentence": "1",
+    "quote": "You are invited to the Penske Logistics Multi-Product Career Event in Dallas, TX this October"
+   },
+   {
+    "sentence": "2",
+    "quote": "Attendees will support candidates screening, answer questions and share insights about Penske"
+   }
+  ],
+  "sum_problems": [
+   "Headline gives the location as Grand Prairie, TX and the date as October 21st, but the source says Dallas, TX and only 'this October'.",
+   "This is a recruiting notice for Penske Logistics, not road freight news; relevance to carriers or brokers is low."
+  ],
+  "ai_category": "drivers",
+  "ai_importance": 12,
+  "ai_relevant": false
+ },
+ {
+  "id": "c5dec97683",
+  "slug": "2027-fleet-fact-book-is-here-the-numbers-that-drive-fleets-c5dec97683",
+  "title": "2027 Fleet Fact Book Is Here: The Numbers that Drive Fleets",
+  "orig_title": "2027 Fleet Fact Book Is Here: The Numbers that Drive Fleets",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "US",
+  "importance": 55,
+  "source": "Heavy Duty Trucking",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE05dkNZRTJLUXEtRWVWajlGZkcyZTNZVjZWU2JQb0l6bmk2OVM3Qk94SmloYjRoWjVpZzVlRVJHdXFBZE5CMUpTd3FYaXE1VkdKb295X2tyLUlyM19ESGJpd1ZzaEtILVJZcjdiVkR6dE1YRVZhNkp4MVYyYw?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMie0FVX3lxTE05dkNZRTJLUXEtRWVWajlGZkcyZTNZVjZWU2JQb0l6bmk2OVM3Qk94SmloYjRoWjVpZzVlRVJHdXFBZE5CMUpTd3FYaXE1VkdKb295X2tyLUlyM19ESGJpd1ZzaEtILVJZcjdiVkR6dE1YRVZhNkp4MVYyYw",
+  "snippet": "2027 Fleet Fact Book Is Here: The Numbers that Drive Fleets Heavy Duty Trucking",
+  "published": "2026-12-08T12:02:12+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-08T12:21:18.746426+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "ok",
+  "reasons": [],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": false,
+  "sum_tries": 1,
+  "pub_url": "https://www.truckinginfo.com/news/whats-inside-the-2027-fleet-fact-book",
+  "source_note": "ok · 500 words",
+  "sum_done": true,
+  "sum_status": "review",
+  "source_fp": "9a2977665ce98111",
+  "source_scope": "full_article",
+  "sum_at": "2026-12-08T12:21:18.746426+00:00",
+  "sum_version": 1,
+  "sum_model": "claude-haiku-5-5",
+  "sum_evidence": [
+   {
+    "sentence": "1",
+    "quote": "brings together research and data from Automotive Fleet"
+   },
+   {
+    "sentence": "2",
+    "quote": "covers everything from vehicle markets and operating costs"
+   },
+   {
+    "sentence": "3",
+    "quote": "annual truck mileage, cargo theft losses, and diesel technician training"
+   },
+   {
+    "sentence": "4",
+    "quote": "Fleet managers can benchmark their own operations"
+   }
+  ],
+  "sum_problems": [
+   "Source does not state the coverage region; US assigned based on the publisher's context.",
+   "Source is a multi-item page; only the Fleet Fact Book item was summarized."
+  ],
+  "ai_category": "other",
+  "ai_importance": 30,
+  "pending_summary": "Bobit Business Media has released the 2027 Fleet Fact Book, a combined edition drawing research and data from Automotive Fleet, Government Fleet, Work Truck and Heavy Duty Trucking. The report covers vehicle markets, operating costs, safety, maintenance, technology and workforce issues across government, commercial, utility and trucking fleets. According to the release, the edition includes figures on annual truck mileage, cargo theft losses and diesel technician training. Colin Sutherland, owner and CEO of Bobit Business Media, said fleet managers can compare their own operations with those in other sectors.",
+  "pending_why": ""
+ },
+ {
   "id": "c19a0de87e",
   "slug": "epa-exempts-trucking-trus-from-refrigerant-leak-rules-saving-90m-c19a0de87e",
   "title": "EPA Exempts Trucking TRUs From Refrigerant Leak Rules, Saving $90M",
@@ -17607,35 +17726,6 @@
   "sum_pending": false
  },
  {
-  "id": "56a68919fb",
-  "slug": "two-rushed-to-hospital-after-crash-in-caledon-paramedics-56a68919fb",
-  "title": "Two rushed to hospital after crash in Caledon: paramedics",
-  "orig_title": "Two rushed to hospital after crash in Caledon: paramedics",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "CTV News",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaHFZOUJKUDR6VnFyaURHYWNaM0FUQW1oVGVJc0tsNTloUTR1VkRlS1hxVFEwOURXRlQxM1hoYU5VRnZNX3V3b0J6bnY1cWpPOHJRYUZQQV9pQlFuWV85NkdBTXRLX0t4TGxyQnhSdmVzMzI1NzFhbks0RnFGT1I3eDNiSHNqZ2pjSnRiWWdZR3dVX0FhSnZRSzgwYS0?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaHFZOUJKUDR6VnFyaURHYWNaM0FUQW1oVGVJc0tsNTloUTR1VkRlS1hxVFEwOURXRlQxM1hoYU5VRnZNX3V3b0J6bnY1cWpPOHJRYUZQQV9pQlFuWV85NkdBTXRLX0t4TGxyQnhSdmVzMzI1NzFhbks0RnFGT1I3eDNiSHNqZ2pjSnRiWWdZR3dVX0FhSnZRSzgwYS0",
-  "snippet": "Two rushed to hospital after crash in Caledon: paramedics CTV News",
-  "published": "2026-12-04T12:17:19+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-04T12:21:17.237702+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
- },
- {
   "id": "7a6f529f23",
   "slug": "two-dead-after-three-vehicle-crash-in-caledon-police-7a6f529f23",
   "title": "Two dead after three-vehicle crash in Caledon: police",
@@ -24028,35 +24118,6 @@
   "published": "2026-12-02T19:29:51+00:00",
   "date_known": true,
   "first_seen": "2026-12-04T14:11:22.804543+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
- },
- {
-  "id": "adc07e4d75",
-  "slug": "roommates-agree-to-supervise-alleged-b-c-mass-shooting-co-conspirator-adc07e4d75",
-  "title": "Roommates agree to supervise alleged B.C. mass shooting co-conspirator if released",
-  "orig_title": "Roommates agree to supervise alleged B.C. mass shooting co-conspirator if released",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "CTV News",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLU9qcmJReElSSUg5RzBCWjNKeU05Z2ZFN28wUnRSVThLcXNZdk9GdGYwdXp2WUQ1YlMwYkJXeldjdmNsbFl4VDl3M1o5TjZpWlIyU0ZWaHJSaXplaUZyaTY1bkx6bmJjaUlNdmlnLUNzMlN3NDhxeU5UblI5cmcwV3p0dTV2S0s1UlR4ZkwyU3JhLS1hb0lDek9rSjgwS2pvYnJPbVVTWlJycHpERlUtdXdRTmlDVTRlZ0hpRXZyVQ?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLU9qcmJReElSSUg5RzBCWjNKeU05Z2ZFN28wUnRSVThLcXNZdk9GdGYwdXp2WUQ1YlMwYkJXeldjdmNsbFl4VDl3M1o5TjZpWlIyU0ZWaHJSaXplaUZyaTY1bkx6bmJjaUlNdmlnLUNzMlN3NDhxeU5UblI5cmcwV3p0dTV2S0s1UlR4ZkwyU3JhLS1hb0lDek9rSjgwS2pvYnJPbVVTWlJycHpERlUtdXdRTmlDVTRlZ0hpRXZyVQ",
-  "snippet": "Roommates agree to supervise alleged B.C. mass shooting co-conspirator if released CTV News",
-  "published": "2026-12-02T19:25:21+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-04T12:21:17.237702+00:00",
   "image": "",
   "ai": false,
   "lang": "en",
