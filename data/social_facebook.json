@@ -8901,14 +8901,14 @@
    "source": "Intelligent Insurer",
    "dest": "https://haultimes.com/story/sedgwick-targets-weak-links-in-cargo-theft-chain-decbf3d103/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=decbf3d103",
    "caption": "Sedgwick targets weak links in cargo theft chain.\n\nReported by Intelligent Insurer. The link has the details and the original article.\n\n#Trucking #Freight #CargoTheft #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-08T10:41:25.804691+00:00",
    "published": "2026-12-08T10:34:34+00:00",
    "score": 57,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122117649165544428",
+   "posted_at": "2026-12-08T10:51:35.827090+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "Sedgwick targets weak links in cargo theft chain | HaulTimes",
@@ -8919,7 +8919,9 @@
    "reason": "importance 57 (threshold 55), Industry, local/other outlet",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-08T10:51:35.827090+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122117649165544428"
   }
  },
  "paused": null,
@@ -9672,6 +9674,10 @@
   {
    "at": "2026-12-08T10:01:27.731093+00:00",
    "msg": "posted e535cf1d8c"
+  },
+  {
+   "at": "2026-12-08T10:51:35.827090+00:00",
+   "msg": "posted decbf3d103"
   }
  ],
  "decided": {
@@ -10884,7 +10890,7 @@
   "223c822e25": "skipped|importance 45 is below this platform's threshold (55)",
   "c37e85e46f": "skipped|importance 45 is below this platform's threshold (55)",
   "2acd508b59": "skipped|importance 45 is below this platform's threshold (55)",
-  "decbf3d103": "queued|importance 57 (threshold 55), Industry, local/other outlet"
+  "decbf3d103": "posted|importance 57 (threshold 55), Industry, local/other outlet; waited 10 min in queue"
  },
  "decisions": [
   {
@@ -21344,6 +21350,13 @@
    "title": "Sedgwick targets weak links in cargo theft chain",
    "action": "queued",
    "reason": "importance 57 (threshold 55), Industry, local/other outlet"
+  },
+  {
+   "at": "2026-12-08T10:51:35.827090+00:00",
+   "story_id": "decbf3d103",
+   "title": "Sedgwick targets weak links in cargo theft chain",
+   "action": "posted",
+   "reason": "importance 57 (threshold 55), Industry, local/other outlet; waited 10 min in queue"
   }
  ],
  "visibility": {
