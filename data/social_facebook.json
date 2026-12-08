@@ -10695,7 +10695,9 @@
   "22ba0450a6": "skipped|minor item (news) or low-quality source",
   "df2666ce6a": "queued|importance 73 (threshold 55), Regulations, trade publication",
   "d6c93fd6bc": "queued|importance 68 (threshold 55), Regulations, local/other outlet",
-  "82f6ae91f7": "merged|same event already posted"
+  "82f6ae91f7": "merged|same event already posted",
+  "9adb072a15": "skipped|minor item (news) or low-quality source",
+  "71267c004c": "skipped|minor item (event) or low-quality source"
  },
  "decisions": [
   {
@@ -20924,6 +20926,20 @@
    "title": "U.S. Removes 33,000 Truck Drivers From Roads in Immigration Crackdown",
    "action": "merged",
    "reason": "same event already posted: US takes over 5,000 truck drivers off the road in crackdown on improperly issued"
+  },
+  {
+   "at": "2026-12-08T00:01:28.074763+00:00",
+   "story_id": "9adb072a15",
+   "title": "Can feds fix trucking’s cargo theft problem?",
+   "action": "skipped",
+   "reason": "minor item (news) or low-quality source"
+  },
+  {
+   "at": "2026-12-08T00:01:28.074763+00:00",
+   "story_id": "71267c004c",
+   "title": "Truck drivers impacted by Florida's Turnpike closure for G20 summit",
+   "action": "skipped",
+   "reason": "minor item (event) or low-quality source"
   }
  ],
  "visibility": {
