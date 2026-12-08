@@ -8417,7 +8417,7 @@
    "source": "Truck News",
    "dest": "https://haultimes.com/story/keeping-truck-drivers-safe-through-the-holiday-rush-d4a083919a/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=d4a083919a",
    "caption": "Keeping truck drivers safe through the holiday rush.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckDrivers #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-07T18:11:30.377637+00:00",
    "published": "2026-12-07T18:00:36+00:00",
    "score": 55,
@@ -8745,7 +8745,15 @@
    "edited": false,
    "wait_summary": false,
    "last_attempt_at": "2026-12-08T05:51:33.091955+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122117571981544428"
+   "post_url": "https://www.facebook.com/1476615495528085_122117571981544428",
+   "fb_check": {
+    "is_published": true,
+    "is_hidden": false,
+    "privacy": "EVERYONE",
+    "permalink": "https://www.facebook.com/122100287007544428/posts/122117571981544428",
+    "created": "2026-12-08T05:51:33+0000",
+    "at": "2026-12-08T06:01:35.271718+00:00"
+   }
   },
   "d6c93fd6bc": {
    "story_id": "d6c93fd6bc",
@@ -10738,7 +10746,7 @@
   "e6360781c8": "skipped|minor item (announcement) or low-quality source",
   "12d2353dd2": "expired|stale before a slot opened (published 12h ago)",
   "ff3027ac36": "expired|stale before a slot opened (published 12h ago)",
-  "d4a083919a": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "d4a083919a": "expired|stale before a slot opened (published 12h ago)",
   "5ee370cc9e": "skipped|minor item (announcement) or low-quality source",
   "f3fe0ea8ad": "queued|importance 62 (threshold 55), Regulations, local/other outlet",
   "eac76a1f8e": "skipped|importance 50 is below this platform's threshold (55)",
@@ -10773,7 +10781,8 @@
   "ba0b183078": "skipped|minor item (news) or low-quality source",
   "border-peace-south-2026120722": "posted|unusual border delay; waited 100 min in queue",
   "4fec7b8228": "skipped|importance 45 is below this platform's threshold (55)",
-  "a8092e2c95": "skipped|importance 45 is below this platform's threshold (55)"
+  "a8092e2c95": "skipped|importance 45 is below this platform's threshold (55)",
+  "bfd3b78088": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
   {
@@ -21107,16 +21116,30 @@
    "title": "DOT calls out double-brokering, organized crime in cargo theft report to Congress",
    "action": "posted",
    "reason": "importance 73 (threshold 55), Regulations, trade publication; waited 380 min in queue"
+  },
+  {
+   "at": "2026-12-08T06:01:35.271718+00:00",
+   "story_id": "d4a083919a",
+   "title": "Keeping truck drivers safe through the holiday rush",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-08T06:01:35.271718+00:00",
+   "story_id": "bfd3b78088",
+   "title": "Truck drivers call on others to practice chaining before next winter storm – FOX31 Denver",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
   }
  ],
  "visibility": {
-  "post": "1476615495528085_122117563113544428",
+  "post": "1476615495528085_122117571981544428",
   "is_published": true,
   "is_hidden": false,
   "privacy": "EVERYONE",
-  "permalink": "https://www.facebook.com/122100287007544428/posts/122117563113544428",
-  "created": "2026-12-08T05:01:38+0000",
-  "at": "2026-12-08T05:11:21.397831+00:00"
+  "permalink": "https://www.facebook.com/122100287007544428/posts/122117571981544428",
+  "created": "2026-12-08T05:51:33+0000",
+  "at": "2026-12-08T06:01:35.271718+00:00"
  },
  "promo_i": 2
 }
