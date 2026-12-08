@@ -8501,7 +8501,7 @@
    "source": "Truck News",
    "dest": "https://haultimes.com/story/cross-border-truck-traffic-holds-steady-as-cbsa-drug-seizures-climb-03278bd236/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=03278bd236",
    "caption": "Cross-border truck traffic holds steady as CBSA drug seizures climb.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #CrossBorder #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-07T19:34:36.454487+00:00",
    "published": "2026-12-07T19:31:29+00:00",
    "score": 67,
@@ -8529,14 +8529,14 @@
    "source": "Journal of Commerce",
    "dest": "https://haultimes.com/story/high-us-diesel-costs-sharpen-divide-between-shippers-truckers-4c54fd2eb1/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=4c54fd2eb1",
    "caption": "High US diesel costs sharpen divide between shippers, truckers.\n\nReported by Journal of Commerce. The link has the details and the original article.\n\n#Trucking #TruckDrivers #Diesel #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-07T20:01:42.955576+00:00",
    "published": "2026-12-07T19:53:00+00:00",
    "score": 66,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122117601915544428",
+   "posted_at": "2026-12-08T07:31:36.004565+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "High US diesel costs sharpen divide between shippers, truckers | HaulTimes",
@@ -8547,7 +8547,9 @@
    "reason": "importance 66 (threshold 55), Industry, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-08T07:31:36.004565+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122117601915544428"
   },
   "54712887d8": {
    "story_id": "54712887d8",
@@ -9588,6 +9590,10 @@
   {
    "at": "2026-12-08T06:41:33.382989+00:00",
    "msg": "posted d6c93fd6bc"
+  },
+  {
+   "at": "2026-12-08T07:31:36.004565+00:00",
+   "msg": "posted 4c54fd2eb1"
   }
  ],
  "decided": {
@@ -10767,11 +10773,11 @@
   "2616906190": "skipped|importance 50 is below this platform's threshold (55)",
   "0013360ebf": "expired|stale before a slot opened (published 12h ago)",
   "157e048b86": "skipped|importance 45 is below this platform's threshold (55)",
-  "03278bd236": "queued|importance 67 (threshold 55), Cross-Border, trade publication",
+  "03278bd236": "expired|stale before a slot opened (published 12h ago)",
   "5e77fa567d": "skipped|minor item (news) or low-quality source",
   "b3ae007067": "skipped|minor item (news) or low-quality source",
   "c4bd792e18": "skipped|importance 45 is below this platform's threshold (55)",
-  "4c54fd2eb1": "queued|importance 66 (threshold 55), Industry, trade publication",
+  "4c54fd2eb1": "posted|importance 66 (threshold 55), Industry, trade publication; waited 689 min in queue",
   "a35fe8eb5e": "skipped|importance 50 is below this platform's threshold (55)",
   "54712887d8": "queued|importance 65 (threshold 55), Equipment, local/other outlet",
   "4df22cb0f4": "queued|importance 55 (threshold 55), Industry, trade publication",
@@ -21165,6 +21171,20 @@
    "title": "Driver abandons box truck carrying nearly $168K in stolen Adidas shoes",
    "action": "expired",
    "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-08T07:31:36.004565+00:00",
+   "story_id": "03278bd236",
+   "title": "Cross-border truck traffic holds steady as CBSA drug seizures climb",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-08T07:31:36.004565+00:00",
+   "story_id": "4c54fd2eb1",
+   "title": "High US diesel costs sharpen divide between shippers, truckers",
+   "action": "posted",
+   "reason": "importance 66 (threshold 55), Industry, trade publication; waited 689 min in queue"
   }
  ],
  "visibility": {
