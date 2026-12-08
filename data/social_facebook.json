@@ -11102,16 +11102,10 @@
   "c4234157a8": "queued|importance 92 (threshold 55), Rates & Market, trade publication",
   "c57a2f2bfd": "queued|importance 67 (threshold 55), Industry, trade publication",
   "0377c19244": "queued|importance 55 (threshold 55), Regulations, trade publication",
-  "8a1a6a015d": "skipped|minor item (press_release) or low-quality source"
+  "8a1a6a015d": "skipped|minor item (press_release) or low-quality source",
+  "371a25b51a": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
-  {
-   "at": "2026-11-09T01:23:04.452152+00:00",
-   "story_id": "2c5252c8e2",
-   "title": "America’s Diesel Stockpiles Just Hit a 23-Year Low — and Families Could Pay the Price",
-   "action": "skipped",
-   "reason": "minor item (news) or low-quality source"
-  },
   {
    "at": "2026-11-09T01:23:04.452152+00:00",
    "story_id": "7c4f39840c",
@@ -21604,6 +21598,13 @@
    "title": "Truck Driver Pay Is Rising as Federal Enforcement Reshapes the Workforce",
    "action": "skipped",
    "reason": "minor item (press_release) or low-quality source"
+  },
+  {
+   "at": "2026-12-08T13:21:29.358246+00:00",
+   "story_id": "371a25b51a",
+   "title": "Not for Protests, Kombes Iman Imanuddin Distributes ACAB Shirts and Three-Finger Salute to Truck Drivers",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
   }
  ],
  "visibility": {
