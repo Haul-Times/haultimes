@@ -11636,16 +11636,10 @@
   "64fc7d42cd": "queued|importance 55 (threshold 55), Industry, trade publication",
   "2ef7a05354": "queued|importance 55 (threshold 55), Industry, trade publication",
   "d131f53d55": "skipped|minor item (incident) or low-quality source",
-  "7c2b0302c0": "skipped|minor item (crime) or low-quality source"
+  "7c2b0302c0": "skipped|minor item (crime) or low-quality source",
+  "e12e28cf1b": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
-  {
-   "at": "2026-11-09T16:44:47.249030+00:00",
-   "story_id": "9a23addb2c",
-   "title": "SONAR National Insights Expands With Flatbed and LTL Data",
-   "action": "skipped",
-   "reason": "minor item (announcement) or low-quality source"
-  },
   {
    "at": "2026-11-09T16:44:47.249030+00:00",
    "story_id": "d9567602da",
@@ -22138,6 +22132,13 @@
    "title": "Utah trucker sentenced to federal prison",
    "action": "skipped",
    "reason": "minor item (crime) or low-quality source"
+  },
+  {
+   "at": "2026-12-08T19:41:40.312241+00:00",
+   "story_id": "e12e28cf1b",
+   "title": "Konexial Seeks Five-Year ELD Exemption for Farm Drivers",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
   }
  ],
  "visibility": {
