@@ -1,11 +1,12 @@
 {
  "pending": [
   {
-   "key": "reel-2026-12-08",
-   "kind": "reel",
-   "media": "ig/reel-2026-12-08.mp4",
-   "caption": "Daily Freight Briefing, Dec 8: the key developments for carriers, brokers and shippers.\n\n1. U.S. Cargo Theft Losses Hit $725M Amid AI Scams, DOT Report Warns (Commercial Carrier Journal)\n2. DOT calls out double-brokering, organized crime in cargo theft report to Congress (Overdrive Magazine)\n3. U.S. sidelines 35,000 drivers, cancels 31,000 commercial licenses in trucking crackdown (Truck News)\n\nFull stories and the original reporting: haultimes.com (link in bio)\n\n#Trucking #TruckingNews #FreightNews #HaulTimes",
-   "queued_at": "2026-12-08T12:01:29.828360+00:00"
+   "key": "s-decbf3d103",
+   "kind": "photo",
+   "media": "ig/s-decbf3d103.jpg",
+   "caption": "Sedgwick targets weak links in cargo theft chain.\n\nReported by Intelligent Insurer. Full story on haultimes.com (link in bio).\n\n#Trucking #Freight #CargoTheft #HaulTimes",
+   "story_id": "decbf3d103",
+   "queued_at": "2026-12-08T12:11:42.425418+00:00"
   }
  ],
  "done": {
@@ -190,6 +191,12 @@
    "posted_at": "2026-12-08T10:31:30.306014+00:00",
    "media_id": "18417459718094188",
    "media": "ig/s-e535cf1d8c.jpg"
+  },
+  "reel-2026-12-08": {
+   "kind": "reel",
+   "posted_at": "2026-12-08T12:11:42.425418+00:00",
+   "media_id": "18032260754696591",
+   "media": "ig/reel-2026-12-08.mp4"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
@@ -458,6 +465,14 @@
   {
    "at": "2026-12-08T12:01:29.828360+00:00",
    "msg": "queued today's Reel"
+  },
+  {
+   "at": "2026-12-08T12:11:42.425418+00:00",
+   "msg": "posted reel-2026-12-08"
+  },
+  {
+   "at": "2026-12-08T12:11:42.425418+00:00",
+   "msg": "queued s-decbf3d103 (posts once the picture is live)"
   }
  ],
  "last_posted_at": "2026-12-08T10:31:30.306014+00:00"
