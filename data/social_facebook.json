@@ -9399,6 +9399,34 @@
    "preview": {},
    "house": "diesel",
    "reason": "HaulTimes update: diesel"
+  },
+  "6a7b29fb9f": {
+   "story_id": "6a7b29fb9f",
+   "title": "FMCSA data woes cloud picture of US trucking capacity",
+   "url_key": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNX0EwdC1NQXc2Z0dhb3ZHaTJWS3poVi1rMHU0ZTh4amlhREU4VDBFb1NScmJ1ZE83QjlvaWtFWi0zMTJxVTJhSEJmSHdDQmJNQTBxdnJhRENMYlAxN21wX20xaUZKa1Q5MGhxQjZCeVFNWWxNSm1CRk9ZX3JmcGFOaEFZc2h1RGdZWlFEeVp3c1I",
+   "category": "regs",
+   "source": "FreightWaves",
+   "dest": "https://haultimes.com/story/fmcsa-data-woes-cloud-picture-of-us-trucking-capacity-6a7b29fb9f/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=6a7b29fb9f",
+   "caption": "FMCSA data woes cloud picture of US trucking capacity.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #FMCSA #FreightMarket #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-08T17:01:26.599324+00:00",
+   "published": "2026-12-08T16:49:58+00:00",
+   "score": 78,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "FMCSA data woes cloud picture of US trucking capacity | HaulTimes",
+    "og:description": "Reported by FreightWaves. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/da9ddcdb50.png",
+    "og:url": "https://haultimes.com/story/fmcsa-data-woes-cloud-picture-of-us-trucking-capacity-6a7b29fb9f/"
+   },
+   "reason": "importance 78 (threshold 55), Regulations, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -11396,23 +11424,11 @@
   "dbbc461a1e": "skipped|minor item (incident) or low-quality source",
   "7b9c1df33d": "merged|same event already posted",
   "1e8f6f8258": "queued|importance 55 (threshold 55), Industry, trade publication",
-  "diesel-2026-12-07": "queued|HaulTimes update"
+  "diesel-2026-12-07": "queued|HaulTimes update",
+  "6a7b29fb9f": "queued|importance 78 (threshold 55), Regulations, trade publication",
+  "da6028144a": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
-  {
-   "at": "2026-11-09T12:25:57.085722+00:00",
-   "story_id": "25da25e64e",
-   "title": "Local grocery stores across New England running out of stock as truck drivers go on strike",
-   "action": "expired",
-   "reason": "stale before a slot opened (published 12h ago)"
-  },
-  {
-   "at": "2026-11-09T12:25:57.085722+00:00",
-   "story_id": "2f7718d073",
-   "title": "FMCSA’s New Complaint Platform Makes It Easier to Report Trucking Safety Concerns",
-   "action": "expired",
-   "reason": "stale before a slot opened (published 13h ago)"
-  },
   {
    "at": "2026-11-09T12:25:57.085722+00:00",
    "story_id": "6178f00440",
@@ -21898,6 +21914,20 @@
    "title": "Diesel prices, week of 2026-12-07",
    "action": "queued",
    "reason": "HaulTimes update: diesel"
+  },
+  {
+   "at": "2026-12-08T17:01:26.599324+00:00",
+   "story_id": "6a7b29fb9f",
+   "title": "FMCSA data woes cloud picture of US trucking capacity",
+   "action": "queued",
+   "reason": "importance 78 (threshold 55), Regulations, trade publication"
+  },
+  {
+   "at": "2026-12-08T17:01:26.599324+00:00",
+   "story_id": "da6028144a",
+   "title": "Trucks haul 150 foot wind turbine blades into a small Missouri town, and shredders turn most of each one into cement kiln feed",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
   }
  ],
  "visibility": {
