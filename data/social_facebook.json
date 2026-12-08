@@ -8671,7 +8671,15 @@
    "edited": false,
    "wait_summary": false,
    "last_attempt_at": "2026-12-08T08:21:31.892359+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122117613759544428"
+   "post_url": "https://www.facebook.com/1476615495528085_122117613759544428",
+   "fb_check": {
+    "is_published": true,
+    "is_hidden": false,
+    "privacy": "EVERYONE",
+    "permalink": "https://www.facebook.com/122100287007544428/posts/122117613759544428",
+    "created": "2026-12-08T08:21:32+0000",
+    "at": "2026-12-08T08:31:33.294497+00:00"
+   }
   },
   "c9aa7e55b5": {
    "story_id": "c9aa7e55b5",
@@ -10817,7 +10825,9 @@
   "4fec7b8228": "skipped|importance 45 is below this platform's threshold (55)",
   "a8092e2c95": "skipped|importance 45 is below this platform's threshold (55)",
   "bfd3b78088": "skipped|importance 45 is below this platform's threshold (55)",
-  "223c822e25": "skipped|importance 45 is below this platform's threshold (55)"
+  "223c822e25": "skipped|importance 45 is below this platform's threshold (55)",
+  "c37e85e46f": "skipped|importance 45 is below this platform's threshold (55)",
+  "2acd508b59": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
   {
@@ -21221,16 +21231,30 @@
    "title": "Truckers cited for ELD tampering have 56% higher crash rate, study finds",
    "action": "posted",
    "reason": "importance 61 (threshold 55), Regulations, trade publication; waited 659 min in queue"
+  },
+  {
+   "at": "2026-12-08T08:31:33.294497+00:00",
+   "story_id": "c37e85e46f",
+   "title": "Two tow truck drivers publicly apologized to the residents of Krasnodar for drifting.",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-08T08:31:33.294497+00:00",
+   "story_id": "2acd508b59",
+   "title": "Truck Drivers Block Sujawal Road Over Alleged Police Extortion - Aaj News",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
   }
  ],
  "visibility": {
-  "post": "1476615495528085_122117601915544428",
+  "post": "1476615495528085_122117613759544428",
   "is_published": true,
   "is_hidden": false,
   "privacy": "EVERYONE",
-  "permalink": "https://www.facebook.com/122100287007544428/posts/122117601915544428",
-  "created": "2026-12-08T07:31:36+0000",
-  "at": "2026-12-08T07:41:37.825708+00:00"
+  "permalink": "https://www.facebook.com/122100287007544428/posts/122117613759544428",
+  "created": "2026-12-08T08:21:32+0000",
+  "at": "2026-12-08T08:31:33.294497+00:00"
  },
  "promo_i": 2
 }

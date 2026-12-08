@@ -1,5 +1,14 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "key": "s-e781dd7658",
+   "kind": "photo",
+   "media": "ig/s-e781dd7658.jpg",
+   "caption": "Truckers cited for ELD tampering have 56% higher crash rate, study finds.\n\nReported by FreightWaves. Full story on haultimes.com (link in bio).\n\n#Trucking #TruckDrivers #ELD #TruckSafety #HaulTimes",
+   "story_id": "e781dd7658",
+   "queued_at": "2026-12-08T08:31:34.404112+00:00"
+  }
+ ],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -420,6 +429,10 @@
   {
    "at": "2026-12-08T07:01:30.756712+00:00",
    "msg": "posted s-d6c93fd6bc"
+  },
+  {
+   "at": "2026-12-08T08:31:34.404112+00:00",
+   "msg": "queued s-e781dd7658 (posts once the picture is live)"
   }
  ],
  "last_posted_at": "2026-12-08T07:01:30.756712+00:00"
