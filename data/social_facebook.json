@@ -8772,6 +8772,34 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "06956a84d5": {
+   "story_id": "06956a84d5",
+   "title": "National trucking association calls for public registry to curb chameleon carriers",
+   "url_key": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa2YwZDBsR2dSS0g0SU00dUJDVDE0OTRKOHJHak9tSmFZWXdCSDZZcm9HT3ZCUW9yR1Q5YVNpQ2NMQkhKOUpSaTVFczhZcURjbzJBekhHQkhjNHFyOHpzWG1RTmQ4aG43SGM1LUpxa1ZVS0hYcDhld3c4eXhYYXoza2xHWTN1S1QwRUdoenBZZXotbHhWMkszQmtGaUo3WlFpNTNVd0dVVG40ZkI3aElFazRVMWVrbkhqc1E",
+   "category": "other",
+   "source": "The Globe and Mail",
+   "dest": "https://haultimes.com/story/national-trucking-association-calls-for-public-registry-to-curb-chamel-06956a84d5/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=06956a84d5",
+   "caption": "National trucking association calls for public registry to curb chameleon carriers.\n\nReported by The Globe and Mail. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-08T03:01:42.625070+00:00",
+   "published": "2026-12-08T02:52:33+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "National trucking association calls for public registry to curb chameleon carriers | HaulTimes",
+    "og:description": "Reported by The Globe and Mail. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/national-trucking-association-calls-for-public-registry-to-curb-chamel-06956a84d5/"
+   },
+   "reason": "importance 55 (threshold 55), Industry, established outlet",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -10698,7 +10726,8 @@
   "82f6ae91f7": "merged|same event already posted",
   "9adb072a15": "skipped|minor item (news) or low-quality source",
   "71267c004c": "skipped|minor item (event) or low-quality source",
-  "e931832206": "skipped|importance 45 is below this platform's threshold (55)"
+  "e931832206": "skipped|importance 45 is below this platform's threshold (55)",
+  "06956a84d5": "queued|importance 55 (threshold 55), Industry, established outlet"
  },
  "decisions": [
   {
@@ -20955,6 +20984,13 @@
    "title": "Mark Colson's Visions for ATA and Trucking’s Future",
    "action": "expired",
    "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-08T03:01:42.625070+00:00",
+   "story_id": "06956a84d5",
+   "title": "National trucking association calls for public registry to curb chameleon carriers",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Industry, established outlet"
   }
  ],
  "visibility": {
