@@ -8939,7 +8939,7 @@
    "source": "The Globe and Mail",
    "dest": "https://haultimes.com/story/morning-update-how-to-curb-chameleon-carriers-0f251d0722/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=0f251d0722",
    "caption": "Morning Update: How to curb chameleon carriers.\n\nReported by The Globe and Mail. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-08T11:21:32.768479+00:00",
    "published": "2026-12-08T11:10:08+00:00",
    "score": 55,
@@ -11736,7 +11736,7 @@
   "c37e85e46f": "skipped|importance 45 is below this platform's threshold (55)",
   "2acd508b59": "skipped|importance 45 is below this platform's threshold (55)",
   "decbf3d103": "posted|importance 57 (threshold 55), Industry, local/other outlet; waited 10 min in queue",
-  "0f251d0722": "queued|importance 55 (threshold 55), Industry, established outlet",
+  "0f251d0722": "expired|stale before a slot opened (published 12h ago)",
   "461782e1f6": "queued|importance 55 (threshold 55), Equipment, trade publication",
   "c5dec97683": "queued|importance 55 (threshold 55), Industry, trade publication",
   "21c81d315c": "queued|importance 55 (threshold 55), Industry, trade publication",
@@ -11790,23 +11790,10 @@
   "e3ac86cc76": "skipped|importance 50 is below this platform's threshold (55)",
   "1b5b387307": "skipped|importance 50 is below this platform's threshold (55)",
   "1e7d533be3": "skipped|minor item (feature) or low-quality source",
-  "e0e81b292c": "skipped|minor item (event) or low-quality source"
+  "e0e81b292c": "skipped|minor item (event) or low-quality source",
+  "128a56be3b": "skipped|importance 50 is below this platform's threshold (55)"
  },
  "decisions": [
-  {
-   "at": "2026-11-09T19:29:56.752075+00:00",
-   "story_id": "f357d4102e",
-   "title": "Truckstop, FTR: Spot rate moves are mostly seasonal in the latest week",
-   "action": "skipped",
-   "reason": "importance 50 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-09T20:24:38.271319+00:00",
-   "story_id": "b80fc7fa5e",
-   "title": "Truck drivers to end strike after govt agrees to remove roadblocks, improve security",
-   "action": "queued",
-   "reason": "importance 65 (threshold 65), Drivers & Jobs, local/other outlet"
-  },
   {
    "at": "2026-11-09T20:24:38.271319+00:00",
    "story_id": "75fb78c6f6",
@@ -22292,6 +22279,20 @@
    "title": "FMCSA regulatory agenda: 2026 review and 2027 outlook",
    "action": "skipped",
    "reason": "minor item (event) or low-quality source"
+  },
+  {
+   "at": "2026-12-08T23:11:56.925990+00:00",
+   "story_id": "0f251d0722",
+   "title": "Morning Update: How to curb chameleon carriers",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-08T23:11:56.925990+00:00",
+   "story_id": "128a56be3b",
+   "title": "Federal Regulators Deny Lone Star Haz Mat Response's Hours of Service Exemption Request",
+   "action": "skipped",
+   "reason": "importance 50 is below this platform's threshold (55)"
   }
  ],
  "visibility": {
