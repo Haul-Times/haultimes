@@ -8821,14 +8821,14 @@
    "source": "The Globe and Mail",
    "dest": "https://haultimes.com/story/national-trucking-association-calls-for-public-registry-to-curb-chamel-06956a84d5/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=06956a84d5",
    "caption": "National trucking association calls for public registry to curb chameleon carriers.\n\nReported by The Globe and Mail. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-08T03:01:42.625070+00:00",
    "published": "2026-12-08T02:52:33+00:00",
    "score": 55,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122117628453544428",
+   "posted_at": "2026-12-08T09:11:29.863300+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "National trucking association calls for public registry to curb chameleon carriers | HaulTimes",
@@ -8839,7 +8839,9 @@
    "reason": "importance 55 (threshold 55), Industry, established outlet",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-08T09:11:29.863300+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122117628453544428"
   },
   "border-peace-south-2026120722": {
    "story_id": "border-peace-south-2026120722",
@@ -9616,6 +9618,10 @@
   {
    "at": "2026-12-08T08:21:31.892359+00:00",
    "msg": "posted e781dd7658"
+  },
+  {
+   "at": "2026-12-08T09:11:29.863300+00:00",
+   "msg": "posted 06956a84d5"
   }
  ],
  "decided": {
@@ -10819,7 +10825,7 @@
   "9adb072a15": "skipped|minor item (news) or low-quality source",
   "71267c004c": "skipped|minor item (event) or low-quality source",
   "e931832206": "skipped|importance 45 is below this platform's threshold (55)",
-  "06956a84d5": "queued|importance 55 (threshold 55), Industry, established outlet",
+  "06956a84d5": "posted|importance 55 (threshold 55), Industry, established outlet; waited 369 min in queue",
   "ba0b183078": "skipped|minor item (news) or low-quality source",
   "border-peace-south-2026120722": "posted|unusual border delay; waited 100 min in queue",
   "4fec7b8228": "skipped|importance 45 is below this platform's threshold (55)",
@@ -21266,6 +21272,13 @@
    "title": "Volvo Group’s Monterrey plant to begin cab production in Q1",
    "action": "expired",
    "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-08T09:11:29.863300+00:00",
+   "story_id": "06956a84d5",
+   "title": "National trucking association calls for public registry to curb chameleon carriers",
+   "action": "posted",
+   "reason": "importance 55 (threshold 55), Industry, established outlet; waited 369 min in queue"
   }
  ],
  "visibility": {
