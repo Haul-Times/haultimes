@@ -848,7 +848,7 @@
     ]
    }
   ],
-  "retrieved_at": "2026-12-08T10:41:22.223055+00:00",
+  "retrieved_at": "2026-12-08T16:41:31.318676+00:00",
   "history": {
    "2026-11-03": {
     "NORTH, CENTRAL AND SOUTH FLORIDA|OKRA, TOMATOES, CHERRY TOMATOES, GRAPE TOMATOES, PLUM TOMATOES": {
@@ -1438,7 +1438,7 @@
     }
    }
   },
-  "last_attempt_at": "2026-12-08T10:41:22.223055+00:00",
+  "last_attempt_at": "2026-12-08T16:41:31.318676+00:00",
   "last_error": null,
   "source_url": "https://agtransport.usda.gov/d/acar-e3r8"
  },
@@ -1495,8 +1495,22 @@
  },
  "eia_diesel": {
   "status": "ok",
-  "week": "2026-11-30",
+  "week": "2026-12-07",
   "prices": {
+   "US": 5.286,
+   "1": 5.327,
+   "1A": 5.774,
+   "1B": 5.831,
+   "1C": 5.094,
+   "2": 5.161,
+   "3": 4.943,
+   "4": 5.247,
+   "5": 6.258,
+   "5XCA": 5.666,
+   "CA": 6.942
+  },
+  "prev_week": "2026-11-30",
+  "prev_prices": {
    "US": 5.474,
    "1": 5.449,
    "1A": 5.868,
@@ -1509,30 +1523,16 @@
    "5XCA": 5.91,
    "CA": 7.184
   },
-  "prev_week": "2026-11-23",
-  "prev_prices": {
-   "US": 5.695,
-   "1": 5.619,
-   "1A": 6.064,
-   "1B": 6.146,
-   "1C": 5.378,
-   "2": 5.671,
-   "3": 5.294,
-   "4": 5.772,
-   "5": 6.709,
-   "5XCA": 6.079,
-   "CA": 7.436
-  },
   "units": "US$ per gallon",
-  "retrieved_at": "2026-12-08T10:41:22.223055+00:00",
-  "last_attempt_at": "2026-12-08T10:41:22.223055+00:00",
+  "retrieved_at": "2026-12-08T16:41:31.318676+00:00",
+  "last_attempt_at": "2026-12-08T16:41:31.318676+00:00",
   "last_error": null,
   "source_url": "https://www.eia.gov/petroleum/gasdiesel/",
   "parser": 3,
   "debug": {
    "tables": [
     {
-     "us": 3.505,
+     "us": 3.464,
      "regions": [
       "1",
       "1A",
@@ -1546,10 +1546,10 @@
       "US"
      ],
      "diesel_heading": true,
-     "before": "ate:  December 1, 2026    Next Release Date:  December 8, 2026      Diesel Fuel Release Date:  December 1, 2026    Next Release Date:  December 8, 2026         "
+     "before": "e:  December 8, 2026    Next Release Date:  December 15, 2026      Diesel Fuel Release Date:  December 8, 2026    Next Release Date:  December 15, 2026         "
     },
     {
-     "us": 5.474,
+     "us": 5.286,
      "regions": [
       "1",
       "1A",
@@ -1628,8 +1628,8 @@
   "period": "2026-10",
   "value": 230.994,
   "prev": 218.727,
-  "retrieved_at": "2026-12-08T04:41:30.411643+00:00",
-  "last_attempt_at": "2026-12-08T04:41:30.411643+00:00",
+  "retrieved_at": "2026-12-08T16:41:31.318676+00:00",
+  "last_attempt_at": "2026-12-08T16:41:31.318676+00:00",
   "last_error": null,
   "source_url": "https://fred.stlouisfed.org/series/PCU484121484121"
  },
@@ -1691,8 +1691,8 @@
   "period": "2026-10",
   "value": 183.018,
   "prev": 177.013,
-  "retrieved_at": "2026-12-08T04:41:30.411643+00:00",
-  "last_attempt_at": "2026-12-08T04:41:30.411643+00:00",
+  "retrieved_at": "2026-12-08T16:41:31.318676+00:00",
+  "last_attempt_at": "2026-12-08T16:41:31.318676+00:00",
   "last_error": null,
   "source_url": "https://fred.stlouisfed.org/series/PCU484230484230"
  },
