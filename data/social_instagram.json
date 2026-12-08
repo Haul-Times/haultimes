@@ -1,16 +1,5 @@
 {
- "pending": [
-  {
-   "key": "s-decbf3d103",
-   "kind": "photo",
-   "media": "ig/s-decbf3d103.jpg",
-   "caption": "Sedgwick targets weak links in cargo theft chain.\n\nReported by Intelligent Insurer. Full story on haultimes.com (link in bio).\n\n#Trucking #Freight #CargoTheft #HaulTimes",
-   "story_id": "decbf3d103",
-   "queued_at": "2026-12-08T12:11:42.425418+00:00",
-   "container": "18125075627286964",
-   "container_at": "2026-12-08T12:21:53.319840+00:00"
-  }
- ],
+ "pending": [],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -199,6 +188,12 @@
    "posted_at": "2026-12-08T12:11:42.425418+00:00",
    "media_id": "18032260754696591",
    "media": "ig/reel-2026-12-08.mp4"
+  },
+  "s-decbf3d103": {
+   "kind": "photo",
+   "posted_at": "2026-12-08T12:31:27.693859+00:00",
+   "media_id": "18086007296359268",
+   "media": "ig/s-decbf3d103.jpg"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
@@ -475,7 +470,11 @@
   {
    "at": "2026-12-08T12:11:42.425418+00:00",
    "msg": "queued s-decbf3d103 (posts once the picture is live)"
+  },
+  {
+   "at": "2026-12-08T12:31:27.693859+00:00",
+   "msg": "posted s-decbf3d103"
   }
  ],
- "last_posted_at": "2026-12-08T10:31:30.306014+00:00"
+ "last_posted_at": "2026-12-08T12:31:27.693859+00:00"
 }
