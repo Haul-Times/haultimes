@@ -1,16 +1,5 @@
 {
- "pending": [
-  {
-   "key": "s-df2666ce6a",
-   "kind": "photo",
-   "media": "ig/s-df2666ce6a.jpg",
-   "caption": "DOT calls out double-brokering, organized crime in cargo theft report to Congress.\n\nReported by Overdrive Magazine. Full story on haultimes.com (link in bio).\n\n#Trucking #CargoTheft #FreightFraud #FreightBrokers #HaulTimes",
-   "story_id": "df2666ce6a",
-   "queued_at": "2026-12-08T05:01:45.227239+00:00",
-   "container": "18125041256286964",
-   "container_at": "2026-12-08T05:11:22.110923+00:00"
-  }
- ],
+ "pending": [],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -172,6 +161,12 @@
    "posted_at": "2026-12-07T21:51:32.522087+00:00",
    "media_id": "18000668733052411",
    "media": "ig/s-4e2823346b.jpg"
+  },
+  "s-df2666ce6a": {
+   "kind": "photo",
+   "posted_at": "2026-12-08T05:21:32.444307+00:00",
+   "media_id": "18036649769907429",
+   "media": "ig/s-df2666ce6a.jpg"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
@@ -408,7 +403,11 @@
   {
    "at": "2026-12-08T05:01:45.227239+00:00",
    "msg": "queued s-df2666ce6a (posts once the picture is live)"
+  },
+  {
+   "at": "2026-12-08T05:21:32.444307+00:00",
+   "msg": "posted s-df2666ce6a"
   }
  ],
- "last_posted_at": "2026-12-07T21:51:32.522087+00:00"
+ "last_posted_at": "2026-12-08T05:21:32.444307+00:00"
 }
