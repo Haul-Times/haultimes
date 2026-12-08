@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T04:41:13.576039+00:00",
+ "updated": "2026-12-08T04:51:09.233874+00:00",
  "hour_now": 23,
  "have_us": true,
  "have_ca": true,
@@ -170,7 +170,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-07 23:15 EST"
+    "updated": "2026-12-07 23:36 EST"
    },
    "usual": {
     "south": [
@@ -235,17 +235,17 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 41,
+    "wait": 39,
     "fast_wait": null,
     "lanes": "4",
     "status": "delay",
-    "updated": "At 11:27 pm EST",
+    "updated": "At 11:37 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 3,
-    "status": "3 minutes",
-    "updated": "2026-12-07 23:20 EST"
+    "wait": 1,
+    "status": "1 minute",
+    "updated": "2026-12-07 23:40 EST"
    },
    "usual": {
     "south": [
@@ -272,7 +272,7 @@
      10,
      18,
      31,
-     20
+     21
     ],
     "north": [
      9,
@@ -314,13 +314,13 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 11:27 pm EST",
+    "updated": "At 11:37 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 11,
-    "status": "11 minutes",
-    "updated": "2026-12-07 23:20 EST"
+    "wait": 1,
+    "status": "1 minute",
+    "updated": "2026-12-07 23:40 EST"
    },
    "usual": {
     "south": [
@@ -373,7 +373,7 @@
      14,
      17,
      14,
-     16
+     15
     ]
    },
    "best_south": "Usually fastest around 12 AM",
@@ -389,7 +389,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "23:40:43",
+    "updated": "23:45:44",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "23:40:43",
+    "updated": "23:45:44",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1288,7 +1288,7 @@
    "north": {
     "wait": 5,
     "status": "5 minutes",
-    "updated": "2026-12-07 21:20 PDT"
+    "updated": "2026-12-07 21:40 PDT"
    },
    "usual": {
     "south": [
@@ -1345,7 +1345,7 @@
     ]
    },
    "best_south": "Usually fastest around 12 AM",
-   "best_north": "Usually fastest around 9 AM"
+   "best_north": "Usually fastest around 11 PM"
   },
   {
    "id": "sumas",
@@ -1363,7 +1363,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-07 21:20 PDT"
+    "updated": "2026-12-07 21:40 PDT"
    },
    "usual": {
     "south": [
