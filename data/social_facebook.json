@@ -9014,6 +9014,34 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "21c81d315c": {
+   "story_id": "21c81d315c",
+   "title": "AI agents move warehouse inventory without human sign-off",
+   "url_key": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORzRZMXNvN1F3eUV2UkZwejZFTERfTkQ4cnZPbm96NjZTeXZZNHhIVjJtWDhXS0NpQXZCZmlvY0ZkbGJzTDlvWmNNcF9hRllsTzhhbXZEb0ZBbEFVMTdnblQ5eDV4WXRRdU51T1lwSDJ4TFQxc1BJZkVnV29fRG5jaA",
+   "category": "other",
+   "source": "FreightWaves",
+   "dest": "https://haultimes.com/story/ai-agents-move-warehouse-inventory-without-human-sign-off-21c81d315c/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=21c81d315c",
+   "caption": "AI agents move warehouse inventory without human sign-off.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #Logistics #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-08T12:41:24.996076+00:00",
+   "published": "2026-12-08T12:30:00+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "AI agents move warehouse inventory without human sign-off | HaulTimes",
+    "og:description": "Reported by FreightWaves. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/ai-agents-move-warehouse-inventory-without-human-sign-off-21c81d315c/"
+   },
+   "reason": "importance 55 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -10985,7 +11013,8 @@
   "decbf3d103": "posted|importance 57 (threshold 55), Industry, local/other outlet; waited 10 min in queue",
   "0f251d0722": "queued|importance 55 (threshold 55), Industry, established outlet",
   "461782e1f6": "queued|importance 55 (threshold 55), Equipment, trade publication",
-  "c5dec97683": "queued|importance 55 (threshold 55), Industry, trade publication"
+  "c5dec97683": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "21c81d315c": "queued|importance 55 (threshold 55), Industry, trade publication"
  },
  "decisions": [
   {
@@ -21471,6 +21500,13 @@
    "at": "2026-12-08T12:21:53.139590+00:00",
    "story_id": "c5dec97683",
    "title": "2027 Fleet Fact Book Is Here: The Numbers that Drive Fleets",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-08T12:41:24.996076+00:00",
+   "story_id": "21c81d315c",
+   "title": "AI agents move warehouse inventory without human sign-off",
    "action": "queued",
    "reason": "importance 55 (threshold 55), Industry, trade publication"
   }
