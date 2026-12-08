@@ -11785,30 +11785,12 @@
   "415c0f8f4a": "queued|importance 67 (threshold 55), Regulations, trade publication",
   "fac396237d": "skipped|minor item (announcement) or low-quality source",
   "dd0562103e": "queued|importance 60 (threshold 55), Industry, trade publication",
-  "7435450fcf": "skipped|minor item (announcement) or low-quality source"
+  "7435450fcf": "skipped|minor item (announcement) or low-quality source",
+  "9cacbe576b": "skipped|importance 50 is below this platform's threshold (55)",
+  "e3ac86cc76": "skipped|importance 50 is below this platform's threshold (55)",
+  "1b5b387307": "skipped|importance 50 is below this platform's threshold (55)"
  },
  "decisions": [
-  {
-   "at": "2026-11-09T19:29:56.752075+00:00",
-   "story_id": "4cecda89cb",
-   "title": "What trucking can still get from a lame-duck Congress before Jan. 3",
-   "action": "queued",
-   "reason": "importance 67 (threshold 65), Regulations, trade publication"
-  },
-  {
-   "at": "2026-11-09T19:29:56.752075+00:00",
-   "story_id": "0a7a212dcd",
-   "title": "Spot rates up, trucking jobs flat: What’s going on?",
-   "action": "skipped",
-   "reason": "minor item (news) or low-quality source"
-  },
-  {
-   "at": "2026-11-09T19:29:56.752075+00:00",
-   "story_id": "de2dead35c",
-   "title": "Manitoba revokes 7Star trucking company’s safety certificate amid chameleon carrier concerns",
-   "action": "skipped",
-   "reason": "importance 55 is below this platform's threshold (65)"
-  },
   {
    "at": "2026-11-09T19:29:56.752075+00:00",
    "story_id": "d259bc1a28",
@@ -22287,6 +22269,27 @@
    "title": "Battle Motors announces next generation truck body design ahead of Battle Machine debut",
    "action": "skipped",
    "reason": "minor item (announcement) or low-quality source"
+  },
+  {
+   "at": "2026-12-08T21:11:24.776303+00:00",
+   "story_id": "9cacbe576b",
+   "title": "O’Reilly Auto Parts to pay $150K to truck driver fired after stroke and seizures, EEOC says",
+   "action": "skipped",
+   "reason": "importance 50 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-08T21:11:24.776303+00:00",
+   "story_id": "e3ac86cc76",
+   "title": "VIDEO: Trucker’s Christmas tree haul starts with a helicopter",
+   "action": "skipped",
+   "reason": "importance 50 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-08T21:11:24.776303+00:00",
+   "story_id": "1b5b387307",
+   "title": "Impaired dump truck driver caught idling at green light, B.C. Highway Patrol says",
+   "action": "skipped",
+   "reason": "importance 50 is below this platform's threshold (55)"
   }
  ],
  "visibility": {
