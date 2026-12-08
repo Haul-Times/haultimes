@@ -9098,6 +9098,34 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "0377c19244": {
+   "story_id": "0377c19244",
+   "title": "Your body doesn’t give a damn about your ELD",
+   "url_key": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUjZIR1Jhb3RfcHhJNDlaT0ZrZWFmZ2phT3Axal9UT0ZOaHJaSkEwYkhzYUlEQVFuRllVQ0dORi0ycW5ScTBRc1Q2amNQYmFKQzloei01MUhtSGNpTUF5TjBDZG5oRVRTT3RaLXdBZ283alREZVNZcjR2T3pvbjdLMTg1VGVaMGVWZ0FHMnBZVUMwVFF5UHV2NDBqUQ",
+   "category": "regs",
+   "source": "Truck News",
+   "dest": "https://haultimes.com/story/your-body-doesn-t-give-a-damn-about-your-eld-0377c19244/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=0377c19244",
+   "caption": "Your body doesn’t give a damn about your ELD.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #ELD #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-08T13:11:36.131582+00:00",
+   "published": "2026-12-08T13:05:43+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Your body doesn’t give a damn about your ELD | HaulTimes",
+    "og:description": "Reported by Truck News. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/your-body-doesn-t-give-a-damn-about-your-eld-0377c19244/"
+   },
+   "reason": "importance 55 (threshold 55), Regulations, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -11072,23 +11100,11 @@
   "c5dec97683": "queued|importance 55 (threshold 55), Industry, trade publication",
   "21c81d315c": "queued|importance 55 (threshold 55), Industry, trade publication",
   "c4234157a8": "queued|importance 92 (threshold 55), Rates & Market, trade publication",
-  "c57a2f2bfd": "queued|importance 67 (threshold 55), Industry, trade publication"
+  "c57a2f2bfd": "queued|importance 67 (threshold 55), Industry, trade publication",
+  "0377c19244": "queued|importance 55 (threshold 55), Regulations, trade publication",
+  "8a1a6a015d": "skipped|minor item (press_release) or low-quality source"
  },
  "decisions": [
-  {
-   "at": "2026-11-09T01:23:04.452152+00:00",
-   "story_id": "3568f5d719",
-   "title": "Fleet Costs Shape ACT Expo 2027 Agenda",
-   "action": "skipped",
-   "reason": "minor item (event) or low-quality source"
-  },
-  {
-   "at": "2026-11-09T01:23:04.452152+00:00",
-   "story_id": "50e6a52f36",
-   "title": "High diesel prices put brakes on growth for DC-area waste hauling company",
-   "action": "skipped",
-   "reason": "importance 57 is below this platform's threshold (60)"
-  },
   {
    "at": "2026-11-09T01:23:04.452152+00:00",
    "story_id": "2c5252c8e2",
@@ -21574,6 +21590,20 @@
    "title": "Dana shareholders approve merger with Eaton’s Mobility business",
    "action": "queued",
    "reason": "importance 67 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-08T13:11:36.131582+00:00",
+   "story_id": "0377c19244",
+   "title": "Your body doesn’t give a damn about your ELD",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Regulations, trade publication"
+  },
+  {
+   "at": "2026-12-08T13:11:36.131582+00:00",
+   "story_id": "8a1a6a015d",
+   "title": "Truck Driver Pay Is Rising as Federal Enforcement Reshapes the Workforce",
+   "action": "skipped",
+   "reason": "minor item (press_release) or low-quality source"
   }
  ],
  "visibility": {
