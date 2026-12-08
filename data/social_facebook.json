@@ -9427,6 +9427,34 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "fa174d8bd9": {
+   "story_id": "fa174d8bd9",
+   "title": "Trucking leaders save 11.8 hours weekly with AI, Motive survey finds",
+   "url_key": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9TcFI3MVotUHJzZGdyb1lPZ0lpb3g3U2RsUjh5VjloZTNNZ2piWjRXV0FWcVR2RkRJeEYtV2liRGRJWHIwUnpBbGpJcW95YUxHcjY1LWFheVRndlVIR1JKLVdHVHNuaDVxbHppV0JWRi1aMWphWFlCLQ",
+   "category": "other",
+   "source": "FreightWaves",
+   "dest": "https://haultimes.com/story/trucking-leaders-save-11-8-hours-weekly-with-ai-motive-survey-finds-fa174d8bd9/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=fa174d8bd9",
+   "caption": "Trucking leaders save 11.8 hours weekly with AI, Motive survey finds.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-08T17:21:29.148837+00:00",
+   "published": "2026-12-08T17:10:08+00:00",
+   "score": 61,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Trucking leaders save 11.8 hours weekly with AI, Motive survey finds | HaulTimes",
+    "og:description": "Reported by FreightWaves. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/b37ff90778.png",
+    "og:url": "https://haultimes.com/story/trucking-leaders-save-11-8-hours-weekly-with-ai-motive-survey-finds-fa174d8bd9/"
+   },
+   "reason": "importance 61 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -11427,16 +11455,10 @@
   "diesel-2026-12-07": "queued|HaulTimes update",
   "6a7b29fb9f": "queued|importance 78 (threshold 55), Regulations, trade publication",
   "da6028144a": "skipped|importance 45 is below this platform's threshold (55)",
-  "ab80ddc589": "skipped|minor item (feature) or low-quality source"
+  "ab80ddc589": "skipped|minor item (feature) or low-quality source",
+  "fa174d8bd9": "queued|importance 61 (threshold 55), Industry, trade publication"
  },
  "decisions": [
-  {
-   "at": "2026-11-09T12:25:57.085722+00:00",
-   "story_id": "f295ec745c",
-   "title": "Opinion | Driverless trucks will take the jobs truckers don’t want",
-   "action": "skipped",
-   "reason": "importance 50 is below this platform's threshold (65)"
-  },
   {
    "at": "2026-11-09T13:44:42.932439+00:00",
    "story_id": "37436ea238",
@@ -21929,6 +21951,13 @@
    "title": "ISAAC Instruments named presenting sponsor of TCA’s Highway Angel program",
    "action": "skipped",
    "reason": "minor item (feature) or low-quality source"
+  },
+  {
+   "at": "2026-12-08T17:21:29.148837+00:00",
+   "story_id": "fa174d8bd9",
+   "title": "Trucking leaders save 11.8 hours weekly with AI, Motive survey finds",
+   "action": "queued",
+   "reason": "importance 61 (threshold 55), Industry, trade publication"
   }
  ],
  "visibility": {
