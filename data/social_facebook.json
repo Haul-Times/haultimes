@@ -9651,6 +9651,62 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "d2fccb83ea": {
+   "story_id": "d2fccb83ea",
+   "title": "Truck driver petitions FMCSA to crack down on shippers and receivers for excessive driver detention",
+   "url_key": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQmRUSWtfdk90ZkZBdVJRd3o5NURhWHB5dVRWbUo2WmJmWEM1SnptX1RaRDZmNzc2ZkxPNHhRVUt0SnVsTEpsaDFRbkxfdlJZS2tPVTJLbkREMWd5Q0l6ME50c2xuMTJsaHgtUTZBNW5xaUo0Y3I4bWFybkxFMGJ1OEtwMDVpY1ZyU1lGZXk0NUpHanZiNUc3bUFwNXR0MjdXWkNEclVrWjJXNm9lSWZjZ2RXYW1ZdVFsTmtTbl9FVUFYMWM",
+   "category": "regs",
+   "source": "CDLLife",
+   "dest": "https://haultimes.com/story/truck-driver-petitions-fmcsa-to-crack-down-on-shippers-and-receivers-f-d2fccb83ea/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=d2fccb83ea",
+   "caption": "Truck driver petitions FMCSA to crack down on shippers and receivers for excessive driver detention.\n\nTruck driver Charles Claburn has petitioned the Federal Motor Carrier Safety Administration (FMCSA) to write a rule holding shippers and receivers accountable for safety problems caused by excessive driver detention. The FMCSA is considering the petition, which was published November 9, 2026.\n\nReported by CDLLife. The link has the details and the original article.\n\n#Trucking #FMCSA #TruckDrivers #TruckSafety #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-08T20:11:58.409636+00:00",
+   "published": "2026-12-08T19:34:57+00:00",
+   "score": 62,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Truck driver petitions FMCSA to crack down on shippers and receivers for excessive driver detention | HaulTimes",
+    "og:description": "Reported by CDLLife. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/9b50653e0e.png",
+    "og:url": "https://haultimes.com/story/truck-driver-petitions-fmcsa-to-crack-down-on-shippers-and-receivers-f-d2fccb83ea/"
+   },
+   "reason": "importance 62 (threshold 55), Regulations, established outlet",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "cd9b1bb524": {
+   "story_id": "cd9b1bb524",
+   "title": "Truck driver charged after 31 undocumented migrants found in commercial vehicle",
+   "url_key": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQT1VhamVnajlrbjhveExUSHM3dFJpbjhyRTVNS0ktNUlyREVMb3AzVjd6TWNNM0tCX2dNLUFmeW1paUpyMEtWTTRmQWJQRTRXZUNqMmZDaE9scGx4X3FVUzUtS1IyZVpORGxaUEhfa21GYk9GSGZUUGhEWDhpcWtWeXlid3I1b09oTS1uTWNxVXJ4Ujd0aExiZWlIUFBqbU1NcUl3Ul8wUnpCQllrYVJPQVFMdXZhQmNqQVo3RXFRbUlHSXly",
+   "category": "other",
+   "source": "Truck News",
+   "dest": "https://haultimes.com/story/truck-driver-charged-after-31-undocumented-migrants-found-in-commercia-cd9b1bb524/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=cd9b1bb524",
+   "caption": "Truck driver charged after 31 undocumented migrants found in commercial vehicle.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckDrivers #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-08T20:11:58.409636+00:00",
+   "published": "2026-12-08T20:05:50+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Truck driver charged after 31 undocumented migrants found in commercial vehicle | HaulTimes",
+    "og:description": "Reported by Truck News. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/truck-driver-charged-after-31-undocumented-migrants-found-in-commercia-cd9b1bb524/"
+   },
+   "reason": "importance 55 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -11666,30 +11722,12 @@
   "d131f53d55": "skipped|minor item (incident) or low-quality source",
   "7c2b0302c0": "skipped|minor item (crime) or low-quality source",
   "e12e28cf1b": "skipped|importance 45 is below this platform's threshold (55)",
-  "a73e446da1": "queued|importance 62 (threshold 55), Fuel, established outlet"
+  "a73e446da1": "queued|importance 62 (threshold 55), Fuel, established outlet",
+  "d2fccb83ea": "queued|importance 62 (threshold 55), Regulations, established outlet",
+  "cd9b1bb524": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "fe8c62f087": "skipped|minor item (announcement) or low-quality source"
  },
  "decisions": [
-  {
-   "at": "2026-11-09T16:44:47.249030+00:00",
-   "story_id": "9ab542a2e8",
-   "title": "Konecranes patents system to protect truck drivers under cranes",
-   "action": "skipped",
-   "reason": "importance 45 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-09T17:41:17.406317+00:00",
-   "story_id": "000192fcb1",
-   "title": "U.S. Diesel Price Outlook for Fleets in 2027",
-   "action": "queued",
-   "reason": "importance 73 (threshold 65), Fuel, established outlet"
-  },
-  {
-   "at": "2026-11-09T17:41:17.406317+00:00",
-   "story_id": "4648ff7e05",
-   "title": "DAT: Reefer spot rates climbs as holiday freight starts moving",
-   "action": "skipped",
-   "reason": "importance 62 is below this platform's threshold (65)"
-  },
   {
    "at": "2026-11-09T17:41:17.406317+00:00",
    "story_id": "a5ae074b94",
@@ -22168,6 +22206,27 @@
    "title": "Diesel prices continue trending downward",
    "action": "queued",
    "reason": "importance 62 (threshold 55), Fuel, established outlet"
+  },
+  {
+   "at": "2026-12-08T20:11:58.409636+00:00",
+   "story_id": "d2fccb83ea",
+   "title": "Truck driver petitions FMCSA to crack down on shippers and receivers for excessive driver detention",
+   "action": "queued",
+   "reason": "importance 62 (threshold 55), Regulations, established outlet"
+  },
+  {
+   "at": "2026-12-08T20:11:58.409636+00:00",
+   "story_id": "cd9b1bb524",
+   "title": "Truck driver charged after 31 undocumented migrants found in commercial vehicle",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-08T20:11:58.409636+00:00",
+   "story_id": "fe8c62f087",
+   "title": "Kenworth expands certified used-truck warranty options | Class 8 new orders up twofold-plus in last month",
+   "action": "skipped",
+   "reason": "minor item (announcement) or low-quality source"
   }
  ],
  "visibility": {
