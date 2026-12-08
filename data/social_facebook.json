@@ -8473,7 +8473,7 @@
    "source": "FreightWaves",
    "dest": "https://haultimes.com/story/driver-abandons-box-truck-carrying-nearly-168k-in-stolen-adidas-shoes-0013360ebf/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=0013360ebf",
    "caption": "Driver abandons box truck carrying nearly $168K in stolen Adidas shoes.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-07T19:11:39.679519+00:00",
    "published": "2026-12-07T19:00:02+00:00",
    "score": 55,
@@ -10765,7 +10765,7 @@
   "f3fe0ea8ad": "expired|stale before a slot opened (published 12h ago)",
   "eac76a1f8e": "skipped|importance 50 is below this platform's threshold (55)",
   "2616906190": "skipped|importance 50 is below this platform's threshold (55)",
-  "0013360ebf": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "0013360ebf": "expired|stale before a slot opened (published 12h ago)",
   "157e048b86": "skipped|importance 45 is below this platform's threshold (55)",
   "03278bd236": "queued|importance 67 (threshold 55), Cross-Border, trade publication",
   "5e77fa567d": "skipped|minor item (news) or low-quality source",
@@ -21158,6 +21158,13 @@
    "title": "Giving VIA Rail priority over freight costs far more than it gains, Transport Canada study found",
    "action": "posted",
    "reason": "importance 68 (threshold 55), Regulations, local/other outlet; waited 409 min in queue"
+  },
+  {
+   "at": "2026-12-08T07:01:30.607258+00:00",
+   "story_id": "0013360ebf",
+   "title": "Driver abandons box truck carrying nearly $168K in stolen Adidas shoes",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
   }
  ],
  "visibility": {

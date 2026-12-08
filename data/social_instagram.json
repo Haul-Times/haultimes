@@ -1,14 +1,5 @@
 {
- "pending": [
-  {
-   "key": "s-d6c93fd6bc",
-   "kind": "photo",
-   "media": "ig/s-d6c93fd6bc.jpg",
-   "caption": "Giving VIA Rail priority over freight costs far more than it gains, Transport Canada study found.\n\nReported by Rebel News. Full story on haultimes.com (link in bio).\n\n#CanadianTrucking #Trucking #Logistics #HaulTimes",
-   "story_id": "d6c93fd6bc",
-   "queued_at": "2026-12-08T06:51:34.670394+00:00"
-  }
- ],
+ "pending": [],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -175,6 +166,12 @@
    "posted_at": "2026-12-08T05:21:32.444307+00:00",
    "media_id": "18036649769907429",
    "media": "ig/s-df2666ce6a.jpg"
+  },
+  "s-d6c93fd6bc": {
+   "kind": "photo",
+   "posted_at": "2026-12-08T07:01:30.756712+00:00",
+   "media_id": "18118953881269563",
+   "media": "ig/s-d6c93fd6bc.jpg"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
@@ -419,7 +416,11 @@
   {
    "at": "2026-12-08T06:51:34.670394+00:00",
    "msg": "queued s-d6c93fd6bc (posts once the picture is live)"
+  },
+  {
+   "at": "2026-12-08T07:01:30.756712+00:00",
+   "msg": "posted s-d6c93fd6bc"
   }
  ],
- "last_posted_at": "2026-12-08T05:21:32.444307+00:00"
+ "last_posted_at": "2026-12-08T07:01:30.756712+00:00"
 }
