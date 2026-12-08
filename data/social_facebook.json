@@ -9350,6 +9350,34 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "1e8f6f8258": {
+   "story_id": "1e8f6f8258",
+   "title": "Trucker faces up to 10 years after Border Patrol finds 31 migrants aboard",
+   "url_key": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcmFwQTJXX2hBWjhpeWdnSTRjQ3F5SGliU1dIY1p5elQ3R3BTRXFyNGZ5WmhOZ2E4TDVYdXRveXNFQzhRVm5HeWZHd3VuaHYxTUQ2MGhuRWh0cnpEWW9iTW5Fa29kUjBCQjhDVXg2ZVdSU0ZESGhrZ3BRZkY4dW1UaTNlWno2NVR2TmtOcEhEd1RZcHFaV0RjX05ud1Z1d1FERGUwbW9hdnU3X3c",
+   "category": "other",
+   "source": "FreightWaves",
+   "dest": "https://haultimes.com/story/trucker-faces-up-to-10-years-after-border-patrol-finds-31-migrants-abo-1e8f6f8258/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=1e8f6f8258",
+   "caption": "Trucker faces up to 10 years after Border Patrol finds 31 migrants aboard.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #TruckDrivers #CrossBorder #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-08T16:31:37.959433+00:00",
+   "published": "2026-12-08T16:14:05+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Trucker faces up to 10 years after Border Patrol finds 31 migrants aboard | HaulTimes",
+    "og:description": "Reported by FreightWaves. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/trucker-faces-up-to-10-years-after-border-patrol-finds-31-migrants-abo-1e8f6f8258/"
+   },
+   "reason": "importance 55 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -11345,16 +11373,10 @@
   "44de910761": "skipped|minor item (incident) or low-quality source",
   "4882d179b4": "queued|importance 61 (threshold 55), Industry, trade publication",
   "dbbc461a1e": "skipped|minor item (incident) or low-quality source",
-  "7b9c1df33d": "merged|same event already posted"
+  "7b9c1df33d": "merged|same event already posted",
+  "1e8f6f8258": "queued|importance 55 (threshold 55), Industry, trade publication"
  },
  "decisions": [
-  {
-   "at": "2026-11-09T09:36:23.951675+00:00",
-   "story_id": "31b42eeab7",
-   "title": "Kazakhstan introduces deposit requirement for truckers at three border checkpoints",
-   "action": "skipped",
-   "reason": "minor item (announcement) or low-quality source"
-  },
   {
    "at": "2026-11-09T11:27:15.044026+00:00",
    "story_id": "9d5d413368",
@@ -21847,6 +21869,13 @@
    "title": "Diesel prices continue to fall, Chevron’s Wirth doubts ‘new normal’",
    "action": "merged",
    "reason": "same event already posted: US diesel prices fall below $5.50 a gallon"
+  },
+  {
+   "at": "2026-12-08T16:31:37.959433+00:00",
+   "story_id": "1e8f6f8258",
+   "title": "Trucker faces up to 10 years after Border Patrol finds 31 migrants aboard",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Industry, trade publication"
   }
  ],
  "visibility": {
