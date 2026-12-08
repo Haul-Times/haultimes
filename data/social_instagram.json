@@ -1,5 +1,14 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "key": "s-e535cf1d8c",
+   "kind": "photo",
+   "media": "ig/s-e535cf1d8c.jpg",
+   "caption": "Judge tosses $714K lawsuit against Uber Freight over Lululemon and Urban Outfitters thefts.\n\nReported by FreightWaves. Full story on haultimes.com (link in bio).\n\n#Trucking #TruckingInsurance #TruckingNews #HaulTimes",
+   "story_id": "e535cf1d8c",
+   "queued_at": "2026-12-08T10:11:31.111984+00:00"
+  }
+ ],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -433,6 +442,10 @@
   {
    "at": "2026-12-08T08:36:21.976754+00:00",
    "msg": "posted s-e781dd7658"
+  },
+  {
+   "at": "2026-12-08T10:11:31.111984+00:00",
+   "msg": "queued s-e535cf1d8c (posts once the picture is live)"
   }
  ],
  "last_posted_at": "2026-12-08T08:36:21.976754+00:00"
