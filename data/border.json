@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:41:07.072801+00:00",
+ "updated": "2026-12-08T07:51:07.448395+00:00",
  "hour_now": 2,
  "have_us": true,
  "have_ca": true,
@@ -26,7 +26,7 @@
     "south": [
      21,
      22,
-     21,
+     20,
      16,
      17,
      12,
@@ -239,13 +239,13 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 2:37 am EST",
+    "updated": "At 2:47 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 2,
-    "status": "2 minutes",
-    "updated": "2026-12-08 02:20 EST"
+    "wait": 6,
+    "status": "6 minutes",
+    "updated": "2026-12-08 02:40 EST"
    },
    "usual": {
     "south": [
@@ -314,13 +314,13 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 2:37 am EST",
+    "updated": "At 2:47 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": 2,
     "status": "2 minutes",
-    "updated": "2026-12-08 02:20 EST"
+    "updated": "2026-12-08 02:40 EST"
    },
    "usual": {
     "south": [
@@ -389,7 +389,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "02:41:02",
+    "updated": "02:51:02",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -764,7 +764,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "02:41:02",
+    "updated": "02:51:03",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "02:41:02",
+    "updated": "02:51:03",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1286,9 +1286,9 @@
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 10,
-    "status": "10 minutes",
-    "updated": "2026-12-08 00:20 PDT"
+    "wait": 5,
+    "status": "5 minutes",
+    "updated": "2026-12-08 00:40 PDT"
    },
    "usual": {
     "south": [
@@ -1363,7 +1363,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-08 00:20 PDT"
+    "updated": "2026-12-08 00:40 PDT"
    },
    "usual": {
     "south": [
