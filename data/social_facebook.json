@@ -11458,16 +11458,10 @@
   "ab80ddc589": "skipped|minor item (feature) or low-quality source",
   "fa174d8bd9": "queued|importance 61 (threshold 55), Industry, trade publication",
   "0968a89d7f": "skipped|importance 45 is below this platform's threshold (55)",
-  "7bf07f7eed": "skipped|importance 45 is below this platform's threshold (55)"
+  "7bf07f7eed": "skipped|importance 45 is below this platform's threshold (55)",
+  "287809d0bb": "skipped|minor item (announcement) or low-quality source"
  },
  "decisions": [
-  {
-   "at": "2026-11-09T13:44:42.932439+00:00",
-   "story_id": "4cf0991dbf",
-   "title": "Motive’s new President on how its hardware puts it ahead in physical AI",
-   "action": "skipped",
-   "reason": "importance 55 is below this platform's threshold (65)"
-  },
   {
    "at": "2026-11-09T13:44:42.932439+00:00",
    "story_id": "231879e853",
@@ -21960,6 +21954,13 @@
    "title": "More than 30,000 illegal immigrant truckers taken off the nation’s highways",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-08T18:21:27.108538+00:00",
+   "story_id": "287809d0bb",
+   "title": "Lytx launches AI suite allowing fleets to create custom video detections",
+   "action": "skipped",
+   "reason": "minor item (announcement) or low-quality source"
   }
  ],
  "visibility": {
