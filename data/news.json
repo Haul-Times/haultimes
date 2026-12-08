@@ -124,6 +124,33 @@
   "sum_status": "no source text (publisher refused (403))"
  },
  {
+  "id": "44de910761",
+  "slug": "new-york-state-police-warn-truckers-of-staged-crashes-44de910761",
+  "title": "New York State Police warn truckers of staged crashes",
+  "orig_title": "New York State Police warn truckers of staged crashes",
+  "summary": "",
+  "why": "",
+  "category": "regs",
+  "region": "",
+  "importance": 30,
+  "source": "Transport Topics",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hX2tzS1R3U3dsMkltSEY5allicmNNTzNzclBBdnE0MGJkZHIwUEh2MEQyWEwySG9KbXZOaUpWb1pYcnFCSGtCUTNDdkxZWVpaSWhLdEkxa3VHQnFkOUJ0djlKbjVpMVdfRS1xTTh4T0hFdw?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hX2tzS1R3U3dsMkltSEY5allicmNNTzNzclBBdnE0MGJkZHIwUEh2MEQyWEwySG9KbXZOaUpWb1pYcnFCSGtCUTNDdkxZWVpaSWhLdEkxa3VHQnFkOUJ0djlKbjVpMVdfRS1xTTh4T0hFdw",
+  "snippet": "New York State Police warn truckers of staged crashes Transport Topics",
+  "published": "2026-12-08T15:30:00+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-08T16:01:11.691258+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "ok",
+  "reasons": [],
+  "labels": [],
+  "kind": "incident",
+  "sum_pending": false
+ },
+ {
   "id": "889406222a",
   "slug": "fixing-motus-glitches-a-focus-for-new-mid-west-truckers-association-ce-889406222a",
   "title": "Fixing Motus glitches a focus for new Mid-West Truckers Association CEO",
@@ -14673,12 +14700,12 @@
   "source_type": "reporting",
   "status": "duplicate",
   "reasons": [
-   "same story as: DHS, DOT crackdown leads to thousands of CDL arrests"
+   "same story as: Watch Joe Concha reacts to DHS removing 5,000 illegal alien truck drivers - The Evening Ed"
   ],
   "labels": [],
   "kind": "news",
   "sum_pending": false,
-  "dup_of": "4e38132a1b"
+  "dup_of": "507b11a156"
  },
  {
   "id": "a90991f951",
@@ -15716,12 +15743,12 @@
   "source_type": "reporting",
   "status": "duplicate",
   "reasons": [
-   "same story as: CDL arrests top 5,100 as feds ramp up trucking enforcement"
+   "same story as: Watch Joe Concha reacts to DHS removing 5,000 illegal alien truck drivers - The Evening Ed"
   ],
   "labels": [],
   "kind": "news",
   "sum_pending": false,
-  "dup_of": "4e38132a1b"
+  "dup_of": "507b11a156"
  },
  {
   "id": "5f8ed2bf36",
@@ -17016,36 +17043,6 @@
   "dup_of": "fc99c9380e"
  },
  {
-  "id": "5b5b8a06c5",
-  "slug": "class-8-truck-orders-surge-in-november-as-fleets-unleash-pent-up-deman-5b5b8a06c5",
-  "title": "Class 8 truck orders surge in November as fleets unleash pent-up demand",
-  "orig_title": "Class 8 truck orders surge in November as fleets unleash pent-up demand",
-  "summary": "",
-  "why": "",
-  "category": "equip",
-  "region": "",
-  "importance": 75,
-  "source": "Truck News",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNT1lPWF9ZSlF2MVpRUU0xckRFNTlQMklNT21wMmYwSm9BYkdDcEJxQTQ3Rmc1Y185dTl6OWVRTHVUZ0w0dzBLOW5nUE5Dc3pOVmpQNHhqT0RSSnZzMFhhR2RtU1dPSmFreGJzOGE1Q3p4OTJfamp2R0N4WmUzZUFHR1cyOTFraFVnalJfWHRTRUdxQ1lBRkJGWTVndnVsRFFzNWlnb0J0eUhXT1g0UnZWTmRRVzdNT2FDTmVJ?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNT1lPWF9ZSlF2MVpRUU0xckRFNTlQMklNT21wMmYwSm9BYkdDcEJxQTQ3Rmc1Y185dTl6OWVRTHVUZ0w0dzBLOW5nUE5Dc3pOVmpQNHhqT0RSSnZzMFhhR2RtU1dPSmFreGJzOGE1Q3p4OTJfamp2R0N4WmUzZUFHR1cyOTFraFVnalJfWHRTRUdxQ1lBRkJGWTVndnVsRFFzNWlnb0J0eUhXT1g0UnZWTmRRVzdNT2FDTmVJ",
-  "snippet": "Class 8 truck orders surge in November as fleets unleash pent-up demand Truck News",
-  "published": "2026-12-04T15:45:38+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-04T15:51:23.124829+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "duplicate",
-  "reasons": [
-   "same story as: Class 8 Truck Orders Roar Back in November After Week Start to Order Season"
-  ],
-  "labels": [],
-  "kind": "news",
-  "sum_pending": false,
-  "dup_of": "fc99c9380e"
- },
- {
   "id": "4ab5a84d15",
   "slug": "this-is-not-ok-lasalle-reports-costly-vandalism-4ab5a84d15",
   "title": "‘This is not OK’: LaSalle reports costly vandalism",
@@ -17597,35 +17594,6 @@
   "sum_pending": false
  },
  {
-  "id": "55b6fdd6f3",
-  "slug": "crash-on-northbound-i-45-at-simpson-stuart-road-closes-lane-and-should-55b6fdd6f3",
-  "title": "Crash on Northbound I-45 at Simpson Stuart Road Closes Lane and Shoulder Near Hutchins, Texas",
-  "orig_title": "Crash on Northbound I-45 at Simpson Stuart Road Closes Lane and Shoulder Near Hutchins, Texas",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "The Wooley Law Firm",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVWZBUUdFa2pqdXVLM0tIZlVlSVhoMVIwRElldE5HY1hzSUNhN3BKTVBCMnVzM3VPd1hfQnpzWEdoRVJFTk5tYVdwSTU4MHFWX25UUkF5R2hHbzZHUlVEMnFkV1QzWTlfU1hTYXFSd2ZKelVZY2Q2Y01yNDdVTG9fckQ5NWxFQzhZUXNmbHFRMHhGZ0xO?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVWZBUUdFa2pqdXVLM0tIZlVlSVhoMVIwRElldE5HY1hzSUNhN3BKTVBCMnVzM3VPd1hfQnpzWEdoRVJFTk5tYVdwSTU4MHFWX25UUkF5R2hHbzZHUlVEMnFkV1QzWTlfU1hTYXFSd2ZKelVZY2Q2Y01yNDdVTG9fckQ5NWxFQzhZUXNmbHFRMHhGZ0xO",
-  "snippet": "Crash on Northbound I-45 at Simpson Stuart Road Closes Lane and Shoulder Near Hutchins, Texas The Wooley Law Firm",
-  "published": "2026-12-04T14:21:23+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-04T15:51:23.124829+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
- },
- {
   "id": "eb290b1040",
   "slug": "i-20-18-wheeler-accident-in-harrison-county-eb290b1040",
   "title": "I-20 18-Wheeler Accident in Harrison County",
@@ -17894,41 +17862,6 @@
   "kind": "news",
   "sum_pending": false,
   "dup_of": "587df9fe5b"
- },
- {
-  "id": "ab0098e124",
-  "slug": "truckers-for-tots-gives-10-000-in-toys-ab0098e124",
-  "title": "Truckers for Tots gives $10,000 in toys",
-  "orig_title": "Truckers for Tots gives $10,000 in toys",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 45,
-  "source": "WEAU",
-  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9VTTRnVE9KTC1yQ1V3bk4yUUtmY01QQWQyc2VXV2pHV2ZxeDllajh0SXdxdVZyZGU0c3lETDZla05RdXQ0aGlIZkswS2pyVk81VkJmUXpKb19rLWlFWnJoRWQzV3VuRUdBbDdaanlCRm5xbF9YVEFiRw?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9VTTRnVE9KTC1yQ1V3bk4yUUtmY01QQWQyc2VXV2pHV2ZxeDllajh0SXdxdVZyZGU0c3lETDZla05RdXQ0aGlIZkswS2pyVk81VkJmUXpKb19rLWlFWnJoRWQzV3VuRUdBbDdaanlCRm5xbF9YVEFiRw",
-  "snippet": "Truckers for Tots gives $10,000 in toys WEAU",
-  "published": "2026-12-04T13:45:00+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-04T15:56:19.941229+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "duplicate",
-  "reasons": [
-   "same story as: Wisconsin truck dealer raises over $100k worth of toys in the best year of Truckers for To"
-  ],
-  "labels": [],
-  "kind": "news",
-  "sum_pending": false,
-  "sum_tries": 1,
-  "pub_url": "https://www.weau.com/video/2026/12/04/truckers-tots-gives-10000-toys/",
-  "source_note": "no usable text",
-  "sum_done": true,
-  "sum_status": "no source text (no usable text)",
-  "dup_of": "7b1df18e19"
  },
  {
   "id": "d8df1a7aff",
@@ -19762,14 +19695,11 @@
   "ai": false,
   "lang": "en",
   "source_type": "reporting",
-  "status": "duplicate",
-  "reasons": [
-   "same story as: CDL arrests top 5,100 as feds ramp up trucking enforcement"
-  ],
+  "status": "ok",
+  "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": false,
-  "dup_of": "4e38132a1b"
+  "sum_pending": false
  },
  {
   "id": "5598241ffe",
@@ -20317,35 +20247,6 @@
   "source_note": "paywalled: excerpt only · 23 words",
   "sum_done": true,
   "sum_status": "excerpt too short to summarize"
- },
- {
-  "id": "4de49fbfec",
-  "slug": "content-authored-by-rebecca-torrence-4de49fbfec",
-  "title": "Content Authored By Rebecca Torrence",
-  "orig_title": "Content Authored By Rebecca Torrence",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 30,
-  "source": "Transport Topics",
-  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qSTRLRG1sQUEtZjFyQXJ4TzR1RmxuaHYydmQtZTY3ZHFjTHVJTGVVUHJYM1p6VW1lV2lxUlE3UDh2MEpUbnZPcl9tV3lqZHRZNTlMS3VkUXhrWTA?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qSTRLRG1sQUEtZjFyQXJ4TzR1RmxuaHYydmQtZTY3ZHFjTHVJTGVVUHJYM1p6VW1lV2lxUlE3UDh2MEpUbnZPcl9tV3lqZHRZNTlMS3VkUXhrWTA",
-  "snippet": "Content Authored By Rebecca Torrence Transport Topics",
-  "published": "2026-12-03T20:14:29+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-04T15:51:23.124829+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "review",
-  "reasons": [
-   "trade-press story with no clear trucking keyword"
-  ],
-  "labels": [],
-  "kind": "review",
-  "sum_pending": false
  },
  {
   "id": "8d7d3d64e5",
@@ -21137,35 +21038,6 @@
   "source_note": "publisher refused (403)",
   "sum_done": true,
   "sum_status": "no source text (publisher refused (403))"
- },
- {
-  "id": "03dd2727cc",
-  "slug": "southern-chiefs-organization-confirms-it-is-running-winnipeg-detox-cen-03dd2727cc",
-  "title": "Southern Chiefs’ Organization confirms it is running Winnipeg detox centre",
-  "orig_title": "Southern Chiefs’ Organization confirms it is running Winnipeg detox centre",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "CTV News",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZEotTUljUmNWOWdJX3h1NVJ3c1lXRGhBdG5HTU96WW81Q3EwN2toVnBuTXlPZWtPX3dJZXJzd1NFQno0bDhVNEtEUWp5SXNodW5XWWR6QllzWld4eXhMQVlBdTNYdVZsWGd5WWhnc0lBZ2VBOEhEQXZzVVJvbko5TEJDV1FrSC0ySVNLampkMmRaWm9HM0RRcXdQZXUxUHk3YWh5UmVCcjFEdHNPUGpsSzlLYlQ?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZEotTUljUmNWOWdJX3h1NVJ3c1lXRGhBdG5HTU96WW81Q3EwN2toVnBuTXlPZWtPX3dJZXJzd1NFQno0bDhVNEtEUWp5SXNodW5XWWR6QllzWld4eXhMQVlBdTNYdVZsWGd5WWhnc0lBZ2VBOEhEQXZzVVJvbko5TEJDV1FrSC0ySVNLampkMmRaWm9HM0RRcXdQZXUxUHk3YWh5UmVCcjFEdHNPUGpsSzlLYlQ",
-  "snippet": "Southern Chiefs’ Organization confirms it is running Winnipeg detox centre CTV News",
-  "published": "2026-12-03T15:31:50+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-04T15:56:19.941229+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
  },
  {
   "id": "15eb06b536",
@@ -22088,35 +21960,6 @@
   "ai_importance": 60
  },
  {
-  "id": "2542e8cb92",
-  "slug": "samsara-iot-q3-2027-earnings-call-transcript-2542e8cb92",
-  "title": "Samsara (IOT) Q3 2027 Earnings Call Transcript",
-  "orig_title": "Samsara (IOT) Q3 2027 Earnings Call Transcript",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "The Globe and Mail",
-  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRDRIaUswRnpTRUkxa0hMN1FiLTBJYzJxaDVLNngyUk1TR2tLSm15dlBBRzhJYzFCN2ctV1A5dmhSMjF3Wnp4VS1jNU9ZY2lLX1hnQnFaOWJtTDRmd2ExSXoxZzFkdGw0SDFkd3F5a2l2M3JtY2pZd1BPci0zTllpazhmVzluT1ZGcXM4SVZRa25TUXEtZ3R1ZzRLX2JsbG94TUNuNjRSdm1RYkxUdmhBYVduZ3JJYXZLWktJeW5zdXNuMG9iMkg3THFn?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRDRIaUswRnpTRUkxa0hMN1FiLTBJYzJxaDVLNngyUk1TR2tLSm15dlBBRzhJYzFCN2ctV1A5dmhSMjF3Wnp4VS1jNU9ZY2lLX1hnQnFaOWJtTDRmd2ExSXoxZzFkdGw0SDFkd3F5a2l2M3JtY2pZd1BPci0zTllpazhmVzluT1ZGcXM4SVZRa25TUXEtZ3R1ZzRLX2JsbG94TUNuNjRSdm1RYkxUdmhBYVduZ3JJYXZLWktJeW5zdXNuMG9iMkg3THFn",
-  "snippet": "Samsara (IOT) Q3 2027 Earnings Call Transcript The Globe and Mail",
-  "published": "2026-12-03T08:00:00+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-04T15:51:23.124829+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "stock commentary, no trucking development"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
- },
- {
   "id": "b4cba6caf7",
   "slug": "houston-dot-physicals-provides-85-dot-exams-for-cdl-drivers-in-houston-b4cba6caf7",
   "title": "Houston DOT Physicals Provides $85 DOT Exams for CDL Drivers in Houston, Texas",
@@ -22277,35 +22120,6 @@
   "ai_importance": 35,
   "sum_v4": true,
   "ai_category": "border"
- },
- {
-  "id": "6053ae54e2",
-  "slug": "new-region-of-waterloo-council-sworn-in-6053ae54e2",
-  "title": "New Region of Waterloo council sworn in",
-  "orig_title": "New Region of Waterloo council sworn in",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "CTV News",
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMXNGTFFMWmMtOGhaS3ItUHQ0LVZBMW9sbDJmYnBadlVNU3FpWmhXbHlwdTZWaHJIcl84YzVIejc2dHg2OC1EdzdaUzBHU1FxTjZiSjZxY2p3bEw4OU1iUUhDUG94VlVSM3doU1dpU1VVVEhYdzRHUWpQQW5LQjdJaElCV2JUVzN5?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMXNGTFFMWmMtOGhaS3ItUHQ0LVZBMW9sbDJmYnBadlVNU3FpWmhXbHlwdTZWaHJIcl84YzVIejc2dHg2OC1EdzdaUzBHU1FxTjZiSjZxY2p3bEw4OU1iUUhDUG94VlVSM3doU1dpU1VVVEhYdzRHUWpQQW5LQjdJaElCV2JUVzN5",
-  "snippet": "New Region of Waterloo council sworn in CTV News",
-  "published": "2026-12-03T02:45:00+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-04T15:51:23.124829+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
  },
  {
   "id": "17f59008c1",
@@ -22664,35 +22478,6 @@
   "sum_pending": false
  },
  {
-  "id": "dfd8b37f09",
-  "slug": "outrageous-ontario-line-cost-rises-again-now-37-7-billion-dfd8b37f09",
-  "title": "‘Outrageous’: Ontario line cost rises again, now $37.7 billion",
-  "orig_title": "‘Outrageous’: Ontario line cost rises again, now $37.7 billion",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "CTV News",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcFlXWmRTY0ZJT1BwQ3Eyek5xcy1QZUYyeHFRbzhacmdxZ0pzd3lob3dhZHkxU3cyWjlWSTBGTGpIeGFvZFlSZkVRTjR5bzh6SnZNbmQtTlJrSG80UUxlNjdLTGZSUTU1aDhTbG4xenpVRndaR0FueGN6RFZvN0U1Slp1Q1pRSUxwNFNvcngwSXBDc2hSdGhtRk1JakVFZFVtLUZGWjViRWdrbTlNOGhhQWZjdUZIVVlG?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcFlXWmRTY0ZJT1BwQ3Eyek5xcy1QZUYyeHFRbzhacmdxZ0pzd3lob3dhZHkxU3cyWjlWSTBGTGpIeGFvZFlSZkVRTjR5bzh6SnZNbmQtTlJrSG80UUxlNjdLTGZSUTU1aDhTbG4xenpVRndaR0FueGN6RFZvN0U1Slp1Q1pRSUxwNFNvcngwSXBDc2hSdGhtRk1JakVFZFVtLUZGWjViRWdrbTlNOGhhQWZjdUZIVVlG",
-  "snippet": "‘Outrageous’: Ontario line cost rises again, now $37.7 billion CTV News",
-  "published": "2026-12-02T23:04:47+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-04T15:51:23.124829+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
- },
- {
   "id": "5d08260427",
   "slug": "old-dominion-freight-line-launches-service-for-demanding-time-sensitiv-5d08260427",
   "title": "Old Dominion Freight Line Launches Service for Demanding, Time-Sensitive Loads",
@@ -22859,35 +22644,6 @@
   "status": "rejected",
   "reasons": [
    "stock commentary, no trucking development"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
- },
- {
-  "id": "923a0be000",
-  "slug": "new-charges-laid-against-vaughan-man-accused-of-shooting-at-jewish-peo-923a0be000",
-  "title": "New charges laid against Vaughan man accused of shooting at Jewish people",
-  "orig_title": "New charges laid against Vaughan man accused of shooting at Jewish people",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "CTV News",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOejAtVnE2ZlhoN2VoSXBkRjdidTlFOEhDUDN6Ul8xc2ZCeGg0MHlyV1JBZ2d6Q0dxYjZNOWp4WHdZYmNxbm0wWW9WNmItZXlwU0YzLXhVUGNZcWZfM3RuNWZfOTdYSHB0cEh3TU5NY0ZIUl9ucjhmbU9TRVhyYXJUdE40dVk3ejBZc2oxLUs3aUZxbEhPaUZpX2FtT0tDTGwwQzlXTDROcGhfOGFfSzhCbnAzNA?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOejAtVnE2ZlhoN2VoSXBkRjdidTlFOEhDUDN6Ul8xc2ZCeGg0MHlyV1JBZ2d6Q0dxYjZNOWp4WHdZYmNxbm0wWW9WNmItZXlwU0YzLXhVUGNZcWZfM3RuNWZfOTdYSHB0cEh3TU5NY0ZIUl9ucjhmbU9TRVhyYXJUdE40dVk3ejBZc2oxLUs3aUZxbEhPaUZpX2FtT0tDTGwwQzlXTDROcGhfOGFfSzhCbnAzNA",
-  "snippet": "New charges laid against Vaughan man accused of shooting at Jewish people CTV News",
-  "published": "2026-12-02T22:16:28+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-04T15:56:19.941229+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "not about commercial trucking"
   ],
   "labels": [],
   "kind": "rejected",
@@ -24149,35 +23905,6 @@
   "sum_status": "excerpt too short to summarize"
  },
  {
-  "id": "1cf28340fe",
-  "slug": "40-km-h-speed-limits-expanded-to-a-dozen-edmonton-roads-1cf28340fe",
-  "title": "40 km/h speed limits expanded to a dozen Edmonton roads",
-  "orig_title": "40 km/h speed limits expanded to a dozen Edmonton roads",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "CTV News",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONHJpdUg5TDFOUXF4cGVEdXNHT0dkeXNBd180dUpEVEZlXzkwbjBlYXdwSWpzLXBCcE4zcWxTbmxjeFhOUV9MdWtSck5YenRabHdyWGEzUWppODJvVVdUem13WE0taE9GQmFhTXg4UVFfSG9zQTdIZ3J0dVZPWnVmbjBJX2d3clRlQi1BVjBHYnI4UmpQNWRHN182Yw?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONHJpdUg5TDFOUXF4cGVEdXNHT0dkeXNBd180dUpEVEZlXzkwbjBlYXdwSWpzLXBCcE4zcWxTbmxjeFhOUV9MdWtSck5YenRabHdyWGEzUWppODJvVVdUem13WE0taE9GQmFhTXg4UVFfSG9zQTdIZ3J0dVZPWnVmbjBJX2d3clRlQi1BVjBHYnI4UmpQNWRHN182Yw",
-  "snippet": "40 km/h speed limits expanded to a dozen Edmonton roads CTV News",
-  "published": "2026-12-02T18:34:51+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-04T15:56:19.941229+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
- },
- {
   "id": "7f94b9ca77",
   "slug": "high-water-high-fuel-costs-truckers-face-another-emergency-7f94b9ca77",
   "title": "High water, high fuel costs: Truckers face another emergency",
@@ -24365,35 +24092,6 @@
   "source_note": "paywalled: excerpt only · 15 words",
   "sum_done": true,
   "sum_status": "excerpt too short to summarize"
- },
- {
-  "id": "851881ec8b",
-  "slug": "blue-bombers-release-2027-schedule-851881ec8b",
-  "title": "Blue Bombers release 2027 schedule",
-  "orig_title": "Blue Bombers release 2027 schedule",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "CTV News",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTXQxclp4SHQtSGZFMjlwZUYyZnBjSC1LVHRPYWtOdHJDZWtYYXRtTDdwdDc5VlBuMUs4dGg5cDVVV3hBY3lGVVNSTUo4Tzg1dUhYbHYxYkhOdURtV0E4NWRUYjlUU3lxUjRLS3VYdlp5dVN4U01HcW1oQzVBRUcxcHlKTGY0aTVqUmFNN3VZbVh4Q1pzSGlnQ0dHdFdzR2hDT2tFUUplanF1S1ZF?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTXQxclp4SHQtSGZFMjlwZUYyZnBjSC1LVHRPYWtOdHJDZWtYYXRtTDdwdDc5VlBuMUs4dGg5cDVVV3hBY3lGVVNSTUo4Tzg1dUhYbHYxYkhOdURtV0E4NWRUYjlUU3lxUjRLS3VYdlp5dVN4U01HcW1oQzVBRUcxcHlKTGY0aTVqUmFNN3VZbVh4Q1pzSGlnQ0dHdFdzR2hDT2tFUUplanF1S1ZF",
-  "snippet": "Blue Bombers release 2027 schedule CTV News",
-  "published": "2026-12-02T17:32:00+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-04T15:56:19.941229+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
  },
  {
   "id": "00aeb4bd2d",
@@ -25462,35 +25160,6 @@
   "sum_status": "excerpt too short to summarize"
  },
  {
-  "id": "57ade2d407",
-  "slug": "dumping-day-kicks-off-in-nova-scotia-after-weather-delays-57ade2d407",
-  "title": "Dumping Day kicks off in Nova Scotia after weather delays",
-  "orig_title": "Dumping Day kicks off in Nova Scotia after weather delays",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "CTV News",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUWw3Y0J2NGp3a25jRG5WTnZGUVV6NXZUbnhRcXpBTl9GMVI5LW5EbWFrdV9JcUtaNjlHTW9CMm16aWRtTkNQakgweVc4MDhVZXd5S0V0OXBKLVd0TkpKcGNrcEVJa25rQS1fdWtET04tNVFqRDlOemY4bnc4aFNoNTJlc0RRNy1RQmR2dkstYUI1eGNjbERRbEZiSkQ1bjZmR1oyVGc3YzNXNkRyQXFN?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUWw3Y0J2NGp3a25jRG5WTnZGUVV6NXZUbnhRcXpBTl9GMVI5LW5EbWFrdV9JcUtaNjlHTW9CMm16aWRtTkNQakgweVc4MDhVZXd5S0V0OXBKLVd0TkpKcGNrcEVJa25rQS1fdWtET04tNVFqRDlOemY4bnc4aFNoNTJlc0RRNy1RQmR2dkstYUI1eGNjbERRbEZiSkQ1bjZmR1oyVGc3YzNXNkRyQXFN",
-  "snippet": "Dumping Day kicks off in Nova Scotia after weather delays CTV News",
-  "published": "2026-12-02T14:12:25+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-04T15:51:23.124829+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
- },
- {
   "id": "9ec7edd317",
   "slug": "hundreds-of-truckers-still-park-on-us-highway-ramps-nightly-9ec7edd317",
   "title": "Hundreds of truckers still park on US highway ramps nightly",
@@ -26537,35 +26206,6 @@
   "sum_pending": false
  },
  {
-  "id": "a8d1116e21",
-  "slug": "search-suspended-for-missing-diver-near-tofino-b-c-a8d1116e21",
-  "title": "Search suspended for missing diver near Tofino, B.C.",
-  "orig_title": "Search suspended for missing diver near Tofino, B.C.",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "CTV News",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYUR2ZXVNaUJITWJZaDdsWnRUZ1JxU3RTZS1wQk95MWlxd3ptQ1pzcjM4NUVWSExvaHBLRmFiY2dJNXlsUktpVVJqNUtpNW5aOGVCQkl2bUtZM0plM3Z5bVhadkZkYWpyZnpBSkxWOEJ4RThZUVBvel9RaFVfWkdEYmZkVk12SVNfamUtUTlYdkpsUG1HM2c?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYUR2ZXVNaUJITWJZaDdsWnRUZ1JxU3RTZS1wQk95MWlxd3ptQ1pzcjM4NUVWSExvaHBLRmFiY2dJNXlsUktpVVJqNUtpNW5aOGVCQkl2bUtZM0plM3Z5bVhadkZkYWpyZnpBSkxWOEJ4RThZUVBvel9RaFVfWkdEYmZkVk12SVNfamUtUTlYdkpsUG1HM2c",
-  "snippet": "Search suspended for missing diver near Tofino, B.C. CTV News",
-  "published": "2026-12-01T21:09:26+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-04T15:51:23.124829+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
- },
- {
   "id": "915be157aa",
   "slug": "one-person-dead-following-house-fire-in-east-windsor-915be157aa",
   "title": "One person dead following house fire in East Windsor",
@@ -26582,35 +26222,6 @@
   "published": "2026-12-01T21:06:50+00:00",
   "date_known": true,
   "first_seen": "2026-12-04T20:11:06.550684+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
- },
- {
-  "id": "669409407b",
-  "slug": "east-vancouver-s-strathcona-beer-co-shuttered-sold-for-750k-669409407b",
-  "title": "East Vancouver’s Strathcona Beer Co. shuttered, sold for $750K",
-  "orig_title": "East Vancouver’s Strathcona Beer Co. shuttered, sold for $750K",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "CTV News",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa2xOaHB3V3BjNUpYd1l1Q2REZEpYNUF6Qm55VWtkOU9JNmtpYnZOLVc0Y2drWDhDVkxRQkNneXk2cFVxWk9fc0tWUk5EOURQb2p0elptTDRJeW9MQTJ2cjhXUy1oSk05Y2hNSWFuMDZEOTFvRkRnNTZhc2ZUVzVKRFJHT3NyNVhxQm9sT21HTXo0bUxsM0JfTDFWd05ocm9vNWc?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa2xOaHB3V3BjNUpYd1l1Q2REZEpYNUF6Qm55VWtkOU9JNmtpYnZOLVc0Y2drWDhDVkxRQkNneXk2cFVxWk9fc0tWUk5EOURQb2p0elptTDRJeW9MQTJ2cjhXUy1oSk05Y2hNSWFuMDZEOTFvRkRnNTZhc2ZUVzVKRFJHT3NyNVhxQm9sT21HTXo0bUxsM0JfTDFWd05ocm9vNWc",
-  "snippet": "East Vancouver’s Strathcona Beer Co. shuttered, sold for $750K CTV News",
-  "published": "2026-12-01T21:00:18+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-04T15:51:23.124829+00:00",
   "image": "",
   "ai": false,
   "lang": "en",

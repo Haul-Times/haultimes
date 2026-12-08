@@ -9067,7 +9067,7 @@
     "og:url": "https://haultimes.com/story/us-dry-van-spot-rates-surge-as-post-thanksgiving-gains-exceed-seasonal-c4234157a8/"
    },
    "reason": "importance 92 (threshold 55), Rates & Market, trade publication",
-   "breaking": "breaking: importance 92, reported by a trade publication of record",
+   "breaking": null,
    "edited": false,
    "wait_summary": false
   },
@@ -9327,7 +9327,7 @@
  "paused": null,
  "account": {
   "name": "HaulTimes",
-  "checked_at": "2026-12-07T15:51:41.196117+00:00",
+  "checked_at": "2026-12-08T16:01:37.273910+00:00",
   "checked_fp": "45e47322b1f3"
  },
  "log": [
@@ -10078,6 +10078,10 @@
   {
    "at": "2026-12-08T10:51:35.827090+00:00",
    "msg": "posted decbf3d103"
+  },
+  {
+   "at": "2026-12-08T16:01:37.273910+00:00",
+   "msg": "credentials OK: connected to HaulTimes"
   }
  ],
  "decided": {
@@ -11309,16 +11313,10 @@
   "991fd7f586": "queued|importance 55 (threshold 55), Equipment, trade publication",
   "db2e53413d": "queued|importance 55 (threshold 55), Equipment, trade publication",
   "9740ce9d19": "skipped|importance 45 is below this platform's threshold (55)",
-  "889406222a": "skipped|minor item (news) or low-quality source"
+  "889406222a": "skipped|minor item (news) or low-quality source",
+  "44de910761": "skipped|minor item (incident) or low-quality source"
  },
  "decisions": [
-  {
-   "at": "2026-11-09T03:34:14.661629+00:00",
-   "story_id": "2f7718d073",
-   "title": "FMCSA’s New Complaint Platform Makes It Easier to Report Trucking Safety Concerns",
-   "action": "queued",
-   "reason": "importance 73 (threshold 65), Regulations, trade publication"
-  },
   {
    "at": "2026-11-09T08:15:46.905950+00:00",
    "story_id": "c3587a91c0",
@@ -21811,6 +21809,13 @@
    "title": "Fixing Motus glitches a focus for new Mid-West Truckers Association CEO",
    "action": "skipped",
    "reason": "minor item (news) or low-quality source"
+  },
+  {
+   "at": "2026-12-08T16:01:37.273910+00:00",
+   "story_id": "44de910761",
+   "title": "New York State Police warn truckers of staged crashes",
+   "action": "skipped",
+   "reason": "minor item (incident) or low-quality source"
   }
  ],
  "visibility": {

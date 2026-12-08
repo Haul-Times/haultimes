@@ -1,16 +1,5 @@
 {
- "pending": [
-  {
-   "key": "s-c4234157a8",
-   "kind": "photo",
-   "media": "ig/s-c4234157a8.jpg",
-   "caption": "US dry van spot rates surge as post-Thanksgiving gains exceed seasonal norms.\n\nReported by Truck News. Full story on haultimes.com (link in bio).\n\n#Trucking #Freight #FreightRates #HaulTimes",
-   "story_id": "c4234157a8",
-   "queued_at": "2026-12-08T15:41:51.611598+00:00",
-   "container": "18125098256286964",
-   "container_at": "2026-12-08T15:51:37.974535+00:00"
-  }
- ],
+ "pending": [],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -209,6 +198,12 @@
    "posted_at": "2026-12-08T14:11:28.609614+00:00",
    "media_id": "18150407233590811",
    "media": "ig/s-06956a84d5.jpg"
+  },
+  "s-c4234157a8": {
+   "kind": "photo",
+   "posted_at": "2026-12-08T16:01:37.850710+00:00",
+   "media_id": "18240429175320289",
+   "media": "ig/s-c4234157a8.jpg"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
@@ -501,7 +496,11 @@
   {
    "at": "2026-12-08T15:41:51.611598+00:00",
    "msg": "queued s-c4234157a8 (posts once the picture is live)"
+  },
+  {
+   "at": "2026-12-08T16:01:37.850710+00:00",
+   "msg": "posted s-c4234157a8"
   }
  ],
- "last_posted_at": "2026-12-08T14:11:28.609614+00:00"
+ "last_posted_at": "2026-12-08T16:01:37.850710+00:00"
 }
