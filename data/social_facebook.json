@@ -9735,6 +9735,34 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "dd0562103e": {
+   "story_id": "dd0562103e",
+   "title": "Heavier truckload freight pushing up tonnage at US LTL carriers",
+   "url_key": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONWZaSEpPZXZJaWJHeTJBWFVtLTNHVndjQVVuQ1RDVmJRNFV1Sm52dDI4NTlZbDdjdjg1aDBHM1J4cWM3QU9iVFFKbU1LdW5qQVo5NUlIbC1xX2JBYUU0OVItV3NmRmFBMnJ4X1ZZTWJ3THhneXNXWjMtTUh6SEl5aWRnNE5pR1lTVzVmRUVyenhXNlNGSDc1Wk1NMW5GT3lI",
+   "category": "other",
+   "source": "Journal of Commerce",
+   "dest": "https://haultimes.com/story/heavier-truckload-freight-pushing-up-tonnage-at-us-ltl-carriers-dd0562103e/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=dd0562103e",
+   "caption": "Heavier truckload freight pushing up tonnage at US LTL carriers.\n\nReported by Journal of Commerce. The link has the details and the original article.\n\n#Trucking #FreightMarket #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-08T20:41:36.676494+00:00",
+   "published": "2026-12-08T20:27:00+00:00",
+   "score": 60,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Heavier truckload freight pushing up tonnage at US LTL carriers | HaulTimes",
+    "og:description": "Reported by Journal of Commerce. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/a43593f87d.png",
+    "og:url": "https://haultimes.com/story/heavier-truckload-freight-pushing-up-tonnage-at-us-ltl-carriers-dd0562103e/"
+   },
+   "reason": "importance 60 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -11755,16 +11783,10 @@
   "cd9b1bb524": "queued|importance 55 (threshold 55), Industry, trade publication",
   "fe8c62f087": "skipped|minor item (announcement) or low-quality source",
   "415c0f8f4a": "queued|importance 67 (threshold 55), Regulations, trade publication",
-  "fac396237d": "skipped|minor item (announcement) or low-quality source"
+  "fac396237d": "skipped|minor item (announcement) or low-quality source",
+  "dd0562103e": "queued|importance 60 (threshold 55), Industry, trade publication"
  },
  "decisions": [
-  {
-   "at": "2026-11-09T17:41:17.406317+00:00",
-   "story_id": "1bfc38f0f3",
-   "title": "Fleetworthy debuts RADAR for fleet toll analysis",
-   "action": "skipped",
-   "reason": "minor item (announcement) or low-quality source"
-  },
   {
    "at": "2026-11-09T19:29:56.752075+00:00",
    "story_id": "598d07d769",
@@ -22257,6 +22279,13 @@
    "title": "New York offers $13 million for truck fleet electrification planning",
    "action": "skipped",
    "reason": "minor item (announcement) or low-quality source"
+  },
+  {
+   "at": "2026-12-08T20:41:36.676494+00:00",
+   "story_id": "dd0562103e",
+   "title": "Heavier truckload freight pushing up tonnage at US LTL carriers",
+   "action": "queued",
+   "reason": "importance 60 (threshold 55), Industry, trade publication"
   }
  ],
  "visibility": {
