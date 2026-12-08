@@ -11426,16 +11426,10 @@
   "1e8f6f8258": "queued|importance 55 (threshold 55), Industry, trade publication",
   "diesel-2026-12-07": "queued|HaulTimes update",
   "6a7b29fb9f": "queued|importance 78 (threshold 55), Regulations, trade publication",
-  "da6028144a": "skipped|importance 45 is below this platform's threshold (55)"
+  "da6028144a": "skipped|importance 45 is below this platform's threshold (55)",
+  "ab80ddc589": "skipped|minor item (feature) or low-quality source"
  },
  "decisions": [
-  {
-   "at": "2026-11-09T12:25:57.085722+00:00",
-   "story_id": "6178f00440",
-   "title": "Truckers' strike at the Port of San Antonio ends following successful negotiations",
-   "action": "queued",
-   "reason": "importance 65 (threshold 65), Drivers & Jobs, local/other outlet"
-  },
   {
    "at": "2026-11-09T12:25:57.085722+00:00",
    "story_id": "f295ec745c",
@@ -21928,6 +21922,13 @@
    "title": "Trucks haul 150 foot wind turbine blades into a small Missouri town, and shredders turn most of each one into cement kiln feed",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-08T17:11:35.407804+00:00",
+   "story_id": "ab80ddc589",
+   "title": "ISAAC Instruments named presenting sponsor of TCA’s Highway Angel program",
+   "action": "skipped",
+   "reason": "minor item (feature) or low-quality source"
   }
  ],
  "visibility": {
