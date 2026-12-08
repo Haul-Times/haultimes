@@ -11344,16 +11344,10 @@
   "889406222a": "skipped|minor item (news) or low-quality source",
   "44de910761": "skipped|minor item (incident) or low-quality source",
   "4882d179b4": "queued|importance 61 (threshold 55), Industry, trade publication",
-  "dbbc461a1e": "skipped|minor item (incident) or low-quality source"
+  "dbbc461a1e": "skipped|minor item (incident) or low-quality source",
+  "7b9c1df33d": "merged|same event already posted"
  },
  "decisions": [
-  {
-   "at": "2026-11-09T09:36:23.951675+00:00",
-   "story_id": "3cb951688a",
-   "title": "KB Event acquires bussing and trucking company",
-   "action": "skipped",
-   "reason": "importance 57 is below this platform's threshold (65)"
-  },
   {
    "at": "2026-11-09T09:36:23.951675+00:00",
    "story_id": "31b42eeab7",
@@ -21846,6 +21840,13 @@
    "title": "Colorado troopers ticket truckers for chain law violations amid crashes and spinouts on I-70",
    "action": "skipped",
    "reason": "minor item (incident) or low-quality source"
+  },
+  {
+   "at": "2026-12-08T16:21:28.029688+00:00",
+   "story_id": "7b9c1df33d",
+   "title": "Diesel prices continue to fall, Chevron’s Wirth doubts ‘new normal’",
+   "action": "merged",
+   "reason": "same event already posted: US diesel prices fall below $5.50 a gallon"
   }
  ],
  "visibility": {
