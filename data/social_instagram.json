@@ -1,5 +1,13 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "key": "reel-2026-12-08",
+   "kind": "reel",
+   "media": "ig/reel-2026-12-08.mp4",
+   "caption": "Daily Freight Briefing, Dec 8: the key developments for carriers, brokers and shippers.\n\n1. U.S. Cargo Theft Losses Hit $725M Amid AI Scams, DOT Report Warns (Commercial Carrier Journal)\n2. DOT calls out double-brokering, organized crime in cargo theft report to Congress (Overdrive Magazine)\n3. U.S. sidelines 35,000 drivers, cancels 31,000 commercial licenses in trucking crackdown (Truck News)\n\nFull stories and the original reporting: haultimes.com (link in bio)\n\n#Trucking #TruckingNews #FreightNews #HaulTimes",
+   "queued_at": "2026-12-08T12:01:29.828360+00:00"
+  }
+ ],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -446,6 +454,10 @@
   {
    "at": "2026-12-08T10:31:30.306014+00:00",
    "msg": "posted s-e535cf1d8c"
+  },
+  {
+   "at": "2026-12-08T12:01:29.828360+00:00",
+   "msg": "queued today's Reel"
   }
  ],
  "last_posted_at": "2026-12-08T10:31:30.306014+00:00"
