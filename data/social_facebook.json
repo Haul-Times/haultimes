@@ -10810,7 +10810,8 @@
   "border-peace-south-2026120722": "posted|unusual border delay; waited 100 min in queue",
   "4fec7b8228": "skipped|importance 45 is below this platform's threshold (55)",
   "a8092e2c95": "skipped|importance 45 is below this platform's threshold (55)",
-  "bfd3b78088": "skipped|importance 45 is below this platform's threshold (55)"
+  "bfd3b78088": "skipped|importance 45 is below this platform's threshold (55)",
+  "223c822e25": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
   {
@@ -21200,6 +21201,13 @@
    "title": "Recall alert: 82K Ram trucks recalled over ABS module software issue",
    "action": "expired",
    "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-08T08:11:26.919840+00:00",
+   "story_id": "223c822e25",
+   "title": "Truck driver health screenings reveal alarming results",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
   }
  ],
  "visibility": {
