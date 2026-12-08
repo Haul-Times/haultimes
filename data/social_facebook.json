@@ -8445,7 +8445,7 @@
    "source": "WWD",
    "dest": "https://haultimes.com/story/federal-cdl-crackdown-results-in-nearly-5-200-driver-arrests-since-sep-f3fe0ea8ad/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=f3fe0ea8ad",
    "caption": "Federal CDL Crackdown Results in Nearly 5,200 Driver Arrests Since September.\n\nReported by WWD. The link has the details and the original article.\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-07T18:41:31.066789+00:00",
    "published": "2026-12-07T18:32:19+00:00",
    "score": 62,
@@ -8763,14 +8763,14 @@
    "source": "Rebel News",
    "dest": "https://haultimes.com/story/giving-via-rail-priority-over-freight-costs-far-more-than-it-gains-tra-d6c93fd6bc/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=d6c93fd6bc",
    "caption": "Giving VIA Rail priority over freight costs far more than it gains, Transport Canada study found.\n\nReported by Rebel News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #Logistics #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-07T23:51:47.320952+00:00",
    "published": "2026-12-07T19:42:30+00:00",
    "score": 68,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122117580009544428",
+   "posted_at": "2026-12-08T06:41:33.382989+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "Giving VIA Rail priority over freight costs far more than it gains, Transport Canada study found | HaulTimes",
@@ -8781,7 +8781,9 @@
    "reason": "importance 68 (threshold 55), Regulations, local/other outlet",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-08T06:41:33.382989+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122117580009544428"
   },
   "06956a84d5": {
    "story_id": "06956a84d5",
@@ -9574,6 +9576,10 @@
   {
    "at": "2026-12-08T05:51:33.091955+00:00",
    "msg": "posted df2666ce6a"
+  },
+  {
+   "at": "2026-12-08T06:41:33.382989+00:00",
+   "msg": "posted d6c93fd6bc"
   }
  ],
  "decided": {
@@ -10748,7 +10754,7 @@
   "ff3027ac36": "expired|stale before a slot opened (published 12h ago)",
   "d4a083919a": "expired|stale before a slot opened (published 12h ago)",
   "5ee370cc9e": "skipped|minor item (announcement) or low-quality source",
-  "f3fe0ea8ad": "queued|importance 62 (threshold 55), Regulations, local/other outlet",
+  "f3fe0ea8ad": "expired|stale before a slot opened (published 12h ago)",
   "eac76a1f8e": "skipped|importance 50 is below this platform's threshold (55)",
   "2616906190": "skipped|importance 50 is below this platform's threshold (55)",
   "0013360ebf": "queued|importance 55 (threshold 55), Industry, trade publication",
@@ -10772,7 +10778,7 @@
   "b93c9bb409": "skipped|minor item (news) or low-quality source",
   "22ba0450a6": "skipped|minor item (news) or low-quality source",
   "df2666ce6a": "posted|importance 73 (threshold 55), Regulations, trade publication; waited 380 min in queue",
-  "d6c93fd6bc": "queued|importance 68 (threshold 55), Regulations, local/other outlet",
+  "d6c93fd6bc": "posted|importance 68 (threshold 55), Regulations, local/other outlet; waited 409 min in queue",
   "82f6ae91f7": "merged|same event already posted",
   "9adb072a15": "skipped|minor item (news) or low-quality source",
   "71267c004c": "skipped|minor item (event) or low-quality source",
@@ -21130,6 +21136,20 @@
    "title": "Truck drivers call on others to practice chaining before next winter storm – FOX31 Denver",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-08T06:41:33.382989+00:00",
+   "story_id": "f3fe0ea8ad",
+   "title": "Federal CDL Crackdown Results in Nearly 5,200 Driver Arrests Since September",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-08T06:41:33.382989+00:00",
+   "story_id": "d6c93fd6bc",
+   "title": "Giving VIA Rail priority over freight costs far more than it gains, Transport Canada study found",
+   "action": "posted",
+   "reason": "importance 68 (threshold 55), Regulations, local/other outlet; waited 409 min in queue"
   }
  ],
  "visibility": {
