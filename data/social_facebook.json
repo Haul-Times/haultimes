@@ -8595,7 +8595,7 @@
    "source": "Heavy Duty Trucking",
    "dest": "https://haultimes.com/story/trump-issues-more-diesel-emissions-pardons-4df22cb0f4/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=4df22cb0f4",
    "caption": "Trump Issues More Diesel Emissions Pardons.\n\nReported by Heavy Duty Trucking. The link has the details and the original article.\n\n#Trucking #Diesel #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-07T20:41:59.104981+00:00",
    "published": "2026-12-07T20:32:10+00:00",
    "score": 55,
@@ -10802,7 +10802,7 @@
   "4c54fd2eb1": "posted|importance 66 (threshold 55), Industry, trade publication; waited 689 min in queue",
   "a35fe8eb5e": "skipped|importance 50 is below this platform's threshold (55)",
   "54712887d8": "expired|stale before a slot opened (published 12h ago)",
-  "4df22cb0f4": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "4df22cb0f4": "expired|stale before a slot opened (published 12h ago)",
   "f0c4e5c74f": "skipped|importance 45 is below this platform's threshold (55)",
   "9625b97417": "queued|importance 55 (threshold 55), Regulations, trade publication",
   "e781dd7658": "posted|importance 61 (threshold 55), Regulations, trade publication; waited 659 min in queue",
@@ -21245,6 +21245,13 @@
    "title": "Truck Drivers Block Sujawal Road Over Alleged Police Extortion - Aaj News",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-08T08:36:21.861785+00:00",
+   "story_id": "4df22cb0f4",
+   "title": "Trump Issues More Diesel Emissions Pardons",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
   }
  ],
  "visibility": {

@@ -1,14 +1,5 @@
 {
- "pending": [
-  {
-   "key": "s-e781dd7658",
-   "kind": "photo",
-   "media": "ig/s-e781dd7658.jpg",
-   "caption": "Truckers cited for ELD tampering have 56% higher crash rate, study finds.\n\nReported by FreightWaves. Full story on haultimes.com (link in bio).\n\n#Trucking #TruckDrivers #ELD #TruckSafety #HaulTimes",
-   "story_id": "e781dd7658",
-   "queued_at": "2026-12-08T08:31:34.404112+00:00"
-  }
- ],
+ "pending": [],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -53,8 +44,7 @@
   "s-aba1422710": {
    "kind": "photo",
    "posted_at": "2026-12-05T08:31:36.915570+00:00",
-   "media_id": "17991792678091090",
-   "media": "ig/s-aba1422710.jpg"
+   "media_id": "17991792678091090"
   },
   "s-f5e28c8fff": {
    "kind": "photo",
@@ -181,6 +171,12 @@
    "posted_at": "2026-12-08T07:01:30.756712+00:00",
    "media_id": "18118953881269563",
    "media": "ig/s-d6c93fd6bc.jpg"
+  },
+  "s-e781dd7658": {
+   "kind": "photo",
+   "posted_at": "2026-12-08T08:36:21.976754+00:00",
+   "media_id": "18358725610268439",
+   "media": "ig/s-e781dd7658.jpg"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
@@ -433,7 +429,11 @@
   {
    "at": "2026-12-08T08:31:34.404112+00:00",
    "msg": "queued s-e781dd7658 (posts once the picture is live)"
+  },
+  {
+   "at": "2026-12-08T08:36:21.976754+00:00",
+   "msg": "posted s-e781dd7658"
   }
  ],
- "last_posted_at": "2026-12-08T07:01:30.756712+00:00"
+ "last_posted_at": "2026-12-08T08:36:21.976754+00:00"
 }
