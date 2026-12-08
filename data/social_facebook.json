@@ -8717,14 +8717,14 @@
    "source": "FreightWaves",
    "dest": "https://haultimes.com/story/judge-tosses-714k-lawsuit-against-uber-freight-over-lululemon-and-urba-e535cf1d8c/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=e535cf1d8c",
    "caption": "Judge tosses $714K lawsuit against Uber Freight over Lululemon and Urban Outfitters thefts.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #TruckingInsurance #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-07T22:21:32.469684+00:00",
    "published": "2026-12-07T22:06:23+00:00",
    "score": 55,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122117637591544428",
+   "posted_at": "2026-12-08T10:01:27.731093+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "Judge tosses $714K lawsuit against Uber Freight over Lululemon and Urban Outfitters thefts | HaulTimes",
@@ -8735,7 +8735,9 @@
    "reason": "importance 55 (threshold 55), Regulations, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-08T10:01:27.731093+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122117637591544428"
   },
   "df2666ce6a": {
    "story_id": "df2666ce6a",
@@ -9630,6 +9632,10 @@
   {
    "at": "2026-12-08T09:11:29.863300+00:00",
    "msg": "posted 06956a84d5"
+  },
+  {
+   "at": "2026-12-08T10:01:27.731093+00:00",
+   "msg": "posted e535cf1d8c"
   }
  ],
  "decided": {
@@ -10824,7 +10830,7 @@
   "3e6fa92f37": "skipped|importance 45 is below this platform's threshold (55)",
   "62a134133b": "skipped|importance 45 is below this platform's threshold (55)",
   "5baeb2fa24": "skipped|minor item (incident) or low-quality source",
-  "e535cf1d8c": "queued|importance 55 (threshold 55), Regulations, trade publication",
+  "e535cf1d8c": "posted|importance 55 (threshold 55), Regulations, trade publication; waited 699 min in queue",
   "b93c9bb409": "skipped|minor item (news) or low-quality source",
   "22ba0450a6": "skipped|minor item (news) or low-quality source",
   "df2666ce6a": "posted|importance 73 (threshold 55), Regulations, trade publication; waited 380 min in queue",
@@ -21287,6 +21293,13 @@
    "title": "National trucking association calls for public registry to curb chameleon carriers",
    "action": "posted",
    "reason": "importance 55 (threshold 55), Industry, established outlet; waited 369 min in queue"
+  },
+  {
+   "at": "2026-12-08T10:01:27.731093+00:00",
+   "story_id": "e535cf1d8c",
+   "title": "Judge tosses $714K lawsuit against Uber Freight over Lululemon and Urban Outfitters thefts",
+   "action": "posted",
+   "reason": "importance 55 (threshold 55), Regulations, trade publication; waited 699 min in queue"
   }
  ],
  "visibility": {
