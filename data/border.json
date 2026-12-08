@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:21:04.367911+00:00",
+ "updated": "2026-12-08T17:31:10.885040+00:00",
  "hour_now": 12,
  "have_us": true,
  "have_ca": true,
@@ -20,7 +20,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-08 10:15 EST"
+    "updated": "2026-12-08 12:15 EST"
    },
    "usual": {
     "south": [
@@ -62,7 +62,7 @@
      0,
      0,
      8,
-     14,
+     13,
      16,
      19,
      22,
@@ -239,13 +239,13 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 12:08 pm EST",
+    "updated": "At 12:18 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 4,
-    "status": "4 minutes",
-    "updated": "2026-12-08 12:00 EST"
+    "wait": 7,
+    "status": "7 minutes",
+    "updated": "2026-12-08 12:20 EST"
    },
    "usual": {
     "south": [
@@ -314,13 +314,13 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 12:08 pm EST",
+    "updated": "At 12:18 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": 1,
     "status": "1 minute",
-    "updated": "2026-12-08 12:00 EST"
+    "updated": "2026-12-08 12:20 EST"
    },
    "usual": {
     "south": [
@@ -470,7 +470,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-08 10:15 EST"
+    "updated": "2026-12-08 12:15 EST"
    },
    "usual": {
     "south": [
@@ -620,7 +620,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-08 10:32 CDT"
+    "updated": "2026-12-08 12:15 CDT"
    },
    "usual": {
     "south": [
@@ -920,7 +920,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-08 11:15 AST"
+    "updated": "2026-12-08 13:15 AST"
    },
    "usual": {
     "south": [
@@ -936,7 +936,7 @@
      0,
      0,
      0,
-     1,
+     2,
      2,
      0,
      0,
@@ -989,13 +989,13 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "12:12:17",
+    "updated": "12:22:17",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": null,
     "status": "Not Applicable",
-    "updated": "2026-12-08 13:08 AST"
+    "updated": "2026-12-08 13:15 AST"
    },
    "usual": {
     "south": [
@@ -1070,7 +1070,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-08 10:15 CDT"
+    "updated": "2026-12-08 12:15 CDT"
    },
    "usual": {
     "south": [
@@ -1138,7 +1138,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-08 09:15 CST"
+    "updated": "2026-12-08 11:15 CST"
    },
    "usual": {
     "south": [
@@ -1213,7 +1213,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-08 09:15 MDT"
+    "updated": "2026-12-08 11:15 MDT"
    },
    "usual": {
     "south": [
@@ -1288,7 +1288,7 @@
    "north": {
     "wait": 5,
     "status": "5 minutes",
-    "updated": "2026-12-08 10:00 PDT"
+    "updated": "2026-12-08 10:20 PDT"
    },
    "usual": {
     "south": [
@@ -1304,7 +1304,7 @@
      26,
      17,
      13,
-     12,
+     11,
      10,
      9,
      9,
@@ -1330,7 +1330,7 @@
      5,
      5,
      6,
-     10,
+     9,
      6,
      5,
      5,
@@ -1363,7 +1363,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-08 10:00 PDT"
+    "updated": "2026-12-08 10:20 PDT"
    },
    "usual": {
     "south": [
@@ -1379,7 +1379,7 @@
      0,
      0,
      2,
-     2,
+     3,
      0,
      0,
      0,
@@ -1477,8 +1477,8 @@
    },
    {
     "name": "Madawaska",
-    "wait": 0,
-    "status": "no delay"
+    "wait": 15,
+    "status": "delay"
    },
    {
     "name": "Norton",

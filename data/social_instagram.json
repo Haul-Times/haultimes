@@ -1,5 +1,14 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "key": "s-6a7b29fb9f",
+   "kind": "photo",
+   "media": "ig/s-6a7b29fb9f.jpg",
+   "caption": "FMCSA data woes cloud picture of US trucking capacity.\n\nReported by FreightWaves. Full story on haultimes.com (link in bio).\n\n#Trucking #FMCSA #FreightMarket #HaulTimes",
+   "story_id": "6a7b29fb9f",
+   "queued_at": "2026-12-08T17:31:40.251198+00:00"
+  }
+ ],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -499,6 +508,10 @@
   {
    "at": "2026-12-08T16:01:37.850710+00:00",
    "msg": "posted s-c4234157a8"
+  },
+  {
+   "at": "2026-12-08T17:31:40.251198+00:00",
+   "msg": "queued s-6a7b29fb9f (posts once the picture is live)"
   }
  ],
  "last_posted_at": "2026-12-08T16:01:37.850710+00:00"
