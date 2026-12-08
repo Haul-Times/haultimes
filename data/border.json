@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T19:51:10.946731+00:00",
- "hour_now": 14,
+ "updated": "2026-12-08T20:01:18.246403+00:00",
+ "hour_now": 15,
  "have_us": true,
  "have_ca": true,
  "crossings": [
@@ -39,7 +39,7 @@
      1,
      2,
      7,
-     7,
+     8,
      13,
      8,
      5,
@@ -65,7 +65,7 @@
      12,
      12,
      14,
-     22,
+     21,
      15,
      15,
      15,
@@ -114,7 +114,7 @@
      11,
      12,
      14,
-     27,
+     26,
      25,
      19,
      13,
@@ -235,11 +235,11 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 18,
+    "wait": 35,
     "fast_wait": null,
     "lanes": "4",
     "status": "delay",
-    "updated": "At 2:37 pm EST",
+    "updated": "At 2:48 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -264,7 +264,7 @@
      0,
      1,
      9,
-     6,
+     7,
      5,
      1,
      0,
@@ -310,11 +310,11 @@
    "ports": "Lewiston, NY ↔ Queenston, ON",
    "region": "on-ny",
    "south": {
-    "wait": 18,
+    "wait": 17,
     "fast_wait": null,
     "lanes": "2",
     "status": "delay",
-    "updated": "At 2:37 pm EST",
+    "updated": "At 2:48 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -339,7 +339,7 @@
      3,
      3,
      7,
-     1,
+     2,
      5,
      6,
      0,
@@ -414,7 +414,7 @@
      5,
      5,
      5,
-     3,
+     4,
      3,
      3,
      3,
@@ -914,7 +914,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 1:00 pm EST",
+    "updated": "At 2:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "14:47:31",
+    "updated": "14:57:33",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1477,8 +1477,8 @@
    },
    {
     "name": "Madawaska",
-    "wait": 0,
-    "status": "no delay"
+    "wait": 10,
+    "status": "delay"
    },
    {
     "name": "Norton",
