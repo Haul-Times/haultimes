@@ -3565,7 +3565,7 @@
   "labels": [],
   "kind": "news",
   "sum_pending": false,
-  "dup_of": "f6d36c076b"
+  "dup_of": "a5e756b0da"
  },
  {
   "id": "e3cd01f78f",
@@ -7567,12 +7567,12 @@
   "source_type": "reporting",
   "status": "duplicate",
   "reasons": [
-   "same story as: US says English rule has pulled 35,000 truck drivers off the road"
+   "same story as: Trump administration pulls thousands of illegal migrant truck drivers from the road"
   ],
   "labels": [],
   "kind": "news",
   "sum_pending": false,
-  "dup_of": "f6d36c076b"
+  "dup_of": "a5e756b0da"
  },
  {
   "id": "dc3b58c32a",
@@ -7883,7 +7883,7 @@
   "source_type": "reporting",
   "status": "duplicate",
   "reasons": [
-   "same story as: US says English rule has pulled 35,000 truck drivers off the road"
+   "same story as: Trump administration pulls thousands of illegal migrant truck drivers from the road"
   ],
   "labels": [],
   "kind": "news",
@@ -7906,7 +7906,7 @@
   "sum_v4": true,
   "ai_category": "drivers",
   "sum_v3": true,
-  "dup_of": "f6d36c076b"
+  "dup_of": "a5e756b0da"
  },
  {
   "id": "1978355745",
@@ -9019,12 +9019,12 @@
   "source_type": "reporting",
   "status": "duplicate",
   "reasons": [
-   "same story as: Trump administration pulls 5,188 commercial truck drivers from America’s roads"
+   "same story as: Federal Enforcement Sweep Removes Tens Of Thousands Of Commercial Truck Drivers From U.S. "
   ],
   "labels": [],
   "kind": "news",
   "sum_pending": false,
-  "dup_of": "4e38132a1b"
+  "dup_of": "45ee906234"
  },
  {
   "id": "3c6bdcddc9",
@@ -12267,15 +12267,18 @@
   "ai": false,
   "lang": "en",
   "source_type": "reporting",
-  "status": "ok",
-  "reasons": [],
+  "status": "duplicate",
+  "reasons": [
+   "same story as: Trump administration pulls thousands of illegal migrant truck drivers from the road"
+  ],
   "labels": [],
   "kind": "news",
   "sum_pending": false,
   "sum_tries": 1,
   "source_note": "publisher refused (403)",
   "sum_done": true,
-  "sum_status": "no source text (publisher refused (403))"
+  "sum_status": "no source text (publisher refused (403))",
+  "dup_of": "a5e756b0da"
  },
  {
   "id": "ccc906cfd0",
@@ -12390,14 +12393,11 @@
   "ai": false,
   "lang": "en",
   "source_type": "reporting",
-  "status": "duplicate",
-  "reasons": [
-   "same story as: Trump administration pulls 5,188 commercial truck drivers from America’s roads"
-  ],
+  "status": "ok",
+  "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": false,
-  "dup_of": "4e38132a1b"
+  "sum_pending": false
  },
  {
   "id": "ee0861c599",
@@ -18147,14 +18147,11 @@
   "ai": false,
   "lang": "en",
   "source_type": "reporting",
-  "status": "duplicate",
-  "reasons": [
-   "same story as: CDL arrests top 5,100 as feds ramp up trucking enforcement"
-  ],
+  "status": "ok",
+  "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": false,
-  "dup_of": "4e38132a1b"
+  "sum_pending": false
  },
  {
   "id": "b1f0f6917d",
@@ -19294,36 +19291,6 @@
   "labels": [],
   "kind": "rejected",
   "sum_pending": false
- },
- {
-  "id": "2f355e1b9f",
-  "slug": "dhs-cracking-down-on-those-with-illegal-cdl-s-more-than-5-000-arrests-2f355e1b9f",
-  "title": "DHS cracking down on those with 'illegal' CDL's: More than 5,000 arrests",
-  "orig_title": "DHS cracking down on those with 'illegal' CDL's: More than 5,000 arrests",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 45,
-  "source": "KATU",
-  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRng1TFdEc3N6dElmbWJ2TUYzOVp4eTdEeG9sdjJZMUt6NU9KR1BCNk5ObV9kYXNlQUpzZmpsUXIxcFNpaXdKN29ndExwOHJIekEyLXJHbi1vVERqZ2JIamJIWkVzNTR2NU85YjZtanhESVRNODBvbkJnbWtYUGd6Q2NYa1loY2o1R1VPS0pDeU81VFFrZ1B3bGxjUnEyZ0ZMc2lKXzU0cVlRNGZ5TkZNaTZMMVFmc0xoc1I2cUdzTTV4WDRDdGdmOUlXTTc1Qlk1aEIwRW52cFNxU2M?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRng1TFdEc3N6dElmbWJ2TUYzOVp4eTdEeG9sdjJZMUt6NU9KR1BCNk5ObV9kYXNlQUpzZmpsUXIxcFNpaXdKN29ndExwOHJIekEyLXJHbi1vVERqZ2JIamJIWkVzNTR2NU85YjZtanhESVRNODBvbkJnbWtYUGd6Q2NYa1loY2o1R1VPS0pDeU81VFFrZ1B3bGxjUnEyZ0ZMc2lKXzU0cVlRNGZ5TkZNaTZMMVFmc0xoc1I2cUdzTTV4WDRDdGdmOUlXTTc1Qlk1aEIwRW52cFNxU2M",
-  "snippet": "DHS cracking down on those with 'illegal' CDL's: More than 5,000 arrests KATU",
-  "published": "2026-12-04T00:28:48+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-04T00:41:24.227495+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "duplicate",
-  "reasons": [
-   "same story as: CDL arrests top 5,100 as feds ramp up trucking enforcement"
-  ],
-  "labels": [],
-  "kind": "news",
-  "sum_pending": false,
-  "dup_of": "4e38132a1b"
  },
  {
   "id": "ebf61084cb",
