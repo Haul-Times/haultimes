@@ -8567,7 +8567,7 @@
    "source": "Boston 25 News",
    "dest": "https://haultimes.com/story/recall-alert-82k-ram-trucks-recalled-over-abs-module-software-issue-54712887d8/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=54712887d8",
    "caption": "Recall alert: 82K Ram trucks recalled over ABS module software issue.\n\nReported by Boston 25 News. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-07T20:11:26.030092+00:00",
    "published": "2026-12-07T19:55:24+00:00",
    "score": 65,
@@ -10787,7 +10787,7 @@
   "c4bd792e18": "skipped|importance 45 is below this platform's threshold (55)",
   "4c54fd2eb1": "posted|importance 66 (threshold 55), Industry, trade publication; waited 689 min in queue",
   "a35fe8eb5e": "skipped|importance 50 is below this platform's threshold (55)",
-  "54712887d8": "queued|importance 65 (threshold 55), Equipment, local/other outlet",
+  "54712887d8": "expired|stale before a slot opened (published 12h ago)",
   "4df22cb0f4": "queued|importance 55 (threshold 55), Industry, trade publication",
   "f0c4e5c74f": "skipped|importance 45 is below this platform's threshold (55)",
   "9625b97417": "queued|importance 55 (threshold 55), Regulations, trade publication",
@@ -21193,6 +21193,13 @@
    "title": "High US diesel costs sharpen divide between shippers, truckers",
    "action": "posted",
    "reason": "importance 66 (threshold 55), Industry, trade publication; waited 689 min in queue"
+  },
+  {
+   "at": "2026-12-08T08:01:24.491807+00:00",
+   "story_id": "54712887d8",
+   "title": "Recall alert: 82K Ram trucks recalled over ABS module software issue",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
   }
  ],
  "visibility": {
