@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T12:51:04.493741+00:00",
- "hour_now": 7,
+ "updated": "2026-12-08T13:01:05.427476+00:00",
+ "hour_now": 8,
  "have_us": true,
  "have_ca": true,
  "crossings": [
@@ -235,11 +235,11 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 0,
+    "wait": 10,
     "fast_wait": null,
     "lanes": "4",
-    "status": "no delay",
-    "updated": "At 7:37 am EST",
+    "status": "delay",
+    "updated": "At 7:47 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 7:37 am EST",
+    "updated": "At 7:48 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -407,7 +407,7 @@
      5,
      7,
      7,
-     5,
+     6,
      5,
      3,
      3,
@@ -539,7 +539,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 8:00 am EST",
+    "updated": "At 9:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "07:46:41",
+    "updated": "07:56:42",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1300,7 +1300,7 @@
      5,
      9,
      21,
-     30,
+     29,
      32,
      23,
      19,
