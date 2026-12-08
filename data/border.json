@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T00:51:06.488209+00:00",
- "hour_now": 19,
+ "updated": "2026-12-08T01:01:04.803402+00:00",
+ "hour_now": 20,
  "have_us": true,
  "have_ca": true,
  "crossings": [
@@ -70,7 +70,7 @@
      0,
      0,
      0,
-     3,
+     2,
      7,
      4,
      1
@@ -119,7 +119,7 @@
      21,
      19,
      20,
-     10,
+     11,
      6,
      7,
      1
@@ -239,7 +239,7 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 7:37 pm EST",
+    "updated": "At 7:47 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -295,7 +295,7 @@
      4,
      5,
      5,
-     7,
+     6,
      6,
      3,
      4
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 7:37 pm EST",
+    "updated": "At 7:47 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -389,7 +389,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "19:45:16",
+    "updated": "19:55:17",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -445,7 +445,7 @@
      0,
      0,
      3,
-     0,
+     1,
      0,
      0,
      0
@@ -535,11 +535,11 @@
    "ports": "Massena, NY ↔ Cornwall, ON",
    "region": "on-ny",
    "south": {
-    "wait": null,
+    "wait": 0,
     "fast_wait": null,
-    "lanes": "",
-    "status": "Lanes Closed",
-    "updated": "19:45:17",
+    "lanes": "1",
+    "status": "no delay",
+    "updated": "At 9:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -764,7 +764,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 6:00 pm EST",
+    "updated": "At 7:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "19:45:16",
+    "updated": "19:55:17",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1094,7 +1094,7 @@
      33,
      28,
      37,
-     55,
+     52,
      50,
      21,
      15
