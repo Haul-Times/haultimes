@@ -8623,7 +8623,7 @@
    "source": "Truck News",
    "dest": "https://haultimes.com/story/ata-says-epa-has-finalized-refrigerant-leak-repair-exemption-for-road-9625b97417/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=9625b97417",
    "caption": "ATA says EPA has finalized refrigerant leak repair exemption for road, intermodal units.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #Logistics #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-07T21:11:39.456541+00:00",
    "published": "2026-12-07T20:55:39+00:00",
    "score": 55,
@@ -8689,7 +8689,7 @@
    "source": "Transport Topics",
    "dest": "https://haultimes.com/story/volvo-group-s-monterrey-plant-to-begin-cab-production-in-q1-c9aa7e55b5/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=c9aa7e55b5",
    "caption": "Volvo Group’s Monterrey plant to begin cab production in Q1.\n\nReported by Transport Topics. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-07T21:21:41.044523+00:00",
    "published": "2026-12-07T21:00:00+00:00",
    "score": 55,
@@ -10804,9 +10804,9 @@
   "54712887d8": "expired|stale before a slot opened (published 12h ago)",
   "4df22cb0f4": "expired|stale before a slot opened (published 12h ago)",
   "f0c4e5c74f": "skipped|importance 45 is below this platform's threshold (55)",
-  "9625b97417": "queued|importance 55 (threshold 55), Regulations, trade publication",
+  "9625b97417": "expired|stale before a slot opened (published 12h ago)",
   "e781dd7658": "posted|importance 61 (threshold 55), Regulations, trade publication; waited 659 min in queue",
-  "c9aa7e55b5": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "c9aa7e55b5": "expired|stale before a slot opened (published 12h ago)",
   "3e6fa92f37": "skipped|importance 45 is below this platform's threshold (55)",
   "62a134133b": "skipped|importance 45 is below this platform's threshold (55)",
   "5baeb2fa24": "skipped|minor item (incident) or low-quality source",
@@ -21250,6 +21250,20 @@
    "at": "2026-12-08T08:36:21.861785+00:00",
    "story_id": "4df22cb0f4",
    "title": "Trump Issues More Diesel Emissions Pardons",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-08T09:01:43.901934+00:00",
+   "story_id": "9625b97417",
+   "title": "ATA says EPA has finalized refrigerant leak repair exemption for road, intermodal units",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-08T09:01:43.901934+00:00",
+   "story_id": "c9aa7e55b5",
+   "title": "Volvo Group’s Monterrey plant to begin cab production in Q1",
    "action": "expired",
    "reason": "stale before a slot opened (published 12h ago)"
   }
