@@ -8892,6 +8892,34 @@
     "created": "2026-12-08T05:01:38+0000",
     "at": "2026-12-08T05:11:21.397831+00:00"
    }
+  },
+  "decbf3d103": {
+   "story_id": "decbf3d103",
+   "title": "Sedgwick targets weak links in cargo theft chain",
+   "url_key": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMC1MSEtBbVdnN0FNT2VsM1hPcEl2RlFpY2VBaXlUZVB0YlFNUXVlNU9nYk5zX1Vuc0Z3MTNyeDVDZGc5WHd0WGhBWGxueUtnT0EwYk9fNGdOU2JHamtoQ3ZfZnloQzVPaFBQMGtJNUwxTTZJZnJWOE5sXzJuanBoRU9wQW5rNE51NmdB",
+   "category": "other",
+   "source": "Intelligent Insurer",
+   "dest": "https://haultimes.com/story/sedgwick-targets-weak-links-in-cargo-theft-chain-decbf3d103/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=decbf3d103",
+   "caption": "Sedgwick targets weak links in cargo theft chain.\n\nReported by Intelligent Insurer. The link has the details and the original article.\n\n#Trucking #Freight #CargoTheft #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-08T10:41:25.804691+00:00",
+   "published": "2026-12-08T10:34:34+00:00",
+   "score": 57,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Sedgwick targets weak links in cargo theft chain | HaulTimes",
+    "og:description": "Reported by Intelligent Insurer. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/sedgwick-targets-weak-links-in-cargo-theft-chain-decbf3d103/"
+   },
+   "reason": "importance 57 (threshold 55), Industry, local/other outlet",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -10855,7 +10883,8 @@
   "bfd3b78088": "skipped|importance 45 is below this platform's threshold (55)",
   "223c822e25": "skipped|importance 45 is below this platform's threshold (55)",
   "c37e85e46f": "skipped|importance 45 is below this platform's threshold (55)",
-  "2acd508b59": "skipped|importance 45 is below this platform's threshold (55)"
+  "2acd508b59": "skipped|importance 45 is below this platform's threshold (55)",
+  "decbf3d103": "queued|importance 57 (threshold 55), Industry, local/other outlet"
  },
  "decisions": [
   {
@@ -21308,6 +21337,13 @@
    "title": "Judge tosses $714K lawsuit against Uber Freight over Lululemon and Urban Outfitters thefts",
    "action": "posted",
    "reason": "importance 55 (threshold 55), Regulations, trade publication; waited 699 min in queue"
+  },
+  {
+   "at": "2026-12-08T10:41:25.804691+00:00",
+   "story_id": "decbf3d103",
+   "title": "Sedgwick targets weak links in cargo theft chain",
+   "action": "queued",
+   "reason": "importance 57 (threshold 55), Industry, local/other outlet"
   }
  ],
  "visibility": {
