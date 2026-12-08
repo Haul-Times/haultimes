@@ -8361,7 +8361,7 @@
    "source": "FreightWaves",
    "dest": "https://haultimes.com/story/arcbest-sees-slowdown-in-ltl-growth-rates-during-november-12d2353dd2/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=12d2353dd2",
    "caption": "ArcBest sees slowdown in LTL growth rates during November.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #FreightRates #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-07T17:41:29.897166+00:00",
    "published": "2026-12-07T17:23:09+00:00",
    "score": 55,
@@ -10730,7 +10730,7 @@
   "0e0ba756c1": "skipped|importance 50 is below this platform's threshold (55)",
   "0be3b93eda": "posted|importance 78 (threshold 55), Industry, trade publication; waited 50 min in queue",
   "e6360781c8": "skipped|minor item (announcement) or low-quality source",
-  "12d2353dd2": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "12d2353dd2": "expired|stale before a slot opened (published 12h ago)",
   "ff3027ac36": "queued|importance 67 (threshold 55), Regulations, trade publication",
   "d4a083919a": "queued|importance 55 (threshold 55), Industry, trade publication",
   "5ee370cc9e": "skipped|minor item (announcement) or low-quality source",
@@ -21064,6 +21064,13 @@
    "title": "Long truck wait at the Peace Bridge (Buffalo, NY - Fort Erie, ON): about 1 hr 44 min for c",
    "action": "posted",
    "reason": "unusual border delay; waited 100 min in queue"
+  },
+  {
+   "at": "2026-12-08T05:31:33.743043+00:00",
+   "story_id": "12d2353dd2",
+   "title": "ArcBest sees slowdown in LTL growth rates during November",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
   }
  ],
  "visibility": {
