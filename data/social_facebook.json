@@ -8809,19 +8809,21 @@
    "source": "HaulTimes",
    "dest": "https://haultimes.com/s/border-peace-south-2026120722/?utm_source=facebook&utm_medium=organic_social&utm_campaign=border",
    "caption": "Long truck wait at the Peace Bridge (Buffalo, NY - Fort Erie, ON): about 1 hr 44 min for commercial vehicles entering the US, per CBP, against a usual 19 min at this hour.\n\nLive waits at every crossing on HaulTimes.\n\n#CrossBorder #Trucking #CanadianTrucking #BorderWaitTimes #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-08T03:21:33.265087+00:00",
    "published": "2026-12-08T03:21:33.265087+00:00",
    "score": 85,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122117563113544428",
+   "posted_at": "2026-12-08T05:01:38.724382+00:00",
    "next_attempt_at": null,
    "preview": {},
    "house": "border",
    "reason": "HaulTimes update: border",
-   "breaking": "unusual border delay"
+   "breaking": "unusual border delay",
+   "last_attempt_at": "2026-12-08T05:01:38.724382+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122117563113544428"
   }
  },
  "paused": null,
@@ -9546,6 +9548,10 @@
   {
    "at": "2026-12-07T17:51:35.791647+00:00",
    "msg": "posted 0be3b93eda"
+  },
+  {
+   "at": "2026-12-08T05:01:38.724382+00:00",
+   "msg": "posted border-peace-south-2026120722"
   }
  ],
  "decided": {
@@ -10751,7 +10757,7 @@
   "e931832206": "skipped|importance 45 is below this platform's threshold (55)",
   "06956a84d5": "queued|importance 55 (threshold 55), Industry, established outlet",
   "ba0b183078": "skipped|minor item (news) or low-quality source",
-  "border-peace-south-2026120722": "queued|HaulTimes update"
+  "border-peace-south-2026120722": "posted|unusual border delay; waited 100 min in queue"
  },
  "decisions": [
   {
@@ -21043,6 +21049,13 @@
    "title": "John Deere to test B100 biodiesel in Penske-leased trucks",
    "action": "expired",
    "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-08T05:01:38.724382+00:00",
+   "story_id": "border-peace-south-2026120722",
+   "title": "Long truck wait at the Peace Bridge (Buffalo, NY - Fort Erie, ON): about 1 hr 44 min for c",
+   "action": "posted",
+   "reason": "unusual border delay; waited 100 min in queue"
   }
  ],
  "visibility": {
