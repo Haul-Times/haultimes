@@ -8651,14 +8651,14 @@
    "source": "FreightWaves",
    "dest": "https://haultimes.com/story/truckers-cited-for-eld-tampering-have-56-higher-crash-rate-study-finds-e781dd7658/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=e781dd7658",
    "caption": "Truckers cited for ELD tampering have 56% higher crash rate, study finds.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #TruckDrivers #ELD #TruckSafety #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-07T21:21:41.044523+00:00",
    "published": "2026-12-07T21:03:28+00:00",
    "score": 61,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122117613759544428",
+   "posted_at": "2026-12-08T08:21:31.892359+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "Truckers cited for ELD tampering have 56% higher crash rate, study finds | HaulTimes",
@@ -8669,7 +8669,9 @@
    "reason": "importance 61 (threshold 55), Regulations, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-08T08:21:31.892359+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122117613759544428"
   },
   "c9aa7e55b5": {
    "story_id": "c9aa7e55b5",
@@ -9602,6 +9604,10 @@
   {
    "at": "2026-12-08T07:31:36.004565+00:00",
    "msg": "posted 4c54fd2eb1"
+  },
+  {
+   "at": "2026-12-08T08:21:31.892359+00:00",
+   "msg": "posted e781dd7658"
   }
  ],
  "decided": {
@@ -10791,7 +10797,7 @@
   "4df22cb0f4": "queued|importance 55 (threshold 55), Industry, trade publication",
   "f0c4e5c74f": "skipped|importance 45 is below this platform's threshold (55)",
   "9625b97417": "queued|importance 55 (threshold 55), Regulations, trade publication",
-  "e781dd7658": "queued|importance 61 (threshold 55), Regulations, trade publication",
+  "e781dd7658": "posted|importance 61 (threshold 55), Regulations, trade publication; waited 659 min in queue",
   "c9aa7e55b5": "queued|importance 55 (threshold 55), Industry, trade publication",
   "3e6fa92f37": "skipped|importance 45 is below this platform's threshold (55)",
   "62a134133b": "skipped|importance 45 is below this platform's threshold (55)",
@@ -21208,6 +21214,13 @@
    "title": "Truck driver health screenings reveal alarming results",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-08T08:21:31.892359+00:00",
+   "story_id": "e781dd7658",
+   "title": "Truckers cited for ELD tampering have 56% higher crash rate, study finds",
+   "action": "posted",
+   "reason": "importance 61 (threshold 55), Regulations, trade publication; waited 659 min in queue"
   }
  ],
  "visibility": {
