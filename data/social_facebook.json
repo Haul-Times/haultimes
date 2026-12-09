@@ -9249,7 +9249,7 @@
    "source": "FreightWaves",
    "dest": "https://haultimes.com/story/fmcsa-data-woes-cloud-picture-of-us-trucking-capacity-6a7b29fb9f/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=6a7b29fb9f",
    "caption": "FMCSA data woes cloud picture of US trucking capacity.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #FMCSA #FreightMarket #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-08T17:01:26.599324+00:00",
    "published": "2026-12-08T16:49:58+00:00",
    "score": 78,
@@ -11652,7 +11652,7 @@
   "7b9c1df33d": "merged|same event already posted",
   "1e8f6f8258": "expired|stale before a slot opened (published 12h ago)",
   "diesel-2026-12-07": "queued|HaulTimes update",
-  "6a7b29fb9f": "queued|importance 78 (threshold 55), Regulations, trade publication",
+  "6a7b29fb9f": "expired|stale before a slot opened (published 12h ago)",
   "da6028144a": "skipped|importance 45 is below this platform's threshold (55)",
   "ab80ddc589": "skipped|minor item (feature) or low-quality source",
   "fa174d8bd9": "queued|importance 61 (threshold 55), Industry, trade publication",
@@ -11690,13 +11690,6 @@
   "1babb6fc03": "queued|importance 73 (threshold 55), Cross-Border, trade publication"
  },
  "decisions": [
-  {
-   "at": "2026-11-09T23:38:20.874108+00:00",
-   "story_id": "2b12ea5fa6",
-   "title": "Fleets Keep LRR Tires as Total Cost of Ownership Leads Specs",
-   "action": "skipped",
-   "reason": "importance 45 is below this platform's threshold (65)"
-  },
   {
    "at": "2026-11-09T23:38:20.874108+00:00",
    "story_id": "f24df3ce85",
@@ -22187,6 +22180,13 @@
    "at": "2026-12-09T04:21:30.137080+00:00",
    "story_id": "1e8f6f8258",
    "title": "Trucker faces up to 10 years after Border Patrol finds 31 migrants aboard",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-09T04:51:40.066347+00:00",
+   "story_id": "6a7b29fb9f",
+   "title": "FMCSA data woes cloud picture of US trucking capacity",
    "action": "expired",
    "reason": "stale before a slot opened (published 12h ago)"
   }
