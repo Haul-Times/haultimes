@@ -10128,6 +10128,34 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "32ae0e2c68": {
+   "story_id": "32ae0e2c68",
+   "title": "FMCSA to Publish Broker Transparency Proposal Bringing Load Boards Under Federal Oversight Dec. 10",
+   "url_key": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUW9DMHliSGdYUkdlbF9vTHVMSjBKRi1VMHdkb1ZsWmhtRmYtdDJRUlhNMW1Xa1A3VzF0d1ZSNThvbTF5UW5xWUhJY0tjRXJWOHEwbk50UjNTbUpIMVh3Q1NvbUh1V2RVVEFtbFN4MllpejN1emhIdFA5UVd1VXJrdkUzck5KX0FsbWF3dA",
+   "category": "regs",
+   "source": "Wisevoter",
+   "dest": "https://haultimes.com/story/fmcsa-to-publish-broker-transparency-proposal-bringing-load-boards-und-32ae0e2c68/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=32ae0e2c68",
+   "caption": "FMCSA to Publish Broker Transparency Proposal Bringing Load Boards Under Federal Oversight Dec. 10.\n\nReported by Wisevoter. The link has the details and the original article.\n\n#Trucking #FMCSA #FreightBrokers #FreightRates #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-09T16:31:58.894441+00:00",
+   "published": "2026-12-09T16:08:00+00:00",
+   "score": 68,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "FMCSA to Publish Broker Transparency Proposal Bringing Load Boards Under Federal Oversight Dec. 10 | HaulTimes",
+    "og:description": "Reported by Wisevoter. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/117e0256bb.png",
+    "og:url": "https://haultimes.com/story/fmcsa-to-publish-broker-transparency-proposal-bringing-load-boards-und-32ae0e2c68/"
+   },
+   "reason": "importance 68 (threshold 55), Regulations, local/other outlet",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -12227,16 +12255,10 @@
   "a6d1625799": "skipped|minor item (news) or low-quality source",
   "84f2b3b1a9": "skipped|minor item (incident) or low-quality source",
   "5d991fcf4e": "queued|importance 62 (threshold 55), Drivers & Jobs, local/other outlet",
-  "bef2c39e8e": "queued|importance 60 (threshold 55), Equipment, trade publication"
+  "bef2c39e8e": "queued|importance 60 (threshold 55), Equipment, trade publication",
+  "32ae0e2c68": "queued|importance 68 (threshold 55), Regulations, local/other outlet"
  },
  "decisions": [
-  {
-   "at": "2026-11-10T16:01:25.086893+00:00",
-   "story_id": "8fe1a28a86",
-   "title": "Where Trucking Capacity Sits Right Now, And What The Fleet-Size Split Might Be Signaling",
-   "action": "posted",
-   "reason": "importance 67 (threshold 65), Rates & Market, trade publication; waited 10 min in queue"
-  },
   {
    "at": "2026-11-10T16:21:16.832818+00:00",
    "story_id": "1aae7fdef8",
@@ -22729,6 +22751,13 @@
    "title": "Carriers move planners’ tribal knowledge into AI software",
    "action": "queued",
    "reason": "importance 60 (threshold 55), Equipment, trade publication"
+  },
+  {
+   "at": "2026-12-09T16:31:58.894441+00:00",
+   "story_id": "32ae0e2c68",
+   "title": "FMCSA to Publish Broker Transparency Proposal Bringing Load Boards Under Federal Oversight Dec. 10",
+   "action": "queued",
+   "reason": "importance 68 (threshold 55), Regulations, local/other outlet"
   }
  ],
  "visibility": {

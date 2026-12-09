@@ -1,5 +1,14 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "key": "s-32ae0e2c68",
+   "kind": "photo",
+   "media": "ig/s-32ae0e2c68.jpg",
+   "caption": "FMCSA to Publish Broker Transparency Proposal Bringing Load Boards Under Federal Oversight Dec. 10.\n\nReported by Wisevoter. Full story on haultimes.com (link in bio).\n\n#Trucking #FMCSA #FreightBrokers #FreightRates #HaulTimes",
+   "story_id": "32ae0e2c68",
+   "queued_at": "2026-12-09T16:31:59.051507+00:00"
+  }
+ ],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -251,10 +260,6 @@
  "host": "https://graph.facebook.com/v25.0",
  "account": "haultimesnews",
  "log": [
-  {
-   "at": "2026-12-04T23:31:39.801761+00:00",
-   "msg": "queued s-404d52458d (posts once the picture is live)"
-  },
   {
    "at": "2026-12-04T23:51:35.003411+00:00",
    "msg": "posted s-404d52458d"
@@ -570,6 +575,10 @@
   {
    "at": "2026-12-09T15:01:31.289803+00:00",
    "msg": "posted s-d50ae6640e"
+  },
+  {
+   "at": "2026-12-09T16:31:59.051507+00:00",
+   "msg": "queued s-32ae0e2c68 (posts once the picture is live)"
   }
  ],
  "last_posted_at": "2026-12-09T15:01:31.289803+00:00"
