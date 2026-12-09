@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:15:05.501430+00:00",
+ "updated": "2026-12-09T19:21:09.218193+00:00",
  "hour_now": 14,
  "have_us": true,
  "have_ca": true,
@@ -64,7 +64,7 @@
      26,
      30,
      30,
-     16,
+     18,
      10,
      11,
      10,
@@ -239,7 +239,7 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 2:00 pm EST",
+    "updated": "At 2:07 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 2:00 pm EST",
+    "updated": "At 2:07 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -413,7 +413,7 @@
      2,
      2,
      2,
-     3,
+     2,
      4,
      0,
      0,
@@ -687,9 +687,9 @@
    "south": {
     "wait": 0,
     "fast_wait": 0,
-    "lanes": "2",
+    "lanes": "1",
     "status": "no delay",
-    "updated": "At 1:00 pm EST",
+    "updated": "At 2:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -839,7 +839,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 1:00 pm EST",
+    "updated": "At 2:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -938,7 +938,7 @@
      0,
      2,
      1,
-     1,
+     0,
      0,
      0,
      0,
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "14:10:26",
+    "updated": "14:20:28",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1231,7 +1231,7 @@
      3,
      2,
      2,
-     3,
+     2,
      1,
      1,
      2,
@@ -1278,11 +1278,11 @@
    "ports": "Blaine, WA ↔ Surrey, BC",
    "region": "bc",
    "south": {
-    "wait": 10,
+    "wait": 0,
     "fast_wait": null,
     "lanes": "3",
-    "status": "delay",
-    "updated": "At 10:00 am PST",
+    "status": "no delay",
+    "updated": "At 11:00 am PST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1306,7 +1306,7 @@
      5,
      9,
      11,
-     10,
+     9,
      1,
      0,
      0,
