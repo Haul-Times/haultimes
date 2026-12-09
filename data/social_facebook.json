@@ -9932,6 +9932,34 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "cc9c7db10f": {
+   "story_id": "cc9c7db10f",
+   "title": "America’s Diesel Price Nightmare Is Finally Easing",
+   "url_key": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeVBRTmZmR29OTHBLVGtET0R6MXotRGJBdG55elh6VUVoakxVdXBOR2drVmpfQWF5bktJS1NLSi1JRUh5MXJqU3AtRW1WY3pnUF9icHlHSmdmNVI5SlNpSTUxNi1DVldkUXM0Q0dhMmhDVUpfaXhCQmFxY3g2c0pwQ3R4cVlQM3drX25WRG9ZYlM5N3FFLVlxVC10eWN2Mnc3TmluN2VHaw",
+   "category": "fuel",
+   "source": "Bloomberg.com",
+   "dest": "https://haultimes.com/story/america-s-diesel-price-nightmare-is-finally-easing-cc9c7db10f/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=cc9c7db10f",
+   "caption": "America’s Diesel Price Nightmare Is Finally Easing.\n\nReported by Bloomberg. The link has the details and the original article.\n\n#Trucking #Diesel #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-09T14:51:37.205611+00:00",
+   "published": "2026-12-09T12:23:44+00:00",
+   "score": 62,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "America’s Diesel Price Nightmare Is Finally Easing | HaulTimes",
+    "og:description": "Reported by Bloomberg.com. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/ca7d00f10e.png",
+    "og:url": "https://haultimes.com/story/america-s-diesel-price-nightmare-is-finally-easing-cc9c7db10f/"
+   },
+   "reason": "importance 62 (threshold 55), Fuel, established outlet",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -12015,16 +12043,10 @@
   "deb30ef06a": "queued|importance 55 (threshold 55), Industry, trade publication",
   "09b7416046": "queued|importance 67 (threshold 55), Industry, trade publication",
   "d9b49874eb": "queued|importance 55 (threshold 55), Regulations, trade publication",
-  "7ff266d5db": "skipped|minor item (announcement) or low-quality source"
+  "7ff266d5db": "skipped|minor item (announcement) or low-quality source",
+  "cc9c7db10f": "queued|importance 62 (threshold 55), Fuel, established outlet"
  },
  "decisions": [
-  {
-   "at": "2026-11-10T14:10:40.666950+00:00",
-   "story_id": "498f2cb139",
-   "title": "COP31 : l’électrification du transport routier au cœur des ambitions climatiques",
-   "action": "skipped",
-   "reason": "importance 45 is below this platform's threshold (65)"
-  },
   {
    "at": "2026-11-10T14:41:14.724069+00:00",
    "story_id": "cf75ec0167",
@@ -22517,6 +22539,13 @@
    "title": "A. Duie Pyle opens 73-door LTL service center in Maryland",
    "action": "skipped",
    "reason": "minor item (announcement) or low-quality source"
+  },
+  {
+   "at": "2026-12-09T14:51:37.205611+00:00",
+   "story_id": "cc9c7db10f",
+   "title": "America’s Diesel Price Nightmare Is Finally Easing",
+   "action": "queued",
+   "reason": "importance 62 (threshold 55), Fuel, established outlet"
   }
  ],
  "visibility": {
