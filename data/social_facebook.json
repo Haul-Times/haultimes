@@ -10056,7 +10056,7 @@
    "source": "Wisevoter",
    "dest": "https://haultimes.com/story/fmcsa-to-publish-broker-transparency-proposal-bringing-load-boards-und-32ae0e2c68/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=32ae0e2c68",
    "caption": "FMCSA to Publish Broker Transparency Proposal Bringing Load Boards Under Federal Oversight Dec. 10.\n\nReported by Wisevoter. The link has the details and the original article.\n\n#Trucking #FMCSA #FreightBrokers #FreightRates #HaulTimes",
-   "status": "queued",
+   "status": "merged",
    "created_at": "2026-12-09T16:31:58.894441+00:00",
    "published": "2026-12-09T16:08:00+00:00",
    "score": 68,
@@ -10084,7 +10084,7 @@
    "source": "Truck News",
    "dest": "https://haultimes.com/story/fmcsa-proposes-stricter-freight-broker-recordkeeping-rules-to-combat-f-2456e53714/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=2456e53714",
    "caption": "FMCSA proposes stricter freight broker recordkeeping rules to combat fraud.\n\nReported by Truck News. The link has the details and the original article.\n\n#Trucking #FMCSA #FreightFraud #FreightBrokers #HaulTimes",
-   "status": "queued",
+   "status": "merged",
    "created_at": "2026-12-09T16:51:31.785437+00:00",
    "published": "2026-12-09T16:42:07+00:00",
    "score": 67,
@@ -10212,6 +10212,34 @@
     "og:url": "https://haultimes.com/story/cta-calls-for-national-action-on-truck-safety-following-new-brunswick-0da46a601e/"
    },
    "reason": "importance 60 (threshold 55), Regulations, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "6bc0fa6a67": {
+   "story_id": "6bc0fa6a67",
+   "title": "FMCSA Broker Transparency Rule 2026: Cargo Theft & Redefining Brokers",
+   "url_key": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPN3NNRXY5WDNSZ2xRYnlzZ1Y4T3huaHBvN1JUNGV2WUhFejV3R3VWSTlUelVKYm5ubGVONmNadlJiUGJ5VDRrQ3JVMF9VcHNlLXZ1NG55QnhDOWlJU0I0cEVQZ0RJQVNDNGlISUNqOWtnU2RTYnZwNWo2MERvS1Y1UEdFSkN3MVZHWmRTSVJBNTdVSVRqVHVRMC02cnRFYWRVLUVMUFpLS3hZVW9sTWdXMXB2TmFudDVuejNNVzVwbkRQTkpHYmpYRndRNkJUVFJKd2JDOUtVWQ",
+   "category": "regs",
+   "source": "Commercial Carrier Journal",
+   "dest": "https://haultimes.com/story/fmcsa-broker-transparency-rule-2026-cargo-theft-redefining-brokers-6bc0fa6a67/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=6bc0fa6a67",
+   "caption": "FMCSA Broker Transparency Rule 2026: Cargo Theft & Redefining Brokers.\n\nReported by Commercial Carrier Journal. The link has the details and the original article.\n\n#Trucking #FMCSA #CargoTheft #FreightBrokers #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-09T18:41:47.571230+00:00",
+   "published": "2026-12-09T16:20:32+00:00",
+   "score": 67,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "FMCSA Broker Transparency Rule 2026: Cargo Theft & Redefining Brokers | HaulTimes",
+    "og:description": "Reported by Commercial Carrier Journal. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/98ad8494f7.png",
+    "og:url": "https://haultimes.com/story/fmcsa-broker-transparency-rule-2026-cargo-theft-redefining-brokers-6bc0fa6a67/"
+   },
+   "reason": "importance 67 (threshold 55), Regulations, trade publication",
    "breaking": null,
    "edited": false,
    "wait_summary": false
@@ -12315,37 +12343,17 @@
   "84f2b3b1a9": "skipped|minor item (incident) or low-quality source",
   "5d991fcf4e": "queued|importance 62 (threshold 55), Drivers & Jobs, local/other outlet",
   "bef2c39e8e": "queued|importance 60 (threshold 55), Equipment, trade publication",
-  "32ae0e2c68": "queued|importance 68 (threshold 55), Regulations, local/other outlet",
-  "2456e53714": "queued|importance 67 (threshold 55), Regulations, trade publication",
+  "32ae0e2c68": "merged|superseded by a stronger report",
+  "2456e53714": "merged|superseded by a stronger report",
   "61123d5280": "queued|importance 55 (threshold 55), Drivers & Jobs, trade publication",
   "dd4dab82b6": "queued|importance 68 (threshold 55), Fuel, local/other outlet",
   "bf5513bb4f": "queued|importance 55 (threshold 55), Equipment, trade publication",
   "0da46a601e": "queued|importance 60 (threshold 55), Regulations, trade publication",
   "ab0c1d436d": "skipped|importance 50 is below this platform's threshold (55)",
-  "5b3c92ef93": "skipped|minor item (announcement) or low-quality source"
+  "5b3c92ef93": "skipped|minor item (announcement) or low-quality source",
+  "6bc0fa6a67": "queued|importance 67 (threshold 55), Regulations, trade publication"
  },
  "decisions": [
-  {
-   "at": "2026-11-10T17:41:34.097531+00:00",
-   "story_id": "c2f3d704e3",
-   "title": "Port of Long Beach, coalition aims for electricity to power 35% of shipping by 2035",
-   "action": "skipped",
-   "reason": "importance 61 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-10T17:51:42.287672+00:00",
-   "story_id": "fbd702a75b",
-   "title": "PS Logistics unit buys Tennessee-based flatbed carrier Roane",
-   "action": "posted",
-   "reason": "importance 67 (threshold 65), Industry, trade publication; waited 10 min in queue"
-  },
-  {
-   "at": "2026-11-10T18:01:20.585765+00:00",
-   "story_id": "715577ea7b",
-   "title": "TRAFFIX data: Spot rates hold at $3.47 a mile, but peak freight is meeting tight capacity",
-   "action": "skipped",
-   "reason": "importance 63 is below this platform's threshold (65)"
-  },
   {
    "at": "2026-11-10T18:01:20.585765+00:00",
    "story_id": "diesel-2026-11-09",
@@ -22824,6 +22832,27 @@
    "title": "Mitchell 1 expands mobile access to TruckSeries repair software",
    "action": "skipped",
    "reason": "minor item (announcement) or low-quality source"
+  },
+  {
+   "at": "2026-12-09T18:41:47.571230+00:00",
+   "story_id": "32ae0e2c68",
+   "title": "FMCSA to Publish Broker Transparency Proposal Bringing Load Boards Under Federal Oversight Dec. 10",
+   "action": "merged",
+   "reason": "superseded by a stronger report: FMCSA Broker Transparency Rule 2026: Cargo Theft & Redefining Brokers (Commercial Carrier Journal)"
+  },
+  {
+   "at": "2026-12-09T18:41:47.571230+00:00",
+   "story_id": "2456e53714",
+   "title": "FMCSA proposes stricter freight broker recordkeeping rules to combat fraud",
+   "action": "merged",
+   "reason": "superseded by a stronger report: FMCSA Broker Transparency Rule 2026: Cargo Theft & Redefining Brokers (Commercial Carrier Journal)"
+  },
+  {
+   "at": "2026-12-09T18:41:47.571230+00:00",
+   "story_id": "6bc0fa6a67",
+   "title": "FMCSA Broker Transparency Rule 2026: Cargo Theft & Redefining Brokers",
+   "action": "queued",
+   "reason": "importance 67 (threshold 55), Regulations, trade publication"
   }
  ],
  "visibility": {

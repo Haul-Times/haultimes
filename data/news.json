@@ -51,12 +51,41 @@
   "source_type": "reporting",
   "status": "duplicate",
   "reasons": [
-   "same story as: FMCSA proposes stricter freight broker recordkeeping rules to combat fraud"
+   "same story as: FMCSA Broker Transparency Rule 2026: Cargo Theft & Redefining Brokers"
   ],
   "labels": [],
   "kind": "news",
   "sum_pending": false,
-  "dup_of": "2456e53714"
+  "dup_of": "6bc0fa6a67"
+ },
+ {
+  "id": "88421b0e48",
+  "slug": "pepsico-to-end-pilot-combining-beverage-and-snacks-delivery-88421b0e48",
+  "title": "PepsiCo to end pilot combining beverage and snacks delivery",
+  "orig_title": "PepsiCo to end pilot combining beverage and snacks delivery",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 30,
+  "source": "Transport Topics",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JUGp3MUZpYzNjR1dvMEY0YWhTZjFBYU5WMk5IUjVUWDBUMEpmaUtZSWdwLUhVaXJVRlBMVVZvVWxrUXdhXzhkZFFDMnQ2dTJ5VUlmM3FWbS0yS3VrQVk4TU5ielZTZkNrSlE?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JUGp3MUZpYzNjR1dvMEY0YWhTZjFBYU5WMk5IUjVUWDBUMEpmaUtZSWdwLUhVaXJVRlBMVVZvVWxrUXdhXzhkZFFDMnQ2dTJ5VUlmM3FWbS0yS3VrQVk4TU5ielZTZkNrSlE",
+  "snippet": "PepsiCo to end pilot combining beverage and snacks delivery Transport Topics",
+  "published": "2026-12-09T18:08:27+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-09T18:41:25.240013+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "review",
+  "reasons": [
+   "trade-press story with no clear trucking keyword"
+  ],
+  "labels": [],
+  "kind": "review",
+  "sum_pending": false
  },
  {
   "id": "3a3048d921",
@@ -199,12 +228,12 @@
   "source_type": "reporting",
   "status": "duplicate",
   "reasons": [
-   "same story as: FMCSA proposes stricter freight broker recordkeeping rules to combat fraud"
+   "same story as: FMCSA Broker Transparency Rule 2026: Cargo Theft & Redefining Brokers"
   ],
   "labels": [],
   "kind": "news",
   "sum_pending": false,
-  "dup_of": "2456e53714"
+  "dup_of": "6bc0fa6a67"
  },
  {
   "id": "ab0c1d436d",
@@ -285,12 +314,12 @@
   "source_type": "reporting",
   "status": "duplicate",
   "reasons": [
-   "same story as: FMCSA proposes stricter freight broker recordkeeping rules to combat fraud"
+   "same story as: FMCSA Broker Transparency Rule 2026: Cargo Theft & Redefining Brokers"
   ],
   "labels": [],
   "kind": "news",
   "sum_pending": false,
-  "dup_of": "2456e53714"
+  "dup_of": "6bc0fa6a67"
  },
  {
   "id": "d918b159f7",
@@ -523,15 +552,18 @@
   "ai": false,
   "lang": "en",
   "source_type": "reporting",
-  "status": "ok",
-  "reasons": [],
+  "status": "duplicate",
+  "reasons": [
+   "same story as: FMCSA Broker Transparency Rule 2026: Cargo Theft & Redefining Brokers"
+  ],
   "labels": [],
   "kind": "news",
   "sum_pending": false,
   "sum_tries": 1,
   "source_note": "publisher refused (403)",
   "sum_done": true,
-  "sum_status": "no source text (publisher refused (403))"
+  "sum_status": "no source text (publisher refused (403))",
+  "dup_of": "6bc0fa6a67"
  },
  {
   "id": "699ef1e3bc",
@@ -621,6 +653,37 @@
   "sum_pending": false
  },
  {
+  "id": "6bc0fa6a67",
+  "slug": "fmcsa-broker-transparency-rule-2026-cargo-theft-redefining-brokers-6bc0fa6a67",
+  "title": "FMCSA Broker Transparency Rule 2026: Cargo Theft & Redefining Brokers",
+  "orig_title": "FMCSA Broker Transparency Rule 2026: Cargo Theft & Redefining Brokers",
+  "summary": "",
+  "why": "",
+  "category": "regs",
+  "region": "",
+  "importance": 67,
+  "source": "Commercial Carrier Journal",
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPN3NNRXY5WDNSZ2xRYnlzZ1Y4T3huaHBvN1JUNGV2WUhFejV3R3VWSTlUelVKYm5ubGVONmNadlJiUGJ5VDRrQ3JVMF9VcHNlLXZ1NG55QnhDOWlJU0I0cEVQZ0RJQVNDNGlISUNqOWtnU2RTYnZwNWo2MERvS1Y1UEdFSkN3MVZHWmRTSVJBNTdVSVRqVHVRMC02cnRFYWRVLUVMUFpLS3hZVW9sTWdXMXB2TmFudDVuejNNVzVwbkRQTkpHYmpYRndRNkJUVFJKd2JDOUtVWQ?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPN3NNRXY5WDNSZ2xRYnlzZ1Y4T3huaHBvN1JUNGV2WUhFejV3R3VWSTlUelVKYm5ubGVONmNadlJiUGJ5VDRrQ3JVMF9VcHNlLXZ1NG55QnhDOWlJU0I0cEVQZ0RJQVNDNGlISUNqOWtnU2RTYnZwNWo2MERvS1Y1UEdFSkN3MVZHWmRTSVJBNTdVSVRqVHVRMC02cnRFYWRVLUVMUFpLS3hZVW9sTWdXMXB2TmFudDVuejNNVzVwbkRQTkpHYmpYRndRNkJUVFJKd2JDOUtVWQ",
+  "snippet": "FMCSA Broker Transparency Rule 2026: Cargo Theft & Redefining Brokers Commercial Carrier Journal",
+  "published": "2026-12-09T16:20:32+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-09T18:41:25.240013+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "ok",
+  "reasons": [],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": false,
+  "sum_tries": 1,
+  "source_note": "publisher refused (403)",
+  "sum_done": true,
+  "sum_status": "no source text (publisher refused (403))"
+ },
+ {
   "id": "bef2c39e8e",
   "slug": "carriers-move-planners-tribal-knowledge-into-ai-software-bef2c39e8e",
   "title": "Carriers move planners’ tribal knowledge into AI software",
@@ -673,8 +736,10 @@
   "ai": false,
   "lang": "en",
   "source_type": "reporting",
-  "status": "ok",
-  "reasons": [],
+  "status": "duplicate",
+  "reasons": [
+   "same story as: FMCSA Broker Transparency Rule 2026: Cargo Theft & Redefining Brokers"
+  ],
   "labels": [],
   "kind": "news",
   "sum_pending": false,
@@ -693,7 +758,8 @@
    "your answer could not be read as complete JSON (max_tokens: ); answer with the JSON object only, keep evidence quotes short"
   ],
   "ai_importance": 68,
-  "sum_v4": true
+  "sum_v4": true,
+  "dup_of": "6bc0fa6a67"
  },
  {
   "id": "5d991fcf4e",
@@ -835,14 +901,11 @@
   "ai": false,
   "lang": "en",
   "source_type": "reporting",
-  "status": "duplicate",
-  "reasons": [
-   "same story as: FMCSA proposes stricter freight broker recordkeeping rules to combat fraud"
-  ],
+  "status": "ok",
+  "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": false,
-  "dup_of": "2456e53714"
+  "sum_pending": false
  },
  {
   "id": "b6c9363388",
@@ -29175,35 +29238,6 @@
   "sum_status": "no source text (publisher refused (403))"
  },
  {
-  "id": "ef0e2ea709",
-  "slug": "opinion-amazon-bent-on-fighting-unionization-must-recognize-that-worke-ef0e2ea709",
-  "title": "Opinion: Amazon, bent on fighting unionization, must recognize that workers have rights, too",
-  "orig_title": "Opinion: Amazon, bent on fighting unionization, must recognize that workers have rights, too",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "The Globe and Mail",
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObVNzeTRwMDJ2YU5tSHhoaFpmblowdVVySjhzNkdrams0SVY3T1lIanhpOC15NTB4UmF1ZEI3djI4Q0dwZW5BVnk2U2p5T3NGODZQZHVaeGF6WkNPcUZtZ3ZhVzgySFlxT3c1RmhqNlBRUVRYYlhnb3hPTmFGLWtVRXRLd0lOSEY5TkNOSzhiTGNUekg1WUV2U3NwbmRVYldLMUpMbEVaYUxOdlg5eHROUS1wN2NTNHFyNldwRlliWDJTWExFQTcwQg?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObVNzeTRwMDJ2YU5tSHhoaFpmblowdVVySjhzNkdrams0SVY3T1lIanhpOC15NTB4UmF1ZEI3djI4Q0dwZW5BVnk2U2p5T3NGODZQZHVaeGF6WkNPcUZtZ3ZhVzgySFlxT3c1RmhqNlBRUVRYYlhnb3hPTmFGLWtVRXRLd0lOSEY5TkNOSzhiTGNUekg1WUV2U3NwbmRVYldLMUpMbEVaYUxOdlg5eHROUS1wN2NTNHFyNldwRlliWDJTWExFQTcwQg",
-  "snippet": "Opinion: Amazon, bent on fighting unionization, must recognize that workers have rights, too The Globe and Mail",
-  "published": "2026-12-04T10:00:00+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-05T18:41:05.000675+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
- },
- {
   "id": "40aa05fe12",
   "slug": "opinion-canada-u-s-free-trade-was-the-past-after-trump-it-will-be-the-40aa05fe12",
   "title": "Opinion: Canada-U.S. free trade was the past. After Trump, it will be the future",
@@ -29263,35 +29297,6 @@
   "source_note": "paywalled: excerpt only · 12 words",
   "sum_done": true,
   "sum_status": "excerpt too short to summarize"
- },
- {
-  "id": "01edf13ea8",
-  "slug": "why-holiday-inventory-planning-doesn-t-end-at-christmas-01edf13ea8",
-  "title": "Why Holiday Inventory Planning Doesn't End at Christmas",
-  "orig_title": "Why Holiday Inventory Planning Doesn't End at Christmas",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "SupplyChainBrain",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQR1dJMEhyZ29qNHNSRVRxQzJhZEt4X2ttdnJDM0FjQU50b0xhamdjcWE1TDV6Wld4cWFGOFh1a2U2ZnBKdG1ITFVvVVl5SlJZUFRZU0dYd3ZJMVMtSDg3SU1TUmhaU1hjR1RGWEw0MWRFb29oZi1rb1pjRV9LdlphM0NWaGhTM1g5OV83Z0Z5QzlhS1JQVUE5X0dNWnJ4ek5oMENkRlJ2WC1tYnNNMF9PbkhGVGp5cW5LaGZKWHBLRQ?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQR1dJMEhyZ29qNHNSRVRxQzJhZEt4X2ttdnJDM0FjQU50b0xhamdjcWE1TDV6Wld4cWFGOFh1a2U2ZnBKdG1ITFVvVVl5SlJZUFRZU0dYd3ZJMVMtSDg3SU1TUmhaU1hjR1RGWEw0MWRFb29oZi1rb1pjRV9LdlphM0NWaGhTM1g5OV83Z0Z5QzlhS1JQVUE5X0dNWnJ4ek5oMENkRlJ2WC1tYnNNMF9PbkhGVGp5cW5LaGZKWHBLRQ",
-  "snippet": "Why Holiday Inventory Planning Doesn't End at Christmas SupplyChainBrain",
-  "published": "2026-12-04T08:29:46+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-05T18:41:05.000675+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
  },
  {
   "id": "17b75cbf60",
