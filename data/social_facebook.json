@@ -9549,7 +9549,7 @@
    "source": "Truck News",
    "dest": "https://haultimes.com/story/truck-driver-charged-after-31-undocumented-migrants-found-in-commercia-cd9b1bb524/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=cd9b1bb524",
    "caption": "Truck driver charged after 31 undocumented migrants found in commercial vehicle.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckDrivers #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-08T20:11:58.409636+00:00",
    "published": "2026-12-08T20:05:50+00:00",
    "score": 55,
@@ -11727,7 +11727,7 @@
   "e12e28cf1b": "skipped|importance 45 is below this platform's threshold (55)",
   "a73e446da1": "expired|stale before a slot opened (published 12h ago)",
   "d2fccb83ea": "posted|importance 62 (threshold 55), Regulations, established outlet; waited 679 min in queue",
-  "cd9b1bb524": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "cd9b1bb524": "expired|stale before a slot opened (published 12h ago)",
   "fe8c62f087": "skipped|minor item (announcement) or low-quality source",
   "415c0f8f4a": "posted|importance 67 (threshold 55), Regulations, trade publication; waited 570 min in queue",
   "fac396237d": "skipped|minor item (announcement) or low-quality source",
@@ -11747,13 +11747,6 @@
   "a5f1ddba75": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
-  {
-   "at": "2026-11-10T05:21:14.796624+00:00",
-   "story_id": "d21eec4468",
-   "title": "Truck enforcements widen to Maryland, DC as 128 drivers sidelined",
-   "action": "posted",
-   "reason": "importance 67 (threshold 65), Regulations, trade publication; waited 383 min in queue"
-  },
   {
    "at": "2026-11-10T05:41:12.985883+00:00",
    "story_id": "598d07d769",
@@ -22246,6 +22239,13 @@
    "title": "Truck driver petitions FMCSA to crack down on shippers and receivers for excessive driver detention",
    "action": "posted",
    "reason": "importance 62 (threshold 55), Regulations, established outlet; waited 679 min in queue"
+  },
+  {
+   "at": "2026-12-09T08:11:25.772651+00:00",
+   "story_id": "cd9b1bb524",
+   "title": "Truck driver charged after 31 undocumented migrants found in commercial vehicle",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
   }
  ],
  "visibility": {
