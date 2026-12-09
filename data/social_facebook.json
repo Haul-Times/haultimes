@@ -9228,18 +9228,20 @@
    "source": "HaulTimes",
    "dest": "https://haultimes.com/s/diesel-2026-12-07/?utm_source=facebook&utm_medium=organic_social&utm_campaign=diesel",
    "caption": "US diesel averaged $5.29 a gallon for the week of December 7, down 19¢ from the week before, according to the US Energy Information Administration. Highest: California at $6.94. Lowest: Gulf Coast at $4.94.\n\nIn Ontario, diesel averaged 215.7¢ a litre (week of November 30). Every state and province on the HaulTimes diesel map.\n\n#Diesel #Trucking #FuelPrices #FreightRates #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-08T16:41:40.759718+00:00",
    "published": "2026-12-08T16:41:40.759718+00:00",
    "score": 65,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122117945859544428",
+   "posted_at": "2026-12-09T06:41:38.618811+00:00",
    "next_attempt_at": null,
    "preview": {},
    "house": "diesel",
-   "reason": "HaulTimes update: diesel"
+   "reason": "HaulTimes update: diesel",
+   "last_attempt_at": "2026-12-09T06:41:38.618811+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122117945859544428"
   },
   "6a7b29fb9f": {
    "story_id": "6a7b29fb9f",
@@ -9389,7 +9391,7 @@
    "source": "FreightWaves",
    "dest": "https://haultimes.com/story/port-watchmen-driverless-trucks-and-the-economics-of-labor-supply-24267df212/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=24267df212",
    "caption": "Port Watchmen, Driverless Trucks, and the Economics of Labor Supply.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #TruckDrivers #Logistics #AutonomousTrucks #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-08T19:01:45.219623+00:00",
    "published": "2026-12-08T18:39:28+00:00",
    "score": 55,
@@ -10442,6 +10444,10 @@
   {
    "at": "2026-12-09T05:51:33.969974+00:00",
    "msg": "posted 415c0f8f4a"
+  },
+  {
+   "at": "2026-12-09T06:41:38.618811+00:00",
+   "msg": "posted diesel-2026-12-07"
   }
  ],
  "decided": {
@@ -11679,7 +11685,7 @@
   "dbbc461a1e": "skipped|minor item (incident) or low-quality source",
   "7b9c1df33d": "merged|same event already posted",
   "1e8f6f8258": "expired|stale before a slot opened (published 12h ago)",
-  "diesel-2026-12-07": "queued|HaulTimes update",
+  "diesel-2026-12-07": "posted|HaulTimes update",
   "6a7b29fb9f": "expired|stale before a slot opened (published 12h ago)",
   "da6028144a": "skipped|importance 45 is below this platform's threshold (55)",
   "ab80ddc589": "skipped|minor item (feature) or low-quality source",
@@ -11690,7 +11696,7 @@
   "d62a3fe531": "expired|stale before a slot opened (published 12h ago)",
   "b328c28b6c": "queued|importance 60 (threshold 55), Industry, trade publication",
   "4ff8d1d8d8": "queued|importance 56 (threshold 55), Rates & Market, established outlet",
-  "24267df212": "queued|importance 55 (threshold 55), Equipment, trade publication",
+  "24267df212": "expired|stale before a slot opened (published 12h ago)",
   "f30a733076": "skipped|importance 50 is below this platform's threshold (55)",
   "64fc7d42cd": "queued|importance 55 (threshold 55), Industry, trade publication",
   "2ef7a05354": "expired|stale before a slot opened (published 12h ago)",
@@ -11715,30 +11721,10 @@
   "d3c5b17ab2": "skipped|importance 45 is below this platform's threshold (55)",
   "0d0fbe815d": "skipped|minor item (news) or low-quality source",
   "border-peace-south-2026120822": "posted|unusual border delay; waited 79 min in queue",
-  "1babb6fc03": "expired|stale before a slot opened (published 12h ago)"
+  "1babb6fc03": "expired|stale before a slot opened (published 12h ago)",
+  "a5f1ddba75": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
-  {
-   "at": "2026-11-10T03:22:44.965792+00:00",
-   "story_id": "afe721ad08",
-   "title": "China extends pause on 24% U.S. tariffs to January",
-   "action": "expired",
-   "reason": "stale before a slot opened (published 12h ago)"
-  },
-  {
-   "at": "2026-11-10T03:22:44.965792+00:00",
-   "story_id": "diesel-2026-11-02",
-   "title": "Diesel prices, week of 2026-11-02",
-   "action": "posted",
-   "reason": "HaulTimes update: diesel; waited 34 min in queue"
-  },
-  {
-   "at": "2026-11-10T03:53:01.098966+00:00",
-   "story_id": "07209e2b45",
-   "title": "5K trucking authorities suspended in single day: Motus still messy",
-   "action": "skipped",
-   "reason": "importance 55 is below this platform's threshold (65)"
-  },
   {
    "at": "2026-11-10T04:17:33.190679+00:00",
    "story_id": "e18749db81",
@@ -22217,6 +22203,27 @@
    "title": "New Brunswick auditor general exposes gaps in trucking safety enforcement",
    "action": "expired",
    "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-09T06:41:38.618811+00:00",
+   "story_id": "24267df212",
+   "title": "Port Watchmen, Driverless Trucks, and the Economics of Labor Supply",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-09T06:41:38.618811+00:00",
+   "story_id": "a5f1ddba75",
+   "title": "Delivery trucks with nowhere to go as Woolworths warehouse crews struggle",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-09T06:41:38.618811+00:00",
+   "story_id": "diesel-2026-12-07",
+   "title": "Diesel prices, week of 2026-12-07",
+   "action": "posted",
+   "reason": "HaulTimes update: diesel; waited 839 min in queue"
   }
  ],
  "visibility": {
