@@ -10283,6 +10283,34 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "6993b62c4b": {
+   "story_id": "6993b62c4b",
+   "title": "Trucking crime: I-40 drug bust, N.M. human smuggling ops halted",
+   "url_key": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTHc4YUtWNWJUSUR0elpaVzZSVGxBQkhORjIzTk9FMEdpT1pZWHI5QUJsRFVXdVNqaUN0MkFxYlJ1eW82ZUVOX243QlFISmNCN3U0ajNIYUx4RjM2VGI3ZHdwMXB0ckE4d3NFWlRrMHdybk1TVThGaEp1bldsZEgwMXRnN1NoTHpkckhibm1qdUV2NUhiV0k4cHhWTWFDTVNmZlNmZzlld0V5QnJjeVR2TzBR",
+   "category": "other",
+   "source": "www.overdriveonline.com",
+   "dest": "https://haultimes.com/story/trucking-crime-i-40-drug-bust-n-m-human-smuggling-ops-halted-6993b62c4b/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=6993b62c4b",
+   "caption": "Trucking crime: I-40 drug bust, N.M. human smuggling ops halted.\n\nReported by www.overdriveonline. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-09T22:11:39.513726+00:00",
+   "published": "2026-12-09T22:03:38+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Trucking crime: I-40 drug bust, N.M. human smuggling ops halted | HaulTimes",
+    "og:description": "Reported by www.overdriveonline.com. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/trucking-crime-i-40-drug-bust-n-m-human-smuggling-ops-halted-6993b62c4b/"
+   },
+   "reason": "importance 55 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -12407,16 +12435,10 @@
   "4d8a914228": "queued|importance 66 (threshold 55), Regulations, trade publication",
   "a3deee7a12": "skipped|minor item (announcement) or low-quality source",
   "22ccb24a16": "queued|importance 55 (threshold 55), Industry, trade publication",
-  "6e99ffac60": "skipped|minor item (announcement) or low-quality source"
+  "6e99ffac60": "skipped|minor item (announcement) or low-quality source",
+  "6993b62c4b": "queued|importance 55 (threshold 55), Industry, trade publication"
  },
  "decisions": [
-  {
-   "at": "2026-11-10T21:01:12.865653+00:00",
-   "story_id": "0ef42f4242",
-   "title": "Truck driver arrested and banned from Pilot after seriously threatening driver parked in the fuel island while eating dinner",
-   "action": "skipped",
-   "reason": "minor item (crime) or low-quality source"
-  },
   {
    "at": "2026-11-10T21:11:15.094999+00:00",
    "story_id": "8c735c702b",
@@ -22909,6 +22931,13 @@
    "title": "Kaulig Racing Names 3 Full-Time Truck Drivers to 2027 Lineup",
    "action": "skipped",
    "reason": "minor item (announcement) or low-quality source"
+  },
+  {
+   "at": "2026-12-09T22:11:39.513726+00:00",
+   "story_id": "6993b62c4b",
+   "title": "Trucking crime: I-40 drug bust, N.M. human smuggling ops halted",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Industry, trade publication"
   }
  ],
  "visibility": {
