@@ -11775,16 +11775,10 @@
   "1babb6fc03": "expired|stale before a slot opened (published 12h ago)",
   "a5f1ddba75": "skipped|importance 45 is below this platform's threshold (55)",
   "bcfb1fbe34": "posted|importance 60 (threshold 55), Industry, trade publication; waited 19 min in queue",
-  "d1981247ff": "skipped|importance 45 is below this platform's threshold (55)"
+  "d1981247ff": "skipped|importance 45 is below this platform's threshold (55)",
+  "84876faece": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
-  {
-   "at": "2026-11-10T12:11:21.611657+00:00",
-   "story_id": "de46b78765",
-   "title": "Electric Mack MD trucks recalled for improper hill start assist message",
-   "action": "queued",
-   "reason": "importance 75 (threshold 65), Equipment, trade publication"
-  },
   {
    "at": "2026-11-10T12:11:21.611657+00:00",
    "story_id": "ab01b31cb0",
@@ -22277,6 +22271,13 @@
    "title": "Agency Information Collection Activities; Renewal of an Approved Information Collection: Financial Responsibility for Motor Carriers of Pass",
    "action": "posted",
    "reason": "importance 60 (threshold 55), Industry, trade publication; waited 19 min in queue"
+  },
+  {
+   "at": "2026-12-09T11:11:45.887463+00:00",
+   "story_id": "84876faece",
+   "title": "Hundreds of truckers to light up Leicestershire in memory of baby Ernie",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
   }
  ],
  "visibility": {
