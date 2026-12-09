@@ -10179,6 +10179,34 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "8dbfd4691d": {
+   "story_id": "8dbfd4691d",
+   "title": "Trucking jobs bounce back, but the comeback is complicated",
+   "url_key": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX2hFaDJaQ0liQnFHcUMwUXUta0RPVk1Oc2ItZDEwRU8zZ0thT0wzLVJzNk95TGtFQW9xME0wMWEtTmFIc3RyTlRwT2ZYVTdBNWJQZXdya1V5SXBMZGlhWDZXektSa1lkQjdrN2hhcU9mdG1jcUIxck5mUExoNnFlZnlRWExTRXJD",
+   "category": "other",
+   "source": "Land Line Media",
+   "dest": "https://haultimes.com/story/trucking-jobs-bounce-back-but-the-comeback-is-complicated-8dbfd4691d/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=8dbfd4691d",
+   "caption": "Trucking jobs bounce back, but the comeback is complicated.\n\nReported by Land Line Media. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-09T19:41:44.661972+00:00",
+   "published": "2026-12-09T19:20:35+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Trucking jobs bounce back, but the comeback is complicated | HaulTimes",
+    "og:description": "Reported by Land Line Media. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/trucking-jobs-bounce-back-but-the-comeback-is-complicated-8dbfd4691d/"
+   },
+   "reason": "importance 55 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -12289,16 +12317,10 @@
   "5b3c92ef93": "skipped|minor item (announcement) or low-quality source",
   "6bc0fa6a67": "queued|importance 67 (threshold 55), Regulations, trade publication",
   "708a2a6972": "skipped|minor item (news) or low-quality source",
-  "3225597f9d": "skipped|importance 45 is below this platform's threshold (55)"
+  "3225597f9d": "skipped|importance 45 is below this platform's threshold (55)",
+  "8dbfd4691d": "queued|importance 55 (threshold 55), Industry, trade publication"
  },
  "decisions": [
-  {
-   "at": "2026-11-10T18:31:18.494004+00:00",
-   "story_id": "094bf8c5ce",
-   "title": "U.S. raises forecasts for 2027 gasoline and diesel prices",
-   "action": "queued",
-   "reason": "importance 78 (threshold 65), Fuel, trade publication"
-  },
   {
    "at": "2026-11-10T18:31:18.494004+00:00",
    "story_id": "c272484a07",
@@ -22791,6 +22813,13 @@
    "title": "Residents Pay More to Park, Truckers Pay Less Fines? Phillipsburg Town Council Approves First Reading of Ordinance",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-09T19:41:44.661972+00:00",
+   "story_id": "8dbfd4691d",
+   "title": "Trucking jobs bounce back, but the comeback is complicated",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Industry, trade publication"
   }
  ],
  "visibility": {
