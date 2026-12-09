@@ -10077,7 +10077,7 @@
  "paused": null,
  "account": {
   "name": "HaulTimes",
-  "checked_at": "2026-12-08T16:01:37.273910+00:00",
+  "checked_at": "2026-12-09T16:01:37.907427+00:00",
   "checked_fp": "45e47322b1f3"
  },
  "log": [
@@ -10864,6 +10864,10 @@
   {
    "at": "2026-12-09T13:31:31.427002+00:00",
    "msg": "posted d50ae6640e"
+  },
+  {
+   "at": "2026-12-09T16:01:37.907427+00:00",
+   "msg": "credentials OK: connected to HaulTimes"
   }
  ],
  "decided": {
@@ -12163,23 +12167,11 @@
   "c522cd4396": "queued|importance 55 (threshold 55), Industry, trade publication",
   "060122e014": "skipped|importance 51 is below this platform's threshold (55)",
   "40d34820b0": "skipped|minor item (event) or low-quality source",
-  "d6d7807a0f": "skipped|importance 45 is below this platform's threshold (55)"
+  "d6d7807a0f": "skipped|importance 45 is below this platform's threshold (55)",
+  "a6d1625799": "skipped|minor item (news) or low-quality source",
+  "84f2b3b1a9": "skipped|minor item (incident) or low-quality source"
  },
  "decisions": [
-  {
-   "at": "2026-11-10T15:51:19.097477+00:00",
-   "story_id": "8fe1a28a86",
-   "title": "Where Trucking Capacity Sits Right Now, And What The Fleet-Size Split Might Be Signaling",
-   "action": "queued",
-   "reason": "importance 67 (threshold 65), Rates & Market, trade publication"
-  },
-  {
-   "at": "2026-11-10T15:51:19.097477+00:00",
-   "story_id": "9be6b8b349",
-   "title": "Former U.S. Rep. Matt Salmon to be new Arizona trucking leader",
-   "action": "skipped",
-   "reason": "importance 60 is below this platform's threshold (65)"
-  },
   {
    "at": "2026-11-10T16:01:25.086893+00:00",
    "story_id": "766ae4fb2e",
@@ -22665,6 +22657,20 @@
    "title": "Trump’s Transportation Department Moves to Combat Trucking Fraud with Increased Freight Broker Transparency",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-09T16:01:37.907427+00:00",
+   "story_id": "a6d1625799",
+   "title": "Are Blind Spot Monitoring Systems Mandatory on Commercial Trucks in the US?",
+   "action": "skipped",
+   "reason": "minor item (news) or low-quality source"
+  },
+  {
+   "at": "2026-12-09T16:01:37.907427+00:00",
+   "story_id": "84f2b3b1a9",
+   "title": "Injured driver sues trucking companies, trucker, state commission after fatal U.S. 71 crash",
+   "action": "skipped",
+   "reason": "minor item (incident) or low-quality source"
   }
  ],
  "visibility": {

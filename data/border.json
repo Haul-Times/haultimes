@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T15:51:14.485840+00:00",
- "hour_now": 10,
+ "updated": "2026-12-09T16:01:15.576493+00:00",
+ "hour_now": 11,
  "have_us": true,
  "have_ca": true,
  "crossings": [
@@ -35,7 +35,7 @@
      5,
      4,
      2,
-     5,
+     4,
      6,
      7,
      8,
@@ -61,7 +61,7 @@
      2,
      5,
      15,
-     19,
+     20,
      21,
      15,
      7,
@@ -93,9 +93,9 @@
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 0,
-    "status": "No Delay",
-    "updated": "2026-12-09 10:15 EST"
+    "wait": 20,
+    "status": "20 minutes",
+    "updated": "2026-12-09 10:52 EST"
    },
    "usual": {
     "south": [
@@ -110,7 +110,7 @@
      1,
      4,
      9,
-     19,
+     18,
      19,
      12,
      1,
@@ -136,7 +136,7 @@
      0,
      0,
      0,
-     0,
+     1,
      0,
      4,
      1,
@@ -235,11 +235,11 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 11,
+    "wait": 0,
     "fast_wait": null,
     "lanes": "4",
-    "status": "delay",
-    "updated": "At 10:37 am EST",
+    "status": "no delay",
+    "updated": "At 10:47 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 10:37 am EST",
+    "updated": "At 10:47 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -361,7 +361,7 @@
      3,
      5,
      5,
-     5,
+     4,
      3,
      4,
      3,
@@ -389,7 +389,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 9:00 am EST",
+    "updated": "At Noon EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -436,7 +436,7 @@
      0,
      0,
      2,
-     11,
+     10,
      0,
      0,
      0,
@@ -614,7 +614,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 10:00 am CST",
+    "updated": "At 11:00 am CST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "10:44:41",
+    "updated": "10:54:42",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1085,7 +1085,7 @@
      9,
      12,
      8,
-     2,
+     3,
      2,
      2,
      2,
@@ -1213,7 +1213,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-09 08:15 MDT"
+    "updated": "2026-12-09 09:54 MDT"
    },
    "usual": {
     "south": [
