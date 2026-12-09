@@ -32,14 +32,15 @@
   "sum_status": "withheld",
   "source_fp": "0e846090b9a3f526",
   "source_scope": "full_article",
-  "sum_at": "2026-12-09T11:21:04.949826+00:00",
-  "sum_version": 1,
+  "sum_at": "2026-12-09T11:31:05.126853+00:00",
+  "sum_version": 2,
   "sum_model": "claude-haiku-5-5",
   "sum_evidence": [],
   "sum_problems": [
-   "your answer could not be read as complete JSON (max_tokens: ); answer with the JSON object only, keep evidence quotes short"
+   "your answer could not be read as complete JSON (max_tokens: {\n  \"relevant\": true,\n  \"na_connection\": \"\",\n  \"); answer with the JSON object only, keep evidence quotes short"
   ],
-  "ai_importance": 65
+  "ai_importance": 65,
+  "sum_v4": true
  },
  {
   "id": "84876faece",
@@ -298,6 +299,36 @@
   "labels": [],
   "kind": "rejected",
   "sum_pending": false
+ },
+ {
+  "id": "586a7a1426",
+  "slug": "bma-urges-patience-as-truck-volumes-surge-at-lebombo-port-of-entry-586a7a1426",
+  "title": "BMA urges patience as truck volumes surge at Lebombo Port of Entry",
+  "orig_title": "BMA urges patience as truck volumes surge at Lebombo Port of Entry",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 65,
+  "source": "South African Government News Agency",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOXBhWXR4VmhQMV9jZUExSDdoeFpmcVRlQ3hhdy0ybDFRQXBjWGxQeG1PUnFZUXFOXzJIanYtX2xPZzRkSFJpeXBicjVDejdjT3Nvbk9GOHFfSTZrMVlSZGkwNjJpNXRibG14OWlCc2pyMVZmVlFBZWJMa3lXN3JQU3YzX1R0OFdlVW1ELXNOQTZxX29KY3RKcnB1UXE?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOXBhWXR4VmhQMV9jZUExSDdoeFpmcVRlQ3hhdy0ybDFRQXBjWGxQeG1PUnFZUXFOXzJIanYtX2xPZzRkSFJpeXBicjVDejdjT3Nvbk9GOHFfSTZrMVlSZGkwNjJpNXRibG14OWlCc2pyMVZmVlFBZWJMa3lXN3JQU3YzX1R0OFdlVW1ELXNOQTZxX29KY3RKcnB1UXE",
+  "snippet": "BMA urges patience as truck volumes surge at Lebombo Port of Entry South African Government News Agency",
+  "published": "2026-12-09T08:24:29+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-09T11:31:05.126853+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "duplicate",
+  "reasons": [
+   "same story as: 2,000 Trucks Daily: BMA Urges Patience as Lebombo Struggles With Festive Traffic"
+  ],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": false,
+  "dup_of": "070d90a40f"
  },
  {
   "id": "76b2f01101",
@@ -25470,35 +25501,6 @@
   "sum_pending": false
  },
  {
-  "id": "671d8e868c",
-  "slug": "a-new-road-a-new-journey-for-pakistan-s-truck-drivers-671d8e868c",
-  "title": "A new road, a new journey for Pakistan's truck drivers",
-  "orig_title": "A new road, a new journey for Pakistan's truck drivers",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "CGTN",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVnhCOGhvR2RhTV9xMjZjX291Qkcxb0R0eEpPUUdCQnV6UHc1Ym5fUlo2MXpQT2lkdnFONDhIdjdfVXluU2ZIVkVFRktTYlhXcFBIc0pjengtbmlEWWlULS0yam1iZ2VKMml1alluUjVIaU50cHRhR0hUQU9VRmc1T0h4UTVZdjFiVHBhZzVUNDhDLUtRU1I0ODdna1F5NG5yNGR5ZWRseWN5eFJlbW5r?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVnhCOGhvR2RhTV9xMjZjX291Qkcxb0R0eEpPUUdCQnV6UHc1Ym5fUlo2MXpQT2lkdnFONDhIdjdfVXluU2ZIVkVFRktTYlhXcFBIc0pjengtbmlEWWlULS0yam1iZ2VKMml1alluUjVIaU50cHRhR0hUQU9VRmc1T0h4UTVZdjFiVHBhZzVUNDhDLUtRU1I0ODdna1F5NG5yNGR5ZWRseWN5eFJlbW5r",
-  "snippet": "A new road, a new journey for Pakistan's truck drivers CGTN",
-  "published": "2026-12-05T10:21:13+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-05T11:21:04.974925+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "story about another country"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
- },
- {
   "id": "a52adb99b0",
   "slug": "opinion-wab-kinew-for-prime-minister-a52adb99b0",
   "title": "Opinion: Wab Kinew for prime minister?",
@@ -30172,35 +30174,6 @@
   "sum_pending": false
  },
  {
-  "id": "a7a87d4a99",
-  "slug": "taxpayers-could-pay-tens-of-millions-for-b-c-s-return-to-office-mandat-a7a87d4a99",
-  "title": "Taxpayers could pay tens of millions for B.C.’s return-to-office mandate, experts say",
-  "orig_title": "Taxpayers could pay tens of millions for B.C.’s return-to-office mandate, experts say",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "CTV News",
-  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbENCTkJ3MHF6VTJtN0JJSlliVlVWN2RsU2xHeGVvdG1KNEZqVzRmN0JHQjRPaDRYcFd1QXdJekRrNXNrak1GcHpvV0dMeHctdjVLNWlXdHdsR2JfYi1iSFJnRFI5VjlsbFhXNFREaWs0YlVTMlFpRG1iaW0zMERtd1FfekJObndXY3ljaGJUYkExMFNGTW1EamZ6UVhhZ3FNOTM2ampfb3V5Sms0ZTJZd3ZTMlpsSXF0UzEwM2hoWnBjanBDa3pRZG9INDBPSkpPOWhnZkR6WXlqNEIxRkpxMm1n?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbENCTkJ3MHF6VTJtN0JJSlliVlVWN2RsU2xHeGVvdG1KNEZqVzRmN0JHQjRPaDRYcFd1QXdJekRrNXNrak1GcHpvV0dMeHctdjVLNWlXdHdsR2JfYi1iSFJnRFI5VjlsbFhXNFREaWs0YlVTMlFpRG1iaW0zMERtd1FfekJObndXY3ljaGJUYkExMFNGTW1EamZ6UVhhZ3FNOTM2ampfb3V5Sms0ZTJZd3ZTMlpsSXF0UzEwM2hoWnBjanBDa3pRZG9INDBPSkpPOWhnZkR6WXlqNEIxRkpxMm1n",
-  "snippet": "Taxpayers could pay tens of millions for B.C.’s return-to-office mandate, experts say CTV News",
-  "published": "2026-12-03T19:10:13+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-05T11:21:04.974925+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
- },
- {
   "id": "51c757d19b",
   "slug": "uber-freight-forecasts-12-5-jump-in-truckload-contract-rates-in-2027-51c757d19b",
   "title": "Uber Freight forecasts 12.5% jump in truckload contract rates in 2027",
@@ -32196,35 +32169,6 @@
   "source_note": "paywalled: excerpt only · 18 words",
   "sum_done": true,
   "sum_status": "excerpt too short to summarize"
- },
- {
-  "id": "53637b55eb",
-  "slug": "maceo-parker-whose-saxophone-helped-define-james-brown-s-funk-dies-at-53637b55eb",
-  "title": "Maceo Parker, whose saxophone helped define James Brown's funk, dies at 83",
-  "orig_title": "Maceo Parker, whose saxophone helped define James Brown's funk, dies at 83",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "CTV News",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUmF4VXNPWVVrU3hZVDhrb0ZzTjZYVDcyazc0SzVoRGtia0tSZlAwR2thR0xxNGt1ajRZX0NucVJJUkFaY0I2b3oxcS1oZk5NUzBnby1sQ00tdlkyZVA4TG4tZEt6Sk5hdExyajVLWkE4a0FjajR4R3hRdGI5MkRZQUZYYnhTRTZUNk8wX1d4amhGdzFsYzBDclJETzJhaFRTLVhQdWVwbTNBaTFPSVFDNHRtWVk2eWI4?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUmF4VXNPWVVrU3hZVDhrb0ZzTjZYVDcyazc0SzVoRGtia0tSZlAwR2thR0xxNGt1ajRZX0NucVJJUkFaY0I2b3oxcS1oZk5NUzBnby1sQ00tdlkyZVA4TG4tZEt6Sk5hdExyajVLWkE4a0FjajR4R3hRdGI5MkRZQUZYYnhTRTZUNk8wX1d4amhGdzFsYzBDclJETzJhaFRTLVhQdWVwbTNBaTFPSVFDNHRtWVk2eWI4",
-  "snippet": "Maceo Parker, whose saxophone helped define James Brown's funk, dies at 83 CTV News",
-  "published": "2026-12-02T20:46:56+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-05T11:31:04.122891+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
  },
  {
   "id": "cf0d36009a",
@@ -67964,33 +67908,5 @@
   ],
   "ai_category": "other",
   "ai_importance": 70
- },
- {
-  "id": "6178f00440",
-  "slug": "truckers-strike-at-the-port-of-san-antonio-ends-following-successful-n-6178f00440",
-  "title": "Truckers' strike at the Port of San Antonio ends following successful negotiations",
-  "orig_title": "Truckers' strike at the Port of San Antonio ends following successful negotiations",
-  "summary": "",
-  "why": "",
-  "category": "drivers",
-  "region": "",
-  "importance": 65,
-  "source": "FreshFruitPortal.com",
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WcXhJSVR2Vk1LUXhSV0ZNM2dCMWwtU1NPVHNWLTNOb19uY3NicHNROVdoV3Qxc21QSEpUajhva1d1cUc4eExMalBjUFJRVVJUTVhHcGhVV0dqc3J1R2lxRk8zbHFvRHR5Ymh5RkdtN21RZWRPNkNHMEVGdnU?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WcXhJSVR2Vk1LUXhSV0ZNM2dCMWwtU1NPVHNWLTNOb19uY3NicHNROVdoV3Qxc21QSEpUajhva1d1cUc4eExMalBjUFJRVVJUTVhHcGhVV0dqc3J1R2lxRk8zbHFvRHR5Ymh5RkdtN21RZWRPNkNHMEVGdnU",
-  "snippet": "Truckers' strike at the Port of San Antonio ends following successful negotiations FreshFruitPortal.com",
-  "published": "2026-11-09T11:31:02+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-09T12:25:52.653948+00:00",
-  "image": "",
-  "ai": false,
-  "status": "ok",
-  "reasons": [],
-  "labels": [],
-  "kind": "news",
-  "sum_pending": false,
-  "sum_tries": 3,
-  "pub_url": "https://www.freshfruitportal.com/news/2026/11/09/san-antonio-strike-end/",
-  "source_note": "ok · 439 words"
  }
 ]
