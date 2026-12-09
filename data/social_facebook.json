@@ -10072,6 +10072,34 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "5d991fcf4e": {
+   "story_id": "5d991fcf4e",
+   "title": "Demand for American truck drivers surges amid federal crackdown on sham CDL schools",
+   "url_key": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wWWdlakQ5cTRWOEtOcXpXaExUYTJDZm1wR09pcEd0RGY3Q1ExUHFmclc3Y1RSOG9QNmNtUGNxc0huU2hfZWY1eHh1N3RDUjNlaGVJOVNn",
+   "category": "drivers",
+   "source": "Fox News",
+   "dest": "https://haultimes.com/story/demand-for-american-truck-drivers-surges-amid-federal-crackdown-on-sha-5d991fcf4e/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=5d991fcf4e",
+   "caption": "Demand for American truck drivers surges amid federal crackdown on sham CDL schools.\n\nReported by Fox News. The link has the details and the original article.\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-09T16:11:35.673748+00:00",
+   "published": "2026-12-09T16:00:29+00:00",
+   "score": 62,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Demand for American truck drivers surges amid federal crackdown on sham CDL schools | HaulTimes",
+    "og:description": "Reported by Fox News. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/ba3214670d.png",
+    "og:url": "https://haultimes.com/story/demand-for-american-truck-drivers-surges-amid-federal-crackdown-on-sha-5d991fcf4e/"
+   },
+   "reason": "importance 62 (threshold 55), Drivers & Jobs, local/other outlet",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -12169,16 +12197,10 @@
   "40d34820b0": "skipped|minor item (event) or low-quality source",
   "d6d7807a0f": "skipped|importance 45 is below this platform's threshold (55)",
   "a6d1625799": "skipped|minor item (news) or low-quality source",
-  "84f2b3b1a9": "skipped|minor item (incident) or low-quality source"
+  "84f2b3b1a9": "skipped|minor item (incident) or low-quality source",
+  "5d991fcf4e": "queued|importance 62 (threshold 55), Drivers & Jobs, local/other outlet"
  },
  "decisions": [
-  {
-   "at": "2026-11-10T16:01:25.086893+00:00",
-   "story_id": "766ae4fb2e",
-   "title": "Marten reports fewer trucking miles but notches 14% TL rate gain",
-   "action": "skipped",
-   "reason": "importance 61 is below this platform's threshold (65)"
-  },
   {
    "at": "2026-11-10T16:01:25.086893+00:00",
    "story_id": "c002f2962a",
@@ -22671,6 +22693,13 @@
    "title": "Injured driver sues trucking companies, trucker, state commission after fatal U.S. 71 crash",
    "action": "skipped",
    "reason": "minor item (incident) or low-quality source"
+  },
+  {
+   "at": "2026-12-09T16:11:35.673748+00:00",
+   "story_id": "5d991fcf4e",
+   "title": "Demand for American truck drivers surges amid federal crackdown on sham CDL schools",
+   "action": "queued",
+   "reason": "importance 62 (threshold 55), Drivers & Jobs, local/other outlet"
   }
  ],
  "visibility": {
