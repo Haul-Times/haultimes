@@ -8995,7 +8995,7 @@
    "source": "Heavy Duty Trucking",
    "dest": "https://haultimes.com/story/2027-fleet-fact-book-is-here-the-numbers-that-drive-fleets-c5dec97683/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=c5dec97683",
    "caption": "2027 Fleet Fact Book Is Here: The Numbers that Drive Fleets.\n\nReported by Heavy Duty Trucking. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-08T12:21:53.139590+00:00",
    "published": "2026-12-08T12:02:12+00:00",
    "score": 55,
@@ -11738,7 +11738,7 @@
   "decbf3d103": "posted|importance 57 (threshold 55), Industry, local/other outlet; waited 10 min in queue",
   "0f251d0722": "expired|stale before a slot opened (published 12h ago)",
   "461782e1f6": "expired|stale before a slot opened (published 12h ago)",
-  "c5dec97683": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "c5dec97683": "expired|stale before a slot opened (published 12h ago)",
   "21c81d315c": "queued|importance 55 (threshold 55), Industry, trade publication",
   "c4234157a8": "queued|importance 92 (threshold 55), Rates & Market, trade publication",
   "c57a2f2bfd": "queued|importance 67 (threshold 55), Industry, trade publication",
@@ -11794,13 +11794,6 @@
   "128a56be3b": "skipped|importance 50 is below this platform's threshold (55)"
  },
  "decisions": [
-  {
-   "at": "2026-11-09T20:24:38.271319+00:00",
-   "story_id": "534289d9e0",
-   "title": "Truck’s air brakes fail during inspection near steep hill in Burnaby, B.C.",
-   "action": "skipped",
-   "reason": "importance 55 is below this platform's threshold (65)"
-  },
   {
    "at": "2026-11-09T20:24:38.271319+00:00",
    "story_id": "2d4116ae72",
@@ -22291,6 +22284,13 @@
    "at": "2026-12-08T23:51:36.247210+00:00",
    "story_id": "461782e1f6",
    "title": "Review of the new Cummins X10 engine",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-09T00:11:41.735223+00:00",
+   "story_id": "c5dec97683",
+   "title": "2027 Fleet Fact Book Is Here: The Numbers that Drive Fleets",
    "action": "expired",
    "reason": "stale before a slot opened (published 12h ago)"
   }
