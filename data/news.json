@@ -36,7 +36,7 @@
   "summary": "",
   "why": "",
   "category": "other",
-  "region": "",
+  "region": "US",
   "importance": 62,
   "source": "Wisevoter",
   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVXZKVXJsNVRGeWF1VnZxaEFlcGxOS01QYkdzQzVwNzFLcmdhX3hzUWhfdFFTQnhHTzhodU92dkMxZjctNTBLVXVxRUc5cDRwWmZmN2h3ZEh1dHpoRHY3b3dVTW55VDZ5TEp0U01BX2c4WV9XRG5FSk9rbU9fbGJ3M2dqcnFDcnRISlBra2ZFZEE0bzd0T0ZZ?oc=5",
@@ -61,14 +61,47 @@
   "sum_status": "withheld",
   "source_fp": "3e347daabcad8c91",
   "source_scope": "full_article",
-  "sum_at": "2026-12-09T23:21:08.235344+00:00",
-  "sum_version": 1,
+  "sum_at": "2026-12-09T23:31:15.465658+00:00",
+  "sum_version": 2,
   "sum_model": "claude-haiku-5-5",
-  "sum_evidence": [],
-  "sum_problems": [
-   "your answer could not be read as complete JSON (max_tokens: ); answer with the JSON object only, keep evidence quotes short"
+  "sum_evidence": [
+   {
+    "sentence": "1",
+    "quote": "dismissed all six of EFL's claims"
+   },
+   {
+    "sentence": "2",
+    "quote": "without leave to amend"
+   },
+   {
+    "sentence": "3",
+    "quote": "833 cartons of Lululemon apparel"
+   },
+   {
+    "sentence": "4",
+    "quote": "did not confirm the pickup request with the expected carrier, L&M Transport"
+   },
+   {
+    "sentence": "5",
+    "quote": "capped Uber Freight's liability at $20,000 unless it committed fraud or a willful criminal act"
+   },
+   {
+    "sentence": "6",
+    "quote": "concealed data breaches in 2014, 2016 and 2022"
+   },
+   {
+    "sentence": "7",
+    "quote": "no crash or physical injury was alleged"
+   }
   ],
-  "ai_importance": 62
+  "sum_problems": [
+   "summary longer than 160 words",
+   "13 sentences but only 7 evidence entries",
+   "copies a 12-word run from the source: 'the stolen loads were destined for lululemon and urban outfitters. an '"
+  ],
+  "ai_importance": 45,
+  "sum_v4": true,
+  "ai_category": "other"
  },
  {
   "id": "9d7a2c3eba",
@@ -27821,35 +27854,6 @@
   "published": "2026-12-06T00:08:00+00:00",
   "date_known": true,
   "first_seen": "2026-12-08T23:11:32.129941+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
- },
- {
-  "id": "dc3b58c32a",
-  "slug": "megan-mitton-elected-leader-of-new-brunswick-greens-in-uncontested-ele-dc3b58c32a",
-  "title": "Megan Mitton elected leader of New Brunswick Greens in uncontested election",
-  "orig_title": "Megan Mitton elected leader of New Brunswick Greens in uncontested election",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "The Globe and Mail",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTmJUR3luTXIyN1Q5TGdscmcwa3ZuRFQwUVp4MkNDVjhYSlhRTEkxV3lOT1FHOHBCeXRJdG42RFg2UDlCODJLOEFhUExBeno4SUdKZnJFNDR3endfY1RNTi1tbEZRdFAtbDVmVTFnRnJudEdPS0w5WURFZ0RHTWRjeTlYaGJiRTM1WjN3T2FFeEZIZEVtTmZUbHRyQm9jNVI4dHFYZGhZcG1FWjNOOFExeGhSRQ?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTmJUR3luTXIyN1Q5TGdscmcwa3ZuRFQwUVp4MkNDVjhYSlhRTEkxV3lOT1FHOHBCeXRJdG42RFg2UDlCODJLOEFhUExBeno4SUdKZnJFNDR3endfY1RNTi1tbEZRdFAtbDVmVTFnRnJudEdPS0w5WURFZ0RHTWRjeTlYaGJiRTM1WjN3T2FFeEZIZEVtTmZUbHRyQm9jNVI4dHFYZGhZcG1FWjNOOFExeGhSRQ",
-  "snippet": "Megan Mitton elected leader of New Brunswick Greens in uncontested election The Globe and Mail",
-  "published": "2026-12-05T23:15:58+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-05T23:21:09.303828+00:00",
   "image": "",
   "ai": false,
   "lang": "en",
