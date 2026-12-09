@@ -1,42 +1,5 @@
 {
  "items": {
-  "1b9eaa0792": {
-   "story_id": "1b9eaa0792",
-   "title": "Falling US truck orders cast doubt on truckload capacity recovery",
-   "url_key": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObVAzczE5TzNoNHFPajh6alF0MnI2T05wR3lldkVHa0ExYmJfbktWR256ZjJfYW5CeEdXMHNJOVhGeDVTVUtlVTZMWFgxUTRkX29VdnVKTVBMOG9TSnpxcmhWbEVXbnJucnRaN1VuUjVHNk5BS2VZT0k0YzQ0cHlmS2pYZUhUZWtWSXVVQnFhUG83LUthWC1oekpmaXpmRFFKUzB3",
-   "category": "rates",
-   "source": "Journal of Commerce",
-   "dest": "https://haultimes.com/story/falling-us-truck-orders-cast-doubt-on-truckload-capacity-recovery-1b9eaa0792/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=1b9eaa0792",
-   "caption": "Falling US truck orders cast doubt on truckload capacity recovery.\n\nReported by Journal of Commerce. The link has the details and the original article.\n\n#Trucking #Freight",
-   "status": "posted",
-   "created_at": "2026-11-09T21:19:02.916521+00:00",
-   "published": "2026-11-09T20:32:00+00:00",
-   "score": 78,
-   "attempts": 1,
-   "errors": [],
-   "post_id": "1476615495528085_122099904327544428",
-   "posted_at": "2026-11-10T04:32:59.862132+00:00",
-   "next_attempt_at": null,
-   "preview": {
-    "og:title": "Falling US truck orders cast doubt on truckload capacity recovery | HaulTimes",
-    "og:description": "Reported by Journal of Commerce. Read the original article and more US and Canada trucking news on HaulTimes.",
-    "og:image": "https://haultimes.com/static/og-square.png?v=6bf4f4a1",
-    "og:url": "https://haultimes.com/story/falling-us-truck-orders-cast-doubt-on-truckload-capacity-recovery-1b9eaa0792/"
-   },
-   "reason": "importance 78 (threshold 65), Rates & Market, trade publication",
-   "breaking": null,
-   "edited": false,
-   "last_attempt_at": "2026-11-10T04:32:59.862132+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122099904327544428",
-   "fb_check": {
-    "is_published": true,
-    "is_hidden": false,
-    "privacy": "EVERYONE",
-    "permalink": "https://www.facebook.com/122100287007544428/posts/122099904327544428",
-    "created": "2026-11-10T04:32:59+0000",
-    "at": "2026-11-10T14:21:29.823491+00:00"
-   }
-  },
   "f22cb7ef8f": {
    "story_id": "f22cb7ef8f",
    "title": "Freight Demand Jumps 5% as Spot Rates Climb",
@@ -10292,6 +10255,34 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "22ccb24a16": {
+   "story_id": "22ccb24a16",
+   "title": "All in the family: Kevin Williams to succeed John Culp as Maverick Transportation CEO in 2027",
+   "url_key": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZnZQN2Rpa21BWUo0T1N5bVhsLURkQUlzUG15Qjd0d0YyTlFTSTZXblE1eTU1U2JpemR0ZzRCWWtQWmlnaW1mRnhETldEZlBldW1DdUtuVUNrTGE0SVk0cjJsMFVnLW5Fd0JhMkttV3dkLWNYaTg4SmpqT1pNWC1pNXduT01kUG83ZjFhLVQ5YTEwYTRJMUxlOThsU0VuN2NmLUdzNUNPRm45dHFqVG50V2VFRGJSSzhvbHJiejZqQQ",
+   "category": "other",
+   "source": "Commercial Carrier Journal",
+   "dest": "https://haultimes.com/story/all-in-the-family-kevin-williams-to-succeed-john-culp-as-maverick-tran-22ccb24a16/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=22ccb24a16",
+   "caption": "All in the family: Kevin Williams to succeed John Culp as Maverick Transportation CEO in 2027.\n\nReported by Commercial Carrier Journal. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-09T21:21:35.491357+00:00",
+   "published": "2026-12-09T21:11:15+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "All in the family: Kevin Williams to succeed John Culp as Maverick Transportation CEO in 2027 | HaulTimes",
+    "og:description": "Reported by Commercial Carrier Journal. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/all-in-the-family-kevin-williams-to-succeed-john-culp-as-maverick-tran-22ccb24a16/"
+   },
+   "reason": "importance 55 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -12414,16 +12405,10 @@
   "84c7ca96f0": "skipped|minor item (incident) or low-quality source",
   "6d7cc746e2": "skipped|minor item (news) or low-quality source",
   "4d8a914228": "queued|importance 66 (threshold 55), Regulations, trade publication",
-  "a3deee7a12": "skipped|minor item (announcement) or low-quality source"
+  "a3deee7a12": "skipped|minor item (announcement) or low-quality source",
+  "22ccb24a16": "queued|importance 55 (threshold 55), Industry, trade publication"
  },
  "decisions": [
-  {
-   "at": "2026-11-10T20:51:29.824767+00:00",
-   "story_id": "ab5dbdd692",
-   "title": "Diesel Price Drop: Why Oil Markets Are Tumbling",
-   "action": "queued",
-   "reason": "importance 67 (threshold 65), Fuel, trade publication"
-  },
   {
    "at": "2026-11-10T20:51:29.824767+00:00",
    "story_id": "603bae12fe",
@@ -22916,6 +22901,13 @@
    "title": "Fullbay Launches Fullbay Grow, a Fleet Prospecting Tool for Repair Shops",
    "action": "skipped",
    "reason": "minor item (announcement) or low-quality source"
+  },
+  {
+   "at": "2026-12-09T21:21:35.491357+00:00",
+   "story_id": "22ccb24a16",
+   "title": "All in the family: Kevin Williams to succeed John Culp as Maverick Transportation CEO in 2027",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Industry, trade publication"
   }
  ],
  "visibility": {
