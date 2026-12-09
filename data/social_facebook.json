@@ -1,32 +1,5 @@
 {
  "items": {
-  "b80fc7fa5e": {
-   "story_id": "b80fc7fa5e",
-   "title": "Truck drivers to end strike after govt agrees to remove roadblocks, improve security",
-   "url_key": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYno3WG9BemJ2ZDJERVJQb2U4eFJfMmRYNWNib3duSmt0T0VrLVVTZFRoUm4zV0xqQmNHc0ZTZGNTeEV2bnJnU0F6REtXWFRWOHRWUTg4RXhDU1FaR19KMU9GYmd3SDJyZ0ZjVHBnODNmaUlYT3FKeFJiNmZfeTFYNU1KTEM3Z1FqQUJKMDZhZ3hZalVwZFQ1dzlXNDI1ZFpVTU9uY1VnWUfSAa4BQVVfeXFMUGlmZnM3eFBGV1hKTGJtc010WFExZm4zWWxpWUpONE9KdWU0dHNnSkhKSnU1blM1YmNiblRjQVpYNlRrLTljSzZHM0tiRGFfbEppdDFyRGU0a3RnbTNJRHc5OFJ5a28zRTFlN183SEdjQnRKZG56N1o0VHVta0FUUXpnUlNaWFJnRzNhNDdZX2hDZzA5Qm44a0JhdVVrbmZHaEU0R1BHUUpacG9tSTV3",
-   "category": "drivers",
-   "source": "Eye Radio",
-   "dest": "https://haultimes.com/story/truck-drivers-to-end-strike-after-govt-agrees-to-remove-roadblocks-imp-b80fc7fa5e/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=b80fc7fa5e",
-   "caption": "Truck drivers to end strike after govt agrees to remove roadblocks, improve security.\n\nReported by Eye Radio. The link has the details and the original article.\n\n#Trucking #TruckDrivers",
-   "status": "expired",
-   "created_at": "2026-11-09T20:24:38.271319+00:00",
-   "published": "2026-11-09T13:15:17+00:00",
-   "score": 65,
-   "attempts": 0,
-   "errors": [],
-   "post_id": null,
-   "posted_at": null,
-   "next_attempt_at": null,
-   "preview": {
-    "og:title": "Truck drivers to end strike after govt agrees to remove roadblocks, improve security | HaulTimes",
-    "og:description": "Reported by Eye Radio. Read the original article and more US and Canada trucking news on HaulTimes.",
-    "og:image": "https://haultimes.com/static/og-square.png?v=6bf4f4a1",
-    "og:url": "https://haultimes.com/story/truck-drivers-to-end-strike-after-govt-agrees-to-remove-roadblocks-imp-b80fc7fa5e/"
-   },
-   "reason": "importance 65 (threshold 65), Drivers & Jobs, local/other outlet",
-   "breaking": null,
-   "edited": false
-  },
   "1b9eaa0792": {
    "story_id": "1b9eaa0792",
    "title": "Falling US truck orders cast doubt on truckload capacity recovery",
@@ -12407,23 +12380,11 @@
   "f23ec5fd51": "queued|importance 56 (threshold 55), Rates & Market, established outlet",
   "6aa71b4359": "skipped|minor item (announcement) or low-quality source",
   "92dd72ae20": "queued|importance 67 (threshold 55), Cross-Border, trade publication",
-  "78808956cf": "skipped|importance 45 is below this platform's threshold (55)"
+  "78808956cf": "skipped|importance 45 is below this platform's threshold (55)",
+  "8cebaff9e3": "skipped|importance 51 is below this platform's threshold (55)",
+  "5427676be4": "skipped|minor item (feature) or low-quality source"
  },
  "decisions": [
-  {
-   "at": "2026-11-10T19:31:17.651406+00:00",
-   "story_id": "4b917c17f1",
-   "title": "Rising Q3 transportation costs squeeze manufacturers, reward railroads and reshape trade",
-   "action": "skipped",
-   "reason": "importance 61 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-10T19:41:22.192204+00:00",
-   "story_id": "a47ed62eec",
-   "title": "Shaver: Driver pay changes hit a four-year high",
-   "action": "queued",
-   "reason": "importance 67 (threshold 65), Drivers & Jobs, trade publication"
-  },
   {
    "at": "2026-11-10T19:58:36.792920+00:00",
    "story_id": "a47ed62eec",
@@ -22909,6 +22870,20 @@
    "title": "What comparing Ohio Turnpike trucking debt lists reveals about unpaid toll balances",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-09T20:31:44.568126+00:00",
+   "story_id": "8cebaff9e3",
+   "title": "Small trucking firms scrambling to survive mounting diesel costs",
+   "action": "skipped",
+   "reason": "importance 51 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-09T20:31:44.568126+00:00",
+   "story_id": "5427676be4",
+   "title": "Vote now for TCA’s 2026 Highway Angels of the Year",
+   "action": "skipped",
+   "reason": "minor item (feature) or low-quality source"
   }
  ],
  "visibility": {
