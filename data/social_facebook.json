@@ -10158,6 +10158,62 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "dd4dab82b6": {
+   "story_id": "dd4dab82b6",
+   "title": "US Diesel Prices Ease as EIA Forecasts Lower 2027 Costs",
+   "url_key": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBZUmpVaG9iMlJZdG9zOGhwc0xVVEtPaktMek1NQkw4aUYwX181bUpQNWRneC1zSTEyYjdUWUd3QzI1ZVFfUzBpa3FCWF8xcGtLeDhkMmJpTkEyVlpxQVE",
+   "category": "fuel",
+   "source": "cwibc.co.id",
+   "dest": "https://haultimes.com/story/us-diesel-prices-ease-as-eia-forecasts-lower-2027-costs-dd4dab82b6/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=dd4dab82b6",
+   "caption": "US Diesel Prices Ease as EIA Forecasts Lower 2027 Costs.\n\nReported by cwibc.co.id. The link has the details and the original article.\n\n#Trucking #Diesel #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-09T17:21:47.474483+00:00",
+   "published": "2026-12-09T17:09:00+00:00",
+   "score": 68,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "US Diesel Prices Ease as EIA Forecasts Lower 2027 Costs | HaulTimes",
+    "og:description": "Reported by cwibc.co.id. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/2d29989cf6.png",
+    "og:url": "https://haultimes.com/story/us-diesel-prices-ease-as-eia-forecasts-lower-2027-costs-dd4dab82b6/"
+   },
+   "reason": "importance 68 (threshold 55), Fuel, local/other outlet",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "bf5513bb4f": {
+   "story_id": "bf5513bb4f",
+   "title": "Wabash adds Reno dealer to expand reach in California and Nevada",
+   "url_key": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN2I1V2t0THI4QUNvVG94aE9IaEMzUnZlZWxJV1h2ZTNfSVEwOEsxS0NpcXVPY01VZklJdTNXc1ptbXZXSy1Jd01kX0Q1NGk5dTNuRUtzRTEyNnhZZEMzM05ZeEhKNWsxZXdqRVBWcE55THhVcnVjeDFTN3VxOUwyY2FqYlBjeXc5SEd3UXpTRnhYemRhQk9HM0VudElEeTRkclFZcGJIb0RONUt1a2otdlZ3",
+   "category": "equip",
+   "source": "Truck News",
+   "dest": "https://haultimes.com/story/wabash-adds-reno-dealer-to-expand-reach-in-california-and-nevada-bf5513bb4f/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=bf5513bb4f",
+   "caption": "Wabash adds Reno dealer to expand reach in California and Nevada.\n\nReported by Truck News. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-09T17:21:47.474483+00:00",
+   "published": "2026-12-09T17:06:20+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Wabash adds Reno dealer to expand reach in California and Nevada | HaulTimes",
+    "og:description": "Reported by Truck News. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/wabash-adds-reno-dealer-to-expand-reach-in-california-and-nevada-bf5513bb4f/"
+   },
+   "reason": "importance 55 (threshold 55), Equipment, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -12260,23 +12316,11 @@
   "bef2c39e8e": "queued|importance 60 (threshold 55), Equipment, trade publication",
   "32ae0e2c68": "queued|importance 68 (threshold 55), Regulations, local/other outlet",
   "2456e53714": "queued|importance 67 (threshold 55), Regulations, trade publication",
-  "61123d5280": "queued|importance 55 (threshold 55), Drivers & Jobs, trade publication"
+  "61123d5280": "queued|importance 55 (threshold 55), Drivers & Jobs, trade publication",
+  "dd4dab82b6": "queued|importance 68 (threshold 55), Fuel, local/other outlet",
+  "bf5513bb4f": "queued|importance 55 (threshold 55), Equipment, trade publication"
  },
  "decisions": [
-  {
-   "at": "2026-11-10T17:11:28.622173+00:00",
-   "story_id": "b743753e5c",
-   "title": "Additional trucks at large US carriers boost Truckload Capacity Index",
-   "action": "queued",
-   "reason": "importance 78 (threshold 65), Rates & Market, trade publication"
-  },
-  {
-   "at": "2026-11-10T17:11:28.622173+00:00",
-   "story_id": "db3b41cb73",
-   "title": "$760K fuel-card fraud scheme tied to impersonated Michigan trucking company",
-   "action": "skipped",
-   "reason": "importance 55 is below this platform's threshold (65)"
-  },
   {
    "at": "2026-11-10T17:31:18.584191+00:00",
    "story_id": "fd5221d945",
@@ -22762,6 +22806,20 @@
    "title": "Flatbed operator settles with EEOC over female hiring practices",
    "action": "queued",
    "reason": "importance 55 (threshold 55), Drivers & Jobs, trade publication"
+  },
+  {
+   "at": "2026-12-09T17:21:47.474483+00:00",
+   "story_id": "dd4dab82b6",
+   "title": "US Diesel Prices Ease as EIA Forecasts Lower 2027 Costs",
+   "action": "queued",
+   "reason": "importance 68 (threshold 55), Fuel, local/other outlet"
+  },
+  {
+   "at": "2026-12-09T17:21:47.474483+00:00",
+   "story_id": "bf5513bb4f",
+   "title": "Wabash adds Reno dealer to expand reach in California and Nevada",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Equipment, trade publication"
   }
  ],
  "visibility": {
