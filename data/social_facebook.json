@@ -9143,7 +9143,7 @@
    "source": "FreightWaves",
    "dest": "https://haultimes.com/story/the-road-to-autonomy-presses-truck-developers-on-driverless-runs-991fd7f586/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=991fd7f586",
    "caption": "The Road to Autonomy presses truck developers on driverless runs.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #TruckDrivers #AutonomousTrucks #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-08T15:41:51.493032+00:00",
    "published": "2026-12-08T15:26:02+00:00",
    "score": 55,
@@ -11619,7 +11619,7 @@
   "745b885559": "skipped|minor item (press_release) or low-quality source",
   "c4bb0df306": "queued|importance 55 (threshold 55), Industry, trade publication",
   "f435a20f62": "queued|importance 55 (threshold 55), Industry, trade publication",
-  "991fd7f586": "queued|importance 55 (threshold 55), Equipment, trade publication",
+  "991fd7f586": "expired|stale before a slot opened (published 12h ago)",
   "db2e53413d": "queued|importance 55 (threshold 55), Equipment, trade publication",
   "9740ce9d19": "skipped|importance 45 is below this platform's threshold (55)",
   "889406222a": "skipped|minor item (news) or low-quality source",
@@ -11665,13 +11665,6 @@
   "0d0fbe815d": "skipped|minor item (news) or low-quality source"
  },
  "decisions": [
-  {
-   "at": "2026-11-09T22:13:54.237315+00:00",
-   "story_id": "fff86dfb1c",
-   "title": "Driver arrested after load payment dispute",
-   "action": "skipped",
-   "reason": "minor item (crime) or low-quality source"
-  },
   {
    "at": "2026-11-09T22:57:44.337288+00:00",
    "story_id": "d21eec4468",
@@ -22164,6 +22157,13 @@
    "title": "Why a new law meant to help truckers with tire chains hasn't worked yet",
    "action": "skipped",
    "reason": "minor item (news) or low-quality source"
+  },
+  {
+   "at": "2026-12-09T03:31:46.209302+00:00",
+   "story_id": "991fd7f586",
+   "title": "The Road to Autonomy presses truck developers on driverless runs",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
   }
  ],
  "visibility": {
