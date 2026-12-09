@@ -10100,6 +10100,34 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "bef2c39e8e": {
+   "story_id": "bef2c39e8e",
+   "title": "Carriers move planners’ tribal knowledge into AI software",
+   "url_key": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZXNkSHhNbV9Gb1hCRG9GaGhIcWF3ckk2SXBnY05JVy1PT0drbngxOGhLLTZDYTNWVGVNeURFVTIyQlhJVkZ2M3BRdTB4bnJXNG1kOEtrTldSanhXTHRtRVlEeDlrdWRXT1ZmMTA5MTVrT2ZBSnBZeDMzQVBvMmxCNDBNSUE1bjBsZVE",
+   "category": "equip",
+   "source": "FreightWaves",
+   "dest": "https://haultimes.com/story/carriers-move-planners-tribal-knowledge-into-ai-software-bef2c39e8e/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=bef2c39e8e",
+   "caption": "Carriers move planners’ tribal knowledge into AI software.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-09T16:21:52.125205+00:00",
+   "published": "2026-12-09T16:09:56+00:00",
+   "score": 60,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Carriers move planners’ tribal knowledge into AI software | HaulTimes",
+    "og:description": "Reported by FreightWaves. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/2ad6018287.png",
+    "og:url": "https://haultimes.com/story/carriers-move-planners-tribal-knowledge-into-ai-software-bef2c39e8e/"
+   },
+   "reason": "importance 60 (threshold 55), Equipment, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -12198,16 +12226,10 @@
   "d6d7807a0f": "skipped|importance 45 is below this platform's threshold (55)",
   "a6d1625799": "skipped|minor item (news) or low-quality source",
   "84f2b3b1a9": "skipped|minor item (incident) or low-quality source",
-  "5d991fcf4e": "queued|importance 62 (threshold 55), Drivers & Jobs, local/other outlet"
+  "5d991fcf4e": "queued|importance 62 (threshold 55), Drivers & Jobs, local/other outlet",
+  "bef2c39e8e": "queued|importance 60 (threshold 55), Equipment, trade publication"
  },
  "decisions": [
-  {
-   "at": "2026-11-10T16:01:25.086893+00:00",
-   "story_id": "c002f2962a",
-   "title": "ASICS warehouse drones quickly find misplaced inventory",
-   "action": "skipped",
-   "reason": "importance 55 is below this platform's threshold (65)"
-  },
   {
    "at": "2026-11-10T16:01:25.086893+00:00",
    "story_id": "8fe1a28a86",
@@ -22700,6 +22722,13 @@
    "title": "Demand for American truck drivers surges amid federal crackdown on sham CDL schools",
    "action": "queued",
    "reason": "importance 62 (threshold 55), Drivers & Jobs, local/other outlet"
+  },
+  {
+   "at": "2026-12-09T16:21:52.125205+00:00",
+   "story_id": "bef2c39e8e",
+   "title": "Carriers move planners’ tribal knowledge into AI software",
+   "action": "queued",
+   "reason": "importance 60 (threshold 55), Equipment, trade publication"
   }
  ],
  "visibility": {

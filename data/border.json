@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:11:06.543506+00:00",
+ "updated": "2026-12-09T16:21:15.498604+00:00",
  "hour_now": 11,
  "have_us": true,
  "have_ca": true,
@@ -10,17 +10,17 @@
    "ports": "Detroit, MI ↔ Windsor, ON",
    "region": "on-mi",
    "south": {
-    "wait": 0,
+    "wait": 15,
     "fast_wait": 0,
-    "lanes": "7",
-    "status": "no delay",
-    "updated": "At 10:00 am EST",
+    "lanes": "5",
+    "status": "delay",
+    "updated": "At 11:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 30,
-    "status": "30 minutes",
-    "updated": "2026-12-09 10:39 EST"
+    "wait": 50,
+    "status": "50 minutes",
+    "updated": "2026-12-09 11:08 EST"
    },
    "usual": {
     "south": [
@@ -35,7 +35,7 @@
      5,
      4,
      2,
-     4,
+     5,
      6,
      7,
      8,
@@ -61,7 +61,7 @@
      2,
      5,
      15,
-     21,
+     22,
      21,
      15,
      7,
@@ -89,7 +89,7 @@
     "fast_wait": 0,
     "lanes": "5",
     "status": "no delay",
-    "updated": "At 10:00 am EST",
+    "updated": "At 11:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -110,7 +110,7 @@
      1,
      4,
      9,
-     17,
+     16,
      19,
      12,
      1,
@@ -136,7 +136,7 @@
      0,
      0,
      0,
-     2,
+     3,
      0,
      4,
      1,
@@ -164,7 +164,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 10:00 am EST",
+    "updated": "At 11:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -235,11 +235,11 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 12,
+    "wait": 15,
     "fast_wait": null,
     "lanes": "4",
     "status": "delay",
-    "updated": "At 10:57 am EST",
+    "updated": "At 11:07 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -260,7 +260,7 @@
      20,
      13,
      9,
-     3,
+     4,
      2,
      7,
      3,
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 10:57 am EST",
+    "updated": "At 11:07 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -436,7 +436,7 @@
      0,
      0,
      2,
-     10,
+     9,
      0,
      0,
      0,
@@ -764,7 +764,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 10:00 am EST",
+    "updated": "At 11:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -914,7 +914,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 10:00 am EST",
+    "updated": "At 11:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -935,7 +935,7 @@
      0,
      0,
      0,
-     1,
+     0,
      0,
      2,
      1,
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "11:04:43",
+    "updated": "11:14:44",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1060,11 +1060,11 @@
    "ports": "Pembina, ND ↔ Emerson, MB",
    "region": "pra",
    "south": {
-    "wait": 18,
+    "wait": 0,
     "fast_wait": null,
-    "lanes": "1",
-    "status": "delay",
-    "updated": "At 8:00 am CST",
+    "lanes": "2",
+    "status": "no delay",
+    "updated": "At 10:00 am CST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1085,7 +1085,7 @@
      9,
      12,
      8,
-     4,
+     3,
      2,
      2,
      2,
@@ -1457,8 +1457,8 @@
    },
    {
     "name": "Detroit Gordie Howe International Bridge",
-    "wait": 0,
-    "status": "no delay"
+    "wait": 15,
+    "status": "delay"
    },
    {
     "name": "Detroit Windsor Tunnel",
@@ -1472,8 +1472,8 @@
    },
    {
     "name": "Lynden",
-    "wait": null,
-    "status": "Update Pending"
+    "wait": 0,
+    "status": "no delay"
    },
    {
     "name": "Madawaska",
