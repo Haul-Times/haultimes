@@ -9613,19 +9613,21 @@
    "source": "HaulTimes",
    "dest": "https://haultimes.com/s/border-peace-south-2026120822/?utm_source=facebook&utm_medium=organic_social&utm_campaign=border",
    "caption": "Long truck wait at the Peace Bridge (Buffalo, NY - Fort Erie, ON): about 2 hr 4 min for commercial vehicles entering the US, per CBP, against a usual 17 min at this hour.\n\nLive waits at every crossing on HaulTimes.\n\n#CrossBorder #Trucking #CanadianTrucking #BorderWaitTimes #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-09T03:41:39.859698+00:00",
    "published": "2026-12-09T03:41:39.859698+00:00",
    "score": 85,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122117930721544428",
+   "posted_at": "2026-12-09T05:01:34.332567+00:00",
    "next_attempt_at": null,
    "preview": {},
    "house": "border",
    "reason": "HaulTimes update: border",
-   "breaking": "unusual border delay"
+   "breaking": "unusual border delay",
+   "last_attempt_at": "2026-12-09T05:01:34.332567+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122117930721544428"
   },
   "1babb6fc03": {
    "story_id": "1babb6fc03",
@@ -9635,7 +9637,7 @@
    "source": "Ontario Trucking Association",
    "dest": "https://haultimes.com/story/cbsa-update-s-reporting-of-goods-proceeds-of-crime-and-terrorist-finan-1babb6fc03/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=1babb6fc03",
    "caption": "CBSA Update’s Reporting of Goods, Proceeds of Crime and Terrorist Financing Act.\n\nReported by Ontario Trucking Association. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #CrossBorder #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-09T04:11:32.893517+00:00",
    "published": "2026-12-08T16:54:37+00:00",
    "score": 73,
@@ -10414,6 +10416,10 @@
   {
    "at": "2026-12-08T16:01:37.273910+00:00",
    "msg": "credentials OK: connected to HaulTimes"
+  },
+  {
+   "at": "2026-12-09T05:01:34.332567+00:00",
+   "msg": "posted border-peace-south-2026120822"
   }
  ],
  "decided": {
@@ -11686,24 +11692,10 @@
   "9e8355cccc": "skipped|minor item (incident) or low-quality source",
   "d3c5b17ab2": "skipped|importance 45 is below this platform's threshold (55)",
   "0d0fbe815d": "skipped|minor item (news) or low-quality source",
-  "border-peace-south-2026120822": "queued|HaulTimes update",
-  "1babb6fc03": "queued|importance 73 (threshold 55), Cross-Border, trade publication"
+  "border-peace-south-2026120822": "posted|unusual border delay; waited 79 min in queue",
+  "1babb6fc03": "expired|stale before a slot opened (published 12h ago)"
  },
  "decisions": [
-  {
-   "at": "2026-11-09T23:38:20.874108+00:00",
-   "story_id": "f24df3ce85",
-   "title": "Diesel drivers handed £40 fuel boost after October change",
-   "action": "skipped",
-   "reason": "importance 45 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-10T00:04:12.731857+00:00",
-   "story_id": "0aa4a2dd3e",
-   "title": "Forward Air pauses sale of intermodal unit",
-   "action": "skipped",
-   "reason": "importance 55 is below this platform's threshold (65)"
-  },
   {
    "at": "2026-11-10T01:34:04.361731+00:00",
    "story_id": "b80fc7fa5e",
@@ -22189,6 +22181,20 @@
    "title": "FMCSA data woes cloud picture of US trucking capacity",
    "action": "expired",
    "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-09T05:01:34.332567+00:00",
+   "story_id": "1babb6fc03",
+   "title": "CBSA Update’s Reporting of Goods, Proceeds of Crime and Terrorist Financing Act",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-09T05:01:34.332567+00:00",
+   "story_id": "border-peace-south-2026120822",
+   "title": "Long truck wait at the Peace Bridge (Buffalo, NY - Fort Erie, ON): about 2 hr 4 min for co",
+   "action": "posted",
+   "reason": "unusual border delay; waited 79 min in queue"
   }
  ],
  "visibility": {
