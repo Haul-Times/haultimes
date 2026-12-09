@@ -1,5 +1,36 @@
 [
  {
+  "id": "2456e53714",
+  "slug": "fmcsa-proposes-stricter-freight-broker-recordkeeping-rules-to-combat-f-2456e53714",
+  "title": "FMCSA proposes stricter freight broker recordkeeping rules to combat fraud",
+  "orig_title": "FMCSA proposes stricter freight broker recordkeeping rules to combat fraud",
+  "summary": "",
+  "why": "",
+  "category": "regs",
+  "region": "",
+  "importance": 67,
+  "source": "Truck News",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaDVqNm01dTVabm9naFlrR1RRVHp4UDg3Mm04MUFMZWFSMk5aWHJubjBVLWwtS2l0MFhyRm1IcVdybjhJZ0N6VnZWRHV3Z0x0OTFyQ1h1di1ldGJQYkxjYi1sVUdDSGNXc0syWmZ5bWphWXVtb0xHWVF6bkhTNTVmTFJhSTZINHR5RkkweXJ5MVBkMjV0aUt4ZkFfeF9qaWN6SUxpSTRSVVRjUUtuV09OWVpUWHZzSU5PLXgyMzNBaDlhY1ZWcHc?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaDVqNm01dTVabm9naFlrR1RRVHp4UDg3Mm04MUFMZWFSMk5aWHJubjBVLWwtS2l0MFhyRm1IcVdybjhJZ0N6VnZWRHV3Z0x0OTFyQ1h1di1ldGJQYkxjYi1sVUdDSGNXc0syWmZ5bWphWXVtb0xHWVF6bkhTNTVmTFJhSTZINHR5RkkweXJ5MVBkMjV0aUt4ZkFfeF9qaWN6SUxpSTRSVVRjUUtuV09OWVpUWHZzSU5PLXgyMzNBaDlhY1ZWcHc",
+  "snippet": "FMCSA proposes stricter freight broker recordkeeping rules to combat fraud Truck News",
+  "published": "2026-12-09T16:42:07+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-09T16:51:06.075659+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "ok",
+  "reasons": [],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": false,
+  "sum_tries": 1,
+  "source_note": "publisher refused (403)",
+  "sum_done": true,
+  "sum_status": "no source text (publisher refused (403))"
+ },
+ {
   "id": "699ef1e3bc",
   "slug": "here-s-why-every-school-bus-has-to-stop-at-railroad-crossings-and-why-699ef1e3bc",
   "title": "Here's Why Every School Bus Has To Stop At Railroad Crossings, And Why The U.S. Feds Want To Get Rid Of The Rule",
@@ -272,11 +303,14 @@
   "ai": false,
   "lang": "en",
   "source_type": "reporting",
-  "status": "ok",
-  "reasons": [],
+  "status": "duplicate",
+  "reasons": [
+   "same story as: FMCSA proposes stricter freight broker recordkeeping rules to combat fraud"
+  ],
   "labels": [],
   "kind": "news",
-  "sum_pending": false
+  "sum_pending": false,
+  "dup_of": "2456e53714"
  },
  {
   "id": "b6c9363388",
@@ -25679,35 +25713,6 @@
   "sum_pending": false
  },
  {
-  "id": "1c55ca5dd6",
-  "slug": "british-spy-chief-urges-world-to-prepare-for-ai-s-catastrophic-risks-a-1c55ca5dd6",
-  "title": "British spy chief urges world to prepare for AI’s ‘catastrophic risks’ and cyber disruption ahead",
-  "orig_title": "British spy chief urges world to prepare for AI’s ‘catastrophic risks’ and cyber disruption ahead",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "The Globe and Mail",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRHlGSDV4WlJya3QyZTFtbEZmN196U1o4VnBkdUlZUF92bHA4cllwR2FyUUQzWVF5RGRLeDhPRGRDLXhJTUtkXy1fWDNYNjAyWW9qbDJtRXFJbVlCOWNCOVRDWUpDTXhhSkZoWGpOSXVXalN3OXlsNUFmOGtQZ0VXSWNZbEs5bi1peENQVnNRbjh0WFU?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRHlGSDV4WlJya3QyZTFtbEZmN196U1o4VnBkdUlZUF92bHA4cllwR2FyUUQzWVF5RGRLeDhPRGRDLXhJTUtkXy1fWDNYNjAyWW9qbDJtRXFJbVlCOWNCOVRDWUpDTXhhSkZoWGpOSXVXalN3OXlsNUFmOGtQZ0VXSWNZbEs5bi1peENQVnNRbjh0WFU",
-  "snippet": "British spy chief urges world to prepare for AI’s ‘catastrophic risks’ and cyber disruption ahead The Globe and Mail",
-  "published": "2026-12-05T16:28:38+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-05T16:41:08.691288+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "story about another country"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
- },
- {
   "id": "8ca48e8e55",
   "slug": "woman-sues-over-fatal-u-s-71-crash-alleging-truck-driver-was-watching-8ca48e8e55",
   "title": "Woman sues over fatal U.S. 71 crash, alleging truck driver was watching YouTube",
@@ -26886,35 +26891,6 @@
   "source_note": "ok · 394 words"
  },
  {
-  "id": "5f1061a0d3",
-  "slug": "militants-take-hostages-at-barrick-mining-project-in-pakistan-5f1061a0d3",
-  "title": "Militants take hostages at Barrick mining project in Pakistan",
-  "orig_title": "Militants take hostages at Barrick mining project in Pakistan",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "The Globe and Mail",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaU9FTnVVSWUwTjJXcC00bnk1My1zb2dPNXQ5R0lBUjlXOTcxWUQ1eU4xdGEwckR2Y3M0YVU1eDFZVEdPeXFNVVItQnBvcmVHRE9UTFNxRlNQZmxDc00zXzZkNjRDb0YtaW04UmVrS0x1YWpZQTl0Y29OLWdRcmhnRmZZQU1IamFTVDI5NC1SU3VHT1g0Z1RQc0IyOGw2cHhrQlAxMlhyWkxWbENM?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaU9FTnVVSWUwTjJXcC00bnk1My1zb2dPNXQ5R0lBUjlXOTcxWUQ1eU4xdGEwckR2Y3M0YVU1eDFZVEdPeXFNVVItQnBvcmVHRE9UTFNxRlNQZmxDc00zXzZkNjRDb0YtaW04UmVrS0x1YWpZQTl0Y29OLWdRcmhnRmZZQU1IamFTVDI5NC1SU3VHT1g0Z1RQc0IyOGw2cHhrQlAxMlhyWkxWbENM",
-  "snippet": "Militants take hostages at Barrick mining project in Pakistan The Globe and Mail",
-  "published": "2026-12-04T22:27:25+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-05T16:41:08.691288+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "story about another country"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
- },
- {
   "id": "f64d5ad706",
   "slug": "troy-aikman-s-on-screen-divorce-from-joe-buck-leaves-the-kids-out-in-t-f64d5ad706",
   "title": "Troy Aikman’s on-screen divorce from Joe Buck leaves the kids out in the cold",
@@ -27003,35 +26979,6 @@
   "source_note": "excerpt only · 24 words",
   "sum_done": true,
   "sum_status": "excerpt too short to summarize"
- },
- {
-  "id": "eda045bae9",
-  "slug": "opinion-the-decline-of-the-western-pension-system-eda045bae9",
-  "title": "Opinion: The decline of the Western pension system",
-  "orig_title": "Opinion: The decline of the Western pension system",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "The Globe and Mail",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcldSMHMxTnl2YmNKSl9qeFVhaTNqU1JsLThyYXdXNVdjSHFJOHBvWWY2eFlORlN2MldhaXZVdXF3YnlVMFZBX21JNjFKY2pMWHVMemFpSEdiTG90SlNPRE9RaWtFM09vM3ZSVERyTno2cFRBSWZoWk4zN19ZaFJpdk5NTzRhX3Y1NVhXRVQ1c3BaLXZVR19xRkRPSEtkWWhta3BvWA?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcldSMHMxTnl2YmNKSl9qeFVhaTNqU1JsLThyYXdXNVdjSHFJOHBvWWY2eFlORlN2MldhaXZVdXF3YnlVMFZBX21JNjFKY2pMWHVMemFpSEdiTG90SlNPRE9RaWtFM09vM3ZSVERyTno2cFRBSWZoWk4zN19ZaFJpdk5NTzRhX3Y1NVhXRVQ1c3BaLXZVR19xRkRPSEtkWWhta3BvWA",
-  "snippet": "Opinion: The decline of the Western pension system The Globe and Mail",
-  "published": "2026-12-04T21:20:21+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-05T16:41:08.691288+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
  },
  {
   "id": "50754ebe90",
