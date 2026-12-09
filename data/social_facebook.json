@@ -9615,14 +9615,14 @@
    "source": "Journal of Commerce",
    "dest": "https://haultimes.com/story/heavier-truckload-freight-pushing-up-tonnage-at-us-ltl-carriers-dd0562103e/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=dd0562103e",
    "caption": "Heavier truckload freight pushing up tonnage at US LTL carriers.\n\nReported by Journal of Commerce. The link has the details and the original article.\n\n#Trucking #FreightMarket #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-08T20:41:36.676494+00:00",
    "published": "2026-12-08T20:27:00+00:00",
    "score": 60,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122117962599544428",
+   "posted_at": "2026-12-09T08:21:35.872625+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "Heavier truckload freight pushing up tonnage at US LTL carriers | HaulTimes",
@@ -9633,7 +9633,9 @@
    "reason": "importance 60 (threshold 55), Industry, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-09T08:21:35.872625+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122117962599544428"
   },
   "border-peace-south-2026120822": {
    "story_id": "border-peace-south-2026120822",
@@ -10470,6 +10472,10 @@
   {
    "at": "2026-12-09T07:31:32.700075+00:00",
    "msg": "posted d2fccb83ea"
+  },
+  {
+   "at": "2026-12-09T08:21:35.872625+00:00",
+   "msg": "posted dd0562103e"
   }
  ],
  "decided": {
@@ -11731,7 +11737,7 @@
   "fe8c62f087": "skipped|minor item (announcement) or low-quality source",
   "415c0f8f4a": "posted|importance 67 (threshold 55), Regulations, trade publication; waited 570 min in queue",
   "fac396237d": "skipped|minor item (announcement) or low-quality source",
-  "dd0562103e": "queued|importance 60 (threshold 55), Industry, trade publication",
+  "dd0562103e": "posted|importance 60 (threshold 55), Industry, trade publication; waited 699 min in queue",
   "7435450fcf": "skipped|minor item (announcement) or low-quality source",
   "9cacbe576b": "skipped|importance 50 is below this platform's threshold (55)",
   "e3ac86cc76": "skipped|importance 50 is below this platform's threshold (55)",
@@ -11747,13 +11753,6 @@
   "a5f1ddba75": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
-  {
-   "at": "2026-11-10T05:41:12.985883+00:00",
-   "story_id": "598d07d769",
-   "title": "FMCSA wants drivers to expose the bad in trucking",
-   "action": "posted",
-   "reason": "importance 67 (threshold 65), Regulations, trade publication; waited 611 min in queue"
-  },
   {
    "at": "2026-11-10T05:51:16.506545+00:00",
    "story_id": "4cecda89cb",
@@ -22246,6 +22245,13 @@
    "title": "Truck driver charged after 31 undocumented migrants found in commercial vehicle",
    "action": "expired",
    "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-09T08:21:35.872625+00:00",
+   "story_id": "dd0562103e",
+   "title": "Heavier truckload freight pushing up tonnage at US LTL carriers",
+   "action": "posted",
+   "reason": "importance 60 (threshold 55), Industry, trade publication; waited 699 min in queue"
   }
  ],
  "visibility": {
