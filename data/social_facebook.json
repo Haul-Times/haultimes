@@ -10264,6 +10264,34 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "4d8a914228": {
+   "story_id": "4d8a914228",
+   "title": "US regulators expand broker transparency proposal to include load boards",
+   "url_key": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbzh0ak9DcTRET2JleGU4Z0NTUFNxS2Q3V2l2Rm9DXzV5SzBxR0RkcmhPalNXUld2Tk1WMGJXdXQwa3NNVFNSLXJ3RjBIbFROMDBmckkyVk5EX0hkTldQbHJJdjZ3RmlsNkZWalhQRjlWdEpxd1dwamdVazE3UTh3OFdhV1RMb2RGN3N5MGxmMTRfcXBSSXZvWXdrQm1jRXBqS0p0RW5NYTZHOHdi",
+   "category": "regs",
+   "source": "Journal of Commerce",
+   "dest": "https://haultimes.com/story/us-regulators-expand-broker-transparency-proposal-to-include-load-boar-4d8a914228/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=4d8a914228",
+   "caption": "US regulators expand broker transparency proposal to include load boards.\n\nReported by Journal of Commerce. The link has the details and the original article.\n\n#Trucking #FreightBrokers #FreightRates #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-09T21:11:33.140193+00:00",
+   "published": "2026-12-09T20:57:00+00:00",
+   "score": 66,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "US regulators expand broker transparency proposal to include load boards | HaulTimes",
+    "og:description": "Reported by Journal of Commerce. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/a034e61ef2.png",
+    "og:url": "https://haultimes.com/story/us-regulators-expand-broker-transparency-proposal-to-include-load-boar-4d8a914228/"
+   },
+   "reason": "importance 66 (threshold 55), Regulations, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -12384,23 +12412,11 @@
   "8cebaff9e3": "skipped|importance 51 is below this platform's threshold (55)",
   "5427676be4": "skipped|minor item (feature) or low-quality source",
   "84c7ca96f0": "skipped|minor item (incident) or low-quality source",
-  "6d7cc746e2": "skipped|minor item (news) or low-quality source"
+  "6d7cc746e2": "skipped|minor item (news) or low-quality source",
+  "4d8a914228": "queued|importance 66 (threshold 55), Regulations, trade publication",
+  "a3deee7a12": "skipped|minor item (announcement) or low-quality source"
  },
  "decisions": [
-  {
-   "at": "2026-11-10T20:21:23.363900+00:00",
-   "story_id": "f788ed9e88",
-   "title": "Warehouse Congestion Calls for Clearer Logistics Contracts",
-   "action": "skipped",
-   "reason": "importance 45 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-10T20:31:24.731615+00:00",
-   "story_id": "0eda08e248",
-   "title": "DEX Heavy Duty Parts earns landfill-free certification at two US facilities",
-   "action": "skipped",
-   "reason": "importance 60 is below this platform's threshold (65)"
-  },
   {
    "at": "2026-11-10T20:51:29.824767+00:00",
    "story_id": "ab5dbdd692",
@@ -22886,6 +22902,20 @@
    "title": "Where Do South Carolina Truckers Eat? 6 Truck Stop Diners Serving Breakfast Around The Clock",
    "action": "skipped",
    "reason": "minor item (news) or low-quality source"
+  },
+  {
+   "at": "2026-12-09T21:11:33.140193+00:00",
+   "story_id": "4d8a914228",
+   "title": "US regulators expand broker transparency proposal to include load boards",
+   "action": "queued",
+   "reason": "importance 66 (threshold 55), Regulations, trade publication"
+  },
+  {
+   "at": "2026-12-09T21:11:33.140193+00:00",
+   "story_id": "a3deee7a12",
+   "title": "Fullbay Launches Fullbay Grow, a Fleet Prospecting Tool for Repair Shops",
+   "action": "skipped",
+   "reason": "minor item (announcement) or low-quality source"
   }
  ],
  "visibility": {
