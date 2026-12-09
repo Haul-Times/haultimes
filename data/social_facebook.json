@@ -10274,6 +10274,34 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "8f97052691": {
+   "story_id": "8f97052691",
+   "title": "Surprise surcharges hit 77% of small international shippers, Ship4wd finds",
+   "url_key": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc2RLZ3VVcTlXQVFfalpqZ24xMnd3bHltQWtFb0lGMzFwRGNEZzhYUldRMnE3cVd2OGhra0pZR1VkQnl2aGd3VVdPanZBbThqbl9PTVdxdndwWE1QeTBaZ1l6Y2ZUcXBOUUlTM2pQeVUzSTFUNE1UdmUxbjFkR1ZKZGQwMA",
+   "category": "other",
+   "source": "FreightWaves",
+   "dest": "https://haultimes.com/story/surprise-surcharges-hit-77-of-small-international-shippers-ship4wd-fin-8f97052691/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=8f97052691",
+   "caption": "Surprise surcharges hit 77% of small international shippers, Ship4wd finds.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-09T22:51:40.309871+00:00",
+   "published": "2026-12-09T22:37:27+00:00",
+   "score": 61,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Surprise surcharges hit 77% of small international shippers, Ship4wd finds | HaulTimes",
+    "og:description": "Reported by FreightWaves. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/3924e62ca4.png",
+    "og:url": "https://haultimes.com/story/surprise-surcharges-hit-77-of-small-international-shippers-ship4wd-fin-8f97052691/"
+   },
+   "reason": "importance 61 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -12400,16 +12428,10 @@
   "22ccb24a16": "queued|importance 55 (threshold 55), Industry, trade publication",
   "6e99ffac60": "skipped|minor item (announcement) or low-quality source",
   "6993b62c4b": "queued|importance 55 (threshold 55), Industry, trade publication",
-  "0a08e13c61": "skipped|minor item (news) or low-quality source"
+  "0a08e13c61": "skipped|minor item (news) or low-quality source",
+  "8f97052691": "queued|importance 61 (threshold 55), Industry, trade publication"
  },
  "decisions": [
-  {
-   "at": "2026-11-10T21:11:15.094999+00:00",
-   "story_id": "fcbb818ef0",
-   "title": "Inside Kuebix AI: A Shipper TMS Rebuilt Around Executable AI",
-   "action": "skipped",
-   "reason": "importance 55 is below this platform's threshold (65)"
-  },
   {
    "at": "2026-11-10T21:11:15.094999+00:00",
    "story_id": "ab5dbdd692",
@@ -22902,6 +22924,13 @@
    "title": "Florida could impose a new restriction on truck drivers: What would change on the highways?",
    "action": "skipped",
    "reason": "minor item (news) or low-quality source"
+  },
+  {
+   "at": "2026-12-09T22:51:40.309871+00:00",
+   "story_id": "8f97052691",
+   "title": "Surprise surcharges hit 77% of small international shippers, Ship4wd finds",
+   "action": "queued",
+   "reason": "importance 61 (threshold 55), Industry, trade publication"
   }
  ],
  "visibility": {
