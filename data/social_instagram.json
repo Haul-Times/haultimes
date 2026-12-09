@@ -1,5 +1,14 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "key": "s-bcdaf6140b",
+   "kind": "photo",
+   "media": "ig/s-bcdaf6140b.jpg",
+   "caption": "You Can’t Ban a Diesel Shortage.\n\nReported by The Daily Economy. Full story on haultimes.com (link in bio).\n\n#Trucking #Diesel #TruckingNews #HaulTimes",
+   "story_id": "bcdaf6140b",
+   "queued_at": "2026-12-09T13:01:39.422941+00:00"
+  }
+ ],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -239,10 +248,6 @@
  "host": "https://graph.facebook.com/v25.0",
  "account": "haultimesnews",
  "log": [
-  {
-   "at": "2026-12-04T19:51:46.892677+00:00",
-   "msg": "queued s-9f7187ac26 (posts once the picture is live)"
-  },
   {
    "at": "2026-12-04T20:01:33.563645+00:00",
    "msg": "posted s-9f7187ac26"
@@ -558,6 +563,10 @@
   {
    "at": "2026-12-09T12:11:44.641666+00:00",
    "msg": "posted reel-2026-12-09"
+  },
+  {
+   "at": "2026-12-09T13:01:39.422941+00:00",
+   "msg": "queued s-bcdaf6140b (posts once the picture is live)"
   }
  ],
  "last_posted_at": "2026-12-09T11:21:50.819252+00:00"
