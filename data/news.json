@@ -6782,12 +6782,12 @@
   "source_type": "reporting",
   "status": "duplicate",
   "reasons": [
-   "same story as: Federal CDL Crackdown Results in Nearly 5,200 Driver Arrests Since September"
+   "same story as: Trump admin sidelines more than 35K truckers over English-speaking requirement, reports 5,"
   ],
   "labels": [],
   "kind": "crime",
   "sum_pending": false,
-  "dup_of": "f3fe0ea8ad"
+  "dup_of": "4e2823346b"
  },
  {
   "id": "b1917f72a0",
@@ -12347,11 +12347,14 @@
   "ai": false,
   "lang": "en",
   "source_type": "reporting",
-  "status": "ok",
-  "reasons": [],
+  "status": "duplicate",
+  "reasons": [
+   "same story as: U.S. sidelines 35,000 drivers, cancels 31,000 commercial licenses in trucking crackdown"
+  ],
   "labels": [],
   "kind": "news",
-  "sum_pending": false
+  "sum_pending": false,
+  "dup_of": "4e2823346b"
  },
  {
   "id": "08c65395ef",
@@ -14371,8 +14374,10 @@
   "ai": false,
   "lang": "en",
   "source_type": "reporting",
-  "status": "ok",
-  "reasons": [],
+  "status": "duplicate",
+  "reasons": [
+   "same story as: Trump admin sidelines more than 35K truckers over English-speaking requirement, reports 5,"
+  ],
   "labels": [],
   "kind": "news",
   "sum_pending": false,
@@ -14380,7 +14385,8 @@
   "pub_url": "https://wwd.com/sourcing-journal/logistics/federal-trucking-crackdown-cdl-5188-illegal-driver-arrests-cargo-theft-1239483784/",
   "source_note": "paywalled: excerpt only · 20 words",
   "sum_done": true,
-  "sum_status": "excerpt too short to summarize"
+  "sum_status": "excerpt too short to summarize",
+  "dup_of": "4e2823346b"
  },
  {
   "id": "eac76a1f8e",
@@ -17269,7 +17275,7 @@
   "labels": [],
   "kind": "news",
   "sum_pending": false,
-  "dup_of": "a5e756b0da"
+  "dup_of": "4e2823346b"
  },
  {
   "id": "e3cd01f78f",
@@ -19764,12 +19770,12 @@
   "source_type": "reporting",
   "status": "duplicate",
   "reasons": [
-   "same story as: US Bars 35k Truck Drivers from Operating in US Over English Test Failure, Arrests 5k"
+   "same story as: U.S. sidelines 35,000 drivers, cancels 31,000 commercial licenses in trucking crackdown"
   ],
   "labels": [],
   "kind": "news",
   "sum_pending": false,
-  "dup_of": "4e38132a1b"
+  "dup_of": "4e2823346b"
  },
  {
   "id": "d871872048",
@@ -21036,12 +21042,12 @@
   "source_type": "reporting",
   "status": "duplicate",
   "reasons": [
-   "same story as: US Bars 35k Truck Drivers from Operating in US Over English Test Failure, Arrests 5k"
+   "same story as: Trump pumps brakes on 35,000 truckers who failed English checks in sweeping crackdown"
   ],
   "labels": [],
   "kind": "news",
   "sum_pending": false,
-  "dup_of": "4e38132a1b"
+  "dup_of": "4e2823346b"
  },
  {
   "id": "966896fe12",
@@ -22864,7 +22870,7 @@
   "source_type": "reporting",
   "status": "duplicate",
   "reasons": [
-   "same story as: Trump administration pulls thousands of illegal migrant truck drivers from the road"
+   "same story as: U.S. sidelines 35,000 drivers, cancels 31,000 commercial licenses in trucking crackdown"
   ],
   "labels": [],
   "kind": "news",
@@ -22887,7 +22893,7 @@
   "sum_v4": true,
   "ai_category": "drivers",
   "sum_v3": true,
-  "dup_of": "a5e756b0da"
+  "dup_of": "4e2823346b"
  },
  {
   "id": "1978355745",
@@ -32802,35 +32808,6 @@
   "published": "2026-12-02T18:11:17+00:00",
   "date_known": true,
   "first_seen": "2026-12-05T09:31:03.813557+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
- },
- {
-  "id": "c99e065e96",
-  "slug": "more-than-40-displaced-after-fire-at-port-elgin-motel-emergency-declar-c99e065e96",
-  "title": "More than 40 displaced after fire at Port Elgin motel, emergency declared",
-  "orig_title": "More than 40 displaced after fire at Port Elgin motel, emergency declared",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "CTV News",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZHhRSnVuWVNPWjVBX2ZXRWg3SGJwMUVULURfNXhTRkNlSHROdl9FOVBlUTZ5WXAycFRZcVFCZ0RVX0ROVDV0RGIzYW9GTi1faDZyZHlVblVsbTFnMGk3WUxLdTk4SVEzTW5WNVZsYm56WWNySHFDTENzQkhaeV9yUENGR3FkNEphQ1BFdFRlNU05U1BkbkszS3lhVE1ldmwxOWVzQVBzYXhNaGNqZ1FHSg?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZHhRSnVuWVNPWjVBX2ZXRWg3SGJwMUVULURfNXhTRkNlSHROdl9FOVBlUTZ5WXAycFRZcVFCZ0RVX0ROVDV0RGIzYW9GTi1faDZyZHlVblVsbTFnMGk3WUxLdTk4SVEzTW5WNVZsYm56WWNySHFDTENzQkhaeV9yUENGR3FkNEphQ1BFdFRlNU05U1BkbkszS3lhVE1ldmwxOWVzQVBzYXhNaGNqZ1FHSg",
-  "snippet": "More than 40 displaced after fire at Port Elgin motel, emergency declared CTV News",
-  "published": "2026-12-02T18:02:49+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-05T06:51:06.140498+00:00",
   "image": "",
   "ai": false,
   "lang": "en",
