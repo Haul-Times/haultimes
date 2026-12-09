@@ -9686,14 +9686,14 @@
    "source": "Federal Register (FMCSA)",
    "dest": "https://haultimes.com/story/agency-information-collection-activities-renewal-of-an-approved-inform-bcfb1fbe34/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=bcfb1fbe34",
    "caption": "Agency Information Collection Activities; Renewal of an Approved Information Collection: Financial Responsibility for Motor Carriers of Passengers and Motor Carriers of Property.\n\nThe Federal Motor Carrier Safety Administration plans to renew an information collection on financial responsibility for motor carriers of passengers and property, and will submit it to the Office of Management and Budget for review.\n\nReported by Federal Register (FMCSA). The link has the details and the original article.\n\n#Trucking #FMCSA #TruckSafety #TruckingInsurance #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-09T09:31:56.585763+00:00",
    "published": "2026-12-09T05:00:00+00:00",
    "score": 60,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122117981757544428",
+   "posted_at": "2026-12-09T09:51:41.854488+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "Agency Information Collection Activities; Renewal of an Approved Information Collection: Financial Responsibility for Motor Carriers of Passengers and Motor Carriers of Property | HaulTimes",
@@ -9704,7 +9704,9 @@
    "reason": "importance 60 (threshold 55), Industry, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-09T09:51:41.854488+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122117981757544428"
   }
  },
  "paused": null,
@@ -10485,6 +10487,10 @@
   {
    "at": "2026-12-09T08:21:35.872625+00:00",
    "msg": "posted dd0562103e"
+  },
+  {
+   "at": "2026-12-09T09:51:41.854488+00:00",
+   "msg": "posted bcfb1fbe34"
   }
  ],
  "decided": {
@@ -11760,17 +11766,10 @@
   "border-peace-south-2026120822": "posted|unusual border delay; waited 79 min in queue",
   "1babb6fc03": "expired|stale before a slot opened (published 12h ago)",
   "a5f1ddba75": "skipped|importance 45 is below this platform's threshold (55)",
-  "bcfb1fbe34": "queued|importance 60 (threshold 55), Industry, trade publication",
+  "bcfb1fbe34": "posted|importance 60 (threshold 55), Industry, trade publication; waited 19 min in queue",
   "d1981247ff": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
-  {
-   "at": "2026-11-10T09:31:14.372833+00:00",
-   "story_id": "e462d0d40e",
-   "title": "NAFTA & USMCA Trucking Regulations",
-   "action": "skipped",
-   "reason": "importance 57 is below this platform's threshold (65)"
-  },
   {
    "at": "2026-11-10T12:11:21.611657+00:00",
    "story_id": "de46b78765",
@@ -22263,6 +22262,13 @@
    "title": "Families of truck drivers, abducted in Bandarban, taken to Ctg",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-09T09:51:41.854488+00:00",
+   "story_id": "bcfb1fbe34",
+   "title": "Agency Information Collection Activities; Renewal of an Approved Information Collection: Financial Responsibility for Motor Carriers of Pass",
+   "action": "posted",
+   "reason": "importance 60 (threshold 55), Industry, trade publication; waited 19 min in queue"
   }
  ],
  "visibility": {
