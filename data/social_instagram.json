@@ -1,14 +1,5 @@
 {
- "pending": [
-  {
-   "key": "s-dd4dab82b6",
-   "kind": "photo",
-   "media": "ig/s-dd4dab82b6.jpg",
-   "caption": "US Diesel Prices Ease as EIA Forecasts Lower 2027 Costs.\n\nReported by cwibc.co.id. Full story on haultimes.com (link in bio).\n\n#Trucking #Diesel #TruckingNews #HaulTimes",
-   "story_id": "dd4dab82b6",
-   "queued_at": "2026-12-09T18:21:32.378356+00:00"
-  }
- ],
+ "pending": [],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -261,15 +252,17 @@
    "posted_at": "2026-12-09T16:51:31.944919+00:00",
    "media_id": "17882249742634102",
    "media": "ig/s-32ae0e2c68.jpg"
+  },
+  "s-dd4dab82b6": {
+   "kind": "photo",
+   "posted_at": "2026-12-09T18:31:35.504371+00:00",
+   "media_id": "18130907411296246",
+   "media": "ig/s-dd4dab82b6.jpg"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
  "account": "haultimesnews",
  "log": [
-  {
-   "at": "2026-12-05T01:41:34.986254+00:00",
-   "msg": "posted s-862072da58"
-  },
   {
    "at": "2026-12-05T04:31:57.795300+00:00",
    "msg": "queued s-d39b1be02e (posts once the picture is live)"
@@ -585,7 +578,11 @@
   {
    "at": "2026-12-09T18:21:32.378356+00:00",
    "msg": "queued s-dd4dab82b6 (posts once the picture is live)"
+  },
+  {
+   "at": "2026-12-09T18:31:35.504371+00:00",
+   "msg": "posted s-dd4dab82b6"
   }
  ],
- "last_posted_at": "2026-12-09T16:51:31.944919+00:00"
+ "last_posted_at": "2026-12-09T18:31:35.504371+00:00"
 }
