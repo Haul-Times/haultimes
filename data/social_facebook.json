@@ -9626,6 +9626,34 @@
    "house": "border",
    "reason": "HaulTimes update: border",
    "breaking": "unusual border delay"
+  },
+  "1babb6fc03": {
+   "story_id": "1babb6fc03",
+   "title": "CBSA Update’s Reporting of Goods, Proceeds of Crime and Terrorist Financing Act",
+   "url_key": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS3FBWFlPeG0wMEU0dFc4ZkVUblFWV1ZvNjJkd18xLU0tT2hTbnpDTDljMld0MnFIWkVubnhmNWs1Mk5BN3k3SzlUWDhJODFwUDdxdWdVNjFuQ21TZ3MxdGRCOW8tajFuaHF4YnlrcVB2cUlHZHBxRW5MRDR4RERZNFhJRE1EUm01bjhqMi14amE5Mnltd29VRnZMSl95NFE",
+   "category": "border",
+   "source": "Ontario Trucking Association",
+   "dest": "https://haultimes.com/story/cbsa-update-s-reporting-of-goods-proceeds-of-crime-and-terrorist-finan-1babb6fc03/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=1babb6fc03",
+   "caption": "CBSA Update’s Reporting of Goods, Proceeds of Crime and Terrorist Financing Act.\n\nReported by Ontario Trucking Association. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #CrossBorder #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-09T04:11:32.893517+00:00",
+   "published": "2026-12-08T16:54:37+00:00",
+   "score": 73,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "CBSA Update’s Reporting of Goods, Proceeds of Crime and Terrorist Financing Act | HaulTimes",
+    "og:description": "Reported by Ontario Trucking Association. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/db52229ec3.png",
+    "og:url": "https://haultimes.com/story/cbsa-update-s-reporting-of-goods-proceeds-of-crime-and-terrorist-finan-1babb6fc03/"
+   },
+   "reason": "importance 73 (threshold 55), Cross-Border, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -11658,16 +11686,10 @@
   "9e8355cccc": "skipped|minor item (incident) or low-quality source",
   "d3c5b17ab2": "skipped|importance 45 is below this platform's threshold (55)",
   "0d0fbe815d": "skipped|minor item (news) or low-quality source",
-  "border-peace-south-2026120822": "queued|HaulTimes update"
+  "border-peace-south-2026120822": "queued|HaulTimes update",
+  "1babb6fc03": "queued|importance 73 (threshold 55), Cross-Border, trade publication"
  },
  "decisions": [
-  {
-   "at": "2026-11-09T23:38:20.874108+00:00",
-   "story_id": "34aa44588e",
-   "title": "Running hard, standing still: Inside trucking’s 2026 data squeeze",
-   "action": "skipped",
-   "reason": "importance 61 is below this platform's threshold (65)"
-  },
   {
    "at": "2026-11-09T23:38:20.874108+00:00",
    "story_id": "c217e43d6d",
@@ -22160,6 +22182,13 @@
    "title": "Diesel prices continue trending downward",
    "action": "expired",
    "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-09T04:11:32.893517+00:00",
+   "story_id": "1babb6fc03",
+   "title": "CBSA Update’s Reporting of Goods, Proceeds of Crime and Terrorist Financing Act",
+   "action": "queued",
+   "reason": "importance 73 (threshold 55), Cross-Border, trade publication"
   }
  ],
  "visibility": {
