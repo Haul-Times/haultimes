@@ -12406,16 +12406,10 @@
   "6d7cc746e2": "skipped|minor item (news) or low-quality source",
   "4d8a914228": "queued|importance 66 (threshold 55), Regulations, trade publication",
   "a3deee7a12": "skipped|minor item (announcement) or low-quality source",
-  "22ccb24a16": "queued|importance 55 (threshold 55), Industry, trade publication"
+  "22ccb24a16": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "6e99ffac60": "skipped|minor item (announcement) or low-quality source"
  },
  "decisions": [
-  {
-   "at": "2026-11-10T20:51:29.824767+00:00",
-   "story_id": "603bae12fe",
-   "title": "TTSAO demands immediate restoration of Ontario truck training funding",
-   "action": "skipped",
-   "reason": "importance 55 is below this platform's threshold (65)"
-  },
   {
    "at": "2026-11-10T21:01:12.865653+00:00",
    "story_id": "0ef42f4242",
@@ -22908,6 +22902,13 @@
    "title": "All in the family: Kevin Williams to succeed John Culp as Maverick Transportation CEO in 2027",
    "action": "queued",
    "reason": "importance 55 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-09T21:31:38.460633+00:00",
+   "story_id": "6e99ffac60",
+   "title": "Kaulig Racing Names 3 Full-Time Truck Drivers to 2027 Lineup",
+   "action": "skipped",
+   "reason": "minor item (announcement) or low-quality source"
   }
  ],
  "visibility": {
