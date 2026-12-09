@@ -9876,6 +9876,62 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "09b7416046": {
+   "story_id": "09b7416046",
+   "title": "Case Study Capital Partners acquires majority stake in Gallaher Fleet Solutions",
+   "url_key": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZGZsMUNmVV8zakFqUWhiV3hsMU5yVTdYMFZmRGFRM01mbDQ1ZWg5aHRWdE0tVkZDYVVZNGhxT2xSUHduMnhCNU9ndTRhTDdCaFRiZV9hR2l6U0ltX0RWSkhrdVV0ZXpmNEUxVDEwcHFTNzk5aDB1eGZPSjRaUTdqb05UWWdWMlhLNlQ2dmJGendfZjd1bGg3TzU5UHRVZkhROVppdnQzYkZwVHF5MFYzeDhPbjVkaWV5UHBocF8xdm5GU0FvYm4tRWRmNkdXY0VGVXVF",
+   "category": "other",
+   "source": "Truck News",
+   "dest": "https://haultimes.com/story/case-study-capital-partners-acquires-majority-stake-in-gallaher-fleet-09b7416046/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=09b7416046",
+   "caption": "Case Study Capital Partners acquires majority stake in Gallaher Fleet Solutions.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckingBusiness #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-09T14:21:35.791110+00:00",
+   "published": "2026-12-09T14:02:09+00:00",
+   "score": 67,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Case Study Capital Partners acquires majority stake in Gallaher Fleet Solutions | HaulTimes",
+    "og:description": "Reported by Truck News. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/c6059a1781.png",
+    "og:url": "https://haultimes.com/story/case-study-capital-partners-acquires-majority-stake-in-gallaher-fleet-09b7416046/"
+   },
+   "reason": "importance 67 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "d9b49874eb": {
+   "story_id": "d9b49874eb",
+   "title": "B.C. dump truck driver loses license, vehicle over impaired driving",
+   "url_key": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaURINUVmcmFvMl9jWEdCWndrbl94dmMzaUJwNTZmSW8tS2otVkNtMGVUNEoyRThBTEVtZmNjVEVpTTVLRVB1MW1pY09ZakxoaktSbEJPTHhMY1pHVlZmamU4Y1U5bjZYWEc0X1ZvNnFYb1BwblN5Q3JHN2pvZGFpSHJ3QTJaVS1QNkN1OE9DaE9zZkw4UGhWQzhIOGVOdVhDQjJRNHhVX0U2bEI3T0ItRzY1Q0pHQQ",
+   "category": "regs",
+   "source": "Truck News",
+   "dest": "https://haultimes.com/story/b-c-dump-truck-driver-loses-license-vehicle-over-impaired-driving-d9b49874eb/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=d9b49874eb",
+   "caption": "B.C. dump truck driver loses license, vehicle over impaired driving.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckDrivers #BritishColumbia #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-09T14:21:35.791110+00:00",
+   "published": "2026-12-09T14:06:19+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "B.C. dump truck driver loses license, vehicle over impaired driving | HaulTimes",
+    "og:description": "Reported by Truck News. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/b-c-dump-truck-driver-loses-license-vehicle-over-impaired-driving-d9b49874eb/"
+   },
+   "reason": "importance 55 (threshold 55), Regulations, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -11956,30 +12012,12 @@
   "492a610127": "queued|importance 60 (threshold 55), Industry, trade publication",
   "92a134e7f2": "skipped|minor item (incident) or low-quality source",
   "50d9ba8af6": "skipped|importance 45 is below this platform's threshold (55)",
-  "deb30ef06a": "queued|importance 55 (threshold 55), Industry, trade publication"
+  "deb30ef06a": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "09b7416046": "queued|importance 67 (threshold 55), Industry, trade publication",
+  "d9b49874eb": "queued|importance 55 (threshold 55), Regulations, trade publication",
+  "7ff266d5db": "skipped|minor item (announcement) or low-quality source"
  },
  "decisions": [
-  {
-   "at": "2026-11-10T14:10:40.666950+00:00",
-   "story_id": "b7de8ed881",
-   "title": "Rig Rest : une app gratuite conçue spécialement pour les camionneurs!",
-   "action": "skipped",
-   "reason": "importance 45 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-10T14:10:40.666950+00:00",
-   "story_id": "fe70ebd4f2",
-   "title": "Lowcountry Food Bank gets $435,000 Publix grant for trucks, warehouse upgrades",
-   "action": "skipped",
-   "reason": "importance 45 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-10T14:10:40.666950+00:00",
-   "story_id": "ad056ee773",
-   "title": "Soirée annuelle de l’OTRE 2026 : les entreprises du transport routier au cœur des débats politiques",
-   "action": "skipped",
-   "reason": "importance 45 is below this platform's threshold (65)"
-  },
   {
    "at": "2026-11-10T14:10:40.666950+00:00",
    "story_id": "498f2cb139",
@@ -22458,6 +22496,27 @@
    "title": "Carrier1’s Driive: Better Days for Drivers. Better Outcomes for Fleets.",
    "action": "queued",
    "reason": "importance 55 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-09T14:21:35.791110+00:00",
+   "story_id": "09b7416046",
+   "title": "Case Study Capital Partners acquires majority stake in Gallaher Fleet Solutions",
+   "action": "queued",
+   "reason": "importance 67 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-09T14:21:35.791110+00:00",
+   "story_id": "d9b49874eb",
+   "title": "B.C. dump truck driver loses license, vehicle over impaired driving",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Regulations, trade publication"
+  },
+  {
+   "at": "2026-12-09T14:21:35.791110+00:00",
+   "story_id": "7ff266d5db",
+   "title": "A. Duie Pyle opens 73-door LTL service center in Maryland",
+   "action": "skipped",
+   "reason": "minor item (announcement) or low-quality source"
   }
  ],
  "visibility": {
