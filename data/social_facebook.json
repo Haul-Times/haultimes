@@ -9735,14 +9735,14 @@
    "source": "Commercial Carrier Journal",
    "dest": "https://haultimes.com/story/how-the-midterms-could-reshape-federal-trucking-enforcement-d50ae6640e/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=d50ae6640e",
    "caption": "How the Midterms Could Reshape Federal Trucking Enforcement.\n\nReported by Commercial Carrier Journal. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-09T13:11:40.209959+00:00",
    "published": "2026-12-09T12:21:25+00:00",
    "score": 72,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122118081777544428",
+   "posted_at": "2026-12-09T13:31:31.427002+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "How the Midterms Could Reshape Federal Trucking Enforcement | HaulTimes",
@@ -9753,7 +9753,9 @@
    "reason": "importance 72 (threshold 55), Regulations, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-09T13:31:31.427002+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122118081777544428"
   },
   "a07d25cf1c": {
    "story_id": "a07d25cf1c",
@@ -10598,6 +10600,10 @@
   {
    "at": "2026-12-09T11:41:40.021114+00:00",
    "msg": "posted bcdaf6140b"
+  },
+  {
+   "at": "2026-12-09T13:31:31.427002+00:00",
+   "msg": "posted d50ae6640e"
   }
  ],
  "decided": {
@@ -11879,19 +11885,12 @@
   "bcdaf6140b": "posted|importance 65 (threshold 55), Fuel, local/other outlet; waited 19 min in queue",
   "edb9725300": "skipped|minor item (announcement) or low-quality source",
   "4f6a402de1": "skipped|importance 45 is below this platform's threshold (55)",
-  "d50ae6640e": "queued|importance 72 (threshold 55), Regulations, trade publication",
+  "d50ae6640e": "posted|importance 72 (threshold 55), Regulations, trade publication; waited 19 min in queue",
   "e070a3ab97": "skipped|importance 45 is below this platform's threshold (55)",
   "a07d25cf1c": "queued|importance 61 (threshold 55), Industry, trade publication",
   "b861d81dbf": "queued|importance 60 (threshold 55), Industry, trade publication"
  },
  "decisions": [
-  {
-   "at": "2026-11-10T13:31:13.945409+00:00",
-   "story_id": "573d91d7eb",
-   "title": "FMCSA enhances complaint center to improve safety reporting",
-   "action": "posted",
-   "reason": "importance 73 (threshold 65), Regulations, trade publication; waited 10 min in queue"
-  },
   {
    "at": "2026-11-10T13:41:17.106476+00:00",
    "story_id": "4686be3482",
@@ -22384,6 +22383,13 @@
    "title": "Commercial auto insurance bucks softening market for Canadian fleets: Hub",
    "action": "queued",
    "reason": "importance 60 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-09T13:31:31.427002+00:00",
+   "story_id": "d50ae6640e",
+   "title": "How the Midterms Could Reshape Federal Trucking Enforcement",
+   "action": "posted",
+   "reason": "importance 72 (threshold 55), Regulations, trade publication; waited 19 min in queue"
   }
  ],
  "visibility": {
