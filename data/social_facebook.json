@@ -9704,6 +9704,34 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "bcfb1fbe34": {
+   "story_id": "bcfb1fbe34",
+   "title": "Agency Information Collection Activities; Renewal of an Approved Information Collection: Financial Responsibility for Motor Carriers of Passengers and Motor Carriers of Property",
+   "url_key": "https://federalregister.gov/documents/2026/12/09/2026-24959/agency-information-collection-activities-renewal-of-an-approved-information-collection-financial",
+   "category": "other",
+   "source": "Federal Register (FMCSA)",
+   "dest": "https://haultimes.com/story/agency-information-collection-activities-renewal-of-an-approved-inform-bcfb1fbe34/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=bcfb1fbe34",
+   "caption": "Agency Information Collection Activities; Renewal of an Approved Information Collection: Financial Responsibility for Motor Carriers of Passengers and Motor Carriers of Property.\n\nThe Federal Motor Carrier Safety Administration plans to renew an information collection on financial responsibility for motor carriers of passengers and property, and will submit it to the Office of Management and Budget for review.\n\nReported by Federal Register (FMCSA). The link has the details and the original article.\n\n#Trucking #FMCSA #TruckSafety #TruckingInsurance #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-09T09:31:56.585763+00:00",
+   "published": "2026-12-09T05:00:00+00:00",
+   "score": 60,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Agency Information Collection Activities; Renewal of an Approved Information Collection: Financial Responsibility for Motor Carriers of Passengers and Motor Carriers of Property | HaulTimes",
+    "og:description": "Reported by Federal Register (FMCSA). Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/29e060d1cf.png",
+    "og:url": "https://haultimes.com/story/agency-information-collection-activities-renewal-of-an-approved-inform-bcfb1fbe34/"
+   },
+   "reason": "importance 60 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -11758,23 +11786,11 @@
   "0d0fbe815d": "skipped|minor item (news) or low-quality source",
   "border-peace-south-2026120822": "posted|unusual border delay; waited 79 min in queue",
   "1babb6fc03": "expired|stale before a slot opened (published 12h ago)",
-  "a5f1ddba75": "skipped|importance 45 is below this platform's threshold (55)"
+  "a5f1ddba75": "skipped|importance 45 is below this platform's threshold (55)",
+  "bcfb1fbe34": "queued|importance 60 (threshold 55), Industry, trade publication",
+  "d1981247ff": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
-  {
-   "at": "2026-11-10T05:51:16.506545+00:00",
-   "story_id": "4cecda89cb",
-   "title": "What trucking can still get from a lame-duck Congress before Jan. 3",
-   "action": "expired",
-   "reason": "stale before a slot opened (published 12h ago)"
-  },
-  {
-   "at": "2026-11-10T07:21:17.189351+00:00",
-   "story_id": "58925ac381",
-   "title": "DPW training new plow truck drivers ahead of winter weather",
-   "action": "skipped",
-   "reason": "importance 45 is below this platform's threshold (65)"
-  },
   {
    "at": "2026-11-10T09:31:14.372833+00:00",
    "story_id": "e462d0d40e",
@@ -22260,6 +22276,20 @@
    "title": "Heavier truckload freight pushing up tonnage at US LTL carriers",
    "action": "posted",
    "reason": "importance 60 (threshold 55), Industry, trade publication; waited 699 min in queue"
+  },
+  {
+   "at": "2026-12-09T09:31:56.585763+00:00",
+   "story_id": "bcfb1fbe34",
+   "title": "Agency Information Collection Activities; Renewal of an Approved Information Collection: Financial Responsibility for Motor Carriers of Pass",
+   "action": "queued",
+   "reason": "importance 60 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-09T09:31:56.585763+00:00",
+   "story_id": "d1981247ff",
+   "title": "Families of truck drivers, abducted in Bandarban, taken to Ctg",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
   }
  ],
  "visibility": {

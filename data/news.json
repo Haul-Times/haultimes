@@ -1,5 +1,32 @@
 [
  {
+  "id": "d1981247ff",
+  "slug": "families-of-truck-drivers-abducted-in-bandarban-taken-to-ctg-d1981247ff",
+  "title": "Families of truck drivers, abducted in Bandarban, taken to Ctg",
+  "orig_title": "Families of truck drivers, abducted in Bandarban, taken to Ctg",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 45,
+  "source": "Daily Observer",
+  "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE15SE5wZHVMNFlkdGpHM09GcDk0Ti1ZSFp2Yi1ySE1mRjdVcVlwcVZzbnpYczFWYkx1a253T2NIaFpIMHFtNVVIVkdR?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE15SE5wZHVMNFlkdGpHM09GcDk0Ti1ZSFp2Yi1ySE1mRjdVcVlwcVZzbnpYczFWYkx1a253T2NIaFpIMHFtNVVIVkdR",
+  "snippet": "Families of truck drivers, abducted in Bandarban, taken to Ctg Daily Observer",
+  "published": "2026-12-09T09:18:09+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-09T09:31:07.406034+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "ok",
+  "reasons": [],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": false
+ },
+ {
   "id": "ffb15f8e69",
   "slug": "surabaya-warehouse-fire-spreads-across-21-buildings-after-explosions-f-ffb15f8e69",
   "title": "Surabaya Warehouse Fire Spreads Across 21 Buildings After Explosions, Firefighters Deploy Robot To Battle Blaze",
@@ -199,6 +226,64 @@
   "labels": [],
   "kind": "rejected",
   "sum_pending": false
+ },
+ {
+  "id": "bcfb1fbe34",
+  "slug": "agency-information-collection-activities-renewal-of-an-approved-inform-bcfb1fbe34",
+  "title": "Agency Information Collection Activities; Renewal of an Approved Information Collection: Financial Responsibility for Motor Carriers of Passengers and Motor Carriers of Property",
+  "orig_title": "Agency Information Collection Activities; Renewal of an Approved Information Collection: Financial Responsibility for Motor Carriers of Passengers and Motor Carriers of Property",
+  "summary": "The Federal Motor Carrier Safety Administration plans to renew an information collection on financial responsibility for motor carriers of passengers and property, and will submit it to the Office of Management and Budget for review. The collection covers the MCS-90 and MCS-90B insurance endorsements and the MCS-82 and MCS-82B surety bonds, which the agency says show that carriers hold the minimum financial responsibility levels required by regulation. The notice estimates 2 minutes to complete an endorsement form, 10 minutes for a surety bond form, 1 minute to store documents at a principal place of business, and 1 minute per vehicle to carry documents on board for non-U.S.-domiciled carriers. Public comments are due February 8, 2027, under docket FMCSA-2026-2641.",
+  "why": "",
+  "category": "other",
+  "region": "US",
+  "importance": 60,
+  "source": "Federal Register (FMCSA)",
+  "link": "https://www.federalregister.gov/documents/2026/12/09/2026-24959/agency-information-collection-activities-renewal-of-an-approved-information-collection-financial",
+  "url_key": "https://federalregister.gov/documents/2026/12/09/2026-24959/agency-information-collection-activities-renewal-of-an-approved-information-collection-financial",
+  "snippet": "In accordance with the Paperwork Reduction Act of 1995, FMCSA announces its plan to submit the Information Collection Request (ICR) described below to the Office of Management and Budget (OMB) for review and approval and invites public comment. FMCSA requests approval to renew an ICR titled, \"Financ",
+  "published": "2026-12-09T05:00:00+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-09T09:31:07.406034+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "official",
+  "status": "ok",
+  "reasons": [],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": false,
+  "sum_tries": 1,
+  "pub_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24959/agency-information-collection-activities-renewal-of-an-approved-information-collection-financial",
+  "source_note": "ok · 1439 words",
+  "sum_done": true,
+  "sum_status": "published",
+  "source_fp": "c553f641fb7c2cb6",
+  "source_scope": "full_article",
+  "sum_at": "2026-12-09T09:31:07.406034+00:00",
+  "sum_version": 1,
+  "sum_model": "claude-haiku-5-5",
+  "sum_evidence": [
+   {
+    "sentence": "1",
+    "quote": "FMCSA requests approval to renew an ICR titled"
+   },
+   {
+    "sentence": "2",
+    "quote": "can verify that a motor carrier of property or passengers"
+   },
+   {
+    "sentence": "3",
+    "quote": "2 minutes to complete the Endorsement"
+   },
+   {
+    "sentence": "4",
+    "quote": "Comments on this notice must be received on or before February 8, 2027."
+   }
+  ],
+  "sum_problems": [],
+  "ai_category": "regs",
+  "ai_importance": 35
  },
  {
   "id": "78e69eb3d8",
@@ -32076,35 +32161,6 @@
   "sum_status": "excerpt too short to summarize"
  },
  {
-  "id": "4d13b7c436",
-  "slug": "scotiabank-posts-jump-in-q4-profit-as-turnaround-plan-progresses-4d13b7c436",
-  "title": "Scotiabank posts jump in Q4 profit as turnaround plan progresses",
-  "orig_title": "Scotiabank posts jump in Q4 profit as turnaround plan progresses",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "CTV News",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLXNSaDlnT3VyUFdxakVjXzZyTmtKUm1PTmJ2cDdfd2JNdWtnSWp4LWpWRk9OOVRWRjBCLUdYNzBIVG1QRVdPSE5MREJZNW1Od2JmZEpHSGpsRnM5YjNhdVZiS0hBa09ta215OWg4SFpTSDBBUE5zaFAyVXctY2U2LWpiQ0dQUUVlRTFINTEzMXprYW5RQzdiQlRIWFhsaElSR0Y2ag?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLXNSaDlnT3VyUFdxakVjXzZyTmtKUm1PTmJ2cDdfd2JNdWtnSWp4LWpWRk9OOVRWRjBCLUdYNzBIVG1QRVdPSE5MREJZNW1Od2JmZEpHSGpsRnM5YjNhdVZiS0hBa09ta215OWg4SFpTSDBBUE5zaFAyVXctY2U2LWpiQ0dQUUVlRTFINTEzMXprYW5RQzdiQlRIWFhsaElSR0Y2ag",
-  "snippet": "Scotiabank posts jump in Q4 profit as turnaround plan progresses CTV News",
-  "published": "2026-12-02T19:52:03+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-05T09:31:03.813557+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
- },
- {
   "id": "7e6155c410",
   "slug": "applications-open-for-2027-samsara-thrc-scholarships-7e6155c410",
   "title": "Applications open for 2027 Samsara-THRC scholarships",
@@ -32655,35 +32711,6 @@
   "source_note": "publisher refused (403)",
   "sum_done": true,
   "sum_status": "no source text (publisher refused (403))"
- },
- {
-  "id": "4cf21ce70d",
-  "slug": "calgary-s-mike-soroka-joins-roster-of-world-series-champion-brewers-in-4cf21ce70d",
-  "title": "Calgary’s Mike Soroka joins roster of World Series champion Brewers in 1-year, $16.5M deal",
-  "orig_title": "Calgary’s Mike Soroka joins roster of World Series champion Brewers in 1-year, $16.5M deal",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "CTV News",
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOU0VDSUxTa29BNkJUdTFxZUc4ZW9HTzkwY3JEZHFKaEtMekpBZ3M1WjVKcU5pZmE1eEE1SW5qLTl4VHJSeWNDZS0tdXZ1bFl1YXlJRk50UkZhUUNZckNxd09obzZPMjF3SlJXamJTX3FZU3pucnB5Z3RjMmY1TDNXSFhwdjJaMnNoaE9XU0JjNmR2YmFiaGFHMF9MbHN0VDZ6N2ZzQlBGYmtkZTRIcmJqamh1bEZsODlaRFYxNlp5dS1QRm5W?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOU0VDSUxTa29BNkJUdTFxZUc4ZW9HTzkwY3JEZHFKaEtMekpBZ3M1WjVKcU5pZmE1eEE1SW5qLTl4VHJSeWNDZS0tdXZ1bFl1YXlJRk50UkZhUUNZckNxd09obzZPMjF3SlJXamJTX3FZU3pucnB5Z3RjMmY1TDNXSFhwdjJaMnNoaE9XU0JjNmR2YmFiaGFHMF9MbHN0VDZ6N2ZzQlBGYmtkZTRIcmJqamh1bEZsODlaRFYxNlp5dS1QRm5W",
-  "snippet": "Calgary’s Mike Soroka joins roster of World Series champion Brewers in 1-year, $16.5M deal CTV News",
-  "published": "2026-12-02T18:11:17+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-05T09:31:03.813557+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "not about commercial trucking"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
  },
  {
   "id": "3db1dd542f",

@@ -1,16 +1,5 @@
 {
- "pending": [
-  {
-   "key": "s-dd0562103e",
-   "kind": "photo",
-   "media": "ig/s-dd0562103e.jpg",
-   "caption": "Heavier truckload freight pushing up tonnage at US LTL carriers.\n\nReported by Journal of Commerce. Full story on haultimes.com (link in bio).\n\n#Trucking #FreightMarket #TruckingNews #HaulTimes",
-   "story_id": "dd0562103e",
-   "queued_at": "2026-12-09T09:11:38.131567+00:00",
-   "container": "18125179751286964",
-   "container_at": "2026-12-09T09:21:40.528130+00:00"
-  }
- ],
+ "pending": [],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -229,15 +218,17 @@
    "posted_at": "2026-12-09T07:41:31.079638+00:00",
    "media_id": "18224465773350312",
    "media": "ig/s-d2fccb83ea.jpg"
+  },
+  "s-dd0562103e": {
+   "kind": "photo",
+   "posted_at": "2026-12-09T09:31:56.790125+00:00",
+   "media_id": "18240246151335285",
+   "media": "ig/s-dd0562103e.jpg"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
  "account": "haultimesnews",
  "log": [
-  {
-   "at": "2026-12-04T16:04:59.660014+00:00",
-   "msg": "connected to Instagram as @haultimesnews"
-  },
   {
    "at": "2026-12-04T16:04:59.660014+00:00",
    "msg": "queued s-0fe69dad27 (posts once the picture is live)"
@@ -553,7 +544,11 @@
   {
    "at": "2026-12-09T09:11:38.131567+00:00",
    "msg": "queued s-dd0562103e (posts once the picture is live)"
+  },
+  {
+   "at": "2026-12-09T09:31:56.790125+00:00",
+   "msg": "posted s-dd0562103e"
   }
  ],
- "last_posted_at": "2026-12-09T07:41:31.079638+00:00"
+ "last_posted_at": "2026-12-09T09:31:56.790125+00:00"
 }
