@@ -12351,16 +12351,10 @@
   "0da46a601e": "queued|importance 60 (threshold 55), Regulations, trade publication",
   "ab0c1d436d": "skipped|importance 50 is below this platform's threshold (55)",
   "5b3c92ef93": "skipped|minor item (announcement) or low-quality source",
-  "6bc0fa6a67": "queued|importance 67 (threshold 55), Regulations, trade publication"
+  "6bc0fa6a67": "queued|importance 67 (threshold 55), Regulations, trade publication",
+  "708a2a6972": "skipped|minor item (news) or low-quality source"
  },
  "decisions": [
-  {
-   "at": "2026-11-10T18:01:20.585765+00:00",
-   "story_id": "diesel-2026-11-09",
-   "title": "Diesel prices, week of 2026-11-09",
-   "action": "queued",
-   "reason": "HaulTimes update: diesel"
-  },
   {
    "at": "2026-11-10T18:21:34.962549+00:00",
    "story_id": "diesel-2026-11-09",
@@ -22853,6 +22847,13 @@
    "title": "FMCSA Broker Transparency Rule 2026: Cargo Theft & Redefining Brokers",
    "action": "queued",
    "reason": "importance 67 (threshold 55), Regulations, trade publication"
+  },
+  {
+   "at": "2026-12-09T18:51:39.628833+00:00",
+   "story_id": "708a2a6972",
+   "title": "Here's Where Pennsylvania Hunters And Truckers Find 14-Hour Diners Open All Night: 15 Spots",
+   "action": "skipped",
+   "reason": "minor item (news) or low-quality source"
   }
  ],
  "visibility": {
