@@ -9744,7 +9744,15 @@
    "edited": false,
    "wait_summary": false,
    "last_attempt_at": "2026-12-09T11:41:40.021114+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122118051003544428"
+   "post_url": "https://www.facebook.com/1476615495528085_122118051003544428",
+   "fb_check": {
+    "is_published": true,
+    "is_hidden": false,
+    "privacy": "EVERYONE",
+    "permalink": "https://www.facebook.com/122100287007544428/posts/122118051003544428",
+    "created": "2026-12-09T11:41:40+0000",
+    "at": "2026-12-09T11:51:39.048191+00:00"
+   }
   }
  },
  "paused": null,
@@ -11811,16 +11819,10 @@
   "bcfb1fbe34": "posted|importance 60 (threshold 55), Industry, trade publication; waited 19 min in queue",
   "d1981247ff": "skipped|importance 45 is below this platform's threshold (55)",
   "84876faece": "skipped|importance 45 is below this platform's threshold (55)",
-  "bcdaf6140b": "posted|importance 65 (threshold 55), Fuel, local/other outlet; waited 19 min in queue"
+  "bcdaf6140b": "posted|importance 65 (threshold 55), Fuel, local/other outlet; waited 19 min in queue",
+  "edb9725300": "skipped|minor item (announcement) or low-quality source"
  },
  "decisions": [
-  {
-   "at": "2026-11-10T12:11:21.611657+00:00",
-   "story_id": "33c96b704c",
-   "title": "Senior Auto: Delivering Reliable Autonomous Heavy-Duty Transport Services Worldwide",
-   "action": "skipped",
-   "reason": "importance 45 is below this platform's threshold (65)"
-  },
   {
    "at": "2026-11-10T12:11:21.611657+00:00",
    "story_id": "ab4bacf873",
@@ -22313,16 +22315,23 @@
    "title": "You Can’t Ban a Diesel Shortage",
    "action": "posted",
    "reason": "importance 65 (threshold 55), Fuel, local/other outlet; waited 19 min in queue"
+  },
+  {
+   "at": "2026-12-09T11:51:39.048191+00:00",
+   "story_id": "edb9725300",
+   "title": "Penske Logistics names 15 drivers to 2026 Driver Wall of Fame",
+   "action": "skipped",
+   "reason": "minor item (announcement) or low-quality source"
   }
  ],
  "visibility": {
-  "post": "1476615495528085_122117981757544428",
+  "post": "1476615495528085_122118051003544428",
   "is_published": true,
   "is_hidden": false,
   "privacy": "EVERYONE",
-  "permalink": "https://www.facebook.com/122100287007544428/posts/122117981757544428",
-  "created": "2026-12-09T09:51:42+0000",
-  "at": "2026-12-09T10:01:37.437780+00:00"
+  "permalink": "https://www.facebook.com/122100287007544428/posts/122118051003544428",
+  "created": "2026-12-09T11:41:40+0000",
+  "at": "2026-12-09T11:51:39.048191+00:00"
  },
  "promo_i": 2
 }

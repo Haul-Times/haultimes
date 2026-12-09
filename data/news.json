@@ -418,6 +418,35 @@
   "sum_pending": false
  },
  {
+  "id": "edb9725300",
+  "slug": "penske-logistics-names-15-drivers-to-2026-driver-wall-of-fame-edb9725300",
+  "title": "Penske Logistics names 15 drivers to 2026 Driver Wall of Fame",
+  "orig_title": "Penske Logistics names 15 drivers to 2026 Driver Wall of Fame",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 45,
+  "source": "Commercial Carrier Journal",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVFhhejdGLXJYc2Z1M1hpTDJCWVpyV2RQVGZ2UjZoS3d6RFM5SWVFOEdOUW9fb2V0NGt0bWMweUJnNzNHYmFuUjVueDlkODAzRWg2SzI4UFJ5WlJMbXpyX2NlcE9JMWp2N19McnR2S18ybWxiaVN0VmlVY21tYjgzeDh6QWRGZ1B3SnlfSnNhRnZBRlR1U1pmdC1zZWhuREhGU3ViUEVvODV2R0RSSW1BWUx5ZkJ1UQ?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVFhhejdGLXJYc2Z1M1hpTDJCWVpyV2RQVGZ2UjZoS3d6RFM5SWVFOEdOUW9fb2V0NGt0bWMweUJnNzNHYmFuUjVueDlkODAzRWg2SzI4UFJ5WlJMbXpyX2NlcE9JMWp2N19McnR2S18ybWxiaVN0VmlVY21tYjgzeDh6QWRGZ1B3SnlfSnNhRnZBRlR1U1pmdC1zZWhuREhGU3ViUEVvODV2R0RSSW1BWUx5ZkJ1UQ",
+  "snippet": "Penske Logistics names 15 drivers to 2026 Driver Wall of Fame Commercial Carrier Journal",
+  "published": "2026-12-09T06:49:31+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-09T11:51:07.608780+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "ok",
+  "reasons": [],
+  "labels": [
+   "Company announcement"
+  ],
+  "kind": "announcement",
+  "sum_pending": false
+ },
+ {
   "id": "a5f1ddba75",
   "slug": "delivery-trucks-with-nowhere-to-go-as-woolworths-warehouse-crews-strug-a5f1ddba75",
   "title": "Delivery trucks with nowhere to go as Woolworths warehouse crews struggle",
@@ -3007,12 +3036,12 @@
   "source_type": "reporting",
   "status": "duplicate",
   "reasons": [
-   "same story as: Penske Logistics Inducts 15 Professional Truck Drivers to its Driver Wall of Fame"
+   "same story as: Penske Logistics names 15 drivers to 2026 Driver Wall of Fame"
   ],
   "labels": [],
   "kind": "news",
   "sum_pending": false,
-  "dup_of": "9740ce9d19"
+  "dup_of": "edb9725300"
  },
  {
   "id": "e6b9129052",
@@ -7431,11 +7460,14 @@
   "ai": false,
   "lang": "en",
   "source_type": "reporting",
-  "status": "ok",
-  "reasons": [],
+  "status": "duplicate",
+  "reasons": [
+   "same story as: Penske Logistics names 15 drivers to 2026 Driver Wall of Fame"
+  ],
   "labels": [],
   "kind": "news",
-  "sum_pending": false
+  "sum_pending": false,
+  "dup_of": "edb9725300"
  },
  {
   "id": "e0e81b292c",
@@ -24996,67 +25028,6 @@
   "labels": [],
   "kind": "rejected",
   "sum_pending": false
- },
- {
-  "id": "97f5a89a52",
-  "slug": "truck-drivers-block-n4-over-lebombo-border-delays-97f5a89a52",
-  "title": "Truck Drivers Block N4 Over Lebombo Border Delays",
-  "orig_title": "Truck Drivers Block N4 Over Lebombo Border Delays",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "Other",
-  "importance": 45,
-  "source": "Wisevoter",
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUlQtSGd1Wl80UFlJWU93bS0xRWJJZUlVSEFKSVVaNFR4bDJvTTd0ZE9jZGs3VTBwRnJMUXoxVG92V3lXV1BGV0pBajJxQ1BNbzdqUG9nZ3dzRGY5T0d1ZlJ5clFmdkY2RHFiNVhEVWxqd2QtTnowN0tzYTNHamhnMGFuT2QxQ3o1Q3hB?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUlQtSGd1Wl80UFlJWU93bS0xRWJJZUlVSEFKSVVaNFR4bDJvTTd0ZE9jZGs3VTBwRnJMUXoxVG92V3lXV1BGV0pBajJxQ1BNbzdqUG9nZ3dzRGY5T0d1ZlJ5clFmdkY2RHFiNVhEVWxqd2QtTnowN0tzYTNHamhnMGFuT2QxQ3o1Q3hB",
-  "snippet": "Truck Drivers Block N4 Over Lebombo Border Delays Wisevoter",
-  "published": "2026-12-05T11:38:00+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-05T11:51:04.773918+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "Claude judged it off-topic"
-  ],
-  "labels": [],
-  "kind": "news",
-  "sum_pending": false,
-  "sum_tries": 1,
-  "pub_url": "https://wisevoter.com/world/2026/12/05/truck-drivers-block-n4-lebombo-border-delays",
-  "source_note": "ok · 427 words",
-  "sum_done": true,
-  "sum_status": "irrelevant",
-  "source_fp": "78a6fd759c21eb42",
-  "source_scope": "full_article",
-  "sum_at": "2026-12-05T11:51:04.773918+00:00",
-  "sum_version": 1,
-  "sum_model": "claude-haiku-5-5",
-  "sum_evidence": [
-   {
-    "sentence": "1",
-    "quote": "Truck drivers blocked the N4 between Strydomblok and Komatipoort"
-   },
-   {
-    "sentence": "2",
-    "quote": "Truck operators cite insufficient government staffing at the Lebombo border"
-   },
-   {
-    "sentence": "3",
-    "quote": "More than 2,500 side-tipper trucks were queued on the South African side"
-   },
-   {
-    "sentence": "4",
-    "quote": "The Border Management Authority is the South African agency responsible for managing border posts"
-   }
-  ],
-  "sum_problems": [],
-  "ai_category": "border",
-  "ai_importance": 8,
-  "ai_relevant": false
  },
  {
   "id": "216c0e7d8b",
