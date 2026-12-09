@@ -1,14 +1,5 @@
 {
- "pending": [
-  {
-   "key": "s-bcfb1fbe34",
-   "kind": "photo",
-   "media": "ig/s-bcfb1fbe34.jpg",
-   "caption": "Agency Information Collection Activities; Renewal of an Approved Information Collection: Financial Responsibility for Motor Carriers of Passengers and Motor Carriers of Property.\n\nThe Federal Motor Carrier Safety Administration plans to renew an information collection on financial responsibility for motor carriers of passengers and property, and will submit it to the Office of Management and Budget for review.\n\nReported by Federal Register (FMCSA). Full story on haultimes.com (link in bio).\n\n#Trucking #FMCSA #TruckSafety #TruckingInsurance #HaulTimes",
-   "story_id": "bcfb1fbe34",
-   "queued_at": "2026-12-09T11:11:46.063586+00:00"
-  }
- ],
+ "pending": [],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -233,15 +224,17 @@
    "posted_at": "2026-12-09T09:31:56.790125+00:00",
    "media_id": "18240246151335285",
    "media": "ig/s-dd0562103e.jpg"
+  },
+  "s-bcfb1fbe34": {
+   "kind": "photo",
+   "posted_at": "2026-12-09T11:21:50.819252+00:00",
+   "media_id": "17919484695504547",
+   "media": "ig/s-bcfb1fbe34.jpg"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
  "account": "haultimesnews",
  "log": [
-  {
-   "at": "2026-12-04T16:21:36.538656+00:00",
-   "msg": "posted s-0fe69dad27"
-  },
   {
    "at": "2026-12-04T17:51:36.724036+00:00",
    "msg": "queued s-33019af2d4 (posts once the picture is live)"
@@ -557,7 +550,11 @@
   {
    "at": "2026-12-09T11:11:46.063586+00:00",
    "msg": "queued s-bcfb1fbe34 (posts once the picture is live)"
+  },
+  {
+   "at": "2026-12-09T11:21:50.819252+00:00",
+   "msg": "posted s-bcfb1fbe34"
   }
  ],
- "last_posted_at": "2026-12-09T09:31:56.790125+00:00"
+ "last_posted_at": "2026-12-09T11:21:50.819252+00:00"
 }
