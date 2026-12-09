@@ -9755,7 +9755,15 @@
    "edited": false,
    "wait_summary": false,
    "last_attempt_at": "2026-12-09T13:31:31.427002+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122118081777544428"
+   "post_url": "https://www.facebook.com/1476615495528085_122118081777544428",
+   "fb_check": {
+    "is_published": true,
+    "is_hidden": false,
+    "privacy": "EVERYONE",
+    "permalink": "https://www.facebook.com/122100287007544428/posts/122118081777544428",
+    "created": "2026-12-09T13:31:31+0000",
+    "at": "2026-12-09T13:41:57.061651+00:00"
+   }
   },
   "a07d25cf1c": {
    "story_id": "a07d25cf1c",
@@ -9807,6 +9815,34 @@
     "og:description": "Reported by Truck News. Read the original article and more US and Canada trucking news on HaulTimes.",
     "og:image": "https://haultimes.com/og/8fba2f1268.png",
     "og:url": "https://haultimes.com/story/commercial-auto-insurance-bucks-softening-market-for-canadian-fleets-h-b861d81dbf/"
+   },
+   "reason": "importance 60 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "492a610127": {
+   "story_id": "492a610127",
+   "title": "Pricing power starts to show in public LTL carriers’ November updates",
+   "url_key": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcWJQbUgtMTNFV0NjMHFJcE1PTktjS25HMzV0UXFfd3J3NTRuZFJfMTJhMlhvVWhFMmdOdmpKaDBQTXVaemc0UUN1N3R6cGxYY1pHUHhvaHVPdmtDSVZKWmJpeTFfNUlYVU1Yd25rMjhxenR4WmZYYV9FV3BvSjNBU3JLWHVicHg3SkVybFdPcTl1ekF5d0xNbHhocW94YlRxeW1pY3hUNjBDYlJXV1FDeWg0alc",
+   "category": "other",
+   "source": "FleetOwner",
+   "dest": "https://haultimes.com/story/pricing-power-starts-to-show-in-public-ltl-carriers-november-updates-492a610127/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=492a610127",
+   "caption": "Pricing power starts to show in public LTL carriers’ November updates.\n\nOld Dominion Freight Line and ArcBest told investors that revenue per hundredweight rose in the first two months of the quarter. Old Dominion reported a 5.6% year-over-year gain for October and November, and ArcBest reported a 4% rise quarter to date.\n\nReported by FleetOwner. The link has the details and the original article.\n\n#Trucking #TruckingBusiness #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-09T13:41:57.061651+00:00",
+   "published": "2026-12-09T13:34:44+00:00",
+   "score": 60,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Pricing power starts to show in public LTL carriers’ November updates | HaulTimes",
+    "og:description": "Reported by FleetOwner. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/c4e46f4c34.png",
+    "og:url": "https://haultimes.com/story/pricing-power-starts-to-show-in-public-ltl-carriers-november-updates-492a610127/"
    },
    "reason": "importance 60 (threshold 55), Industry, trade publication",
    "breaking": null,
@@ -11888,23 +11924,11 @@
   "d50ae6640e": "posted|importance 72 (threshold 55), Regulations, trade publication; waited 19 min in queue",
   "e070a3ab97": "skipped|importance 45 is below this platform's threshold (55)",
   "a07d25cf1c": "queued|importance 61 (threshold 55), Industry, trade publication",
-  "b861d81dbf": "queued|importance 60 (threshold 55), Industry, trade publication"
+  "b861d81dbf": "queued|importance 60 (threshold 55), Industry, trade publication",
+  "492a610127": "queued|importance 60 (threshold 55), Industry, trade publication",
+  "92a134e7f2": "skipped|minor item (incident) or low-quality source"
  },
  "decisions": [
-  {
-   "at": "2026-11-10T13:41:17.106476+00:00",
-   "story_id": "4686be3482",
-   "title": "SONAR launches MCP, bringing freight market intelligence inside your AI assistant",
-   "action": "skipped",
-   "reason": "minor item (announcement) or low-quality source"
-  },
-  {
-   "at": "2026-11-10T14:01:15.325395+00:00",
-   "story_id": "0c60512b4f",
-   "title": "Trucking By the Numbers: Combustion fuel's explosive prices",
-   "action": "skipped",
-   "reason": "importance 55 is below this platform's threshold (65)"
-  },
   {
    "at": "2026-11-10T14:10:40.666950+00:00",
    "story_id": "5e1a33f0b1",
@@ -22390,16 +22414,30 @@
    "title": "How the Midterms Could Reshape Federal Trucking Enforcement",
    "action": "posted",
    "reason": "importance 72 (threshold 55), Regulations, trade publication; waited 19 min in queue"
+  },
+  {
+   "at": "2026-12-09T13:41:57.061651+00:00",
+   "story_id": "492a610127",
+   "title": "Pricing power starts to show in public LTL carriers’ November updates",
+   "action": "queued",
+   "reason": "importance 60 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-09T13:41:57.061651+00:00",
+   "story_id": "92a134e7f2",
+   "title": "The records a plaintiff's lawyer asks for first after a truck crash",
+   "action": "skipped",
+   "reason": "minor item (incident) or low-quality source"
   }
  ],
  "visibility": {
-  "post": "1476615495528085_122118051003544428",
+  "post": "1476615495528085_122118081777544428",
   "is_published": true,
   "is_hidden": false,
   "privacy": "EVERYONE",
-  "permalink": "https://www.facebook.com/122100287007544428/posts/122118051003544428",
-  "created": "2026-12-09T11:41:40+0000",
-  "at": "2026-12-09T11:51:39.048191+00:00"
+  "permalink": "https://www.facebook.com/122100287007544428/posts/122118081777544428",
+  "created": "2026-12-09T13:31:31+0000",
+  "at": "2026-12-09T13:41:57.061651+00:00"
  },
  "promo_i": 2
 }
