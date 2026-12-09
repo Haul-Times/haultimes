@@ -11820,16 +11820,10 @@
   "d1981247ff": "skipped|importance 45 is below this platform's threshold (55)",
   "84876faece": "skipped|importance 45 is below this platform's threshold (55)",
   "bcdaf6140b": "posted|importance 65 (threshold 55), Fuel, local/other outlet; waited 19 min in queue",
-  "edb9725300": "skipped|minor item (announcement) or low-quality source"
+  "edb9725300": "skipped|minor item (announcement) or low-quality source",
+  "4f6a402de1": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
-  {
-   "at": "2026-11-10T12:11:21.611657+00:00",
-   "story_id": "ab4bacf873",
-   "title": "Ryder CEO John Diez to Address Stephens Annual Investment Conference",
-   "action": "skipped",
-   "reason": "minor item (event) or low-quality source"
-  },
   {
    "at": "2026-11-10T12:31:16.682465+00:00",
    "story_id": "de46b78765",
@@ -22322,6 +22316,13 @@
    "title": "Penske Logistics names 15 drivers to 2026 Driver Wall of Fame",
    "action": "skipped",
    "reason": "minor item (announcement) or low-quality source"
+  },
+  {
+   "at": "2026-12-09T12:11:44.456890+00:00",
+   "story_id": "4f6a402de1",
+   "title": "Thrustmaster SimTask Truck-40 review: a wheel purpose-built for sim truck drivers, let down by its plasticky feel",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
   }
  ],
  "visibility": {
