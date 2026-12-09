@@ -1,5 +1,63 @@
 [
  {
+  "id": "699ef1e3bc",
+  "slug": "here-s-why-every-school-bus-has-to-stop-at-railroad-crossings-and-why-699ef1e3bc",
+  "title": "Here's Why Every School Bus Has To Stop At Railroad Crossings, And Why The U.S. Feds Want To Get Rid Of The Rule",
+  "orig_title": "Here's Why Every School Bus Has To Stop At Railroad Crossings, And Why The U.S. Feds Want To Get Rid Of The Rule",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "The Autopian",
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRVhkSGhLRmo1RzV6TUNTa1BYYkQ4WUs1QVNQRVFiQWI5OXhiUmhUMHFwQmwtU3FYQ3lkR2VrUmw4QnlkTGVBY01mZmdIYWE3UlVHdi1OU21UYWV4ZmVLbjNPUkVFUkJRZWVJOFdvQW5ZNUFwUEhHN1FpcXBVcTNncjAzZzRZTmhwQURMYlpTbXFmX21BbldpZGwyNllQalZkWmtYa19YTmZVMVRVZHl1VEc4QXhUQTZ1YVpMN1JnRHlJcVpWTXY5WVFncU9CaXd3eFdpYQ?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRVhkSGhLRmo1RzV6TUNTa1BYYkQ4WUs1QVNQRVFiQWI5OXhiUmhUMHFwQmwtU3FYQ3lkR2VrUmw4QnlkTGVBY01mZmdIYWE3UlVHdi1OU21UYWV4ZmVLbjNPUkVFUkJRZWVJOFdvQW5ZNUFwUEhHN1FpcXBVcTNncjAzZzRZTmhwQURMYlpTbXFmX21BbldpZGwyNllQalZkWmtYa19YTmZVMVRVZHl1VEc4QXhUQTZ1YVpMN1JnRHlJcVpWTXY5WVFncU9CaXd3eFdpYQ",
+  "snippet": "Here's Why Every School Bus Has To Stop At Railroad Crossings, And Why The U.S. Feds Want To Get Rid Of The Rule The Autopian",
+  "published": "2026-12-09T16:38:23+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-09T16:41:06.630534+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
+  "id": "01474fa6b1",
+  "slug": "southern-california-s-freight-bottlenecks-need-a-regional-fix-01474fa6b1",
+  "title": "“Southern California’s Freight Bottlenecks Need a Regional Fix”",
+  "orig_title": "“Southern California’s Freight Bottlenecks Need a Regional Fix”",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "USC Viterbi School of Engineering",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcmdXaUNQd0JQWnlkQl9YU2NXN2U4NUZ3QXpUSDZRQnZ6SFpkY2FFaV9Yc015ejlZN19MSzhZc2xyakxkWVVaZU1IVG1UcFE4ODVZQzhSUC1VamlrUFh3RWxpeEJRWDQ0cDJEb0I2eTFZVXF4aFNUVWR0NTdmRmJseGRvT0pqVGZGVGtYV2k5NHV4NTdYVFdBdVZLUnpMTHdLRFBfbUoxSQ?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcmdXaUNQd0JQWnlkQl9YU2NXN2U4NUZ3QXpUSDZRQnZ6SFpkY2FFaV9Yc015ejlZN19MSzhZc2xyakxkWVVaZU1IVG1UcFE4ODVZQzhSUC1VamlrUFh3RWxpeEJRWDQ0cDJEb0I2eTFZVXF4aFNUVWR0NTdmRmJseGRvT0pqVGZGVGtYV2k5NHV4NTdYVFdBdVZLUnpMTHdLRFBfbUoxSQ",
+  "snippet": "“Southern California’s Freight Bottlenecks Need a Regional Fix” USC Viterbi School of Engineering",
+  "published": "2026-12-09T16:35:13+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-09T16:41:06.630534+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "not about commercial trucking"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
   "id": "bef2c39e8e",
   "slug": "carriers-move-planners-tribal-knowledge-into-ai-software-bef2c39e8e",
   "title": "Carriers move planners’ tribal knowledge into AI software",
@@ -64,14 +122,15 @@
   "sum_status": "withheld",
   "source_fp": "b5436107d00eb6d5",
   "source_scope": "full_article",
-  "sum_at": "2026-12-09T16:31:07.985950+00:00",
-  "sum_version": 1,
+  "sum_at": "2026-12-09T16:41:06.630534+00:00",
+  "sum_version": 2,
   "sum_model": "claude-haiku-5-5",
   "sum_evidence": [],
   "sum_problems": [
-   "your answer could not be read as complete JSON (max_tokens: {\n  \"relevant\": true,\n  \"na_connection\": \"\",\n  \"); answer with the JSON object only, keep evidence quotes short"
+   "your answer could not be read as complete JSON (max_tokens: ); answer with the JSON object only, keep evidence quotes short"
   ],
-  "ai_importance": 68
+  "ai_importance": 68,
+  "sum_v4": true
  },
  {
   "id": "5d991fcf4e",
@@ -67035,34 +67094,5 @@
   ],
   "kind": "announcement",
   "sum_pending": false
- },
- {
-  "id": "d9567602da",
-  "slug": "trucking-announcements-new-appointments-at-atd-montway-ptr-d9567602da",
-  "title": "Trucking Announcements: New appointments at ATD, Montway, PTR",
-  "orig_title": "Trucking Announcements: New appointments at ATD, Montway, PTR",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 55,
-  "source": "Truck News",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMW1jTXY4U0JpclZTTmJXYWN0YUFoZmtfS1VSYm5DTnZscDl5WlJXemNueU1tMHFxODRrbU0xMGxWWjJSbnBtYTk1amlKN3M1dkpXMmd6SkZuZ2NGdGliQ0NCOV9RWGdFLXdxbk54ME40NG0tYnZ4eURCanJtY3BJX04tTm1rdzFCUUtNX2VwSW1RMTZGTUstWkdOZFk1VHBPVEVaMkFzYWR3Sm5xU3lTVg?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMW1jTXY4U0JpclZTTmJXYWN0YUFoZmtfS1VSYm5DTnZscDl5WlJXemNueU1tMHFxODRrbU0xMGxWWjJSbnBtYTk1amlKN3M1dkpXMmd6SkZuZ2NGdGliQ0NCOV9RWGdFLXdxbk54ME40NG0tYnZ4eURCanJtY3BJX04tTm1rdzFCUUtNX2VwSW1RMTZGTUstWkdOZFk1VHBPVEVaMkFzYWR3Sm5xU3lTVg",
-  "snippet": "Trucking Announcements: New appointments at ATD, Montway, PTR Truck News",
-  "published": "2026-11-09T16:32:23+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-09T16:44:42.541387+00:00",
-  "image": "",
-  "ai": false,
-  "status": "ok",
-  "reasons": [],
-  "labels": [],
-  "kind": "news",
-  "sum_pending": false,
-  "sum_tries": 1,
-  "source_note": "publisher refused (403)",
-  "sum_done": true,
-  "sum_status": "no source text (publisher refused (403))"
  }
 ]
