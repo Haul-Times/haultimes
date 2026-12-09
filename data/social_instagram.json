@@ -1,14 +1,5 @@
 {
- "pending": [
-  {
-   "key": "s-d2fccb83ea",
-   "kind": "photo",
-   "media": "ig/s-d2fccb83ea.jpg",
-   "caption": "Truck driver petitions FMCSA to crack down on shippers and receivers for excessive driver detention.\n\nTruck driver Charles Claburn has petitioned the Federal Motor Carrier Safety Administration (FMCSA) to write a rule holding shippers and receivers accountable for safety problems caused by excessive driver detention. The FMCSA is considering the petition, which was published November 9, 2026.\n\nReported by CDLLife. Full story on haultimes.com (link in bio).\n\n#Trucking #FMCSA #TruckDrivers #TruckSafety #HaulTimes",
-   "story_id": "d2fccb83ea",
-   "queued_at": "2026-12-09T07:31:40.023029+00:00"
-  }
- ],
+ "pending": [],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -221,6 +212,12 @@
    "posted_at": "2026-12-09T06:01:30.712897+00:00",
    "media_id": "17881543854636524",
    "media": "ig/s-415c0f8f4a.jpg"
+  },
+  "s-d2fccb83ea": {
+   "kind": "photo",
+   "posted_at": "2026-12-09T07:41:31.079638+00:00",
+   "media_id": "18224465773350312",
+   "media": "ig/s-d2fccb83ea.jpg"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
@@ -537,7 +534,11 @@
   {
    "at": "2026-12-09T07:31:40.023029+00:00",
    "msg": "queued s-d2fccb83ea (posts once the picture is live)"
+  },
+  {
+   "at": "2026-12-09T07:41:31.079638+00:00",
+   "msg": "posted s-d2fccb83ea"
   }
  ],
- "last_posted_at": "2026-12-09T06:01:30.712897+00:00"
+ "last_posted_at": "2026-12-09T07:41:31.079638+00:00"
 }

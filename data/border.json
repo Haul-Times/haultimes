@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T07:31:09.694145+00:00",
+ "updated": "2026-12-09T07:41:06.656012+00:00",
  "hour_now": 2,
  "have_us": true,
  "have_ca": true,
@@ -52,7 +52,7 @@
     "north": [
      11,
      11,
-     14,
+     13,
      15,
      15,
      16,
@@ -164,7 +164,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "02:23:41",
+    "updated": "02:33:42",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -239,7 +239,7 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 2:17 am EST",
+    "updated": "At 2:27 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 2:17 am EST",
+    "updated": "At 2:27 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -389,7 +389,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "02:23:41",
+    "updated": "02:33:42",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -764,7 +764,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "02:23:41",
+    "updated": "02:33:42",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -839,7 +839,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "02:23:41",
+    "updated": "02:33:42",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "02:23:41",
+    "updated": "02:33:42",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1064,7 +1064,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Update Pending",
-    "updated": "01:23:41",
+    "updated": "01:33:42",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1203,11 +1203,11 @@
    "ports": "Sweetgrass, MT ↔ Coutts, AB",
    "region": "pra",
    "south": {
-    "wait": null,
+    "wait": 0,
     "fast_wait": null,
-    "lanes": "",
-    "status": "Update Pending",
-    "updated": "00:23:41",
+    "lanes": "1",
+    "status": "no delay",
+    "updated": "At 2:00 am MST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1320,7 +1320,7 @@
     "north": [
      11,
      7,
-     11,
+     12,
      10,
      7,
      6,
