@@ -1,5 +1,34 @@
 [
  {
+  "id": "2aff336154",
+  "slug": "why-record-shipping-profits-should-concern-road-freight-operators-2aff336154",
+  "title": "Why record shipping profits should concern road freight operators",
+  "orig_title": "Why record shipping profits should concern road freight operators",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "Big Rigs",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeHdsNm1OR2VBLVRWM1hDQVA5SHdMQmwwVU5XWkc4SWpMR3NXMVpwUGRQUUV1M0wwUEZBUUhRUUZ3UjVaZ3I3ZkNMVXZKOFlmUzlkb01PMVZiRFJZT0lVQmZRaTVuVUpaYmxMYXp3S21QU2xlRUltYktqZmRQMEpfZ291SzZDbXoxaW1pQUtiSFpzZFo5cGY2TUo2SUVYb2JueFE?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeHdsNm1OR2VBLVRWM1hDQVA5SHdMQmwwVU5XWkc4SWpMR3NXMVpwUGRQUUV1M0wwUEZBUUhRUUZ3UjVaZ3I3ZkNMVXZKOFlmUzlkb01PMVZiRFJZT0lVQmZRaTVuVUpaYmxMYXp3S21QU2xlRUltYktqZmRQMEpfZ291SzZDbXoxaW1pQUtiSFpzZFo5cGY2TUo2SUVYb2JueFE",
+  "snippet": "Why record shipping profits should concern road freight operators Big Rigs",
+  "published": "2026-12-09T09:27:11+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-09T09:41:06.669108+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "non-North American source"
+  ],
+  "labels": [],
+  "kind": "rejected",
+  "sum_pending": false
+ },
+ {
   "id": "d1981247ff",
   "slug": "families-of-truck-drivers-abducted-in-bandarban-taken-to-ctg-d1981247ff",
   "title": "Families of truck drivers, abducted in Bandarban, taken to Ctg",
@@ -1337,6 +1366,35 @@
   "reasons": [],
   "labels": [],
   "kind": "feature",
+  "sum_pending": false
+ },
+ {
+  "id": "a61b4f8bdd",
+  "slug": "pakistan-says-nimroz-airstrikes-killed-over-36-behind-reko-diq-mine-at-a61b4f8bdd",
+  "title": "Pakistan says Nimroz airstrikes killed over 36 behind Reko Diq mine attack",
+  "orig_title": "Pakistan says Nimroz airstrikes killed over 36 behind Reko Diq mine attack",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 0,
+  "source": "MLQ.ai",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdEhSR1B6aGMwQVpRN3FuMndaYl9JQjJKZmNXVlQwV2IzYXI2SjRRUVVUV0ZkeVQzRDFLR0NKakdiWmpPUlN1cGRleWNUNUgtYm1OTUExcUpENUpVbVdiNUdZdTlrNWhwNEI1UXV3Y1Fxczd5anVmcTFKSkFmODFFb3ZBbjdWcDgzR1VwTC1YZWNaUVQwMWdTREpLWQ?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdEhSR1B6aGMwQVpRN3FuMndaYl9JQjJKZmNXVlQwV2IzYXI2SjRRUVVUV0ZkeVQzRDFLR0NKakdiWmpPUlN1cGRleWNUNUgtYm1OTUExcUpENUpVbVdiNUdZdTlrNWhwNEI1UXV3Y1Fxczd5anVmcTFKSkFmODFFb3ZBbjdWcDgzR1VwTC1YZWNaUVQwMWdTREpLWQ",
+  "snippet": "Pakistan says Nimroz airstrikes killed over 36 behind Reko Diq mine attack MLQ.ai",
+  "published": "2026-12-08T21:32:07+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-09T09:41:06.669108+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "rejected",
+  "reasons": [
+   "story about another country"
+  ],
+  "labels": [],
+  "kind": "rejected",
   "sum_pending": false
  },
  {
@@ -11610,8 +11668,10 @@
   "ai": false,
   "lang": "en",
   "source_type": "reporting",
-  "status": "ok",
-  "reasons": [],
+  "status": "duplicate",
+  "reasons": [
+   "same story as: Trump’s Migrant Trucker Crackdown Stokes Rising Freight Costs"
+  ],
   "labels": [],
   "kind": "news",
   "sum_pending": false,
@@ -11656,7 +11716,8 @@
    "copies a 12-word run from the source: 'has removed more than 33,000 commercial drivers from the roads since a'"
   ],
   "ai_category": "drivers",
-  "ai_importance": 80
+  "ai_importance": 80,
+  "dup_of": "3740db84f9"
  },
  {
   "id": "396fd51e6c",
@@ -12179,6 +12240,36 @@
   "sum_pending": false
  },
  {
+  "id": "c37edbe54a",
+  "slug": "the-trump-administration-has-removed-33-000-truck-drivers-from-roads-a-c37edbe54a",
+  "title": "The Trump administration has removed 33,000 truck drivers from roads as part of a migrant crackdown. It’s jostling an already unsteady labor force",
+  "orig_title": "The Trump administration has removed 33,000 truck drivers from roads as part of a migrant crackdown. It’s jostling an already unsteady labor force",
+  "summary": "",
+  "why": "",
+  "category": "regs",
+  "region": "",
+  "importance": 42,
+  "source": "Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMjFBYzQtZkM4bmZxYTlwbHpIN0pQUlpnR0RoWWlsdXR2aTJ4eExnUVh1NXJmd1pFQzU3SnIxYlczX0tPdmJxaW10VGNMQXhiNjJnamJ6c0xfZHd4eFZUTDVLZHdkOFluSEdZMHpIMDJlQ3VLYTVaSkJzUWNsQ1l2eEJlN1k2eTJyUmgyRmVJMGYxejBYNlM3Y0k4QW5ZVGFCRUE?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMjFBYzQtZkM4bmZxYTlwbHpIN0pQUlpnR0RoWWlsdXR2aTJ4eExnUVh1NXJmd1pFQzU3SnIxYlczX0tPdmJxaW10VGNMQXhiNjJnamJ6c0xfZHd4eFZUTDVLZHdkOFluSEdZMHpIMDJlQ3VLYTVaSkJzUWNsQ1l2eEJlN1k2eTJyUmgyRmVJMGYxejBYNlM3Y0k4QW5ZVGFCRUE",
+  "snippet": "The Trump administration has removed 33,000 truck drivers from roads as part of a migrant crackdown. It’s jostling an already unsteady labor force Yahoo Finance",
+  "published": "2026-12-07T22:42:28+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-09T09:41:06.669108+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "duplicate",
+  "reasons": [
+   "same story as: Trump’s Migrant Trucker Crackdown Stokes Rising Freight Costs"
+  ],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": false,
+  "dup_of": "3740db84f9"
+ },
+ {
   "id": "cec1693dd4",
   "slug": "trump-administration-s-removal-of-33-000-truck-drivers-is-jostling-an-cec1693dd4",
   "title": "Trump administration's removal of 33,000 truck drivers is jostling an already unsteady labor force",
@@ -12199,11 +12290,14 @@
   "ai": false,
   "lang": "en",
   "source_type": "reporting",
-  "status": "ok",
-  "reasons": [],
+  "status": "duplicate",
+  "reasons": [
+   "same story as: Trump’s Migrant Trucker Crackdown Stokes Rising Freight Costs"
+  ],
   "labels": [],
   "kind": "news",
-  "sum_pending": false
+  "sum_pending": false,
+  "dup_of": "3740db84f9"
  },
  {
   "id": "0758edf854",
