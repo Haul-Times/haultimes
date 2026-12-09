@@ -12382,16 +12382,10 @@
   "92dd72ae20": "queued|importance 67 (threshold 55), Cross-Border, trade publication",
   "78808956cf": "skipped|importance 45 is below this platform's threshold (55)",
   "8cebaff9e3": "skipped|importance 51 is below this platform's threshold (55)",
-  "5427676be4": "skipped|minor item (feature) or low-quality source"
+  "5427676be4": "skipped|minor item (feature) or low-quality source",
+  "84c7ca96f0": "skipped|minor item (incident) or low-quality source"
  },
  "decisions": [
-  {
-   "at": "2026-11-10T19:58:36.792920+00:00",
-   "story_id": "a47ed62eec",
-   "title": "Shaver: Driver pay changes hit a four-year high",
-   "action": "posted",
-   "reason": "importance 67 (threshold 65), Drivers & Jobs, trade publication; waited 17 min in queue"
-  },
   {
    "at": "2026-11-10T20:21:23.363900+00:00",
    "story_id": "02eb18d7fd",
@@ -22884,6 +22878,13 @@
    "title": "Vote now for TCA’s 2026 Highway Angels of the Year",
    "action": "skipped",
    "reason": "minor item (feature) or low-quality source"
+  },
+  {
+   "at": "2026-12-09T20:41:32.705332+00:00",
+   "story_id": "84c7ca96f0",
+   "title": "Five commercial vehicles involved in chain-reaction crash that crushed one car outside of Chicago",
+   "action": "skipped",
+   "reason": "minor item (incident) or low-quality source"
   }
  ],
  "visibility": {
