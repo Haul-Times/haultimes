@@ -9305,7 +9305,7 @@
    "source": "Truck News",
    "dest": "https://haultimes.com/story/new-brunswick-auditor-general-exposes-gaps-in-trucking-safety-enforcem-d62a3fe531/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=d62a3fe531",
    "caption": "New Brunswick auditor general exposes gaps in trucking safety enforcement.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckSafety #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-08T18:31:41.011279+00:00",
    "published": "2026-12-08T18:20:48+00:00",
    "score": 67,
@@ -11687,7 +11687,7 @@
   "0968a89d7f": "skipped|importance 45 is below this platform's threshold (55)",
   "7bf07f7eed": "skipped|importance 45 is below this platform's threshold (55)",
   "287809d0bb": "skipped|minor item (announcement) or low-quality source",
-  "d62a3fe531": "queued|importance 67 (threshold 55), Regulations, trade publication",
+  "d62a3fe531": "expired|stale before a slot opened (published 12h ago)",
   "b328c28b6c": "queued|importance 60 (threshold 55), Industry, trade publication",
   "4ff8d1d8d8": "queued|importance 56 (threshold 55), Rates & Market, established outlet",
   "24267df212": "queued|importance 55 (threshold 55), Equipment, trade publication",
@@ -11718,13 +11718,6 @@
   "1babb6fc03": "expired|stale before a slot opened (published 12h ago)"
  },
  "decisions": [
-  {
-   "at": "2026-11-10T02:47:57.354375+00:00",
-   "story_id": "diesel-2026-11-02",
-   "title": "Diesel prices, week of 2026-11-02",
-   "action": "queued",
-   "reason": "HaulTimes update: diesel"
-  },
   {
    "at": "2026-11-10T03:22:44.965792+00:00",
    "story_id": "afe721ad08",
@@ -22217,6 +22210,13 @@
    "title": "Amid ELD crackdown, provider seeks exemption",
    "action": "posted",
    "reason": "importance 67 (threshold 55), Regulations, trade publication; waited 570 min in queue"
+  },
+  {
+   "at": "2026-12-09T06:21:32.906176+00:00",
+   "story_id": "d62a3fe531",
+   "title": "New Brunswick auditor general exposes gaps in trucking safety enforcement",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
   }
  ],
  "visibility": {
