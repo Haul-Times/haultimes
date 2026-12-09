@@ -9277,7 +9277,7 @@
    "source": "FreightWaves",
    "dest": "https://haultimes.com/story/trucking-leaders-save-11-8-hours-weekly-with-ai-motive-survey-finds-fa174d8bd9/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=fa174d8bd9",
    "caption": "Trucking leaders save 11.8 hours weekly with AI, Motive survey finds.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-08T17:21:29.148837+00:00",
    "published": "2026-12-08T17:10:08+00:00",
    "score": 61,
@@ -9627,7 +9627,15 @@
    "reason": "HaulTimes update: border",
    "breaking": "unusual border delay",
    "last_attempt_at": "2026-12-09T05:01:34.332567+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122117930721544428"
+   "post_url": "https://www.facebook.com/1476615495528085_122117930721544428",
+   "fb_check": {
+    "is_published": true,
+    "is_hidden": false,
+    "privacy": "EVERYONE",
+    "permalink": "https://www.facebook.com/122100287007544428/posts/122117930721544428",
+    "created": "2026-12-09T05:01:34+0000",
+    "at": "2026-12-09T05:11:21.287551+00:00"
+   }
   },
   "1babb6fc03": {
    "story_id": "1babb6fc03",
@@ -11661,7 +11669,7 @@
   "6a7b29fb9f": "expired|stale before a slot opened (published 12h ago)",
   "da6028144a": "skipped|importance 45 is below this platform's threshold (55)",
   "ab80ddc589": "skipped|minor item (feature) or low-quality source",
-  "fa174d8bd9": "queued|importance 61 (threshold 55), Industry, trade publication",
+  "fa174d8bd9": "expired|stale before a slot opened (published 12h ago)",
   "0968a89d7f": "skipped|importance 45 is below this platform's threshold (55)",
   "7bf07f7eed": "skipped|importance 45 is below this platform's threshold (55)",
   "287809d0bb": "skipped|minor item (announcement) or low-quality source",
@@ -11696,13 +11704,6 @@
   "1babb6fc03": "expired|stale before a slot opened (published 12h ago)"
  },
  "decisions": [
-  {
-   "at": "2026-11-10T01:34:04.361731+00:00",
-   "story_id": "b80fc7fa5e",
-   "title": "Truck drivers to end strike after govt agrees to remove roadblocks, improve security",
-   "action": "expired",
-   "reason": "stale before a slot opened (published 12h ago)"
-  },
   {
    "at": "2026-11-10T02:31:09.630199+00:00",
    "story_id": "000192fcb1",
@@ -22195,16 +22196,23 @@
    "title": "Long truck wait at the Peace Bridge (Buffalo, NY - Fort Erie, ON): about 2 hr 4 min for co",
    "action": "posted",
    "reason": "unusual border delay; waited 79 min in queue"
+  },
+  {
+   "at": "2026-12-09T05:11:21.287551+00:00",
+   "story_id": "fa174d8bd9",
+   "title": "Trucking leaders save 11.8 hours weekly with AI, Motive survey finds",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
   }
  ],
  "visibility": {
-  "post": "1476615495528085_122117649165544428",
+  "post": "1476615495528085_122117930721544428",
   "is_published": true,
   "is_hidden": false,
   "privacy": "EVERYONE",
-  "permalink": "https://www.facebook.com/122100287007544428/posts/122117649165544428",
-  "created": "2026-12-08T10:51:36+0000",
-  "at": "2026-12-08T11:01:31.048016+00:00"
+  "permalink": "https://www.facebook.com/122100287007544428/posts/122117930721544428",
+  "created": "2026-12-09T05:01:34+0000",
+  "at": "2026-12-09T05:11:21.287551+00:00"
  },
  "promo_i": 2
 }
