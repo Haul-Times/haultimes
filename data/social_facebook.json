@@ -12162,16 +12162,10 @@
   "517805bba7": "queued|importance 55 (threshold 55), Industry, trade publication",
   "c522cd4396": "queued|importance 55 (threshold 55), Industry, trade publication",
   "060122e014": "skipped|importance 51 is below this platform's threshold (55)",
-  "40d34820b0": "skipped|minor item (event) or low-quality source"
+  "40d34820b0": "skipped|minor item (event) or low-quality source",
+  "d6d7807a0f": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
-  {
-   "at": "2026-11-10T15:21:27.051586+00:00",
-   "story_id": "promo-20261110",
-   "title": "Freight Market reminder",
-   "action": "posted",
-   "reason": "HaulTimes update: promo; waited 19 min in queue"
-  },
   {
    "at": "2026-11-10T15:51:19.097477+00:00",
    "story_id": "8fe1a28a86",
@@ -22664,6 +22658,13 @@
    "title": "Geotab’s Cawse to Keynote ACT Expo 2027",
    "action": "skipped",
    "reason": "minor item (event) or low-quality source"
+  },
+  {
+   "at": "2026-12-09T15:51:40.551051+00:00",
+   "story_id": "d6d7807a0f",
+   "title": "Trump’s Transportation Department Moves to Combat Trucking Fraud with Increased Freight Broker Transparency",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
   }
  ],
  "visibility": {
