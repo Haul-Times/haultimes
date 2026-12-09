@@ -1,32 +1,5 @@
 {
  "items": {
-  "2f7718d073": {
-   "story_id": "2f7718d073",
-   "title": "FMCSA’s New Complaint Platform Makes It Easier to Report Trucking Safety Concerns",
-   "url_key": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdklQRzZMTDItMU9vRFgyVjVaSkZiR0pnSlh4LW52bk9adnd6OHZockhLUFV0YThodFo0YXg5REt3eTN5SFQ1S0wwbDJoLWZhNlNfYmI0bXZSNGtnQjZubXNfRWVlTGtoRk1tcUg4UVhEblZFZlhQNUhCU3RqRWJpenhpOE51OXV2b1FpS2UwRk0wSFRfN3EwVmUzcHdpNXhDcEh5T2FuTUlpcV9XQkcydWNfMkh0NlNURC1wcQ",
-   "category": "regs",
-   "source": "Heavy Duty Trucking",
-   "dest": "https://haultimes.com/story/fmcsa-s-new-complaint-platform-makes-it-easier-to-report-trucking-safe-2f7718d073/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=2f7718d073",
-   "caption": "FMCSA’s New Complaint Platform Makes It Easier to Report Trucking Safety Concerns.\n\nReported by Heavy Duty Trucking. The link has the details and the original article.\n\n#Trucking #FMCSA",
-   "status": "expired",
-   "created_at": "2026-11-09T03:34:14.661629+00:00",
-   "published": "2026-11-08T23:30:35+00:00",
-   "score": 73,
-   "attempts": 0,
-   "errors": [],
-   "post_id": null,
-   "posted_at": null,
-   "next_attempt_at": null,
-   "preview": {
-    "og:title": "FMCSA’s New Complaint Platform Makes It Easier to Report Trucking Safety Concerns | HaulTimes",
-    "og:description": "Reported by Heavy Duty Trucking. Read the original article and more US and Canada trucking news on HaulTimes.",
-    "og:image": "https://haultimes.com/static/og-square.png?v=6bf4f4a1",
-    "og:url": "https://haultimes.com/story/fmcsa-s-new-complaint-platform-makes-it-easier-to-report-trucking-safe-2f7718d073/"
-   },
-   "reason": "importance 73 (threshold 65), Regulations, trade publication",
-   "breaking": null,
-   "edited": false
-  },
   "09353b98bc": {
    "story_id": "09353b98bc",
    "title": "As diesel prices soar, truckers in Pennsylvania struggle while keeping America moving",
@@ -9087,7 +9060,7 @@
    "source": "Truck News",
    "dest": "https://haultimes.com/story/giltner-transportation-orders-100-volvo-vnl-860-sleepers-c4bb0df306/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=c4bb0df306",
    "caption": "Giltner Transportation orders 100 Volvo VNL 860 sleepers.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-08T15:41:51.493032+00:00",
    "published": "2026-12-08T15:36:51+00:00",
    "score": 55,
@@ -9115,7 +9088,7 @@
    "source": "Truck News",
    "dest": "https://haultimes.com/story/trucking-s-optimism-must-translate-into-workforce-planning-f435a20f62/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=f435a20f62",
    "caption": "Trucking’s optimism must translate into workforce planning.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-08T15:41:51.493032+00:00",
    "published": "2026-12-08T15:36:42+00:00",
    "score": 55,
@@ -9631,6 +9604,28 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "border-peace-south-2026120822": {
+   "story_id": "border-peace-south-2026120822",
+   "title": "Long truck wait at the Peace Bridge (Buffalo, NY - Fort Erie, ON): about 2 hr 4 min for co",
+   "url_key": "border-peace-south-2026120822",
+   "category": "house:border",
+   "source": "HaulTimes",
+   "dest": "https://haultimes.com/s/border-peace-south-2026120822/?utm_source=facebook&utm_medium=organic_social&utm_campaign=border",
+   "caption": "Long truck wait at the Peace Bridge (Buffalo, NY - Fort Erie, ON): about 2 hr 4 min for commercial vehicles entering the US, per CBP, against a usual 17 min at this hour.\n\nLive waits at every crossing on HaulTimes.\n\n#CrossBorder #Trucking #CanadianTrucking #BorderWaitTimes #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-09T03:41:39.859698+00:00",
+   "published": "2026-12-09T03:41:39.859698+00:00",
+   "score": 85,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {},
+   "house": "border",
+   "reason": "HaulTimes update: border",
+   "breaking": "unusual border delay"
   }
  },
  "paused": null,
@@ -11617,8 +11612,8 @@
   "ad93b46bb3": "expired|stale before a slot opened (published 12h ago)",
   "8fbeb393fa": "expired|stale before a slot opened (published 12h ago)",
   "745b885559": "skipped|minor item (press_release) or low-quality source",
-  "c4bb0df306": "queued|importance 55 (threshold 55), Industry, trade publication",
-  "f435a20f62": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "c4bb0df306": "expired|stale before a slot opened (published 12h ago)",
+  "f435a20f62": "expired|stale before a slot opened (published 12h ago)",
   "991fd7f586": "expired|stale before a slot opened (published 12h ago)",
   "db2e53413d": "queued|importance 55 (threshold 55), Equipment, trade publication",
   "9740ce9d19": "skipped|importance 45 is below this platform's threshold (55)",
@@ -11662,30 +11657,10 @@
   "128a56be3b": "skipped|importance 50 is below this platform's threshold (55)",
   "9e8355cccc": "skipped|minor item (incident) or low-quality source",
   "d3c5b17ab2": "skipped|importance 45 is below this platform's threshold (55)",
-  "0d0fbe815d": "skipped|minor item (news) or low-quality source"
+  "0d0fbe815d": "skipped|minor item (news) or low-quality source",
+  "border-peace-south-2026120822": "queued|HaulTimes update"
  },
  "decisions": [
-  {
-   "at": "2026-11-09T22:57:44.337288+00:00",
-   "story_id": "d21eec4468",
-   "title": "Truck enforcements widen to Maryland, DC as 128 drivers sidelined",
-   "action": "queued",
-   "reason": "importance 67 (threshold 65), Regulations, trade publication"
-  },
-  {
-   "at": "2026-11-09T22:57:44.337288+00:00",
-   "story_id": "e9962f774a",
-   "title": "Does Your Trucking Fleet Need a New TMS?",
-   "action": "skipped",
-   "reason": "minor item (news) or low-quality source"
-  },
-  {
-   "at": "2026-11-09T22:57:44.337288+00:00",
-   "story_id": "93de55188f",
-   "title": "Career Driver Adds AI Agent to Help Drivers Connect With Carriers",
-   "action": "skipped",
-   "reason": "minor item (announcement) or low-quality source"
-  },
   {
    "at": "2026-11-09T23:33:49.604743+00:00",
    "story_id": "6178f00440",
@@ -22164,6 +22139,27 @@
    "title": "The Road to Autonomy presses truck developers on driverless runs",
    "action": "expired",
    "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-09T03:41:39.859698+00:00",
+   "story_id": "c4bb0df306",
+   "title": "Giltner Transportation orders 100 Volvo VNL 860 sleepers",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-09T03:41:39.859698+00:00",
+   "story_id": "f435a20f62",
+   "title": "Trucking’s optimism must translate into workforce planning",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-09T03:41:39.859698+00:00",
+   "story_id": "border-peace-south-2026120822",
+   "title": "Long truck wait at the Peace Bridge (Buffalo, NY - Fort Erie, ON): about 2 hr 4 min for co",
+   "action": "queued",
+   "reason": "HaulTimes update: border"
   }
  ],
  "visibility": {

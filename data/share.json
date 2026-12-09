@@ -308,5 +308,30 @@
   },
   "target": "/freight-market/#fuel-h",
   "created": "2026-12-08T16:41:40.759718+00:00"
+ },
+ "border-peace-south-2026120822": {
+  "title": "Truck border delay",
+  "desc": "Long truck wait at the Peace Bridge (Buffalo, NY - Fort Erie, ON): about 2 hr 4 min for commercial vehicles entering the US, per CBP, against a usual 17 min at this hour.",
+  "card": {
+   "type": "stat",
+   "kicker": "Border delay",
+   "big": "2 h 4 min",
+   "label": "Peace Bridge (Buffalo, NY – Fort Erie, ON), trucks entering the US",
+   "details": [
+    [
+     "Usual at this hour",
+     "17 min"
+    ],
+    [
+     "Source",
+     "CBP"
+    ]
+   ],
+   "footer": "Live truck border waits",
+   "change": "+1 h 47 min",
+   "dir": "up"
+  },
+  "target": "/border-wait-times/",
+  "created": "2026-12-09T03:41:39.859698+00:00"
  }
 }
