@@ -10187,6 +10187,34 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "0da46a601e": {
+   "story_id": "0da46a601e",
+   "title": "CTA calls for national action on truck safety following New Brunswick audit",
+   "url_key": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQemhtTGs5NFNBN3pDQU1rbWxEWHktWVEzZmJnMTVKM3N6VkRMOFJZemJKdll6MWNZSE9mZnpnYW91Q2g1NGIxUTRyM2tPWHdRX0ZCYk1Bajctek1hbzNWMmtDUW1maU9tbE11NkhjSjl1aUdNVDczSkwzdDJzRVpsczNGemJOV1l0WkhiSXh0YXdON2Utd2JkREdJTmhLMUdiNFpsbFB2TmRnQXFNaUNVeDRCdW9FZVBYSHR6ZmJkcmxlVzhlRnc",
+   "category": "regs",
+   "source": "Truck News",
+   "dest": "https://haultimes.com/story/cta-calls-for-national-action-on-truck-safety-following-new-brunswick-0da46a601e/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=0da46a601e",
+   "caption": "CTA calls for national action on truck safety following New Brunswick audit.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckSafety #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-09T18:11:53.127289+00:00",
+   "published": "2026-12-09T18:06:21+00:00",
+   "score": 60,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "CTA calls for national action on truck safety following New Brunswick audit | HaulTimes",
+    "og:description": "Reported by Truck News. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/746d619d22.png",
+    "og:url": "https://haultimes.com/story/cta-calls-for-national-action-on-truck-safety-following-new-brunswick-0da46a601e/"
+   },
+   "reason": "importance 60 (threshold 55), Regulations, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -12291,30 +12319,12 @@
   "2456e53714": "queued|importance 67 (threshold 55), Regulations, trade publication",
   "61123d5280": "queued|importance 55 (threshold 55), Drivers & Jobs, trade publication",
   "dd4dab82b6": "queued|importance 68 (threshold 55), Fuel, local/other outlet",
-  "bf5513bb4f": "queued|importance 55 (threshold 55), Equipment, trade publication"
+  "bf5513bb4f": "queued|importance 55 (threshold 55), Equipment, trade publication",
+  "0da46a601e": "queued|importance 60 (threshold 55), Regulations, trade publication",
+  "ab0c1d436d": "skipped|importance 50 is below this platform's threshold (55)",
+  "5b3c92ef93": "skipped|minor item (announcement) or low-quality source"
  },
  "decisions": [
-  {
-   "at": "2026-11-10T17:31:18.584191+00:00",
-   "story_id": "fd5221d945",
-   "title": "Diesel market points down post-election; benchmark slides",
-   "action": "skipped",
-   "reason": "importance 55 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-10T17:31:18.584191+00:00",
-   "story_id": "b743753e5c",
-   "title": "Additional trucks at large US carriers boost Truckload Capacity Index",
-   "action": "posted",
-   "reason": "importance 78 (threshold 65), Rates & Market, trade publication; waited 19 min in queue"
-  },
-  {
-   "at": "2026-11-10T17:41:34.097531+00:00",
-   "story_id": "fbd702a75b",
-   "title": "PS Logistics unit buys Tennessee-based flatbed carrier Roane",
-   "action": "queued",
-   "reason": "importance 67 (threshold 65), Industry, trade publication"
-  },
   {
    "at": "2026-11-10T17:41:34.097531+00:00",
    "story_id": "c2f3d704e3",
@@ -22793,6 +22803,27 @@
    "title": "Wabash adds Reno dealer to expand reach in California and Nevada",
    "action": "queued",
    "reason": "importance 55 (threshold 55), Equipment, trade publication"
+  },
+  {
+   "at": "2026-12-09T18:11:53.127289+00:00",
+   "story_id": "0da46a601e",
+   "title": "CTA calls for national action on truck safety following New Brunswick audit",
+   "action": "queued",
+   "reason": "importance 60 (threshold 55), Regulations, trade publication"
+  },
+  {
+   "at": "2026-12-09T18:11:53.127289+00:00",
+   "story_id": "ab0c1d436d",
+   "title": "Organized crime networks are running CDL mills: Homeland Security",
+   "action": "skipped",
+   "reason": "importance 50 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-09T18:11:53.127289+00:00",
+   "story_id": "5b3c92ef93",
+   "title": "Mitchell 1 expands mobile access to TruckSeries repair software",
+   "action": "skipped",
+   "reason": "minor item (announcement) or low-quality source"
   }
  ],
  "visibility": {
