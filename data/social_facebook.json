@@ -9003,7 +9003,7 @@
    "source": "FreightWaves",
    "dest": "https://haultimes.com/story/seasonal-freight-capacity-produce-imports-and-peak-shipping-months-2e876f1d03/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=2e876f1d03",
    "caption": "Seasonal Freight Capacity: Produce, Imports, and Peak Shipping Months.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #Freight #FreightMarket #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-08T14:11:28.471824+00:00",
    "published": "2026-12-08T14:01:00+00:00",
    "score": 67,
@@ -11613,7 +11613,7 @@
   "0377c19244": "expired|stale before a slot opened (published 12h ago)",
   "8a1a6a015d": "skipped|minor item (press_release) or low-quality source",
   "371a25b51a": "skipped|importance 45 is below this platform's threshold (55)",
-  "2e876f1d03": "queued|importance 67 (threshold 55), Rates & Market, trade publication",
+  "2e876f1d03": "expired|stale before a slot opened (published 12h ago)",
   "ad93b46bb3": "expired|stale before a slot opened (published 12h ago)",
   "8fbeb393fa": "expired|stale before a slot opened (published 12h ago)",
   "745b885559": "skipped|minor item (press_release) or low-quality source",
@@ -11664,13 +11664,6 @@
   "d3c5b17ab2": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
-  {
-   "at": "2026-11-09T22:13:54.237315+00:00",
-   "story_id": "6f93a4c45c",
-   "title": "Premium on experience drives trucker recruitment costs",
-   "action": "skipped",
-   "reason": "importance 61 is below this platform's threshold (65)"
-  },
   {
    "at": "2026-11-09T22:13:54.237315+00:00",
    "story_id": "c1b0dcb0b5",
@@ -22161,6 +22154,13 @@
    "at": "2026-12-09T01:31:25.921247+00:00",
    "story_id": "8fbeb393fa",
    "title": "The Golden Age of Freight Brokerage is Dead",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-09T02:01:40.197453+00:00",
+   "story_id": "2e876f1d03",
+   "title": "Seasonal Freight Capacity: Produce, Imports, and Peak Shipping Months",
    "action": "expired",
    "reason": "stale before a slot opened (published 12h ago)"
   }
