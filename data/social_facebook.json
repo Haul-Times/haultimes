@@ -9427,7 +9427,7 @@
    "source": "Truck News",
    "dest": "https://haultimes.com/story/amta-macewan-university-partner-to-address-trucking-workforce-challeng-64fc7d42cd/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=64fc7d42cd",
    "caption": "AMTA, MacEwan University partner to address trucking workforce challenges.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-08T19:31:34.054444+00:00",
    "published": "2026-12-08T19:20:49+00:00",
    "score": 55,
@@ -11706,7 +11706,7 @@
   "4ff8d1d8d8": "expired|stale before a slot opened (published 12h ago)",
   "24267df212": "expired|stale before a slot opened (published 12h ago)",
   "f30a733076": "skipped|importance 50 is below this platform's threshold (55)",
-  "64fc7d42cd": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "64fc7d42cd": "expired|stale before a slot opened (published 12h ago)",
   "2ef7a05354": "expired|stale before a slot opened (published 12h ago)",
   "d131f53d55": "skipped|minor item (incident) or low-quality source",
   "7c2b0302c0": "skipped|minor item (crime) or low-quality source",
@@ -11733,13 +11733,6 @@
   "a5f1ddba75": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
-  {
-   "at": "2026-11-10T05:01:10.761543+00:00",
-   "story_id": "f22cb7ef8f",
-   "title": "Freight Demand Jumps 5% as Spot Rates Climb",
-   "action": "posted",
-   "reason": "importance 73 (threshold 65), Rates & Market, trade publication; waited 407 min in queue"
-  },
   {
    "at": "2026-11-10T05:21:14.796624+00:00",
    "story_id": "83eecc242b",
@@ -22230,6 +22223,13 @@
    "at": "2026-12-09T06:51:42.133809+00:00",
    "story_id": "4ff8d1d8d8",
    "title": "Uber Freight Forecasts Increases for 2027 Truckload Rates",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-09T07:21:38.698014+00:00",
+   "story_id": "64fc7d42cd",
+   "title": "AMTA, MacEwan University partner to address trucking workforce challenges",
    "action": "expired",
    "reason": "stale before a slot opened (published 12h ago)"
   }
