@@ -9754,6 +9754,62 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "a07d25cf1c": {
+   "story_id": "a07d25cf1c",
+   "title": "Trucking conditions improved in October, but FTR warns of volatility ahead",
+   "url_key": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTjFUTVVDclJrZU5hV0FYQ2o5UVBHT0xVOVlOQmwzRkZ5UXZodHdicTBkMHQtOUF6aGpFemV2MzZlWWttd0NFakJyWWpPajhES1gyWEgwR1JFNW1QTTdDczZFWmZFaWc4Z1F2UGpKbVZYMHV1OVhRczBSeEdZdHpPc3dLTEJjZGNYYWdSdWh4YUg1aFB5NW8xTHVzal9mazlkbnN6Y3BTT0ZVVXI1U3Bma2syclFMU044aWNDelA1N2syTWt4QmFaUmNDcw",
+   "category": "other",
+   "source": "Truck News",
+   "dest": "https://haultimes.com/story/trucking-conditions-improved-in-october-but-ftr-warns-of-volatility-ah-a07d25cf1c/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=a07d25cf1c",
+   "caption": "Trucking conditions improved in October, but FTR warns of volatility ahead.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-09T13:21:37.600469+00:00",
+   "published": "2026-12-09T13:16:19+00:00",
+   "score": 61,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Trucking conditions improved in October, but FTR warns of volatility ahead | HaulTimes",
+    "og:description": "Reported by Truck News. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/8e4e46902b.png",
+    "og:url": "https://haultimes.com/story/trucking-conditions-improved-in-october-but-ftr-warns-of-volatility-ah-a07d25cf1c/"
+   },
+   "reason": "importance 61 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "b861d81dbf": {
+   "story_id": "b861d81dbf",
+   "title": "Commercial auto insurance bucks softening market for Canadian fleets: Hub",
+   "url_key": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObGx4N1liS0JrSFF2c2lWcjVROXNiTFdOcUpjVmxzVmpHaVExM2VIQzNzT0gtcDNSLW8tRnFOR0RjdUF1eHJ4aktwbEVIZVBzRDBBT1lrSUpxeDI3RXdRWko4dXlNdUlrSlU3N2VYMEgtNFN5eHhmVjJzSVR2OFZFNy13eHR3MF80ZTlQSjNxc3lsb2c3QW9kMFI0bVcteFRyWm0zLTlRQWZfUVlSb0JXc002OF9uMjhYeGM1YzBHeEFQZlE",
+   "category": "other",
+   "source": "Truck News",
+   "dest": "https://haultimes.com/story/commercial-auto-insurance-bucks-softening-market-for-canadian-fleets-h-b861d81dbf/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=b861d81dbf",
+   "caption": "Commercial auto insurance bucks softening market for Canadian fleets: Hub.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckingInsurance #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-09T13:21:37.600469+00:00",
+   "published": "2026-12-09T13:12:39+00:00",
+   "score": 60,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Commercial auto insurance bucks softening market for Canadian fleets: Hub | HaulTimes",
+    "og:description": "Reported by Truck News. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/8fba2f1268.png",
+    "og:url": "https://haultimes.com/story/commercial-auto-insurance-bucks-softening-market-for-canadian-fleets-h-b861d81dbf/"
+   },
+   "reason": "importance 60 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -11824,23 +11880,11 @@
   "edb9725300": "skipped|minor item (announcement) or low-quality source",
   "4f6a402de1": "skipped|importance 45 is below this platform's threshold (55)",
   "d50ae6640e": "queued|importance 72 (threshold 55), Regulations, trade publication",
-  "e070a3ab97": "skipped|importance 45 is below this platform's threshold (55)"
+  "e070a3ab97": "skipped|importance 45 is below this platform's threshold (55)",
+  "a07d25cf1c": "queued|importance 61 (threshold 55), Industry, trade publication",
+  "b861d81dbf": "queued|importance 60 (threshold 55), Industry, trade publication"
  },
  "decisions": [
-  {
-   "at": "2026-11-10T13:11:13.040276+00:00",
-   "story_id": "81d1dd3fe9",
-   "title": "Covenant Q3: Expedited Unit Shifts to Committed Capacity",
-   "action": "posted",
-   "reason": "importance 67 (threshold 65), Rates & Market, trade publication; waited 10 min in queue"
-  },
-  {
-   "at": "2026-11-10T13:21:12.744280+00:00",
-   "story_id": "573d91d7eb",
-   "title": "FMCSA enhances complaint center to improve safety reporting",
-   "action": "queued",
-   "reason": "importance 73 (threshold 65), Regulations, trade publication"
-  },
   {
    "at": "2026-11-10T13:31:13.945409+00:00",
    "story_id": "573d91d7eb",
@@ -22326,6 +22370,20 @@
    "title": "Armour Transportation Systems chooses ISAAC to power its fleet",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-09T13:21:37.600469+00:00",
+   "story_id": "a07d25cf1c",
+   "title": "Trucking conditions improved in October, but FTR warns of volatility ahead",
+   "action": "queued",
+   "reason": "importance 61 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-09T13:21:37.600469+00:00",
+   "story_id": "b861d81dbf",
+   "title": "Commercial auto insurance bucks softening market for Canadian fleets: Hub",
+   "action": "queued",
+   "reason": "importance 60 (threshold 55), Industry, trade publication"
   }
  ],
  "visibility": {
