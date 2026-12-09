@@ -1,5 +1,13 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "key": "reel-2026-12-09",
+   "kind": "reel",
+   "media": "ig/reel-2026-12-09.mp4",
+   "caption": "Daily Freight Briefing, Dec 9: the key developments for carriers, brokers and shippers.\n\n1. US dry van spot rates surge as post-Thanksgiving gains exceed seasonal norms (Truck News)\n2. FMCSA data woes cloud picture of US trucking capacity (FreightWaves)\n3. You Can’t Ban a Diesel Shortage (The Daily Economy)\n\nFull stories and the original reporting: haultimes.com (link in bio)\n\n#Trucking #TruckingNews #FreightNews #HaulTimes",
+   "queued_at": "2026-12-09T12:01:36.779369+00:00"
+  }
+ ],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -235,10 +243,6 @@
  "host": "https://graph.facebook.com/v25.0",
  "account": "haultimesnews",
  "log": [
-  {
-   "at": "2026-12-04T17:51:36.724036+00:00",
-   "msg": "queued s-33019af2d4 (posts once the picture is live)"
-  },
   {
    "at": "2026-12-04T18:11:37.592341+00:00",
    "msg": "posted s-33019af2d4"
@@ -554,6 +558,10 @@
   {
    "at": "2026-12-09T11:21:50.819252+00:00",
    "msg": "posted s-bcfb1fbe34"
+  },
+  {
+   "at": "2026-12-09T12:01:36.779369+00:00",
+   "msg": "queued today's Reel"
   }
  ],
  "last_posted_at": "2026-12-09T11:21:50.819252+00:00"
