@@ -9988,6 +9988,34 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "88f8b624a2": {
+   "story_id": "88f8b624a2",
+   "title": "San Pedro Bay ports launch new truck voucher program",
+   "url_key": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcEVYV1ktMmlkb3V0UEZFcVh6bG9nX0hQQXZDbGdOUkZxVjhxclAtdUswM1U1X0RJNDIxM3dZcVktUjBaX2Y0V2Q3NW9PTmxwcXhDZFBQai1VT3JzbjA4VnRWUnQxaVdvTlBLTzRBVXJHTEk5bDVLejZlM3htcW1uaGEwLS1Cd0tfTE1DOTdQVXBMMW1XRHhWb3BB",
+   "category": "equip",
+   "source": "Trucking Dive",
+   "dest": "https://haultimes.com/story/san-pedro-bay-ports-launch-new-truck-voucher-program-88f8b624a2/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=88f8b624a2",
+   "caption": "San Pedro Bay ports launch new truck voucher program.\n\nReported by Trucking Dive. The link has the details and the original article.\n\n#Trucking #Logistics #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-09T15:11:43.219876+00:00",
+   "published": "2026-12-09T15:01:16+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "San Pedro Bay ports launch new truck voucher program | HaulTimes",
+    "og:description": "Reported by Trucking Dive. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/san-pedro-bay-ports-launch-new-truck-voucher-program-88f8b624a2/"
+   },
+   "reason": "importance 55 (threshold 55), Equipment, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -12073,16 +12101,10 @@
   "d9b49874eb": "queued|importance 55 (threshold 55), Regulations, trade publication",
   "7ff266d5db": "skipped|minor item (announcement) or low-quality source",
   "cc9c7db10f": "queued|importance 62 (threshold 55), Fuel, established outlet",
-  "ae0215081d": "queued|importance 55 (threshold 55), Industry, trade publication"
+  "ae0215081d": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "88f8b624a2": "queued|importance 55 (threshold 55), Equipment, trade publication"
  },
  "decisions": [
-  {
-   "at": "2026-11-10T14:44:38.732860+00:00",
-   "story_id": "3942921a18",
-   "title": "Trucker Path adds CB radio feature to connect drivers on the road",
-   "action": "skipped",
-   "reason": "minor item (announcement) or low-quality source"
-  },
   {
    "at": "2026-11-10T15:01:37.542824+00:00",
    "story_id": "b05c790f3b",
@@ -22575,6 +22597,13 @@
    "title": "Paccar to add sleeper options via Quebec plant overhaul",
    "action": "queued",
    "reason": "importance 55 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-09T15:11:43.219876+00:00",
+   "story_id": "88f8b624a2",
+   "title": "San Pedro Bay ports launch new truck voucher program",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Equipment, trade publication"
   }
  ],
  "visibility": {
