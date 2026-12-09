@@ -9724,14 +9724,14 @@
    "source": "The Daily Economy",
    "dest": "https://haultimes.com/story/you-can-t-ban-a-diesel-shortage-bcdaf6140b/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=bcdaf6140b",
    "caption": "You Can’t Ban a Diesel Shortage.\n\nReported by The Daily Economy. The link has the details and the original article.\n\n#Trucking #Diesel #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-09T11:21:50.709896+00:00",
    "published": "2026-12-09T11:15:00+00:00",
    "score": 65,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122118051003544428",
+   "posted_at": "2026-12-09T11:41:40.021114+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "You Can’t Ban a Diesel Shortage | HaulTimes",
@@ -9742,7 +9742,9 @@
    "reason": "importance 65 (threshold 55), Fuel, local/other outlet",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-09T11:41:40.021114+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122118051003544428"
   }
  },
  "paused": null,
@@ -10527,6 +10529,10 @@
   {
    "at": "2026-12-09T09:51:41.854488+00:00",
    "msg": "posted bcfb1fbe34"
+  },
+  {
+   "at": "2026-12-09T11:41:40.021114+00:00",
+   "msg": "posted bcdaf6140b"
   }
  ],
  "decided": {
@@ -11805,16 +11811,9 @@
   "bcfb1fbe34": "posted|importance 60 (threshold 55), Industry, trade publication; waited 19 min in queue",
   "d1981247ff": "skipped|importance 45 is below this platform's threshold (55)",
   "84876faece": "skipped|importance 45 is below this platform's threshold (55)",
-  "bcdaf6140b": "queued|importance 65 (threshold 55), Fuel, local/other outlet"
+  "bcdaf6140b": "posted|importance 65 (threshold 55), Fuel, local/other outlet; waited 19 min in queue"
  },
  "decisions": [
-  {
-   "at": "2026-11-10T12:11:21.611657+00:00",
-   "story_id": "f636d43c1f",
-   "title": "Marten Transport stock faces mixed quarter after latest filing",
-   "action": "skipped",
-   "reason": "importance 45 is below this platform's threshold (65)"
-  },
   {
    "at": "2026-11-10T12:11:21.611657+00:00",
    "story_id": "33c96b704c",
@@ -22307,6 +22306,13 @@
    "title": "You Can’t Ban a Diesel Shortage",
    "action": "queued",
    "reason": "importance 65 (threshold 55), Fuel, local/other outlet"
+  },
+  {
+   "at": "2026-12-09T11:41:40.021114+00:00",
+   "story_id": "bcdaf6140b",
+   "title": "You Can’t Ban a Diesel Shortage",
+   "action": "posted",
+   "reason": "importance 65 (threshold 55), Fuel, local/other outlet; waited 19 min in queue"
   }
  ],
  "visibility": {
