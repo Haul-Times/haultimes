@@ -1,5 +1,14 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "key": "s-dd0562103e",
+   "kind": "photo",
+   "media": "ig/s-dd0562103e.jpg",
+   "caption": "Heavier truckload freight pushing up tonnage at US LTL carriers.\n\nReported by Journal of Commerce. Full story on haultimes.com (link in bio).\n\n#Trucking #FreightMarket #TruckingNews #HaulTimes",
+   "story_id": "dd0562103e",
+   "queued_at": "2026-12-09T09:11:38.131567+00:00"
+  }
+ ],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -538,6 +547,10 @@
   {
    "at": "2026-12-09T07:41:31.079638+00:00",
    "msg": "posted s-d2fccb83ea"
+  },
+  {
+   "at": "2026-12-09T09:11:38.131567+00:00",
+   "msg": "queued s-dd0562103e (posts once the picture is live)"
   }
  ],
  "last_posted_at": "2026-12-09T07:41:31.079638+00:00"
