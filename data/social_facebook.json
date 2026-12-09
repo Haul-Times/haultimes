@@ -10130,6 +10130,34 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "61123d5280": {
+   "story_id": "61123d5280",
+   "title": "Flatbed operator settles with EEOC over female hiring practices",
+   "url_key": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdHhJSV9LbHBKdE03RnlEQVVjR1FQdDctSFA5VklfbEZ6YTlNMzZWNzRxTl9XNHVIRm03Tklib2FiUVk3WFBYNVA1cTVMRVhFQ3pVTU1jLVVMbW9iRHBnZGExRU9ueEZrMm4xeU9Yb0hpM1ZHbkF4N0ItTjZWb2dZRlRGRkt5YnlkanhKOW1yck1UQktOcDdrTE1NUkVKQQ",
+   "category": "drivers",
+   "source": "FreightWaves",
+   "dest": "https://haultimes.com/story/flatbed-operator-settles-with-eeoc-over-female-hiring-practices-61123d5280/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=61123d5280",
+   "caption": "Flatbed operator settles with EEOC over female hiring practices.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-09T17:11:39.029251+00:00",
+   "published": "2026-12-09T16:47:52+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Flatbed operator settles with EEOC over female hiring practices | HaulTimes",
+    "og:description": "Reported by FreightWaves. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/flatbed-operator-settles-with-eeoc-over-female-hiring-practices-61123d5280/"
+   },
+   "reason": "importance 55 (threshold 55), Drivers & Jobs, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -12231,16 +12259,10 @@
   "5d991fcf4e": "queued|importance 62 (threshold 55), Drivers & Jobs, local/other outlet",
   "bef2c39e8e": "queued|importance 60 (threshold 55), Equipment, trade publication",
   "32ae0e2c68": "queued|importance 68 (threshold 55), Regulations, local/other outlet",
-  "2456e53714": "queued|importance 67 (threshold 55), Regulations, trade publication"
+  "2456e53714": "queued|importance 67 (threshold 55), Regulations, trade publication",
+  "61123d5280": "queued|importance 55 (threshold 55), Drivers & Jobs, trade publication"
  },
  "decisions": [
-  {
-   "at": "2026-11-10T16:31:16.776409+00:00",
-   "story_id": "5e1a1119d4",
-   "title": "KION stock faces weaker truck orders as outlook stays cut",
-   "action": "skipped",
-   "reason": "importance 51 is below this platform's threshold (65)"
-  },
   {
    "at": "2026-11-10T17:11:28.622173+00:00",
    "story_id": "b743753e5c",
@@ -22733,6 +22755,13 @@
    "title": "FMCSA proposes stricter freight broker recordkeeping rules to combat fraud",
    "action": "queued",
    "reason": "importance 67 (threshold 55), Regulations, trade publication"
+  },
+  {
+   "at": "2026-12-09T17:11:39.029251+00:00",
+   "story_id": "61123d5280",
+   "title": "Flatbed operator settles with EEOC over female hiring practices",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Drivers & Jobs, trade publication"
   }
  ],
  "visibility": {
