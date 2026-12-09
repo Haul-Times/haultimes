@@ -9726,6 +9726,34 @@
     "created": "2026-12-09T11:41:40+0000",
     "at": "2026-12-09T11:51:39.048191+00:00"
    }
+  },
+  "d50ae6640e": {
+   "story_id": "d50ae6640e",
+   "title": "How the Midterms Could Reshape Federal Trucking Enforcement",
+   "url_key": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVXF2eTBrRkhRZHM3SGRwWC1DLVF4Y3pPNE1wanZmTV8tejRUZDNxaHZVbjJMRjYzZmpHM2FCOTU2SUdlUzFzZjY3RlRZcENENVRBMHZQQVFWUENxTTZvMTR5OUJOakJQN2p4dGlIaXlkSUZvSEpfQ3FhVXVtRWdzbzVmU2JtazE1RXNYbmw0LXpLb0RJV1BjWTlLUHZ4RGc0RDlSSWJyQ0s0V1dDcFVkalU4aUJCWkNRMmRaVTZ0UFNGdUU",
+   "category": "regs",
+   "source": "Commercial Carrier Journal",
+   "dest": "https://haultimes.com/story/how-the-midterms-could-reshape-federal-trucking-enforcement-d50ae6640e/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=d50ae6640e",
+   "caption": "How the Midterms Could Reshape Federal Trucking Enforcement.\n\nReported by Commercial Carrier Journal. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-09T13:11:40.209959+00:00",
+   "published": "2026-12-09T12:21:25+00:00",
+   "score": 72,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "How the Midterms Could Reshape Federal Trucking Enforcement | HaulTimes",
+    "og:description": "Reported by Commercial Carrier Journal. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/a3d7af2c6e.png",
+    "og:url": "https://haultimes.com/story/how-the-midterms-could-reshape-federal-trucking-enforcement-d50ae6640e/"
+   },
+   "reason": "importance 72 (threshold 55), Regulations, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -11794,23 +11822,11 @@
   "84876faece": "skipped|importance 45 is below this platform's threshold (55)",
   "bcdaf6140b": "posted|importance 65 (threshold 55), Fuel, local/other outlet; waited 19 min in queue",
   "edb9725300": "skipped|minor item (announcement) or low-quality source",
-  "4f6a402de1": "skipped|importance 45 is below this platform's threshold (55)"
+  "4f6a402de1": "skipped|importance 45 is below this platform's threshold (55)",
+  "d50ae6640e": "queued|importance 72 (threshold 55), Regulations, trade publication",
+  "e070a3ab97": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
-  {
-   "at": "2026-11-10T12:31:16.682465+00:00",
-   "story_id": "de46b78765",
-   "title": "Electric Mack MD trucks recalled for improper hill start assist message",
-   "action": "posted",
-   "reason": "importance 75 (threshold 65), Equipment, trade publication; waited 19 min in queue"
-  },
-  {
-   "at": "2026-11-10T13:01:10.331047+00:00",
-   "story_id": "81d1dd3fe9",
-   "title": "Covenant Q3: Expedited Unit Shifts to Committed Capacity",
-   "action": "queued",
-   "reason": "importance 67 (threshold 65), Rates & Market, trade publication"
-  },
   {
    "at": "2026-11-10T13:11:13.040276+00:00",
    "story_id": "81d1dd3fe9",
@@ -22294,6 +22310,20 @@
    "at": "2026-12-09T12:11:44.456890+00:00",
    "story_id": "4f6a402de1",
    "title": "Thrustmaster SimTask Truck-40 review: a wheel purpose-built for sim truck drivers, let down by its plasticky feel",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-09T13:11:40.209959+00:00",
+   "story_id": "d50ae6640e",
+   "title": "How the Midterms Could Reshape Federal Trucking Enforcement",
+   "action": "queued",
+   "reason": "importance 72 (threshold 55), Regulations, trade publication"
+  },
+  {
+   "at": "2026-12-09T13:11:40.209959+00:00",
+   "story_id": "e070a3ab97",
+   "title": "Armour Transportation Systems chooses ISAAC to power its fleet",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (55)"
   }
