@@ -1,5 +1,14 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "key": "s-415c0f8f4a",
+   "kind": "photo",
+   "media": "ig/s-415c0f8f4a.jpg",
+   "caption": "Amid ELD crackdown, provider seeks exemption.\n\nReported by Land Line Media. Full story on haultimes.com (link in bio).\n\n#Trucking #ELD #TruckingNews #HaulTimes",
+   "story_id": "415c0f8f4a",
+   "queued_at": "2026-12-09T05:51:39.105100+00:00"
+  }
+ ],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -511,6 +520,10 @@
   {
    "at": "2026-12-08T17:51:27.385447+00:00",
    "msg": "posted s-6a7b29fb9f"
+  },
+  {
+   "at": "2026-12-09T05:51:39.105100+00:00",
+   "msg": "queued s-415c0f8f4a (posts once the picture is live)"
   }
  ],
  "last_posted_at": "2026-12-08T17:51:27.385447+00:00"
