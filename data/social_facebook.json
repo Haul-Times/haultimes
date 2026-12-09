@@ -9960,6 +9960,34 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "ae0215081d": {
+   "story_id": "ae0215081d",
+   "title": "Paccar to add sleeper options via Quebec plant overhaul",
+   "url_key": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13NGh5MzFCc2NNVXA0MEdGNHhEOGFDRG5TTWRlcDFZczJwQVhWZEFhS1RMc0FIVDBVQm1YMVoxQy1qZkVDU3VpWE84bnQxZ2VGT2V3Qm1LaThUczFsR0hpVlp4bGNJNG0zNF9fdA",
+   "category": "other",
+   "source": "Transport Topics",
+   "dest": "https://haultimes.com/story/paccar-to-add-sleeper-options-via-quebec-plant-overhaul-ae0215081d/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=ae0215081d",
+   "caption": "Paccar to add sleeper options via Quebec plant overhaul.\n\nReported by Transport Topics. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #Quebec #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-09T15:01:31.113513+00:00",
+   "published": "2026-12-09T14:53:47+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Paccar to add sleeper options via Quebec plant overhaul | HaulTimes",
+    "og:description": "Reported by Transport Topics. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/paccar-to-add-sleeper-options-via-quebec-plant-overhaul-ae0215081d/"
+   },
+   "reason": "importance 55 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -12044,16 +12072,10 @@
   "09b7416046": "queued|importance 67 (threshold 55), Industry, trade publication",
   "d9b49874eb": "queued|importance 55 (threshold 55), Regulations, trade publication",
   "7ff266d5db": "skipped|minor item (announcement) or low-quality source",
-  "cc9c7db10f": "queued|importance 62 (threshold 55), Fuel, established outlet"
+  "cc9c7db10f": "queued|importance 62 (threshold 55), Fuel, established outlet",
+  "ae0215081d": "queued|importance 55 (threshold 55), Industry, trade publication"
  },
  "decisions": [
-  {
-   "at": "2026-11-10T14:41:14.724069+00:00",
-   "story_id": "cf75ec0167",
-   "title": "Diesel prices begin to downshift",
-   "action": "skipped",
-   "reason": "importance 62 is below this platform's threshold (65)"
-  },
   {
    "at": "2026-11-10T14:44:38.732860+00:00",
    "story_id": "3942921a18",
@@ -22546,6 +22568,13 @@
    "title": "America’s Diesel Price Nightmare Is Finally Easing",
    "action": "queued",
    "reason": "importance 62 (threshold 55), Fuel, established outlet"
+  },
+  {
+   "at": "2026-12-09T15:01:31.113513+00:00",
+   "story_id": "ae0215081d",
+   "title": "Paccar to add sleeper options via Quebec plant overhaul",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Industry, trade publication"
   }
  ],
  "visibility": {

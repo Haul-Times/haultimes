@@ -1,14 +1,5 @@
 {
- "pending": [
-  {
-   "key": "s-d50ae6640e",
-   "kind": "photo",
-   "media": "ig/s-d50ae6640e.jpg",
-   "caption": "How the Midterms Could Reshape Federal Trucking Enforcement.\n\nReported by Commercial Carrier Journal. Full story on haultimes.com (link in bio).\n\n#Trucking #TruckingNews #HaulTimes",
-   "story_id": "d50ae6640e",
-   "queued_at": "2026-12-09T14:51:37.358553+00:00"
-  }
- ],
+ "pending": [],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -249,15 +240,17 @@
    "posted_at": "2026-12-09T13:11:40.429012+00:00",
    "media_id": "17960145771269718",
    "media": "ig/s-bcdaf6140b.jpg"
+  },
+  "s-d50ae6640e": {
+   "kind": "photo",
+   "posted_at": "2026-12-09T15:01:31.289803+00:00",
+   "media_id": "17952232614071706",
+   "media": "ig/s-d50ae6640e.jpg"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
  "account": "haultimesnews",
  "log": [
-  {
-   "at": "2026-12-04T21:51:29.459389+00:00",
-   "msg": "posted s-45ee906234"
-  },
   {
    "at": "2026-12-04T23:31:39.801761+00:00",
    "msg": "queued s-404d52458d (posts once the picture is live)"
@@ -573,7 +566,11 @@
   {
    "at": "2026-12-09T14:51:37.358553+00:00",
    "msg": "queued s-d50ae6640e (posts once the picture is live)"
+  },
+  {
+   "at": "2026-12-09T15:01:31.289803+00:00",
+   "msg": "posted s-d50ae6640e"
   }
  ],
- "last_posted_at": "2026-12-09T13:11:40.429012+00:00"
+ "last_posted_at": "2026-12-09T15:01:31.289803+00:00"
 }
