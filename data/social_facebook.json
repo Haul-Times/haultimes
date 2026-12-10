@@ -9574,7 +9574,7 @@
    "source": "FreightWaves",
    "dest": "https://haultimes.com/story/carrier1-s-driive-better-days-for-drivers-better-outcomes-for-fleets-deb30ef06a/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=deb30ef06a",
    "caption": "Carrier1’s Driive: Better Days for Drivers. Better Outcomes for Fleets.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-09T14:11:39.455588+00:00",
    "published": "2026-12-09T14:03:53+00:00",
    "score": 55,
@@ -9602,7 +9602,7 @@
    "source": "Truck News",
    "dest": "https://haultimes.com/story/case-study-capital-partners-acquires-majority-stake-in-gallaher-fleet-09b7416046/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=09b7416046",
    "caption": "Case Study Capital Partners acquires majority stake in Gallaher Fleet Solutions.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckingBusiness #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-09T14:21:35.791110+00:00",
    "published": "2026-12-09T14:02:09+00:00",
    "score": 67,
@@ -9630,7 +9630,7 @@
    "source": "Truck News",
    "dest": "https://haultimes.com/story/b-c-dump-truck-driver-loses-license-vehicle-over-impaired-driving-d9b49874eb/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=d9b49874eb",
    "caption": "B.C. dump truck driver loses license, vehicle over impaired driving.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckDrivers #BritishColumbia #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-09T14:21:35.791110+00:00",
    "published": "2026-12-09T14:06:19+00:00",
    "score": 55,
@@ -12377,9 +12377,9 @@
   "492a610127": "expired|stale before a slot opened (published 12h ago)",
   "92a134e7f2": "skipped|minor item (incident) or low-quality source",
   "50d9ba8af6": "skipped|importance 45 is below this platform's threshold (55)",
-  "deb30ef06a": "queued|importance 55 (threshold 55), Industry, trade publication",
-  "09b7416046": "queued|importance 67 (threshold 55), Industry, trade publication",
-  "d9b49874eb": "queued|importance 55 (threshold 55), Regulations, trade publication",
+  "deb30ef06a": "expired|stale before a slot opened (published 12h ago)",
+  "09b7416046": "expired|stale before a slot opened (published 12h ago)",
+  "d9b49874eb": "expired|stale before a slot opened (published 12h ago)",
   "7ff266d5db": "skipped|minor item (announcement) or low-quality source",
   "cc9c7db10f": "expired|stale before a slot opened (published 12h ago)",
   "ae0215081d": "queued|importance 55 (threshold 55), Industry, trade publication",
@@ -12430,27 +12430,6 @@
   "86919a317d": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
-  {
-   "at": "2026-11-11T01:21:13.815955+00:00",
-   "story_id": "f7b36d4d3d",
-   "title": "Bill would ban marijuana from off-the-clock police, first responders, truck drivers, and heavy equipment operators",
-   "action": "queued",
-   "reason": "importance 65 (threshold 65), Regulations, local/other outlet"
-  },
-  {
-   "at": "2026-11-11T01:31:20.573297+00:00",
-   "story_id": "7380656bf6",
-   "title": "Certified Freight Pricing Analyst",
-   "action": "skipped",
-   "reason": "importance 55 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-11T01:31:20.573297+00:00",
-   "story_id": "f7b36d4d3d",
-   "title": "Bill would ban marijuana from off-the-clock police, first responders, truck drivers, and heavy equipment operators",
-   "action": "posted",
-   "reason": "importance 65 (threshold 65), Regulations, local/other outlet; waited 10 min in queue"
-  },
   {
    "at": "2026-11-11T01:50:48.192931+00:00",
    "story_id": "fa3e383ac3",
@@ -22927,6 +22906,27 @@
    "at": "2026-12-10T01:41:37.806357+00:00",
    "story_id": "c522cd4396",
    "title": "Trucking’s Next Generation Gets to Work",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-10T02:11:38.288089+00:00",
+   "story_id": "deb30ef06a",
+   "title": "Carrier1’s Driive: Better Days for Drivers. Better Outcomes for Fleets.",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-10T02:11:38.288089+00:00",
+   "story_id": "09b7416046",
+   "title": "Case Study Capital Partners acquires majority stake in Gallaher Fleet Solutions",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-10T02:11:38.288089+00:00",
+   "story_id": "d9b49874eb",
+   "title": "B.C. dump truck driver loses license, vehicle over impaired driving",
    "action": "expired",
    "reason": "stale before a slot opened (published 12h ago)"
   }
