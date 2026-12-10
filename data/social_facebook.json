@@ -12397,16 +12397,10 @@
   "b31e6a99a5": "skipped|importance 50 is below this platform's threshold (55)",
   "6716244c97": "skipped|importance 50 is below this platform's threshold (55)",
   "86919a317d": "skipped|importance 45 is below this platform's threshold (55)",
-  "2a553f10dd": "skipped|minor item (announcement) or low-quality source"
+  "2a553f10dd": "skipped|minor item (announcement) or low-quality source",
+  "cfc9e859dd": "skipped|minor item (announcement) or low-quality source"
  },
  "decisions": [
-  {
-   "at": "2026-11-11T11:01:26.038332+00:00",
-   "story_id": "e00cf96993",
-   "title": "Brake Safety Week: 2,300 trucks put out-of-service",
-   "action": "posted",
-   "reason": "importance 75 (threshold 65), Regulations, trade publication; waited 10 min in queue"
-  },
   {
    "at": "2026-11-11T11:41:15.741883+00:00",
    "story_id": "f4c89849ff",
@@ -22899,6 +22893,13 @@
    "title": "Judge lets shipper pursue Trinity Logistics over $178K copper theft",
    "action": "expired",
    "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-10T03:21:25.345065+00:00",
+   "story_id": "cfc9e859dd",
+   "title": "Chola Raahi truckers eye health project opens in Nagpur",
+   "action": "skipped",
+   "reason": "minor item (announcement) or low-quality source"
   }
  ],
  "visibility": {
