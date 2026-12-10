@@ -1,5 +1,14 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "key": "s-4d8a914228",
+   "kind": "photo",
+   "media": "ig/s-4d8a914228.jpg",
+   "caption": "US regulators expand broker transparency proposal to include load boards.\n\nReported by Journal of Commerce. Full story on haultimes.com (link in bio).\n\n#Trucking #FreightBrokers #FreightRates #HaulTimes",
+   "story_id": "4d8a914228",
+   "queued_at": "2026-12-10T08:20:32.867622+00:00"
+  }
+ ],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -99,8 +108,7 @@
   "s-eeed58e1d5": {
    "kind": "photo",
    "posted_at": "2026-12-07T08:01:23.727646+00:00",
-   "media_id": "18135810010698416",
-   "media": "ig/s-eeed58e1d5.jpg"
+   "media_id": "18135810010698416"
   },
   "s-cebd0f3c40": {
    "kind": "photo",
@@ -262,10 +270,6 @@
  "host": "https://graph.facebook.com/v25.0",
  "account": "haultimesnews",
  "log": [
-  {
-   "at": "2026-12-05T04:31:57.795300+00:00",
-   "msg": "queued s-d39b1be02e (posts once the picture is live)"
-  },
   {
    "at": "2026-12-05T04:51:30.138792+00:00",
    "msg": "posted s-d39b1be02e"
@@ -581,6 +585,10 @@
   {
    "at": "2026-12-09T18:31:35.504371+00:00",
    "msg": "posted s-dd4dab82b6"
+  },
+  {
+   "at": "2026-12-10T08:20:32.867622+00:00",
+   "msg": "queued s-4d8a914228 (posts once the picture is live)"
   }
  ],
  "last_posted_at": "2026-12-09T18:31:35.504371+00:00"
