@@ -12427,16 +12427,10 @@
   "9d7a2c3eba": "skipped|minor item (feature) or low-quality source",
   "b31e6a99a5": "skipped|importance 50 is below this platform's threshold (55)",
   "6716244c97": "skipped|importance 50 is below this platform's threshold (55)",
-  "86919a317d": "skipped|importance 45 is below this platform's threshold (55)"
+  "86919a317d": "skipped|importance 45 is below this platform's threshold (55)",
+  "2a553f10dd": "skipped|minor item (announcement) or low-quality source"
  },
  "decisions": [
-  {
-   "at": "2026-11-11T01:50:48.192931+00:00",
-   "story_id": "fa3e383ac3",
-   "title": "Ontario court sides with tow-truck drivers ousted by Ford government’s rules",
-   "action": "skipped",
-   "reason": "importance 50 is below this platform's threshold (65)"
-  },
   {
    "at": "2026-11-11T06:39:32.717302+00:00",
    "story_id": "7dc42ef19b",
@@ -22929,6 +22923,13 @@
    "title": "B.C. dump truck driver loses license, vehicle over impaired driving",
    "action": "expired",
    "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-10T02:21:36.257615+00:00",
+   "story_id": "2a553f10dd",
+   "title": "Old Dominion Launches OD Critical for Time-Sensitive Freight",
+   "action": "skipped",
+   "reason": "minor item (announcement) or low-quality source"
   }
  ],
  "visibility": {
