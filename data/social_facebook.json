@@ -10270,7 +10270,7 @@
    "category": "regs",
    "source": "Ontario Trucking Association",
    "dest": "https://haultimes.com/story/new-brunswick-audit-validates-ontario-s-push-for-24-7-scales-and-unive-18c2080313/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=18c2080313",
-   "caption": "New Brunswick Audit Validates Ontario’s Push for 24/7 Scales and Universal Carrier Oversight: OTA.\n\nReported by Ontario Trucking Association. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #Ontario #HaulTimes",
+   "caption": "New Brunswick Audit Validates Ontario’s Push for 24/7 Scales and Universal Carrier Oversight: OTA.\n\nThe Ontario Trucking Association (OTA) backed a Canadian Trucking Alliance call for urgent national action after a New Brunswick Auditor General performance audit of commercial vehicle safety enforcement.\n\nReported by Ontario Trucking Association. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckSafety #Ontario #HaulTimes",
    "status": "queued",
    "created_at": "2026-12-10T03:31:49.868618+00:00",
    "published": "2026-12-09T21:04:59+00:00",
@@ -12427,16 +12427,10 @@
   "86919a317d": "skipped|importance 45 is below this platform's threshold (55)",
   "2a553f10dd": "skipped|minor item (announcement) or low-quality source",
   "cfc9e859dd": "skipped|minor item (announcement) or low-quality source",
-  "18c2080313": "queued|importance 55 (threshold 55), Regulations, trade publication"
+  "18c2080313": "queued|importance 55 (threshold 55), Regulations, trade publication",
+  "f811c4c841": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
-  {
-   "at": "2026-11-11T12:11:19.909384+00:00",
-   "story_id": "3ca753f2e7",
-   "title": "Kast Struggles to Address Fuel Crisis: Ongoing Truckers' Strike and Protests Erupt in Santiago",
-   "action": "queued",
-   "reason": "importance 65 (threshold 65), Drivers & Jobs, local/other outlet"
-  },
   {
    "at": "2026-11-11T12:41:24.135821+00:00",
    "story_id": "3ca753f2e7",
@@ -22929,6 +22923,13 @@
    "title": "New Brunswick Audit Validates Ontario’s Push for 24/7 Scales and Universal Carrier Oversight: OTA",
    "action": "queued",
    "reason": "importance 55 (threshold 55), Regulations, trade publication"
+  },
+  {
+   "at": "2026-12-10T03:51:54.801763+00:00",
+   "story_id": "f811c4c841",
+   "title": "Churchland Truckers vs Bruton | Hertford County | Lafayette - 12/10/2026 | Live & On Demand",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
   }
  ],
  "visibility": {

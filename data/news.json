@@ -1,5 +1,32 @@
 [
  {
+  "id": "f811c4c841",
+  "slug": "churchland-truckers-vs-bruton-hertford-county-lafayette-12-10-2026-liv-f811c4c841",
+  "title": "Churchland Truckers vs Bruton | Hertford County | Lafayette - 12/10/2026 | Live & On Demand",
+  "orig_title": "Churchland Truckers vs Bruton | Hertford County | Lafayette - 12/10/2026 | Live & On Demand",
+  "summary": "",
+  "why": "",
+  "category": "other",
+  "region": "",
+  "importance": 45,
+  "source": "NFHS Network",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSEhtZkJ5aGp4OHdCY0R0MHFVQmo1Nk9KcEdna3c3Zy1ZVDZRYkg1amZrNDNYdThBTk1kRnJYRHNtZkd1MnRrSWZLMTFZem8zdl84MzJYSDJjRFpJclBfYS11MncxSGtYcU44NzYyWVFUOE9NNy1rY0c0MXc2eEtlVmxMTnpCR3hmNkxHOFNn?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSEhtZkJ5aGp4OHdCY0R0MHFVQmo1Nk9KcEdna3c3Zy1ZVDZRYkg1amZrNDNYdThBTk1kRnJYRHNtZkd1MnRrSWZLMTFZem8zdl84MzJYSDJjRFpJclBfYS11MncxSGtYcU44NzYyWVFUOE9NNy1rY0c0MXc2eEtlVmxMTnpCR3hmNkxHOFNn",
+  "snippet": "Churchland Truckers vs Bruton | Hertford County | Lafayette - 12/10/2026 | Live & On Demand NFHS Network",
+  "published": "2026-12-10T03:44:45+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-10T03:51:07.503357+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "ok",
+  "reasons": [],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": false
+ },
+ {
   "id": "cfc9e859dd",
   "slug": "chola-raahi-truckers-eye-health-project-opens-in-nagpur-cfc9e859dd",
   "title": "Chola Raahi truckers eye health project opens in Nagpur",
@@ -944,7 +971,7 @@
   "slug": "new-brunswick-audit-validates-ontario-s-push-for-24-7-scales-and-unive-18c2080313",
   "title": "New Brunswick Audit Validates Ontario’s Push for 24/7 Scales and Universal Carrier Oversight: OTA",
   "orig_title": "New Brunswick Audit Validates Ontario’s Push for 24/7 Scales and Universal Carrier Oversight: OTA",
-  "summary": "",
+  "summary": "The Ontario Trucking Association (OTA) backed a Canadian Trucking Alliance call for urgent national action after a New Brunswick Auditor General performance audit of commercial vehicle safety enforcement. The association said the audit's findings match the enforcement and oversight priorities it has pushed for in Ontario. The audit found inconsistent weigh station hours and said 77 per cent of registered carriers were not inspected over a three-year period. OTA wants 24/7 operations added at Lancaster, Casselman, Putnam, Wasi and Rush Bay, and a baseline onsite inspection of every Ontario carrier, with follow-up frequency set by risk. It also said the province should not commission another multi-year audit, because the Auditor General's work and steps underway at the Ministry of Transportation already point the way.",
   "why": "",
   "category": "regs",
   "region": "Canada",
@@ -969,41 +996,39 @@
   "pub_url": "https://ontruck.org/new-brunswick-audit-validates-ontarios-push-for-24-7-scales-and-universal-carrier-oversight-ota/",
   "source_note": "ok · 446 words",
   "sum_done": true,
-  "sum_status": "withheld",
+  "sum_status": "published",
   "source_fp": "18e546834bd6e040",
   "source_scope": "full_article",
-  "sum_at": "2026-12-10T03:41:12.367835+00:00",
-  "sum_version": 2,
+  "sum_at": "2026-12-10T03:51:07.503357+00:00",
+  "sum_version": 3,
   "sum_model": "claude-haiku-5-5",
   "sum_evidence": [
    {
     "sentence": "1",
-    "quote": "call for urgent national action"
+    "quote": "echoing the Canadian Trucking Alliance’s (CTA) call for urgent national action"
    },
    {
     "sentence": "2",
-    "quote": "a failure to inspect 77 per cent of registered carriers over a three-year period"
+    "quote": "findings directly validate the enforcement and oversight priorities"
    },
    {
     "sentence": "3",
-    "quote": "exploiting oversight gaps across Canada"
+    "quote": "a failure to inspect 77 per cent of registered carriers over a three-year period"
    },
    {
     "sentence": "4",
-    "quote": "we do not need to slow down progress with another multi-year audit"
+    "quote": "Lancaster, Casselman, Putnam, Wasi and Rush Bay"
    },
    {
     "sentence": "5",
-    "quote": "undergo an initial baseline, onsite inspection at their place of business"
+    "quote": "we do not need to slow down progress with another multi-year audit"
    }
   ],
-  "sum_problems": [
-   "name \"New Brunswick's Auditor General\" is not in the source",
-   "copies a 12-word run from the source: 'inconsistent weigh station hours, a failure to inspect 77 per cent of'"
-  ],
-  "ai_importance": 45,
+  "sum_problems": [],
+  "ai_importance": 55,
   "sum_v4": true,
-  "ai_category": "regs"
+  "ai_category": "regs",
+  "sum_v3": true
  },
  {
   "id": "a3deee7a12",
