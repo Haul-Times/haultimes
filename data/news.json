@@ -141,53 +141,22 @@
   "reasons": [],
   "labels": [],
   "kind": "news",
-  "sum_pending": true,
-  "sum_tries": 2,
+  "sum_pending": false,
+  "sum_tries": 3,
   "pub_url": "https://wisevoter.com/world/us/2026/12/09/judge-dismisses-efl-cargo-theft-claim-uber-freight",
   "source_note": "ok · 471 words",
-  "sum_done": false,
+  "sum_done": true,
   "sum_status": "withheld",
   "source_fp": "3e347daabcad8c91",
   "source_scope": "full_article",
-  "sum_at": "2026-12-09T23:31:15.465658+00:00",
-  "sum_version": 2,
+  "sum_at": "2026-12-10T00:01:07.364652+00:00",
+  "sum_version": 3,
   "sum_model": "claude-haiku-5-5",
-  "sum_evidence": [
-   {
-    "sentence": "1",
-    "quote": "dismissed all six of EFL's claims"
-   },
-   {
-    "sentence": "2",
-    "quote": "without leave to amend"
-   },
-   {
-    "sentence": "3",
-    "quote": "833 cartons of Lululemon apparel"
-   },
-   {
-    "sentence": "4",
-    "quote": "did not confirm the pickup request with the expected carrier, L&M Transport"
-   },
-   {
-    "sentence": "5",
-    "quote": "capped Uber Freight's liability at $20,000 unless it committed fraud or a willful criminal act"
-   },
-   {
-    "sentence": "6",
-    "quote": "concealed data breaches in 2014, 2016 and 2022"
-   },
-   {
-    "sentence": "7",
-    "quote": "no crash or physical injury was alleged"
-   }
-  ],
+  "sum_evidence": [],
   "sum_problems": [
-   "summary longer than 160 words",
-   "13 sentences but only 7 evidence entries",
-   "copies a 12-word run from the source: 'the stolen loads were destined for lululemon and urban outfitters. an '"
+   "your answer could not be read as complete JSON (max_tokens: ); answer with the JSON object only, keep evidence quotes short"
   ],
-  "ai_importance": 45,
+  "ai_importance": 62,
   "sum_v4": true,
   "ai_category": "other",
   "sum_v3": true
@@ -292,6 +261,60 @@
   "published": "2026-12-09T23:06:00+00:00",
   "date_known": true,
   "first_seen": "2026-12-09T23:21:08.235344+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "ok",
+  "reasons": [],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": false
+ },
+ {
+  "id": "b31e6a99a5",
+  "slug": "mexico-trade-rides-on-trucks-and-one-in-four-u-s-truck-drivers-is-lati-b31e6a99a5",
+  "title": "Mexico Trade Rides on Trucks, and One in Four U.S. Truck Drivers Is Latino",
+  "orig_title": "Mexico Trade Rides on Trucks, and One in Four U.S. Truck Drivers Is Latino",
+  "summary": "",
+  "why": "",
+  "category": "border",
+  "region": "",
+  "importance": 50,
+  "source": "LatinAmerican Post",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV1RuLV9BeDhmRVBrcUo4VTluSGNQY254RzBJdE4wQ01zclBqZGgtRGJXaHY0WWR1b1pXZVNqbS1DNlZLRXJ0RkUxNnZtSjA2dWt0Uk1aZGQySktnNUNGNUdHOUVVTUVTN2lWRzJpdDd4VFBDMkRTQm1TR1JJZ3V0UUdLdEdjeFBNNGZrUnJtZmctcWZjVGg0a0VNcVh3Z3lZLXBqbGZSb3ljUmI1Wm10MUVIb18?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV1RuLV9BeDhmRVBrcUo4VTluSGNQY254RzBJdE4wQ01zclBqZGgtRGJXaHY0WWR1b1pXZVNqbS1DNlZLRXJ0RkUxNnZtSjA2dWt0Uk1aZGQySktnNUNGNUdHOUVVTUVTN2lWRzJpdDd4VFBDMkRTQm1TR1JJZ3V0UUdLdEdjeFBNNGZrUnJtZmctcWZjVGg0a0VNcVh3Z3lZLXBqbGZSb3ljUmI1Wm10MUVIb18",
+  "snippet": "Mexico Trade Rides on Trucks, and One in Four U.S. Truck Drivers Is Latino LatinAmerican Post",
+  "published": "2026-12-09T23:03:31+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-10T00:01:07.364652+00:00",
+  "image": "",
+  "ai": false,
+  "lang": "en",
+  "source_type": "reporting",
+  "status": "ok",
+  "reasons": [],
+  "labels": [],
+  "kind": "news",
+  "sum_pending": false
+ },
+ {
+  "id": "6716244c97",
+  "slug": "the-battery-technology-unlocking-an-era-of-electric-trucking-6716244c97",
+  "title": "The Battery Technology Unlocking an Era of Electric Trucking",
+  "orig_title": "The Battery Technology Unlocking an Era of Electric Trucking",
+  "summary": "",
+  "why": "",
+  "category": "equip",
+  "region": "",
+  "importance": 50,
+  "source": "Bloomberg",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPU1Vra2xnZEtNTHF4b3BkeVlWel8tVGtrNVk3WFY3NGpneDh4eDJZd3FBelFIZ3ZLRGNqQU5QdnZ2bV8zYlRjVXpVX3VqSEZhZ2VMV3MyM2pwUmtWSHFUbmRhRTZlMEw2bzRXaDFZUEpkYW5KWWJLU05Ib2wxMFh0bldtaHEzM0lUUDNfSjJZUjEzSE03RWNaZC1CVzl2anNpVzh3VnlfbWR0eFlQbHJPODFJdmZ0OXZHdXdLd1drdm4?oc=5",
+  "url_key": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPU1Vra2xnZEtNTHF4b3BkeVlWel8tVGtrNVk3WFY3NGpneDh4eDJZd3FBelFIZ3ZLRGNqQU5QdnZ2bV8zYlRjVXpVX3VqSEZhZ2VMV3MyM2pwUmtWSHFUbmRhRTZlMEw2bzRXaDFZUEpkYW5KWWJLU05Ib2wxMFh0bldtaHEzM0lUUDNfSjJZUjEzSE03RWNaZC1CVzl2anNpVzh3VnlfbWR0eFlQbHJPODFJdmZ0OXZHdXdLd1drdm4",
+  "snippet": "The Battery Technology Unlocking an Era of Electric Trucking Bloomberg",
+  "published": "2026-12-09T23:00:28+00:00",
+  "date_known": true,
+  "first_seen": "2026-12-10T00:01:07.364652+00:00",
   "image": "",
   "ai": false,
   "lang": "en",
@@ -30827,35 +30850,6 @@
   "source_note": "publisher refused (403)",
   "sum_done": true,
   "sum_status": "no source text (publisher refused (403))"
- },
- {
-  "id": "d0f2dcff05",
-  "slug": "east-coast-archives-d0f2dcff05",
-  "title": "East Coast Archives",
-  "orig_title": "East Coast Archives",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 0,
-  "source": "Truck News",
-  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ETVR5bk5vV3RadmhlT2NldWw3cms2VENKWHR6TVdFSUNVR1RiWEYwUGNnbUxKZ3ExVmc1RUJnRlhGaGpvTDFELTJwYUdLUXUtcE85M3FOcms?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ETVR5bk5vV3RadmhlT2NldWw3cms2VENKWHR6TVdFSUNVR1RiWEYwUGNnbUxKZ3ExVmc1RUJnRlhGaGpvTDFELTJwYUdLUXUtcE85M3FOcms",
-  "snippet": "East Coast Archives Truck News",
-  "published": "2026-12-04T08:00:00+00:00",
-  "date_known": true,
-  "first_seen": "2026-12-06T00:01:03.474857+00:00",
-  "image": "",
-  "ai": false,
-  "lang": "en",
-  "source_type": "reporting",
-  "status": "rejected",
-  "reasons": [
-   "broken or publisher-only headline"
-  ],
-  "labels": [],
-  "kind": "rejected",
-  "sum_pending": false
  },
  {
   "id": "caad717c70",
@@ -67409,35 +67403,5 @@
   "source_note": "publisher refused (403)",
   "sum_done": true,
   "sum_status": "no source text (publisher refused (403))"
- },
- {
-  "id": "0aa4a2dd3e",
-  "slug": "forward-air-pauses-sale-of-intermodal-unit-0aa4a2dd3e",
-  "title": "Forward Air pauses sale of intermodal unit",
-  "orig_title": "Forward Air pauses sale of intermodal unit",
-  "summary": "",
-  "why": "",
-  "category": "other",
-  "region": "",
-  "importance": 55,
-  "source": "FreightWaves",
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcjc0VW81MWVEbVB6RExSZlJtVTBPZVNqX1g4NzRKSi1LWnlmSEVZbWZ3RVltdG5HX2JCSUVHLWk5X1p6QXU0VEZXTTZ6SEJnODdEQzlqaGZQbm9PXzAwX2hTLTk3M3lMMWtCREhXaEhjMHlUd0cwMEVjdkFXN09IZ1dR?oc=5",
-  "url_key": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcjc0VW81MWVEbVB6RExSZlJtVTBPZVNqX1g4NzRKSi1LWnlmSEVZbWZ3RVltdG5HX2JCSUVHLWk5X1p6QXU0VEZXTTZ6SEJnODdEQzlqaGZQbm9PXzAwX2hTLTk3M3lMMWtCREhXaEhjMHlUd0cwMEVjdkFXN09IZ1dR",
-  "snippet": "Forward Air pauses sale of intermodal unit FreightWaves",
-  "published": "2026-11-09T23:52:42+00:00",
-  "date_known": true,
-  "first_seen": "2026-11-10T00:04:08.706722+00:00",
-  "image": "",
-  "ai": false,
-  "status": "ok",
-  "reasons": [],
-  "labels": [],
-  "kind": "news",
-  "sum_pending": false,
-  "sum_tries": 1,
-  "pub_url": "https://www.freightwaves.com/news/forward-air-pauses-sale-of-intermodal-unit",
-  "source_note": "paywalled: excerpt only · 33 words",
-  "sum_done": true,
-  "sum_status": "excerpt too short to summarize"
  }
 ]

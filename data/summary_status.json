@@ -1,14 +1,14 @@
 {
- "state": "limit",
+ "state": "ok",
  "mode": "publish",
- "last_run": "2026-12-09T23:51:12.577425+00:00",
- "spent_today_usd": 0.2973,
- "spent_month_usd": 2.2048,
+ "last_run": "2026-12-10T00:01:07.364652+00:00",
+ "spent_today_usd": 0.0321,
+ "spent_month_usd": 2.2369,
  "caps_usd": {
   "day": 0.3,
   "month": 4.75
  },
  "made": 0,
- "withheld": 0,
+ "withheld": 1,
  "no_source_text": 0
 }
