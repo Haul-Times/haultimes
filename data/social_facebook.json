@@ -9795,7 +9795,7 @@
    "source": "FreightWaves",
    "dest": "https://haultimes.com/story/carriers-move-planners-tribal-knowledge-into-ai-software-bef2c39e8e/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=bef2c39e8e",
    "caption": "Carriers move planners’ tribal knowledge into AI software.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-09T16:21:52.125205+00:00",
    "published": "2026-12-09T16:09:56+00:00",
    "score": 60,
@@ -12389,7 +12389,7 @@
   "a6d1625799": "skipped|minor item (news) or low-quality source",
   "84f2b3b1a9": "skipped|minor item (incident) or low-quality source",
   "5d991fcf4e": "expired|stale before a slot opened (published 12h ago)",
-  "bef2c39e8e": "queued|importance 60 (threshold 55), Equipment, trade publication",
+  "bef2c39e8e": "expired|stale before a slot opened (published 12h ago)",
   "32ae0e2c68": "merged|superseded by a stronger report",
   "2456e53714": "merged|superseded by a stronger report",
   "61123d5280": "queued|importance 55 (threshold 55), Drivers & Jobs, trade publication",
@@ -12431,13 +12431,6 @@
   "f811c4c841": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
-  {
-   "at": "2026-11-11T12:51:07.813985+00:00",
-   "story_id": "860f89bba0",
-   "title": "How much do truck drivers earn in Botswana compared with SA?",
-   "action": "skipped",
-   "reason": "minor item (news) or low-quality source"
-  },
   {
    "at": "2026-11-11T13:11:36.023132+00:00",
    "story_id": "96de9df821",
@@ -22928,6 +22921,13 @@
    "at": "2026-12-10T04:01:40.083532+00:00",
    "story_id": "5d991fcf4e",
    "title": "Demand for American truck drivers surges amid federal crackdown on sham CDL schools",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-10T04:11:32.926647+00:00",
+   "story_id": "bef2c39e8e",
+   "title": "Carriers move planners’ tribal knowledge into AI software",
    "action": "expired",
    "reason": "stale before a slot opened (published 12h ago)"
   }
