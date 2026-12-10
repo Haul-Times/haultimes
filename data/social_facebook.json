@@ -9655,7 +9655,7 @@
    "source": "Transport Topics",
    "dest": "https://haultimes.com/story/paccar-to-add-sleeper-options-via-quebec-plant-overhaul-ae0215081d/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=ae0215081d",
    "caption": "Paccar to add sleeper options via Quebec plant overhaul.\n\nReported by Transport Topics. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #Quebec #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-09T15:01:31.113513+00:00",
    "published": "2026-12-09T14:53:47+00:00",
    "score": 55,
@@ -9683,7 +9683,7 @@
    "source": "Trucking Dive",
    "dest": "https://haultimes.com/story/san-pedro-bay-ports-launch-new-truck-voucher-program-88f8b624a2/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=88f8b624a2",
    "caption": "San Pedro Bay ports launch new truck voucher program.\n\nReported by Trucking Dive. The link has the details and the original article.\n\n#Trucking #Logistics #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-09T15:11:43.219876+00:00",
    "published": "2026-12-09T15:01:16+00:00",
    "score": 55,
@@ -12351,8 +12351,8 @@
   "d9b49874eb": "expired|stale before a slot opened (published 12h ago)",
   "7ff266d5db": "skipped|minor item (announcement) or low-quality source",
   "cc9c7db10f": "expired|stale before a slot opened (published 12h ago)",
-  "ae0215081d": "queued|importance 55 (threshold 55), Industry, trade publication",
-  "88f8b624a2": "queued|importance 55 (threshold 55), Equipment, trade publication",
+  "ae0215081d": "expired|stale before a slot opened (published 12h ago)",
+  "88f8b624a2": "expired|stale before a slot opened (published 12h ago)",
   "517805bba7": "queued|importance 55 (threshold 55), Industry, trade publication",
   "c522cd4396": "expired|stale before a slot opened (published 12h ago)",
   "060122e014": "skipped|importance 51 is below this platform's threshold (55)",
@@ -12400,20 +12400,6 @@
   "2a553f10dd": "skipped|minor item (announcement) or low-quality source"
  },
  "decisions": [
-  {
-   "at": "2026-11-11T06:39:32.717302+00:00",
-   "story_id": "7dc42ef19b",
-   "title": "AfA urges Congress to pass cargo theft bill",
-   "action": "skipped",
-   "reason": "importance 57 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-11T08:11:29.077156+00:00",
-   "story_id": "01f10c3dc5",
-   "title": "Trucking industry at breaking point as fuel, workforce and Christmas pressures collide",
-   "action": "skipped",
-   "reason": "importance 50 is below this platform's threshold (65)"
-  },
   {
    "at": "2026-11-11T10:50:44.649228+00:00",
    "story_id": "e00cf96993",
@@ -22899,6 +22885,20 @@
    "title": "Old Dominion Launches OD Critical for Time-Sensitive Freight",
    "action": "skipped",
    "reason": "minor item (announcement) or low-quality source"
+  },
+  {
+   "at": "2026-12-10T03:01:35.779605+00:00",
+   "story_id": "ae0215081d",
+   "title": "Paccar to add sleeper options via Quebec plant overhaul",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-10T03:01:35.779605+00:00",
+   "story_id": "88f8b624a2",
+   "title": "San Pedro Bay ports launch new truck voucher program",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
   }
  ],
  "visibility": {
