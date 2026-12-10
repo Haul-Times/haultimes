@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T00:51:11.750390+00:00",
- "hour_now": 19,
+ "updated": "2026-12-10T01:01:15.872745+00:00",
+ "hour_now": 20,
  "have_us": true,
  "have_ca": true,
  "crossings": [
@@ -44,7 +44,7 @@
      10,
      11,
      8,
-     10,
+     9,
      6,
      8,
      5
@@ -70,7 +70,7 @@
      10,
      18,
      21,
-     31,
+     30,
      27,
      25,
      22
@@ -95,7 +95,7 @@
    "north": {
     "wait": 30,
     "status": "30 minutes",
-    "updated": "2026-12-09 19:28 EST"
+    "updated": "2026-12-09 19:52 EST"
    },
    "usual": {
     "south": [
@@ -119,7 +119,7 @@
      5,
      1,
      2,
-     7,
+     6,
      6,
      1,
      0
@@ -145,7 +145,7 @@
      3,
      5,
      9,
-     5,
+     6,
      3,
      3,
      4
@@ -239,7 +239,7 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 7:37 pm EST",
+    "updated": "At 7:47 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -269,7 +269,7 @@
      1,
      1,
      1,
-     7,
+     6,
      17,
      18,
      6
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 7:37 pm EST",
+    "updated": "At 7:47 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "19:50:56",
+    "updated": "20:00:58",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1094,7 +1094,7 @@
      10,
      2,
      6,
-     0,
+     1,
      6,
      2,
      0
@@ -1263,7 +1263,7 @@
      2,
      2,
      0,
-     10,
+     9,
      4,
      0,
      0
