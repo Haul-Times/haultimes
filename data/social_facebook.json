@@ -9711,7 +9711,7 @@
    "source": "FreightWaves",
    "dest": "https://haultimes.com/story/judge-lets-shipper-pursue-trinity-logistics-over-178k-copper-theft-517805bba7/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=517805bba7",
    "caption": "Judge lets shipper pursue Trinity Logistics over $178K copper theft.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #CargoTheft #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-09T15:21:55.049823+00:00",
    "published": "2026-12-09T15:05:30+00:00",
    "score": 55,
@@ -12353,7 +12353,7 @@
   "cc9c7db10f": "expired|stale before a slot opened (published 12h ago)",
   "ae0215081d": "expired|stale before a slot opened (published 12h ago)",
   "88f8b624a2": "expired|stale before a slot opened (published 12h ago)",
-  "517805bba7": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "517805bba7": "expired|stale before a slot opened (published 12h ago)",
   "c522cd4396": "expired|stale before a slot opened (published 12h ago)",
   "060122e014": "skipped|importance 51 is below this platform's threshold (55)",
   "40d34820b0": "skipped|minor item (event) or low-quality source",
@@ -12400,13 +12400,6 @@
   "2a553f10dd": "skipped|minor item (announcement) or low-quality source"
  },
  "decisions": [
-  {
-   "at": "2026-11-11T10:50:44.649228+00:00",
-   "story_id": "e00cf96993",
-   "title": "Brake Safety Week: 2,300 trucks put out-of-service",
-   "action": "queued",
-   "reason": "importance 75 (threshold 65), Regulations, trade publication"
-  },
   {
    "at": "2026-11-11T11:01:26.038332+00:00",
    "story_id": "e00cf96993",
@@ -22897,6 +22890,13 @@
    "at": "2026-12-10T03:01:35.779605+00:00",
    "story_id": "88f8b624a2",
    "title": "San Pedro Bay ports launch new truck voucher program",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-10T03:11:36.544889+00:00",
+   "story_id": "517805bba7",
+   "title": "Judge lets shipper pursue Trinity Logistics over $178K copper theft",
    "action": "expired",
    "reason": "stale before a slot opened (published 12h ago)"
   }
