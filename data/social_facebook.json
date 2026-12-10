@@ -9546,7 +9546,7 @@
    "source": "FleetOwner",
    "dest": "https://haultimes.com/story/pricing-power-starts-to-show-in-public-ltl-carriers-november-updates-492a610127/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=492a610127",
    "caption": "Pricing power starts to show in public LTL carriers’ November updates.\n\nOld Dominion Freight Line and ArcBest told investors that revenue per hundredweight rose in the first two months of the quarter. Old Dominion reported a 5.6% year-over-year gain for October and November, and ArcBest reported a 4% rise quarter to date.\n\nReported by FleetOwner. The link has the details and the original article.\n\n#Trucking #TruckingBusiness #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-09T13:41:57.061651+00:00",
    "published": "2026-12-09T13:34:44+00:00",
    "score": 60,
@@ -9770,7 +9770,7 @@
    "source": "Heavy Duty Trucking",
    "dest": "https://haultimes.com/story/trucking-s-next-generation-gets-to-work-c522cd4396/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=c522cd4396",
    "caption": "Trucking’s Next Generation Gets to Work.\n\nReported by Heavy Duty Trucking. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-09T15:21:55.049823+00:00",
    "published": "2026-12-09T13:36:02+00:00",
    "score": 55,
@@ -12374,7 +12374,7 @@
   "e070a3ab97": "skipped|importance 45 is below this platform's threshold (55)",
   "a07d25cf1c": "expired|stale before a slot opened (published 12h ago)",
   "b861d81dbf": "expired|stale before a slot opened (published 12h ago)",
-  "492a610127": "queued|importance 60 (threshold 55), Industry, trade publication",
+  "492a610127": "expired|stale before a slot opened (published 12h ago)",
   "92a134e7f2": "skipped|minor item (incident) or low-quality source",
   "50d9ba8af6": "skipped|importance 45 is below this platform's threshold (55)",
   "deb30ef06a": "queued|importance 55 (threshold 55), Industry, trade publication",
@@ -12385,7 +12385,7 @@
   "ae0215081d": "queued|importance 55 (threshold 55), Industry, trade publication",
   "88f8b624a2": "queued|importance 55 (threshold 55), Equipment, trade publication",
   "517805bba7": "queued|importance 55 (threshold 55), Industry, trade publication",
-  "c522cd4396": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "c522cd4396": "expired|stale before a slot opened (published 12h ago)",
   "060122e014": "skipped|importance 51 is below this platform's threshold (55)",
   "40d34820b0": "skipped|minor item (event) or low-quality source",
   "d6d7807a0f": "skipped|importance 45 is below this platform's threshold (55)",
@@ -12430,20 +12430,6 @@
   "86919a317d": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
-  {
-   "at": "2026-11-11T00:11:13.646815+00:00",
-   "story_id": "742e6216bc",
-   "title": "Holiday Freight Meets a Tight Trucking Market",
-   "action": "skipped",
-   "reason": "importance 55 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-11T00:11:13.646815+00:00",
-   "story_id": "f688f41b6a",
-   "title": "Trucking company owner charged in labor scheme involving unauthorized non-citizen drivers",
-   "action": "skipped",
-   "reason": "importance 45 is below this platform's threshold (65)"
-  },
   {
    "at": "2026-11-11T01:21:13.815955+00:00",
    "story_id": "f7b36d4d3d",
@@ -22927,6 +22913,20 @@
    "at": "2026-12-10T01:21:41.535072+00:00",
    "story_id": "b861d81dbf",
    "title": "Commercial auto insurance bucks softening market for Canadian fleets: Hub",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-10T01:41:37.806357+00:00",
+   "story_id": "492a610127",
+   "title": "Pricing power starts to show in public LTL carriers’ November updates",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-10T01:41:37.806357+00:00",
+   "story_id": "c522cd4396",
+   "title": "Trucking’s Next Generation Gets to Work",
    "action": "expired",
    "reason": "stale before a slot opened (published 12h ago)"
   }
