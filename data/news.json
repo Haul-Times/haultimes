@@ -947,7 +947,7 @@
   "summary": "",
   "why": "",
   "category": "regs",
-  "region": "",
+  "region": "Canada",
   "importance": 55,
   "source": "Ontario Trucking Association",
   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcDR3S2ZVZ3VVdFloMTBWX2U3YlFvSjFBSzA2czFyeUpQWmEyb241VVROdHNkYjdJc3ctbmpya0lrZldTQzlkUXF1bVBoaVFkU04yd1YxYnhwbzlUbEM2cHltM201VlRmLW1qTHhvWFRkUnBzVEpJaWdiYUIxaDd0NDlKNkpqU29IMm1FR1M2LW8zV3lxU21uOWhWWTZ1RVJZVVJnOUJWdUc5MXBqRHpiN2VXOUFUenc?oc=5",
@@ -972,14 +972,38 @@
   "sum_status": "withheld",
   "source_fp": "18e546834bd6e040",
   "source_scope": "full_article",
-  "sum_at": "2026-12-10T03:31:06.705475+00:00",
-  "sum_version": 1,
+  "sum_at": "2026-12-10T03:41:12.367835+00:00",
+  "sum_version": 2,
   "sum_model": "claude-haiku-5-5",
-  "sum_evidence": [],
-  "sum_problems": [
-   "your answer could not be read as complete JSON (max_tokens: ); answer with the JSON object only, keep evidence quotes short"
+  "sum_evidence": [
+   {
+    "sentence": "1",
+    "quote": "call for urgent national action"
+   },
+   {
+    "sentence": "2",
+    "quote": "a failure to inspect 77 per cent of registered carriers over a three-year period"
+   },
+   {
+    "sentence": "3",
+    "quote": "exploiting oversight gaps across Canada"
+   },
+   {
+    "sentence": "4",
+    "quote": "we do not need to slow down progress with another multi-year audit"
+   },
+   {
+    "sentence": "5",
+    "quote": "undergo an initial baseline, onsite inspection at their place of business"
+   }
   ],
-  "ai_importance": 55
+  "sum_problems": [
+   "name \"New Brunswick's Auditor General\" is not in the source",
+   "copies a 12-word run from the source: 'inconsistent weigh station hours, a failure to inspect 77 per cent of'"
+  ],
+  "ai_importance": 45,
+  "sum_v4": true,
+  "ai_category": "regs"
  },
  {
   "id": "a3deee7a12",
