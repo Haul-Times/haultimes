@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T01:51:04.394549+00:00",
- "hour_now": 20,
+ "updated": "2026-12-10T02:01:23.562430+00:00",
+ "hour_now": 21,
  "have_us": true,
  "have_ca": true,
  "crossings": [
@@ -45,7 +45,7 @@
      11,
      8,
      7,
-     6,
+     5,
      8,
      5
     ],
@@ -71,7 +71,7 @@
      18,
      21,
      25,
-     27,
+     26,
      25,
      22
     ]
@@ -89,7 +89,7 @@
     "fast_wait": 0,
     "lanes": "3",
     "status": "no delay",
-    "updated": "At 8:00 pm EST",
+    "updated": "At 9:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -146,7 +146,7 @@
      5,
      9,
      12,
-     3,
+     4,
      3,
      4
     ]
@@ -164,7 +164,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 8:00 pm EST",
+    "updated": "At 9:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -235,11 +235,11 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 24,
+    "wait": 27,
     "fast_wait": null,
     "lanes": "4",
     "status": "delay",
-    "updated": "At 8:47 pm EST",
+    "updated": "At 8:57 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -296,7 +296,7 @@
      11,
      18,
      17,
-     13,
+     14,
      5,
      5
     ]
@@ -314,7 +314,7 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 8:47 pm EST",
+    "updated": "At 8:57 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -387,9 +387,9 @@
    "south": {
     "wait": 0,
     "fast_wait": null,
-    "lanes": "2",
+    "lanes": "1",
     "status": "no delay",
-    "updated": "At 2:00 pm EST",
+    "updated": "At 10:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -764,7 +764,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 8:00 pm EST",
+    "updated": "At 9:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,7 +989,7 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "20:51:01",
+    "updated": "21:01:01",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -1095,7 +1095,7 @@
      2,
      6,
      8,
-     6,
+     7,
      2,
      0
     ],
@@ -1121,7 +1121,7 @@
      0,
      0,
      2,
-     5,
+     4,
      1,
      5
     ]
@@ -1238,7 +1238,7 @@
      4,
      14,
      12,
-     25,
+     24,
      18,
      5
     ],
