@@ -9767,7 +9767,7 @@
    "source": "Fox News",
    "dest": "https://haultimes.com/story/demand-for-american-truck-drivers-surges-amid-federal-crackdown-on-sha-5d991fcf4e/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=5d991fcf4e",
    "caption": "Demand for American truck drivers surges amid federal crackdown on sham CDL schools.\n\nReported by Fox News. The link has the details and the original article.\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-09T16:11:35.673748+00:00",
    "published": "2026-12-09T16:00:29+00:00",
    "score": 62,
@@ -12388,7 +12388,7 @@
   "d6d7807a0f": "skipped|importance 45 is below this platform's threshold (55)",
   "a6d1625799": "skipped|minor item (news) or low-quality source",
   "84f2b3b1a9": "skipped|minor item (incident) or low-quality source",
-  "5d991fcf4e": "queued|importance 62 (threshold 55), Drivers & Jobs, local/other outlet",
+  "5d991fcf4e": "expired|stale before a slot opened (published 12h ago)",
   "bef2c39e8e": "queued|importance 60 (threshold 55), Equipment, trade publication",
   "32ae0e2c68": "merged|superseded by a stronger report",
   "2456e53714": "merged|superseded by a stronger report",
@@ -12431,13 +12431,6 @@
   "f811c4c841": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
-  {
-   "at": "2026-11-11T12:41:24.135821+00:00",
-   "story_id": "3ca753f2e7",
-   "title": "Kast Struggles to Address Fuel Crisis: Ongoing Truckers' Strike and Protests Erupt in Santiago",
-   "action": "posted",
-   "reason": "importance 65 (threshold 65), Drivers & Jobs, local/other outlet; waited 30 min in queue"
-  },
   {
    "at": "2026-11-11T12:51:07.813985+00:00",
    "story_id": "860f89bba0",
@@ -22930,6 +22923,13 @@
    "title": "Churchland Truckers vs Bruton | Hertford County | Lafayette - 12/10/2026 | Live & On Demand",
    "action": "skipped",
    "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-10T04:01:40.083532+00:00",
+   "story_id": "5d991fcf4e",
+   "title": "Demand for American truck drivers surges amid federal crackdown on sham CDL schools",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
   }
  ],
  "visibility": {
