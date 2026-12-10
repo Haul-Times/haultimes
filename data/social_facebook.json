@@ -12426,16 +12426,10 @@
   "d40bd5394f": "skipped|importance 45 is below this platform's threshold (55)",
   "9d7a2c3eba": "skipped|minor item (feature) or low-quality source",
   "b31e6a99a5": "skipped|importance 50 is below this platform's threshold (55)",
-  "6716244c97": "skipped|importance 50 is below this platform's threshold (55)"
+  "6716244c97": "skipped|importance 50 is below this platform's threshold (55)",
+  "86919a317d": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
-  {
-   "at": "2026-11-10T23:01:23.050361+00:00",
-   "story_id": "d839f6bd80",
-   "title": "Burnaby RCMP officer prevents accident after inspecting commercial truck",
-   "action": "skipped",
-   "reason": "importance 50 is below this platform's threshold (65)"
-  },
   {
    "at": "2026-11-10T23:01:23.050361+00:00",
    "story_id": "233acdc2b0",
@@ -22928,6 +22922,13 @@
    "title": "America’s Diesel Price Nightmare Is Finally Easing",
    "action": "expired",
    "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-10T01:11:40.646714+00:00",
+   "story_id": "86919a317d",
+   "title": "Florida Considers New Limitations for Truckers: Potential Highway Changes Ahead",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
   }
  ],
  "visibility": {
