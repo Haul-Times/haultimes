@@ -1,12 +1,12 @@
 {
  "pending": [
   {
-   "key": "s-4d8a914228",
+   "key": "s-6e7e64431e",
    "kind": "photo",
-   "media": "ig/s-4d8a914228.jpg",
-   "caption": "US regulators expand broker transparency proposal to include load boards.\n\nReported by Journal of Commerce. Full story on haultimes.com (link in bio).\n\n#Trucking #FreightBrokers #FreightRates #HaulTimes",
-   "story_id": "4d8a914228",
-   "queued_at": "2026-12-10T08:20:32.867622+00:00"
+   "media": "ig/s-6e7e64431e.jpg",
+   "caption": "Texas-based carrier with 71 trucks, 66 drivers shuts down.\n\nReported by FreightWaves. Full story on haultimes.com (link in bio).\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
+   "story_id": "6e7e64431e",
+   "queued_at": "2026-12-11T01:49:10.060140+00:00"
   }
  ],
  "done": {
@@ -113,50 +113,42 @@
   "s-cebd0f3c40": {
    "kind": "photo",
    "posted_at": "2026-12-07T09:51:31.211153+00:00",
-   "media_id": "17970080777983809",
-   "media": "ig/s-cebd0f3c40.jpg"
+   "media_id": "17970080777983809"
   },
   "s-7759bc0d18": {
    "kind": "photo",
    "posted_at": "2026-12-07T11:31:34.719181+00:00",
-   "media_id": "18174572005464024",
-   "media": "ig/s-7759bc0d18.jpg"
+   "media_id": "18174572005464024"
   },
   "reel-2026-12-07": {
    "kind": "reel",
    "posted_at": "2026-12-07T12:11:39.323230+00:00",
-   "media_id": "18401959390160050",
-   "media": "ig/reel-2026-12-07.mp4"
+   "media_id": "18401959390160050"
   },
   "s-3cf6078ab8": {
    "kind": "photo",
    "posted_at": "2026-12-07T14:21:48.651698+00:00",
-   "media_id": "18004267746044852",
-   "media": "ig/s-3cf6078ab8.jpg"
+   "media_id": "18004267746044852"
   },
   "s-4bff3f21f5": {
    "kind": "photo",
    "posted_at": "2026-12-07T16:21:35.489502+00:00",
-   "media_id": "18101809778663938",
-   "media": "ig/s-4bff3f21f5.jpg"
+   "media_id": "18101809778663938"
   },
   "s-0be3b93eda": {
    "kind": "photo",
    "posted_at": "2026-12-07T18:01:27.466337+00:00",
-   "media_id": "17915114454604397",
-   "media": "ig/s-0be3b93eda.jpg"
+   "media_id": "17915114454604397"
   },
   "s-3ed5d75d36": {
    "kind": "photo",
    "posted_at": "2026-12-07T19:51:44.744009+00:00",
-   "media_id": "18129395140938347",
-   "media": "ig/s-3ed5d75d36.jpg"
+   "media_id": "18129395140938347"
   },
   "s-4e2823346b": {
    "kind": "photo",
    "posted_at": "2026-12-07T21:51:32.522087+00:00",
-   "media_id": "18000668733052411",
-   "media": "ig/s-4e2823346b.jpg"
+   "media_id": "18000668733052411"
   },
   "s-df2666ce6a": {
    "kind": "photo",
@@ -265,19 +257,16 @@
    "posted_at": "2026-12-09T18:31:35.504371+00:00",
    "media_id": "18130907411296246",
    "media": "ig/s-dd4dab82b6.jpg"
+  },
+  "s-4d8a914228": {
+   "kind": "photo",
+   "expired_at": "2026-12-11T01:49:10.060140+00:00",
+   "media": "ig/s-4d8a914228.jpg"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
  "account": "haultimesnews",
  "log": [
-  {
-   "at": "2026-12-05T04:51:30.138792+00:00",
-   "msg": "posted s-d39b1be02e"
-  },
-  {
-   "at": "2026-12-05T06:21:33.263937+00:00",
-   "msg": "queued s-386960712f (posts once the picture is live)"
-  },
   {
    "at": "2026-12-05T06:42:01.422723+00:00",
    "msg": "posted s-386960712f"
@@ -589,6 +578,14 @@
   {
    "at": "2026-12-10T08:20:32.867622+00:00",
    "msg": "queued s-4d8a914228 (posts once the picture is live)"
+  },
+  {
+   "at": "2026-12-11T01:49:10.060140+00:00",
+   "msg": "gave up on s-4d8a914228 (not published within 12 hours)"
+  },
+  {
+   "at": "2026-12-11T01:49:10.060140+00:00",
+   "msg": "queued s-6e7e64431e (posts once the picture is live)"
   }
  ],
  "last_posted_at": "2026-12-09T18:31:35.504371+00:00"
