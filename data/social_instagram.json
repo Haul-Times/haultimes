@@ -1,12 +1,12 @@
 {
  "pending": [
   {
-   "key": "s-6e7e64431e",
+   "key": "s-fac0f9d2bc",
    "kind": "photo",
-   "media": "ig/s-6e7e64431e.jpg",
-   "caption": "Texas-based carrier with 71 trucks, 66 drivers shuts down.\n\nReported by FreightWaves. Full story on haultimes.com (link in bio).\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
-   "story_id": "6e7e64431e",
-   "queued_at": "2026-12-11T01:49:10.060140+00:00"
+   "media": "ig/s-fac0f9d2bc.jpg",
+   "caption": "Truck strikes bridge in New York; inspection reveals 10 out-of-service violations.\n\nReported by Truck News. Full story on haultimes.com (link in bio).\n\n#CanadianTrucking #Trucking #TruckSafety #HaulTimes",
+   "story_id": "fac0f9d2bc",
+   "queued_at": "2026-12-11T17:36:04.344222+00:00"
   }
  ],
  "done": {
@@ -153,50 +153,42 @@
   "s-df2666ce6a": {
    "kind": "photo",
    "posted_at": "2026-12-08T05:21:32.444307+00:00",
-   "media_id": "18036649769907429",
-   "media": "ig/s-df2666ce6a.jpg"
+   "media_id": "18036649769907429"
   },
   "s-d6c93fd6bc": {
    "kind": "photo",
    "posted_at": "2026-12-08T07:01:30.756712+00:00",
-   "media_id": "18118953881269563",
-   "media": "ig/s-d6c93fd6bc.jpg"
+   "media_id": "18118953881269563"
   },
   "s-e781dd7658": {
    "kind": "photo",
    "posted_at": "2026-12-08T08:36:21.976754+00:00",
-   "media_id": "18358725610268439",
-   "media": "ig/s-e781dd7658.jpg"
+   "media_id": "18358725610268439"
   },
   "s-e535cf1d8c": {
    "kind": "photo",
    "posted_at": "2026-12-08T10:31:30.306014+00:00",
-   "media_id": "18417459718094188",
-   "media": "ig/s-e535cf1d8c.jpg"
+   "media_id": "18417459718094188"
   },
   "reel-2026-12-08": {
    "kind": "reel",
    "posted_at": "2026-12-08T12:11:42.425418+00:00",
-   "media_id": "18032260754696591",
-   "media": "ig/reel-2026-12-08.mp4"
+   "media_id": "18032260754696591"
   },
   "s-decbf3d103": {
    "kind": "photo",
    "posted_at": "2026-12-08T12:31:27.693859+00:00",
-   "media_id": "18086007296359268",
-   "media": "ig/s-decbf3d103.jpg"
+   "media_id": "18086007296359268"
   },
   "s-06956a84d5": {
    "kind": "photo",
    "posted_at": "2026-12-08T14:11:28.609614+00:00",
-   "media_id": "18150407233590811",
-   "media": "ig/s-06956a84d5.jpg"
+   "media_id": "18150407233590811"
   },
   "s-c4234157a8": {
    "kind": "photo",
    "posted_at": "2026-12-08T16:01:37.850710+00:00",
-   "media_id": "18240429175320289",
-   "media": "ig/s-c4234157a8.jpg"
+   "media_id": "18240429175320289"
   },
   "s-6a7b29fb9f": {
    "kind": "photo",
@@ -262,19 +254,16 @@
    "kind": "photo",
    "expired_at": "2026-12-11T01:49:10.060140+00:00",
    "media": "ig/s-4d8a914228.jpg"
+  },
+  "s-6e7e64431e": {
+   "kind": "photo",
+   "expired_at": "2026-12-11T17:36:04.344222+00:00",
+   "media": "ig/s-6e7e64431e.jpg"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
  "account": "haultimesnews",
  "log": [
-  {
-   "at": "2026-12-05T06:42:01.422723+00:00",
-   "msg": "posted s-386960712f"
-  },
-  {
-   "at": "2026-12-05T08:21:23.819924+00:00",
-   "msg": "queued s-aba1422710 (posts once the picture is live)"
-  },
   {
    "at": "2026-12-05T08:31:36.915570+00:00",
    "msg": "posted s-aba1422710"
@@ -586,6 +575,14 @@
   {
    "at": "2026-12-11T01:49:10.060140+00:00",
    "msg": "queued s-6e7e64431e (posts once the picture is live)"
+  },
+  {
+   "at": "2026-12-11T17:36:04.344222+00:00",
+   "msg": "gave up on s-6e7e64431e (not published within 12 hours)"
+  },
+  {
+   "at": "2026-12-11T17:36:04.344222+00:00",
+   "msg": "queued s-fac0f9d2bc (posts once the picture is live)"
   }
  ],
  "last_posted_at": "2026-12-09T18:31:35.504371+00:00"
