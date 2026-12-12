@@ -796,7 +796,7 @@
     ]
    }
   ],
-  "retrieved_at": "2026-12-11T17:35:47.251022+00:00",
+  "retrieved_at": "2026-12-12T08:58:08.056433+00:00",
   "history": {
    "2026-11-03": {
     "NORTH, CENTRAL AND SOUTH FLORIDA|OKRA, TOMATOES, CHERRY TOMATOES, GRAPE TOMATOES, PLUM TOMATOES": {
@@ -1534,7 +1534,7 @@
     }
    }
   },
-  "last_attempt_at": "2026-12-11T17:35:47.251022+00:00",
+  "last_attempt_at": "2026-12-12T08:58:08.056433+00:00",
   "last_error": null,
   "source_url": "https://agtransport.usda.gov/d/acar-e3r8"
  },
@@ -1584,8 +1584,8 @@
    "Southern Average/Moyenne du sud de l'Ontario": 214.4,
    "Northern Average/Moyenne du nord de l'Ontario": 225.3
   },
-  "retrieved_at": "2026-12-11T17:35:47.251022+00:00",
-  "last_attempt_at": "2026-12-11T17:35:47.251022+00:00",
+  "retrieved_at": "2026-12-12T08:58:08.056433+00:00",
+  "last_attempt_at": "2026-12-12T08:58:08.056433+00:00",
   "last_error": null,
   "source_url": "https://data.ontario.ca/dataset/fuels-price-survey-information"
  },
@@ -1620,8 +1620,8 @@
    "CA": 7.184
   },
   "units": "US$ per gallon",
-  "retrieved_at": "2026-12-11T17:35:47.251022+00:00",
-  "last_attempt_at": "2026-12-11T17:35:47.251022+00:00",
+  "retrieved_at": "2026-12-12T08:58:08.056433+00:00",
+  "last_attempt_at": "2026-12-12T08:58:08.056433+00:00",
   "last_error": null,
   "source_url": "https://www.eia.gov/petroleum/gasdiesel/",
   "parser": 3,
@@ -1724,8 +1724,8 @@
   "period": "2026-10",
   "value": 230.994,
   "prev": 218.727,
-  "retrieved_at": "2026-12-11T17:35:47.251022+00:00",
-  "last_attempt_at": "2026-12-11T17:35:47.251022+00:00",
+  "retrieved_at": "2026-12-12T08:58:08.056433+00:00",
+  "last_attempt_at": "2026-12-12T08:58:08.056433+00:00",
   "last_error": null,
   "source_url": "https://fred.stlouisfed.org/series/PCU484121484121"
  },
@@ -1787,8 +1787,8 @@
   "period": "2026-10",
   "value": 183.018,
   "prev": 177.013,
-  "retrieved_at": "2026-12-11T17:35:47.251022+00:00",
-  "last_attempt_at": "2026-12-11T17:35:47.251022+00:00",
+  "retrieved_at": "2026-12-12T08:58:08.056433+00:00",
+  "last_attempt_at": "2026-12-12T08:58:08.056433+00:00",
   "last_error": null,
   "source_url": "https://fred.stlouisfed.org/series/PCU484230484230"
  },
@@ -1850,8 +1850,8 @@
   "period": "2026-09",
   "value": 138.8,
   "prev": 135.7,
-  "retrieved_at": "2026-12-11T17:35:47.251022+00:00",
-  "last_attempt_at": "2026-12-11T17:35:47.251022+00:00",
+  "retrieved_at": "2026-12-12T08:58:08.056433+00:00",
+  "last_attempt_at": "2026-12-12T08:58:08.056433+00:00",
   "last_error": null,
   "source_url": "https://doi.org/10.25318/1810028101-eng",
   "label": "Truck transportation [484]"
@@ -1914,8 +1914,8 @@
   "period": "2026-10",
   "value": 447781.0,
   "prev": 449121.0,
-  "retrieved_at": "2026-12-11T17:35:47.251022+00:00",
-  "last_attempt_at": "2026-12-11T17:35:47.251022+00:00",
+  "retrieved_at": "2026-12-12T08:58:08.056433+00:00",
+  "last_attempt_at": "2026-12-12T08:58:08.056433+00:00",
   "last_error": null,
   "source_url": "https://www.bts.gov/browse-statistical-products-and-data/border-crossing-data/border-crossingentry-data"
  },
@@ -2080,8 +2080,8 @@
     }
    }
   },
-  "retrieved_at": "2026-12-11T17:35:47.251022+00:00",
-  "last_attempt_at": "2026-12-11T17:35:47.251022+00:00",
+  "retrieved_at": "2026-12-12T08:58:08.056433+00:00",
+  "last_attempt_at": "2026-12-12T08:58:08.056433+00:00",
   "last_error": null,
   "source_url": "https://doi.org/10.25318/1810000101-eng"
  }

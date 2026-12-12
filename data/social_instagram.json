@@ -1,14 +1,5 @@
 {
- "pending": [
-  {
-   "key": "s-fac0f9d2bc",
-   "kind": "photo",
-   "media": "ig/s-fac0f9d2bc.jpg",
-   "caption": "Truck strikes bridge in New York; inspection reveals 10 out-of-service violations.\n\nReported by Truck News. Full story on haultimes.com (link in bio).\n\n#CanadianTrucking #Trucking #TruckSafety #HaulTimes",
-   "story_id": "fac0f9d2bc",
-   "queued_at": "2026-12-11T17:36:04.344222+00:00"
-  }
- ],
+ "pending": [],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -193,20 +184,17 @@
   "s-6a7b29fb9f": {
    "kind": "photo",
    "posted_at": "2026-12-08T17:51:27.385447+00:00",
-   "media_id": "18028269644950313",
-   "media": "ig/s-6a7b29fb9f.jpg"
+   "media_id": "18028269644950313"
   },
   "s-415c0f8f4a": {
    "kind": "photo",
    "posted_at": "2026-12-09T06:01:30.712897+00:00",
-   "media_id": "17881543854636524",
-   "media": "ig/s-415c0f8f4a.jpg"
+   "media_id": "17881543854636524"
   },
   "s-d2fccb83ea": {
    "kind": "photo",
    "posted_at": "2026-12-09T07:41:31.079638+00:00",
-   "media_id": "18224465773350312",
-   "media": "ig/s-d2fccb83ea.jpg"
+   "media_id": "18224465773350312"
   },
   "s-dd0562103e": {
    "kind": "photo",
@@ -259,15 +247,16 @@
    "kind": "photo",
    "expired_at": "2026-12-11T17:36:04.344222+00:00",
    "media": "ig/s-6e7e64431e.jpg"
+  },
+  "s-fac0f9d2bc": {
+   "kind": "photo",
+   "expired_at": "2026-12-12T08:58:20.616133+00:00",
+   "media": "ig/s-fac0f9d2bc.jpg"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
  "account": "haultimesnews",
  "log": [
-  {
-   "at": "2026-12-05T08:31:36.915570+00:00",
-   "msg": "posted s-aba1422710"
-  },
   {
    "at": "2026-12-05T11:11:34.129115+00:00",
    "msg": "queued s-f5e28c8fff (posts once the picture is live)"
@@ -583,6 +572,10 @@
   {
    "at": "2026-12-11T17:36:04.344222+00:00",
    "msg": "queued s-fac0f9d2bc (posts once the picture is live)"
+  },
+  {
+   "at": "2026-12-12T08:58:20.616133+00:00",
+   "msg": "gave up on s-fac0f9d2bc (not published within 12 hours)"
   }
  ],
  "last_posted_at": "2026-12-09T18:31:35.504371+00:00"
