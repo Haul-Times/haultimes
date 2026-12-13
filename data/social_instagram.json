@@ -1,5 +1,21 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "key": "reel-2026-12-13",
+   "kind": "reel",
+   "media": "ig/reel-2026-12-13.mp4",
+   "caption": "Daily Freight Briefing, Dec 13: the key developments for carriers, brokers and shippers.\n\n1. Canadian PM Mark Carney said the US and Canada had made no progress in trade negotiations since his meeting with Donald Trump in Nov; Trump has also threatened to raise tariffs on Canadian cars, trucks and parts from 25% to 50% starting January 1, 2 (The Times of India)\n2. Supply Chain Analyst in Beachwood, OH for Penske Truck Leasing (Transport Topics)\n3. Borderlands Mexico: Texas bridge pilot expansion hinges on cross-border freight growth (FreightWaves)\n\nFull stories and the original reporting: haultimes.com (link in bio)\n\n#Trucking #TruckingNews #FreightNews #HaulTimes",
+   "queued_at": "2026-12-13T14:13:39.711954+00:00"
+  },
+  {
+   "key": "s-ee33712587",
+   "kind": "photo",
+   "media": "ig/s-ee33712587.jpg",
+   "caption": "Supply Chain Analyst in Beachwood, OH for Penske Truck Leasing.\n\nReported by Transport Topics. Full story on haultimes.com (link in bio).\n\n#Trucking #SupplyChain #TruckingNews #HaulTimes",
+   "story_id": "ee33712587",
+   "queued_at": "2026-12-13T14:13:39.644008+00:00"
+  }
+ ],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -250,14 +266,6 @@
  "host": "https://graph.facebook.com/v25.0",
  "account": "haultimesnews",
  "log": [
-  {
-   "at": "2026-12-05T11:11:34.129115+00:00",
-   "msg": "queued s-f5e28c8fff (posts once the picture is live)"
-  },
-  {
-   "at": "2026-12-05T11:31:27.779020+00:00",
-   "msg": "posted s-f5e28c8fff"
-  },
   {
    "at": "2026-12-05T13:01:32.863795+00:00",
    "msg": "queued s-cd3a6ad586 (posts once the picture is live)"
@@ -569,6 +577,14 @@
   {
    "at": "2026-12-12T08:58:20.616133+00:00",
    "msg": "gave up on s-fac0f9d2bc (not published within 12 hours)"
+  },
+  {
+   "at": "2026-12-13T14:13:39.644008+00:00",
+   "msg": "queued s-ee33712587 (posts once the picture is live)"
+  },
+  {
+   "at": "2026-12-13T14:13:39.711954+00:00",
+   "msg": "queued today's Reel"
   }
  ],
  "last_posted_at": "2026-12-09T18:31:35.504371+00:00"

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13T00:57:23.886074+00:00",
- "hour_now": 19,
+ "updated": "2026-12-13T14:13:07.340361+00:00",
+ "hour_now": 9,
  "have_us": true,
  "have_ca": true,
  "crossings": [
@@ -12,72 +12,72 @@
    "south": {
     "wait": 0,
     "fast_wait": null,
-    "lanes": "4",
+    "lanes": "3",
     "status": "no delay",
-    "updated": "At 7:00 pm EST",
+    "updated": "At 8:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 10,
-    "status": "10 minutes",
-    "updated": "2026-12-12 17:51 EST"
+    "wait": 0,
+    "status": "No Delay",
+    "updated": "2026-12-13 07:15 EST"
    },
    "usual": {
     "south": [
-     2,
-     1,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     2,
      3,
+     0,
+     0,
      2,
-     1,
-     1,
-     4,
-     6,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     5,
      7,
-     1,
-     4,
-     4,
-     3,
-     3,
-     0
-    ],
-    "north": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     2,
-     3,
-     7,
-     15,
-     18,
-     21,
-     18,
+     8,
      11,
-     3,
-     2,
+     6,
      4,
      8,
      6,
+     4,
+     2,
+     1,
+     1,
+     0,
+     6
+    ],
+    "north": [
+     4,
      5,
      5,
-     5
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     4,
+     5,
+     1,
+     0,
+     0,
+     0,
+     2,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
     ]
    },
-   "best_south": "Usually fastest around 2 AM",
-   "best_north": "Usually fastest around 12 AM"
+   "best_south": "Usually fastest around 1 AM",
+   "best_north": "Usually fastest around 12 PM"
   },
   {
    "id": "blue-water",
@@ -89,13 +89,13 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 7:00 pm EST",
+    "updated": "At 8:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-12 18:38 EST"
+    "updated": "2026-12-13 08:15 EST"
    },
    "usual": {
     "south": [
@@ -110,43 +110,43 @@
      0,
      0,
      0,
+     0,
      3,
-     1,
-     2,
+     14,
+     17,
+     10,
      6,
-     4,
+     9,
+     11,
+     6,
+     1,
+     1,
      3,
-     2,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
+     1
     ],
     "north": [
-     6,
-     6,
-     6,
-     7,
-     6,
-     6,
+     5,
      6,
      6,
      6,
      6,
      7,
+     6,
+     6,
+     6,
+     6,
+     6,
      6,
      6,
      6,
      6,
      5,
-     7,
+     6,
+     5,
      6,
      6,
-     6,
-     6,
-     7,
+     5,
+     5,
      6,
      6
     ]
@@ -164,13 +164,13 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 8:00 pm EST",
+    "updated": "At 9:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-12 18:15 EST"
+    "updated": "2026-12-13 08:15 EST"
    },
    "usual": {
     "south": [
@@ -235,74 +235,74 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 0,
+    "wait": 16,
     "fast_wait": null,
     "lanes": "4",
-    "status": "no delay",
-    "updated": "At 7:47 pm EST",
+    "status": "delay",
+    "updated": "At 8:57 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 4,
-    "status": "4 minutes",
-    "updated": "2026-12-12 19:40 EST"
+    "wait": 7,
+    "status": "7 minutes",
+    "updated": "2026-12-13 09:00 EST"
    },
    "usual": {
     "south": [
-     9,
-     1,
      0,
      0,
      0,
      0,
      0,
      1,
-     0,
      1,
+     2,
+     8,
+     2,
+     1,
+     3,
+     10,
+     16,
+     13,
+     16,
+     23,
+     22,
+     19,
+     5,
      6,
      8,
-     1,
      4,
-     7,
-     10,
-     12,
-     12,
-     12,
-     6,
-     4,
-     3,
-     1,
-     2
+     1
     ],
     "north": [
-     8,
-     4,
-     4,
+     6,
      7,
-     8,
+     4,
+     1,
+     1,
+     3,
+     3,
+     3,
+     4,
+     3,
+     6,
+     7,
+     7,
      6,
      9,
-     5,
      6,
+     4,
      7,
-     12,
-     10,
-     12,
-     10,
-     14,
-     8,
-     7,
-     11,
-     13,
+     6,
      9,
-     6,
-     8,
+     7,
+     7,
      5,
-     5
+     6
     ]
    },
-   "best_south": "Usually fastest around 4 AM",
-   "best_north": "Usually fastest around 2 AM"
+   "best_south": "Usually fastest around 12 AM",
+   "best_north": "Usually fastest around 3 AM"
   },
   {
    "id": "lewiston",
@@ -314,28 +314,24 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 7:47 pm EST",
+    "updated": "At 8:57 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 1,
-    "status": "1 minute",
-    "updated": "2026-12-12 19:40 EST"
+    "wait": 0,
+    "status": "No Delay",
+    "updated": "2026-12-13 09:00 EST"
    },
    "usual": {
     "south": [
      0,
      0,
-     1,
      0,
      0,
      0,
      0,
      0,
-     2,
-     6,
-     4,
-     1,
+     0,
      1,
      0,
      0,
@@ -343,41 +339,45 @@
      2,
      5,
      6,
-     2,
-     1,
-     3,
-     1,
+     10,
+     15,
+     12,
+     4,
+     0,
+     0,
+     0,
+     0,
      0
     ],
     "north": [
-     11,
-     7,
-     5,
+     3,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
      2,
      1,
-     2,
-     5,
-     9,
+     1,
      2,
      2,
+     1,
+     0,
      2,
-     5,
+     0,
      2,
      2,
-     5,
-     4,
-     9,
-     5,
-     5,
-     5,
-     6,
-     6,
-     3,
-     5
+     2,
+     1
     ]
    },
    "best_south": "Usually fastest around 12 AM",
-   "best_north": "Usually fastest around 4 AM"
+   "best_north": "Usually fastest around 8 AM"
   },
   {
    "id": "thousand-islands",
@@ -395,31 +395,31 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-12 18:15 EST"
+    "updated": "2026-12-13 08:15 EST"
    },
    "usual": {
     "south": [
+     5,
+     null,
+     null,
      0,
-     null,
-     null,
+     0,
      0,
      0,
      5,
      5,
      6,
-     5,
-     3,
-     3,
-     3,
      3,
      3,
      3,
      4,
      3,
+     2,
      3,
      3,
-     4,
-     4,
+     3,
+     3,
+     2,
      3,
      3,
      3
@@ -451,7 +451,7 @@
      0
     ]
    },
-   "best_south": "Usually fastest around 12 AM",
+   "best_south": "Usually fastest around 3 AM",
    "best_north": "Usually fastest around 12 AM"
   },
   {
@@ -464,13 +464,13 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 11:00 pm EST",
+    "updated": "At 7:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-12 19:15 EST"
+    "updated": "2026-12-13 07:15 EST"
    },
    "usual": {
     "south": [
@@ -512,8 +512,8 @@
      0,
      0,
      0,
-     0,
-     0,
+     2,
+     3,
      0,
      0,
      0,
@@ -539,13 +539,13 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 9:00 pm EST",
+    "updated": "At 8:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-12 18:15 EST"
+    "updated": "2026-12-13 07:15 EST"
    },
    "usual": {
     "south": [
@@ -614,13 +614,13 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 8:00 pm CST",
+    "updated": "At 9:00 am CST",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-12 19:39 CDT"
+    "updated": "2026-12-13 07:24 CDT"
    },
    "usual": {
     "south": [
@@ -686,16 +686,16 @@
    "region": "qc",
    "south": {
     "wait": 0,
-    "fast_wait": null,
+    "fast_wait": 0,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 7:00 pm EST",
+    "updated": "At 9:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-11 14:37 EST"
+    "updated": "2026-12-13 07:51 EST"
    },
    "usual": {
     "south": [
@@ -713,11 +713,11 @@
      0,
      0,
      0,
-     0,
-     0,
-     0,
-     0,
-     0,
+     4,
+     4,
+     5,
+     3,
+     1,
      0,
      0,
      0,
@@ -764,13 +764,13 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 6:00 pm EST",
+    "updated": "At 8:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-12 18:15 EST"
+    "updated": "2026-12-13 08:15 EST"
    },
    "usual": {
     "south": [
@@ -787,8 +787,8 @@
      0,
      0,
      0,
-     5,
-     6,
+     0,
+     0,
      0,
      0,
      0,
@@ -811,15 +811,15 @@
      0,
      0,
      3,
-     5,
-     5,
-     5,
-     5,
-     6,
+     0,
+     1,
      3,
-     0,
-     0,
-     0,
+     2,
+     5,
+     10,
+     12,
+     11,
+     3,
      0,
      0,
      0,
@@ -839,13 +839,13 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 8:00 pm EST",
+    "updated": "At 8:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-12 18:15 EST"
+    "updated": "2026-12-13 08:15 EST"
    },
    "usual": {
     "south": [
@@ -888,7 +888,7 @@
      0,
      0,
      0,
-     1,
+     0,
      0,
      0,
      0,
@@ -914,13 +914,13 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 7:00 pm EST",
+    "updated": "At 8:00 am EST",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-12 19:15 AST"
+    "updated": "2026-12-13 09:15 AST"
    },
    "usual": {
     "south": [
@@ -938,13 +938,13 @@
      0,
      0,
      0,
-     0,
-     0,
-     2,
-     0,
      1,
      5,
-     2,
+     3,
+     0,
+     0,
+     0,
+     0,
      0,
      0,
      0
@@ -989,13 +989,13 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "19:54:42",
+    "updated": "09:05:50",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": null,
     "status": "Not Applicable",
-    "updated": "2026-12-12 18:02 AST"
+    "updated": "2026-12-13 10:02 AST"
    },
    "usual": {
     "south": [
@@ -1064,18 +1064,18 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 6:00 pm CST",
+    "updated": "At 8:00 am CST",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-12 19:15 CDT"
+    "updated": "2026-12-13 07:15 CDT"
    },
    "usual": {
     "south": [
-     3,
-     1,
+     4,
+     5,
      0,
      0,
      0,
@@ -1083,21 +1083,21 @@
      0,
      0,
      0,
-     11,
-     20,
-     26,
-     25,
-     18,
-     14,
+     8,
      13,
-     15,
-     7,
-     6,
-     1,
-     4,
-     4,
-     6,
-     8
+     14,
+     19,
+     18,
+     24,
+     28,
+     34,
+     34,
+     17,
+     11,
+     9,
+     12,
+     13,
+     14
     ],
     "north": [
      0,
@@ -1138,7 +1138,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-12 18:21 CST"
+    "updated": "2026-12-13 06:15 CST"
    },
    "usual": {
     "south": [
@@ -1181,7 +1181,6 @@
      0,
      0,
      0,
-     1,
      0,
      0,
      0,
@@ -1189,7 +1188,8 @@
      0,
      0,
      0,
-     0,
+     4,
+     9,
      0,
      0
     ]
@@ -1207,13 +1207,13 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 5:00 pm MST",
+    "updated": "At 6:00 am MST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 0,
-    "status": "No Delay",
-    "updated": "2026-12-12 18:18 MDT"
+    "wait": 5,
+    "status": "5 minutes",
+    "updated": "2026-12-12 23:02 MDT"
    },
    "usual": {
     "south": [
@@ -1227,19 +1227,19 @@
      0,
      0,
      0,
-     1,
-     1,
+     4,
      0,
+     10,
+     25,
+     26,
+     16,
+     16,
      5,
      3,
-     2,
+     8,
      4,
-     1,
-     0,
-     7,
-     7,
-     2,
-     0,
+     3,
+     3,
      0
     ],
     "north": [
@@ -1262,11 +1262,11 @@
      0,
      0,
      0,
-     0,
-     0,
-     0,
-     0,
-     0
+     2,
+     2,
+     3,
+     3,
+     3
     ]
    },
    "best_south": "Usually fastest around 12 AM",
@@ -1280,15 +1280,15 @@
    "south": {
     "wait": 0,
     "fast_wait": null,
-    "lanes": "2",
+    "lanes": "1",
     "status": "no delay",
-    "updated": "At 3:00 pm PST",
+    "updated": "At 5:00 am PST",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": 5,
     "status": "5 minutes",
-    "updated": "2026-12-12 17:40 PDT"
+    "updated": "2026-12-13 07:00 PDT"
    },
    "usual": {
     "south": [
@@ -1299,53 +1299,53 @@
      0,
      0,
      0,
-     0,
-     0,
+     3,
+     1,
+     2,
      8,
-     12,
-     9,
+     13,
+     10,
      4,
      0,
+     1,
+     3,
      0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
+     3,
+     2,
+     1,
      0,
      0,
      0
     ],
     "north": [
-     5,
-     6,
      7,
-     9,
-     6,
-     6,
-     6,
-     6,
-     7,
-     5,
-     7,
-     6,
-     6,
      8,
-     7,
+     8,
      9,
-     10,
+     6,
+     5,
+     5,
+     5,
+     6,
+     6,
+     6,
+     7,
+     7,
+     5,
+     5,
+     8,
+     14,
      11,
+     11,
+     9,
+     15,
      8,
-     8,
-     6,
-     5,
      7,
-     7
+     6
     ]
    },
    "best_south": "Usually fastest around 12 AM",
-   "best_north": "Usually fastest around 9 AM"
+   "best_north": "Usually fastest around 2 PM"
   },
   {
    "id": "sumas",
@@ -1353,17 +1353,17 @@
    "ports": "Sumas, WA ↔ Abbotsford, BC",
    "region": "bc",
    "south": {
-    "wait": 0,
+    "wait": null,
     "fast_wait": null,
-    "lanes": "1",
-    "status": "no delay",
-    "updated": "At 4:00 pm PST",
+    "lanes": "",
+    "status": "Update Pending",
+    "updated": "06:05:50",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-12 17:40 PDT"
+    "updated": "2026-12-13 07:00 PDT"
    },
    "usual": {
     "south": [
@@ -1462,8 +1462,8 @@
    },
    {
     "name": "Detroit Windsor Tunnel",
-    "wait": null,
-    "status": "Lanes Closed"
+    "wait": 0,
+    "status": "no delay"
    },
    {
     "name": "Jackman",
@@ -1472,8 +1472,8 @@
    },
    {
     "name": "Lynden",
-    "wait": 0,
-    "status": "no delay"
+    "wait": null,
+    "status": "Update Pending"
    },
    {
     "name": "Madawaska",
@@ -1494,6 +1494,11 @@
    },
    {
     "name": "Edmundston",
+    "wait": 0,
+    "status": "No Delay"
+   },
+   {
+    "name": "Lacolle: Route 221",
     "wait": 0,
     "status": "No Delay"
    },
