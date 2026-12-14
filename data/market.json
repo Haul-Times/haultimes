@@ -796,7 +796,7 @@
     ]
    }
   ],
-  "retrieved_at": "2026-12-14T05:06:44.289592+00:00",
+  "retrieved_at": "2026-12-14T22:35:23.366993+00:00",
   "history": {
    "2026-11-03": {
     "NORTH, CENTRAL AND SOUTH FLORIDA|OKRA, TOMATOES, CHERRY TOMATOES, GRAPE TOMATOES, PLUM TOMATOES": {
@@ -1534,7 +1534,7 @@
     }
    }
   },
-  "last_attempt_at": "2026-12-14T05:06:44.289592+00:00",
+  "last_attempt_at": "2026-12-14T22:35:23.366993+00:00",
   "last_error": null,
   "source_url": "https://agtransport.usda.gov/d/acar-e3r8"
  },
@@ -1584,8 +1584,8 @@
    "Southern Average/Moyenne du sud de l'Ontario": 214.4,
    "Northern Average/Moyenne du nord de l'Ontario": 225.3
   },
-  "retrieved_at": "2026-12-14T05:06:44.289592+00:00",
-  "last_attempt_at": "2026-12-14T05:06:44.289592+00:00",
+  "retrieved_at": "2026-12-14T22:35:23.366993+00:00",
+  "last_attempt_at": "2026-12-14T22:35:23.366993+00:00",
   "last_error": null,
   "source_url": "https://data.ontario.ca/dataset/fuels-price-survey-information"
  },
@@ -1620,8 +1620,8 @@
    "CA": 7.184
   },
   "units": "US$ per gallon",
-  "retrieved_at": "2026-12-14T05:06:44.289592+00:00",
-  "last_attempt_at": "2026-12-14T05:06:44.289592+00:00",
+  "retrieved_at": "2026-12-14T22:35:23.366993+00:00",
+  "last_attempt_at": "2026-12-14T22:35:23.366993+00:00",
   "last_error": null,
   "source_url": "https://www.eia.gov/petroleum/gasdiesel/",
   "parser": 3,
@@ -1724,8 +1724,8 @@
   "period": "2026-10",
   "value": 230.994,
   "prev": 218.727,
-  "retrieved_at": "2026-12-14T05:06:44.289592+00:00",
-  "last_attempt_at": "2026-12-14T05:06:44.289592+00:00",
+  "retrieved_at": "2026-12-14T22:35:23.366993+00:00",
+  "last_attempt_at": "2026-12-14T22:35:23.366993+00:00",
   "last_error": null,
   "source_url": "https://fred.stlouisfed.org/series/PCU484121484121"
  },
@@ -1787,8 +1787,8 @@
   "period": "2026-10",
   "value": 183.018,
   "prev": 177.013,
-  "retrieved_at": "2026-12-14T05:06:44.289592+00:00",
-  "last_attempt_at": "2026-12-14T05:06:44.289592+00:00",
+  "retrieved_at": "2026-12-14T22:35:23.366993+00:00",
+  "last_attempt_at": "2026-12-14T22:35:23.366993+00:00",
   "last_error": null,
   "source_url": "https://fred.stlouisfed.org/series/PCU484230484230"
  },
@@ -1850,8 +1850,8 @@
   "period": "2026-09",
   "value": 138.8,
   "prev": 135.7,
-  "retrieved_at": "2026-12-14T05:06:44.289592+00:00",
-  "last_attempt_at": "2026-12-14T05:06:44.289592+00:00",
+  "retrieved_at": "2026-12-14T22:35:23.366993+00:00",
+  "last_attempt_at": "2026-12-14T22:35:23.366993+00:00",
   "last_error": null,
   "source_url": "https://doi.org/10.25318/1810028101-eng",
   "label": "Truck transportation [484]"
@@ -1914,14 +1914,94 @@
   "period": "2026-10",
   "value": 447781.0,
   "prev": 449121.0,
-  "retrieved_at": "2026-12-14T05:06:44.289592+00:00",
-  "last_attempt_at": "2026-12-14T05:06:44.289592+00:00",
+  "retrieved_at": "2026-12-14T22:35:23.366993+00:00",
+  "last_attempt_at": "2026-12-14T22:35:23.366993+00:00",
   "last_error": null,
   "source_url": "https://www.bts.gov/browse-statistical-products-and-data/border-crossing-data/border-crossingentry-data"
  },
  "statcan_diesel": {
-  "month": "2026-10",
+  "month": "2026-11",
   "provinces": {
+   "NL": {
+    "avg": 249.4,
+    "cities": {
+     "St. John's": 249.4
+    }
+   },
+   "PE": {
+    "avg": 239.5,
+    "cities": {
+     "Charlottetown and Summerside": 239.5
+    }
+   },
+   "NS": {
+    "avg": 243.4,
+    "cities": {
+     "Halifax": 243.4
+    }
+   },
+   "NB": {
+    "avg": 247.6,
+    "cities": {
+     "Saint John": 247.6
+    }
+   },
+   "QC": {
+    "avg": 272.8,
+    "cities": {
+     "Québec": 274.5,
+     "Montréal": 271.0
+    }
+   },
+   "ON": {
+    "avg": 233.5,
+    "cities": {
+     "Ottawa-Gatineau": 236.0,
+     "Toronto": 231.0
+    }
+   },
+   "MB": {
+    "avg": 239.0,
+    "cities": {
+     "Winnipeg": 239.0
+    }
+   },
+   "SK": {
+    "avg": 233.7,
+    "cities": {
+     "Regina": 232.8,
+     "Saskatoon": 234.5
+    }
+   },
+   "AB": {
+    "avg": 215.6,
+    "cities": {
+     "Edmonton": 217.5,
+     "Calgary": 213.7
+    }
+   },
+   "BC": {
+    "avg": 260.5,
+    "cities": {
+     "Vancouver": 262.3,
+     "Victoria": 258.7
+    }
+   },
+   "YT": {
+    "avg": 257.5,
+    "cities": {
+     "Whitehorse": 257.5
+    }
+   },
+   "NT": {
+    "avg": 233.6,
+    "cities": {
+     "Yellowknife": 233.6
+    }
+   }
+  },
+  "prev_month": "2026-10",
+  "prev_provinces": {
    "NL": {
     "avg": 274.8,
     "cities": {
@@ -2000,88 +2080,8 @@
     }
    }
   },
-  "prev_month": "2026-09",
-  "prev_provinces": {
-   "NL": {
-    "avg": 268.3,
-    "cities": {
-     "St. John's": 268.3
-    }
-   },
-   "PE": {
-    "avg": 264.4,
-    "cities": {
-     "Charlottetown and Summerside": 264.4
-    }
-   },
-   "NS": {
-    "avg": 263.4,
-    "cities": {
-     "Halifax": 263.4
-    }
-   },
-   "NB": {
-    "avg": 262.3,
-    "cities": {
-     "Saint John": 262.3
-    }
-   },
-   "QC": {
-    "avg": 285.6,
-    "cities": {
-     "Québec": 284.1,
-     "Montréal": 287.1
-    }
-   },
-   "ON": {
-    "avg": 251.4,
-    "cities": {
-     "Ottawa-Gatineau": 253.4,
-     "Toronto": 249.4
-    }
-   },
-   "MB": {
-    "avg": 242.2,
-    "cities": {
-     "Winnipeg": 242.2
-    }
-   },
-   "SK": {
-    "avg": 238.8,
-    "cities": {
-     "Regina": 241.0,
-     "Saskatoon": 236.7
-    }
-   },
-   "AB": {
-    "avg": 238.4,
-    "cities": {
-     "Edmonton": 236.0,
-     "Calgary": 240.8
-    }
-   },
-   "BC": {
-    "avg": 281.8,
-    "cities": {
-     "Vancouver": 285.3,
-     "Victoria": 278.3
-    }
-   },
-   "YT": {
-    "avg": 249.5,
-    "cities": {
-     "Whitehorse": 249.5
-    }
-   },
-   "NT": {
-    "avg": 215.8,
-    "cities": {
-     "Yellowknife": 215.8
-    }
-   }
-  },
-  "retrieved_at": "2026-12-14T05:06:44.289592+00:00",
-  "last_attempt_at": "2026-12-14T05:06:44.289592+00:00",
+  "retrieved_at": "2026-12-14T22:35:23.366993+00:00",
+  "last_attempt_at": "2026-12-14T22:35:23.366993+00:00",
   "last_error": null,
   "source_url": "https://doi.org/10.25318/1810000101-eng"
  }

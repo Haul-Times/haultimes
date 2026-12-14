@@ -314,5 +314,23 @@
   },
   "target": "/freight-market/#rep",
   "created": "2026-12-11T17:36:04.111807+00:00"
+ },
+ "promo-20261214": {
+  "title": "HaulTimes Freight Market: See what your lane is paying",
+  "desc": "Before you book, see what your lane is paying. Typical all-in rates from real reports by carriers and brokers, for dry van, reefer, flatbed and step deck.",
+  "card": {
+   "type": "promo",
+   "kicker": "Freight Market",
+   "headline": "See what your lane is paying",
+   "sub": "Typical all-in rates from real carrier and broker reports.",
+   "chips": [
+    "Dry van",
+    "Reefer",
+    "Flatbed",
+    "Step deck"
+   ]
+  },
+  "target": "/freight-market/#chk",
+  "created": "2026-12-14T22:35:30.815642+00:00"
  }
 }
