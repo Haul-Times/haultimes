@@ -796,7 +796,7 @@
     ]
    }
   ],
-  "retrieved_at": "2026-12-14T22:35:23.366993+00:00",
+  "retrieved_at": "2026-12-15T16:16:45.120841+00:00",
   "history": {
    "2026-11-03": {
     "NORTH, CENTRAL AND SOUTH FLORIDA|OKRA, TOMATOES, CHERRY TOMATOES, GRAPE TOMATOES, PLUM TOMATOES": {
@@ -1534,7 +1534,7 @@
     }
    }
   },
-  "last_attempt_at": "2026-12-14T22:35:23.366993+00:00",
+  "last_attempt_at": "2026-12-15T16:16:45.120841+00:00",
   "last_error": null,
   "source_url": "https://agtransport.usda.gov/d/acar-e3r8"
  },
@@ -1544,8 +1544,28 @@
    "1990-01-03,55.9,49.1,48.7,45.2,50.1,0.0,0.0,56.4,54.8,56.6,55.1,58.1,0.0,0.0,50.3,49.5,56.2,Regular Unleaded Gasoline,Essence sans plomb,,,,,,",
    "1990-01-10,55.9,47.7,46.8,49.7,47.6,0.0,0.0,56.4,54.9,56.8,55.0,58.2,0.0,0.0,49.2,48.3,56.2,Regular Unleaded Gasoline,Essence sans plomb,,,,,,"
   ],
-  "week": "2026-12-07",
+  "week": "2026-12-14",
   "prices": {
+   "Ottawa": 200.8,
+   "Toronto West/Ouest": 198.8,
+   "Toronto East/Est": 195.4,
+   "Windsor": 193.6,
+   "London": 196.6,
+   "Peterborough": 199.1,
+   "St. Catharine's": 196.6,
+   "Sudbury": 200.3,
+   "Sault Saint Marie": 234.2,
+   "Thunder Bay": 198.2,
+   "North Bay": 203.2,
+   "Timmins": 218.7,
+   "Kenora": 232.7,
+   "Parry Sound": 203.9,
+   "Ontario Average/Moyenne provinciale": 198.8,
+   "Southern Average/Moyenne du sud de l'Ontario": 197.6,
+   "Northern Average/Moyenne du nord de l'Ontario": 207.9
+  },
+  "prev_week": "2026-12-07",
+  "prev_prices": {
    "Ottawa": 209.5,
    "Toronto West/Ouest": 207.7,
    "Toronto East/Est": 203.7,
@@ -1564,35 +1584,29 @@
    "Southern Average/Moyenne du sud de l'Ontario": 206.3,
    "Northern Average/Moyenne du nord de l'Ontario": 217.2
   },
-  "prev_week": "2026-11-30",
-  "prev_prices": {
-   "Ottawa": 217.6,
-   "Toronto West/Ouest": 215.9,
-   "Toronto East/Est": 212.0,
-   "Windsor": 210.2,
-   "London": 210.6,
-   "Peterborough": 217.0,
-   "St. Catharine's": 219.9,
-   "Sudbury": 227.5,
-   "Sault Saint Marie": 243.7,
-   "Thunder Bay": 212.6,
-   "North Bay": 217.4,
-   "Timmins": 239.6,
-   "Kenora": 229.9,
-   "Parry Sound": 212.9,
-   "Ontario Average/Moyenne provinciale": 215.7,
-   "Southern Average/Moyenne du sud de l'Ontario": 214.4,
-   "Northern Average/Moyenne du nord de l'Ontario": 225.3
-  },
-  "retrieved_at": "2026-12-14T22:35:23.366993+00:00",
-  "last_attempt_at": "2026-12-14T22:35:23.366993+00:00",
+  "retrieved_at": "2026-12-15T16:16:45.120841+00:00",
+  "last_attempt_at": "2026-12-15T16:16:45.120841+00:00",
   "last_error": null,
   "source_url": "https://data.ontario.ca/dataset/fuels-price-survey-information"
  },
  "eia_diesel": {
   "status": "ok",
-  "week": "2026-12-07",
+  "week": "2026-12-14",
   "prices": {
+   "US": 5.015,
+   "1": 5.155,
+   "1A": 5.636,
+   "1B": 5.675,
+   "1C": 4.913,
+   "2": 4.828,
+   "3": 4.713,
+   "4": 4.892,
+   "5": 5.894,
+   "5XCA": 5.35,
+   "CA": 6.522
+  },
+  "prev_week": "2026-12-07",
+  "prev_prices": {
    "US": 5.286,
    "1": 5.327,
    "1A": 5.774,
@@ -1605,30 +1619,16 @@
    "5XCA": 5.666,
    "CA": 6.942
   },
-  "prev_week": "2026-11-30",
-  "prev_prices": {
-   "US": 5.474,
-   "1": 5.449,
-   "1A": 5.868,
-   "1B": 5.945,
-   "1C": 5.223,
-   "2": 5.388,
-   "3": 5.104,
-   "4": 5.528,
-   "5": 6.501,
-   "5XCA": 5.91,
-   "CA": 7.184
-  },
   "units": "US$ per gallon",
-  "retrieved_at": "2026-12-14T22:35:23.366993+00:00",
-  "last_attempt_at": "2026-12-14T22:35:23.366993+00:00",
+  "retrieved_at": "2026-12-15T16:16:45.120841+00:00",
+  "last_attempt_at": "2026-12-15T16:16:45.120841+00:00",
   "last_error": null,
   "source_url": "https://www.eia.gov/petroleum/gasdiesel/",
   "parser": 3,
   "debug": {
    "tables": [
     {
-     "us": 3.464,
+     "us": 3.393,
      "regions": [
       "1",
       "1A",
@@ -1642,10 +1642,10 @@
       "US"
      ],
      "diesel_heading": true,
-     "before": "e:  December 8, 2026    Next Release Date:  December 15, 2026      Diesel Fuel Release Date:  December 8, 2026    Next Release Date:  December 15, 2026         "
+     "before": "  December 15, 2026    Next Release Date:  December 22, 2026      Diesel Fuel Release Date:  December 15, 2026    Next Release Date:  December 22, 2026         "
     },
     {
-     "us": 5.286,
+     "us": 5.015,
      "regions": [
       "1",
       "1A",
@@ -1668,10 +1668,6 @@
  },
  "bls_truckload": {
   "points": [
-   [
-    "2025-10",
-    184.899
-   ],
    [
     "2025-11",
     189.108
@@ -1710,31 +1706,31 @@
    ],
    [
     "2026-08",
-    209.828
+    208.429
    ],
    [
     "2026-09",
-    218.727
+    216.757
    ],
    [
     "2026-10",
-    230.994
+    220.672
+   ],
+   [
+    "2026-11",
+    220.932
    ]
   ],
-  "period": "2026-10",
-  "value": 230.994,
-  "prev": 218.727,
-  "retrieved_at": "2026-12-14T22:35:23.366993+00:00",
-  "last_attempt_at": "2026-12-14T22:35:23.366993+00:00",
+  "period": "2026-11",
+  "value": 220.932,
+  "prev": 220.672,
+  "retrieved_at": "2026-12-15T16:16:45.120841+00:00",
+  "last_attempt_at": "2026-12-15T16:16:45.120841+00:00",
   "last_error": null,
   "source_url": "https://fred.stlouisfed.org/series/PCU484121484121"
  },
  "bls_specialized": {
   "points": [
-   [
-    "2025-10",
-    154.219
-   ],
    [
     "2025-11",
     153.486
@@ -1781,14 +1777,18 @@
    ],
    [
     "2026-10",
-    183.018
+    182.035
+   ],
+   [
+    "2026-11",
+    181.311
    ]
   ],
-  "period": "2026-10",
-  "value": 183.018,
-  "prev": 177.013,
-  "retrieved_at": "2026-12-14T22:35:23.366993+00:00",
-  "last_attempt_at": "2026-12-14T22:35:23.366993+00:00",
+  "period": "2026-11",
+  "value": 181.311,
+  "prev": 182.035,
+  "retrieved_at": "2026-12-15T16:16:45.120841+00:00",
+  "last_attempt_at": "2026-12-15T16:16:45.120841+00:00",
   "last_error": null,
   "source_url": "https://fred.stlouisfed.org/series/PCU484230484230"
  },
@@ -1850,8 +1850,8 @@
   "period": "2026-09",
   "value": 138.8,
   "prev": 135.7,
-  "retrieved_at": "2026-12-14T22:35:23.366993+00:00",
-  "last_attempt_at": "2026-12-14T22:35:23.366993+00:00",
+  "retrieved_at": "2026-12-15T16:16:45.120841+00:00",
+  "last_attempt_at": "2026-12-15T16:16:45.120841+00:00",
   "last_error": null,
   "source_url": "https://doi.org/10.25318/1810028101-eng",
   "label": "Truck transportation [484]"
@@ -1914,8 +1914,8 @@
   "period": "2026-10",
   "value": 447781.0,
   "prev": 449121.0,
-  "retrieved_at": "2026-12-14T22:35:23.366993+00:00",
-  "last_attempt_at": "2026-12-14T22:35:23.366993+00:00",
+  "retrieved_at": "2026-12-15T16:16:45.120841+00:00",
+  "last_attempt_at": "2026-12-15T16:16:45.120841+00:00",
   "last_error": null,
   "source_url": "https://www.bts.gov/browse-statistical-products-and-data/border-crossing-data/border-crossingentry-data"
  },
@@ -2080,8 +2080,8 @@
     }
    }
   },
-  "retrieved_at": "2026-12-14T22:35:23.366993+00:00",
-  "last_attempt_at": "2026-12-14T22:35:23.366993+00:00",
+  "retrieved_at": "2026-12-15T16:16:45.120841+00:00",
+  "last_attempt_at": "2026-12-15T16:16:45.120841+00:00",
   "last_error": null,
   "source_url": "https://doi.org/10.25318/1810000101-eng"
  }

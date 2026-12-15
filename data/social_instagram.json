@@ -1,12 +1,19 @@
 {
  "pending": [
   {
-   "key": "s-982237b69f",
+   "key": "reel-2026-12-15",
+   "kind": "reel",
+   "media": "ig/reel-2026-12-15.mp4",
+   "caption": "Daily Freight Briefing, Dec 15: the key developments for carriers, brokers and shippers.\n\n1. Congress averts shutdown, extends transportation funding (Transport Topics)\n2. Fleet Intel’s 2026 Truck Driver Pay Trend Tracker Report reveals shifting compensation trends and competitive benchmarks for the trucking industry (TheTrucker)\n3. Truckstop, FTR: Refrigerated spot rates plunge in the latest week (TheTrucker)\n\nFull stories and the original reporting: haultimes.com (link in bio)\n\n#Trucking #TruckingNews #FreightNews #HaulTimes",
+   "queued_at": "2026-12-15T16:16:59.169934+00:00"
+  },
+  {
+   "key": "s-d6add3b55b",
    "kind": "photo",
-   "media": "ig/s-982237b69f.jpg",
-   "caption": "Congress averts shutdown, extends transportation funding.\n\nReported by Transport Topics. Full story on haultimes.com (link in bio).\n\n#Trucking #TruckingNews #HaulTimes",
-   "story_id": "982237b69f",
-   "queued_at": "2026-12-14T22:35:31.307952+00:00"
+   "media": "ig/s-d6add3b55b.jpg",
+   "caption": "Fleet Intel’s 2026 Truck Driver Pay Trend Tracker Report reveals shifting compensation trends and competitive benchmarks for the trucking industry.\n\nFleet Intel has put out a 2026 Driver Pay Trend Tracker aimed at carriers planning their 2027 budgets and recruiting.\n\nReported by TheTrucker. Full story on haultimes.com (link in bio).\n\n#Trucking #TruckDrivers #TruckingEquipment #HaulTimes",
+   "story_id": "d6add3b55b",
+   "queued_at": "2026-12-15T16:16:59.100550+00:00"
   }
  ],
  "done": {
@@ -250,8 +257,7 @@
   },
   "s-fac0f9d2bc": {
    "kind": "photo",
-   "expired_at": "2026-12-12T08:58:20.616133+00:00",
-   "media": "ig/s-fac0f9d2bc.jpg"
+   "expired_at": "2026-12-12T08:58:20.616133+00:00"
   },
   "reel-2026-12-13": {
    "kind": "reel",
@@ -262,23 +268,16 @@
    "kind": "photo",
    "expired_at": "2026-12-14T05:06:49.621080+00:00",
    "media": "ig/s-ee33712587.jpg"
+  },
+  "s-982237b69f": {
+   "kind": "photo",
+   "expired_at": "2026-12-15T16:16:59.100550+00:00",
+   "media": "ig/s-982237b69f.jpg"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
  "account": "haultimesnews",
  "log": [
-  {
-   "at": "2026-12-05T15:11:31.904009+00:00",
-   "msg": "posted s-b94aa9a76b"
-  },
-  {
-   "at": "2026-12-05T16:41:34.070608+00:00",
-   "msg": "queued s-6a9c9c3b73 (posts once the picture is live)"
-  },
-  {
-   "at": "2026-12-05T17:01:35.555293+00:00",
-   "msg": "posted s-6a9c9c3b73"
-  },
   {
    "at": "2026-12-05T19:32:01.973225+00:00",
    "msg": "queued s-4ca01870a8 (posts once the picture is live)"
@@ -586,6 +585,18 @@
   {
    "at": "2026-12-14T22:35:31.307952+00:00",
    "msg": "queued s-982237b69f (posts once the picture is live)"
+  },
+  {
+   "at": "2026-12-15T16:16:59.100550+00:00",
+   "msg": "gave up on s-982237b69f (not published within 12 hours)"
+  },
+  {
+   "at": "2026-12-15T16:16:59.100550+00:00",
+   "msg": "queued s-d6add3b55b (posts once the picture is live)"
+  },
+  {
+   "at": "2026-12-15T16:16:59.169934+00:00",
+   "msg": "queued today's Reel"
   }
  ],
  "last_posted_at": "2026-12-09T18:31:35.504371+00:00"
