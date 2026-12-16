@@ -1,5 +1,14 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "key": "s-1f228129b7",
+   "kind": "photo",
+   "media": "ig/s-1f228129b7.jpg",
+   "caption": "FMCSA's current data set on carrier fitness an accident waiting to happen.\n\nReported by Journal of Commerce. Full story on haultimes.com (link in bio).\n\n#Trucking #FMCSA #TruckingNews #HaulTimes",
+   "story_id": "1f228129b7",
+   "queued_at": "2026-12-16T18:24:57.010084+00:00"
+  }
+ ],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -272,10 +281,6 @@
  "host": "https://graph.facebook.com/v25.0",
  "account": "haultimesnews",
  "log": [
-  {
-   "at": "2026-12-06T01:51:23.233897+00:00",
-   "msg": "queued s-1e24db3394 (posts once the picture is live)"
-  },
   {
    "at": "2026-12-06T02:01:30.552341+00:00",
    "msg": "posted s-1e24db3394"
@@ -591,6 +596,10 @@
   {
    "at": "2026-12-16T07:43:44.246179+00:00",
    "msg": "gave up on s-d6add3b55b (not published within 12 hours)"
+  },
+  {
+   "at": "2026-12-16T18:24:57.010084+00:00",
+   "msg": "queued s-1f228129b7 (posts once the picture is live)"
   }
  ],
  "last_posted_at": "2026-12-09T18:31:35.504371+00:00"
