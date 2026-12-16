@@ -1,21 +1,5 @@
 {
- "pending": [
-  {
-   "key": "reel-2026-12-15",
-   "kind": "reel",
-   "media": "ig/reel-2026-12-15.mp4",
-   "caption": "Daily Freight Briefing, Dec 15: the key developments for carriers, brokers and shippers.\n\n1. Congress averts shutdown, extends transportation funding (Transport Topics)\n2. Fleet Intel’s 2026 Truck Driver Pay Trend Tracker Report reveals shifting compensation trends and competitive benchmarks for the trucking industry (TheTrucker)\n3. Truckstop, FTR: Refrigerated spot rates plunge in the latest week (TheTrucker)\n\nFull stories and the original reporting: haultimes.com (link in bio)\n\n#Trucking #TruckingNews #FreightNews #HaulTimes",
-   "queued_at": "2026-12-15T16:16:59.169934+00:00"
-  },
-  {
-   "key": "s-d6add3b55b",
-   "kind": "photo",
-   "media": "ig/s-d6add3b55b.jpg",
-   "caption": "Fleet Intel’s 2026 Truck Driver Pay Trend Tracker Report reveals shifting compensation trends and competitive benchmarks for the trucking industry.\n\nFleet Intel has put out a 2026 Driver Pay Trend Tracker aimed at carriers planning their 2027 budgets and recruiting.\n\nReported by TheTrucker. Full story on haultimes.com (link in bio).\n\n#Trucking #TruckDrivers #TruckingEquipment #HaulTimes",
-   "story_id": "d6add3b55b",
-   "queued_at": "2026-12-15T16:16:59.100550+00:00"
-  }
- ],
+ "pending": [],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -273,19 +257,21 @@
    "kind": "photo",
    "expired_at": "2026-12-15T16:16:59.100550+00:00",
    "media": "ig/s-982237b69f.jpg"
+  },
+  "reel-2026-12-15": {
+   "kind": "reel",
+   "expired_at": "2026-12-16T07:43:44.246179+00:00",
+   "media": "ig/reel-2026-12-15.mp4"
+  },
+  "s-d6add3b55b": {
+   "kind": "photo",
+   "expired_at": "2026-12-16T07:43:44.246179+00:00",
+   "media": "ig/s-d6add3b55b.jpg"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
  "account": "haultimesnews",
  "log": [
-  {
-   "at": "2026-12-05T19:32:01.973225+00:00",
-   "msg": "queued s-4ca01870a8 (posts once the picture is live)"
-  },
-  {
-   "at": "2026-12-05T19:51:36.524548+00:00",
-   "msg": "posted s-4ca01870a8"
-  },
   {
    "at": "2026-12-06T01:51:23.233897+00:00",
    "msg": "queued s-1e24db3394 (posts once the picture is live)"
@@ -597,6 +583,14 @@
   {
    "at": "2026-12-15T16:16:59.169934+00:00",
    "msg": "queued today's Reel"
+  },
+  {
+   "at": "2026-12-16T07:43:44.246179+00:00",
+   "msg": "gave up on reel-2026-12-15 (not published within 12 hours)"
+  },
+  {
+   "at": "2026-12-16T07:43:44.246179+00:00",
+   "msg": "gave up on s-d6add3b55b (not published within 12 hours)"
   }
  ],
  "last_posted_at": "2026-12-09T18:31:35.504371+00:00"
