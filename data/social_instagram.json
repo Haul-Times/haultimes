@@ -1,11 +1,12 @@
 {
  "pending": [
   {
-   "key": "reel-2026-12-17",
-   "kind": "reel",
-   "media": "ig/reel-2026-12-17.mp4",
-   "caption": "Daily Freight Briefing, Dec 17: the key developments for carriers, brokers and shippers.\n\n1. Used US Class 8 truck sales fall 19% in November as prices surge (Truck News)\n2. FMCSA fielding comments on proposal to require passenger-authorization docs in-cab (Commercial Carrier Journal)\n3. Record Class 8 truck orders test supply chain capacity: ACT Research (Truck News)\n\nFull stories and the original reporting: haultimes.com (link in bio)\n\n#Trucking #TruckingNews #FreightNews #HaulTimes",
-   "queued_at": "2026-12-17T13:38:09.746174+00:00"
+   "key": "s-52e4b0c5e2",
+   "kind": "photo",
+   "media": "ig/s-52e4b0c5e2.jpg",
+   "caption": "FMCSA fielding comments on proposal to require passenger-authorization docs in-cab.\n\nReported by Commercial Carrier Journal. Full story on haultimes.com (link in bio).\n\n#Trucking #FMCSA #TruckingNews #HaulTimes",
+   "story_id": "52e4b0c5e2",
+   "queued_at": "2026-12-17T18:39:53.009474+00:00"
   }
  ],
  "done": {
@@ -284,19 +285,17 @@
    "posted_at": "2026-12-17T13:37:58.946014+00:00",
    "media_id": "18120138575334315",
    "media": "ig/s-81f3c314ce.jpg"
+  },
+  "reel-2026-12-17": {
+   "kind": "reel",
+   "posted_at": "2026-12-17T18:39:53.009474+00:00",
+   "media_id": "18100066436499923",
+   "media": "ig/reel-2026-12-17.mp4"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
  "account": "haultimesnews",
  "log": [
-  {
-   "at": "2026-12-06T12:21:35.878396+00:00",
-   "msg": "posted reel-2026-12-06"
-  },
-  {
-   "at": "2026-12-06T12:31:39.643452+00:00",
-   "msg": "queued s-eac30dd8a8 (posts once the picture is live)"
-  },
   {
    "at": "2026-12-06T12:51:28.324556+00:00",
    "msg": "posted s-eac30dd8a8"
@@ -608,6 +607,14 @@
   {
    "at": "2026-12-17T13:38:09.746174+00:00",
    "msg": "queued today's Reel"
+  },
+  {
+   "at": "2026-12-17T18:39:53.009474+00:00",
+   "msg": "posted reel-2026-12-17"
+  },
+  {
+   "at": "2026-12-17T18:39:53.009474+00:00",
+   "msg": "queued s-52e4b0c5e2 (posts once the picture is live)"
   }
  ],
  "last_posted_at": "2026-12-17T13:37:58.946014+00:00"
