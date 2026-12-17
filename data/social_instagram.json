@@ -1,12 +1,11 @@
 {
  "pending": [
   {
-   "key": "s-81f3c314ce",
-   "kind": "photo",
-   "media": "ig/s-81f3c314ce.jpg",
-   "caption": "Used US Class 8 truck sales fall 19% in November as prices surge.\n\nReported by Truck News. Full story on haultimes.com (link in bio).\n\n#Trucking #TruckingEquipment #TruckingNews #HaulTimes",
-   "story_id": "81f3c314ce",
-   "queued_at": "2026-12-17T06:26:12.560710+00:00"
+   "key": "reel-2026-12-17",
+   "kind": "reel",
+   "media": "ig/reel-2026-12-17.mp4",
+   "caption": "Daily Freight Briefing, Dec 17: the key developments for carriers, brokers and shippers.\n\n1. Used US Class 8 truck sales fall 19% in November as prices surge (Truck News)\n2. FMCSA fielding comments on proposal to require passenger-authorization docs in-cab (Commercial Carrier Journal)\n3. Record Class 8 truck orders test supply chain capacity: ACT Research (Truck News)\n\nFull stories and the original reporting: haultimes.com (link in bio)\n\n#Trucking #TruckingNews #FreightNews #HaulTimes",
+   "queued_at": "2026-12-17T13:38:09.746174+00:00"
   }
  ],
  "done": {
@@ -279,19 +278,17 @@
    "kind": "photo",
    "expired_at": "2026-12-17T06:26:12.560710+00:00",
    "media": "ig/s-1f228129b7.jpg"
+  },
+  "s-81f3c314ce": {
+   "kind": "photo",
+   "posted_at": "2026-12-17T13:37:58.946014+00:00",
+   "media_id": "18120138575334315",
+   "media": "ig/s-81f3c314ce.jpg"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
  "account": "haultimesnews",
  "log": [
-  {
-   "at": "2026-12-06T06:41:30.547435+00:00",
-   "msg": "posted s-b5cb8cf8d3"
-  },
-  {
-   "at": "2026-12-06T12:11:20.849916+00:00",
-   "msg": "queued today's Reel"
-  },
   {
    "at": "2026-12-06T12:21:35.878396+00:00",
    "msg": "posted reel-2026-12-06"
@@ -603,7 +600,15 @@
   {
    "at": "2026-12-17T06:26:12.560710+00:00",
    "msg": "queued s-81f3c314ce (posts once the picture is live)"
+  },
+  {
+   "at": "2026-12-17T13:37:58.946014+00:00",
+   "msg": "posted s-81f3c314ce"
+  },
+  {
+   "at": "2026-12-17T13:38:09.746174+00:00",
+   "msg": "queued today's Reel"
   }
  ],
- "last_posted_at": "2026-12-09T18:31:35.504371+00:00"
+ "last_posted_at": "2026-12-17T13:37:58.946014+00:00"
 }

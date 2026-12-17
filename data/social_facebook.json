@@ -1,33 +1,5 @@
 {
  "items": {
-  "bdd1f4a40c": {
-   "story_id": "bdd1f4a40c",
-   "title": "US cargo theft falls 8% in Q3 as truck stop incidents nearly triple",
-   "url_key": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVGhxZkRqNWxrQ2FQVXNlSkRLRFpmWERTV2tSZDJmLXhWOWQ1TTBkQ0tGamNlODZmVVJCYlRTRF80NjQ1QmtlVV9QMUNJeXpFeTlsZkdMUUw2aGdSdDgtNFZFam1QZ0FwVHA2UVNyaWVUampxbkVyR0sxOFRydmswSzVhR1hnaDNFeEhmNFB5Vkg1NnduVXFSeXNJVUpnQXNyNTNYVXQ2TXNlQUkyejhnZU16VQ",
-   "category": "other",
-   "source": "Truck News",
-   "dest": "https://haultimes.com/story/us-cargo-theft-falls-8-in-q3-as-truck-stop-incidents-nearly-triple-bdd1f4a40c/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=bdd1f4a40c",
-   "caption": "US cargo theft falls 8% in Q3 as truck stop incidents nearly triple.\n\nReported by Truck News. The link has the details and the original article.\n\n#Trucking #Freight",
-   "status": "expired",
-   "created_at": "2026-11-17T12:01:21.667068+00:00",
-   "published": "2026-11-17T11:59:24+00:00",
-   "score": 78,
-   "attempts": 0,
-   "errors": [],
-   "post_id": null,
-   "posted_at": null,
-   "next_attempt_at": null,
-   "preview": {
-    "og:title": "US cargo theft falls 8% in Q3 as truck stop incidents nearly triple | HaulTimes",
-    "og:description": "Reported by Truck News. Read the original article and more US and Canada trucking news on HaulTimes.",
-    "og:image": "https://haultimes.com/og/c94d40176a.png",
-    "og:url": "https://haultimes.com/story/us-cargo-theft-falls-8-in-q3-as-truck-stop-incidents-nearly-triple-bdd1f4a40c/"
-   },
-   "reason": "importance 78 (threshold 65), Industry, trade publication",
-   "breaking": null,
-   "edited": false,
-   "wait_summary": false
-  },
   "9f6c87c542": {
    "story_id": "9f6c87c542",
    "title": "Six commercial vehicles placed out of service in Ontario during enforcement blitz",
@@ -11612,7 +11584,15 @@
    "edited": false,
    "wait_summary": false,
    "last_attempt_at": "2026-12-17T06:26:04.235961+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122120724561544428"
+   "post_url": "https://www.facebook.com/1476615495528085_122120724561544428",
+   "fb_check": {
+    "is_published": true,
+    "is_hidden": false,
+    "privacy": "EVERYONE",
+    "permalink": "https://www.facebook.com/122100287007544428/posts/122120724561544428",
+    "created": "2026-12-17T06:26:05+0000",
+    "at": "2026-12-17T13:37:51.941142+00:00"
+   }
   },
   "dfcae5fd01": {
    "story_id": "dfcae5fd01",
@@ -11622,7 +11602,7 @@
    "source": "Transport Topics",
    "dest": "https://haultimes.com/story/fmcsa-faces-pushback-over-broker-transparency-rule-dfcae5fd01/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=dfcae5fd01",
    "caption": "FMCSA faces pushback over broker transparency rule.\n\nReported by Transport Topics. The link has the details and the original article.\n\n#Trucking #FMCSA #FreightBrokers #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-17T00:28:39.723724+00:00",
    "published": "2026-12-16T22:40:00+00:00",
    "score": 67,
@@ -11650,7 +11630,7 @@
    "source": "Transport Topics",
    "dest": "https://haultimes.com/story/maria-cantwell-to-chair-key-senate-trucking-committee-fda7197c67/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=fda7197c67",
    "caption": "Maria Cantwell to chair key Senate trucking committee.\n\nReported by Transport Topics. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-17T00:28:39.723724+00:00",
    "published": "2026-12-16T22:07:57+00:00",
    "score": 67,
@@ -11678,7 +11658,7 @@
    "source": "Transport Topics",
    "dest": "https://haultimes.com/story/trump-tariff-refunds-spark-disputes-over-court-authority-dcd5bd9445/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=dcd5bd9445",
    "caption": "Trump tariff refunds spark disputes over court authority.\n\nReported by Transport Topics. The link has the details and the original article.\n\n#Trucking #CrossBorder #Tariffs #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-17T00:28:39.723724+00:00",
    "published": "2026-12-16T20:57:55+00:00",
    "score": 67,
@@ -11706,7 +11686,7 @@
    "source": "Overdrive Magazine",
    "dest": "https://haultimes.com/story/usps-pushing-freight-to-unvetted-carriers-oig-report-on-5b-in-trucking-85b4eefe3b/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=85b4eefe3b",
    "caption": "USPS pushing freight to unvetted carriers: OIG report on $5B in trucking contracts.\n\nReported by Overdrive Magazine. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-17T00:28:39.723724+00:00",
    "published": "2026-12-16T21:47:06+00:00",
    "score": 66,
@@ -11734,7 +11714,7 @@
    "source": "FreightWaves",
    "dest": "https://haultimes.com/story/shipper-flags-ohio-bound-load-veering-to-la-triggering-1m-computer-par-3db4c482a3/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=3db4c482a3",
    "caption": "Shipper flags Ohio-bound load veering to LA, triggering $1M computer parts cargo theft bust.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #Freight #CargoTheft #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-17T00:28:39.723724+00:00",
    "published": "2026-12-16T19:55:33+00:00",
    "score": 67,
@@ -11790,7 +11770,7 @@
    "source": "Holland & Knight",
    "dest": "https://haultimes.com/story/from-broker-transparency-to-freight-fraud-fmcsa-changes-the-focus-of-i-d0b0076272/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=d0b0076272",
    "caption": "From Broker Transparency to Freight Fraud: FMCSA Changes the Focus of Its Proposal.\n\nThe Federal Motor Carrier Safety Administration released a follow-up to its broker transparency proposal, Docket No. FMCSA-2023-0257, on December 10, 2026. The revised version puts cargo theft and freight fraud at the center, moving away from the dispute over access to transaction records.\n\nReported by Holland & Knight. The link has the details and the original article.\n\n#Trucking #FMCSA #CargoTheft #FreightFraud #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-17T00:28:39.723724+00:00",
    "published": "2026-12-16T23:28:20+00:00",
    "score": 63,
@@ -11818,7 +11798,7 @@
    "source": "www.stl.news",
    "dest": "https://haultimes.com/story/pacoima-cargo-theft-case-six-face-federal-charges-e2b4fc388c/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=e2b4fc388c",
    "caption": "Pacoima Cargo Theft Case: Six Face Federal Charges.\n\nReported by www.stl. The link has the details and the original article.\n\n#Trucking #Freight #CargoTheft #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-17T00:28:39.723724+00:00",
    "published": "2026-12-16T21:36:40+00:00",
    "score": 62,
@@ -11846,7 +11826,7 @@
    "source": "TheTrucker.com",
    "dest": "https://haultimes.com/story/fmcsa-weighs-requiring-truck-drivers-to-carry-proof-of-passenger-autho-8b91509352/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=8b91509352",
    "caption": "FMCSA weighs requiring truck drivers to carry proof of passenger authorization.\n\nReported by TheTrucker. The link has the details and the original article.\n\n#Trucking #FMCSA #TruckDrivers #HaulTimes",
-   "status": "queued",
+   "status": "merged",
    "created_at": "2026-12-17T00:28:39.723724+00:00",
    "published": "2026-12-16T21:27:57+00:00",
    "score": 62,
@@ -11874,7 +11854,7 @@
    "source": "FreightWaves",
    "dest": "https://haultimes.com/story/why-daily-weather-forecasts-are-failing-truckers-bff447e853/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=bff447e853",
    "caption": "Why Daily Weather Forecasts Are Failing Truckers.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-17T00:28:39.723724+00:00",
    "published": "2026-12-16T21:57:06+00:00",
    "score": 61,
@@ -11902,7 +11882,7 @@
    "source": "FreightWaves",
    "dest": "https://haultimes.com/story/weekly-rail-intermodal-volume-up-7-as-steel-vehicles-lead-carload-grow-8f64a3cff4/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=8f64a3cff4",
    "caption": "Weekly rail intermodal volume up 7% as steel, vehicles lead carload growth.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #Logistics #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-17T00:28:39.723724+00:00",
    "published": "2026-12-16T18:30:00+00:00",
    "score": 61,
@@ -11930,7 +11910,7 @@
    "source": "WSYX",
    "dest": "https://haultimes.com/story/troopers-target-commercial-trucks-in-union-county-enforcement-blitz-852a5bff1e/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=852a5bff1e",
    "caption": "Troopers target commercial trucks in Union County enforcement blitz.\n\nReported by WSYX. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-17T00:28:39.723724+00:00",
    "published": "2026-12-16T23:53:37+00:00",
    "score": 57,
@@ -11958,7 +11938,7 @@
    "source": "Heavy Duty Trucking",
    "dest": "https://haultimes.com/story/the-trends-that-shaped-trucking-in-2026-fa5b1c6f04/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=fa5b1c6f04",
    "caption": "The Trends That Shaped Trucking in 2026.\n\nReported by Heavy Duty Trucking. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-17T00:28:39.723724+00:00",
    "published": "2026-12-17T00:07:12+00:00",
    "score": 55,
@@ -11986,7 +11966,7 @@
    "source": "Land Line Media",
    "dest": "https://haultimes.com/story/no-cdl-shortcuts-states-tighten-driver-rules-08bc339e58/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=08bc339e58",
    "caption": "No CDL shortcuts: States tighten driver rules.\n\nReported by Land Line Media. The link has the details and the original article.\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-17T00:28:39.723724+00:00",
    "published": "2026-12-16T18:52:54+00:00",
    "score": 55,
@@ -12014,7 +11994,7 @@
    "source": "Transport Topics",
    "dest": "https://haultimes.com/story/tesla-targets-california-for-driverless-vehicle-tests-9b21e66d2c/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=9b21e66d2c",
    "caption": "Tesla targets California for driverless vehicle tests.\n\nReported by Transport Topics. The link has the details and the original article.\n\n#Trucking #TruckDrivers #AutonomousTrucks #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-17T00:28:39.723724+00:00",
    "published": "2026-12-16T18:46:22+00:00",
    "score": 55,
@@ -12042,14 +12022,14 @@
    "source": "Trans.INFO",
    "dest": "https://haultimes.com/story/europol-cargo-theft-gangs-exploit-legitimate-carriers-eec81479d8/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=eec81479d8",
    "caption": "Europol: cargo theft gangs exploit legitimate carriers.\n\nReported by Trans. The link has the details and the original article.\n\n#Trucking #Freight #CargoTheft #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-17T06:26:04.235961+00:00",
    "published": "2026-12-17T05:08:51+00:00",
    "score": 62,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122120814171544428",
+   "posted_at": "2026-12-17T13:37:51.941142+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "Europol: cargo theft gangs exploit legitimate carriers | HaulTimes",
@@ -12060,7 +12040,9 @@
    "reason": "importance 62 (threshold 55), Industry, local/other outlet",
    "breaking": null,
    "edited": false,
-   "wait_summary": true
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-17T13:37:51.941142+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122120814171544428"
   },
   "64e95eb995": {
    "story_id": "64e95eb995",
@@ -12070,7 +12052,7 @@
    "source": "Truck News",
    "dest": "https://haultimes.com/story/trailer-orders-remain-strong-despite-november-slowdown-64e95eb995/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=64e95eb995",
    "caption": "Trailer orders remain strong despite November slowdown.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckingEquipment #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-17T06:26:04.235961+00:00",
    "published": "2026-12-17T01:03:22+00:00",
    "score": 55,
@@ -12098,7 +12080,7 @@
    "source": "Overdrive Magazine",
    "dest": "https://haultimes.com/story/cold-water-on-the-truck-orders-boom-with-diesel-down-rates-mixed-a691fce9e2/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=a691fce9e2",
    "caption": "Cold water on the truck-orders boom, with diesel down, rates mixed.\n\nReported by Overdrive Magazine. The link has the details and the original article.\n\n#Trucking #Diesel #FreightRates #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-17T06:26:04.235961+00:00",
    "published": "2026-12-16T21:47:06+00:00",
    "score": 55,
@@ -12117,23 +12099,183 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "52e4b0c5e2": {
+   "story_id": "52e4b0c5e2",
+   "title": "FMCSA fielding comments on proposal to require passenger-authorization docs in-cab",
+   "url_key": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPakkwV1NmSndVRzJRWkVhR0l5UmxrMDJPWmt0TXVLRE9TdFFEYTBiVkZQSWdwWHNPZVNSMkRBUzJ2Tm1rTnItampYNV9TMjJuZTZPSU43Z0xHcmRiWFVyY1hvcmlpTDZBMzdPM21WNDZ0QzdQQ2tqMDBTc1d1MW1fdURIakxSQUZ6RHRUYk51aHIxTEk4V3NnbldaMmlGb3N1RVFCWmw3M0lrWXFITGJnY211d0Y4RUhxamRyb1dnV0xBaW50bUZwcm9DUmpQdWNCbmc",
+   "category": "regs",
+   "source": "Commercial Carrier Journal",
+   "dest": "https://haultimes.com/story/fmcsa-fielding-comments-on-proposal-to-require-passenger-authorization-52e4b0c5e2/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=52e4b0c5e2",
+   "caption": "FMCSA fielding comments on proposal to require passenger-authorization docs in-cab.\n\nReported by Commercial Carrier Journal. The link has the details and the original article.\n\n#Trucking #FMCSA #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-17T13:37:51.941142+00:00",
+   "published": "2026-12-17T06:58:04+00:00",
+   "score": 73,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "FMCSA fielding comments on proposal to require passenger-authorization docs in-cab | HaulTimes",
+    "og:description": "Reported by Commercial Carrier Journal. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/7d3fcaa757.png",
+    "og:url": "https://haultimes.com/story/fmcsa-fielding-comments-on-proposal-to-require-passenger-authorization-52e4b0c5e2/"
+   },
+   "reason": "importance 73 (threshold 55), Regulations, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "194982f880": {
+   "story_id": "194982f880",
+   "title": "Record Class 8 truck orders test supply chain capacity: ACT Research",
+   "url_key": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWlVRSi1UY0d6d2FVSWJFaHVld0w1NVRTY1BtcXBfRmxOUVl3M2Q2SWY4RHlpRmVrVjh3bjJSdFE0My1NMGFpblBEeUo3VGh3aFpPTkpnTDNDbndkNVlmYUFiZU1hQnZjZk5GOTMyLXJ4RFRYNnpHX0Q0TWNIcS1lWEtENUppRFFpUFQ3QnFwd05MVEo1SmR4dUJCc3k3aVVyWDZnc1lpV1dRMlhFYUoyeXRYWVFndw",
+   "category": "equip",
+   "source": "Truck News",
+   "dest": "https://haultimes.com/story/record-class-8-truck-orders-test-supply-chain-capacity-act-research-194982f880/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=194982f880",
+   "caption": "Record Class 8 truck orders test supply chain capacity: ACT Research.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #FreightMarket #SupplyChain #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-17T13:37:51.941142+00:00",
+   "published": "2026-12-17T13:13:29+00:00",
+   "score": 67,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Record Class 8 truck orders test supply chain capacity: ACT Research | HaulTimes",
+    "og:description": "Reported by Truck News. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/43fadd4ebd.png",
+    "og:url": "https://haultimes.com/story/record-class-8-truck-orders-test-supply-chain-capacity-act-research-194982f880/"
+   },
+   "reason": "importance 67 (threshold 55), Equipment, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "8bd766b9ab": {
+   "story_id": "8bd766b9ab",
+   "title": "Forto, Berlin digital freight forwarder once valued at $2.1 billion, files for insolvency",
+   "url_key": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONmtNaHpzY0dEa0JfSDlCZElUbUtQQ3U0alpwemRZVDRkUTVaSm9rOVgxcklHRXp6ZEhBQWtNZTJkMVNwdElqWWNnUS1PTF81VUhtWENGWjFibl9jTk5wSUR6QzBORUloV0lydEZDakF6N3BwZlFHVE9YR1VHRHNiR3F1YVVEME5SRC1tQjdDdmI3cDd1eXFIcl9UNm50U3psLUR6VTd6SG13Tk5HN1NjbzhzdG8yV3JXTk1Bdg",
+   "category": "other",
+   "source": "FreightWaves",
+   "dest": "https://haultimes.com/story/forto-berlin-digital-freight-forwarder-once-valued-at-2-1-billion-file-8bd766b9ab/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=8bd766b9ab",
+   "caption": "Forto, Berlin digital freight forwarder once valued at $2.1 billion, files for insolvency.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-17T13:37:51.941142+00:00",
+   "published": "2026-12-17T12:00:00+00:00",
+   "score": 61,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Forto, Berlin digital freight forwarder once valued at $2.1 billion, files for insolvency | HaulTimes",
+    "og:description": "Reported by FreightWaves. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/49313029de.png",
+    "og:url": "https://haultimes.com/story/forto-berlin-digital-freight-forwarder-once-valued-at-2-1-billion-file-8bd766b9ab/"
+   },
+   "reason": "importance 61 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "192466cc42": {
+   "story_id": "192466cc42",
+   "title": "Motive’s AI turns waste truck safety cameras into accurate billing tools",
+   "url_key": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JcUpVYkdONFpnUTN4RFJFQXU5RTBtdDZhX3NjZHF3Tjg3OEs2NzBQOW9TaDNIeE1BNXZ6YTVUekYyUnVzbUNHNTlxdGVIZHhjSUxLMWIzaVlIbF9wVFJ5bTFFYzVaa05PZFlvclU2b0QwZklUdjA0cmpWdGtiRTQ",
+   "category": "other",
+   "source": "FreightWaves",
+   "dest": "https://haultimes.com/story/motive-s-ai-turns-waste-truck-safety-cameras-into-accurate-billing-too-192466cc42/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=192466cc42",
+   "caption": "Motive’s AI turns waste truck safety cameras into accurate billing tools.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #TruckSafety #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-17T13:37:51.941142+00:00",
+   "published": "2026-12-17T12:30:00+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Motive’s AI turns waste truck safety cameras into accurate billing tools | HaulTimes",
+    "og:description": "Reported by FreightWaves. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/motive-s-ai-turns-waste-truck-safety-cameras-into-accurate-billing-too-192466cc42/"
+   },
+   "reason": "importance 55 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": true
+  },
+  "e86e851048": {
+   "story_id": "e86e851048",
+   "title": "Schiff Blocks The Dalilah Law, A Bill To Pull Commercial Licenses From Drivers In The Country Illegally",
+   "url_key": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOU5LYlJkTURGN1VjOUFmOUlLTngxTm9iWFFRX2dkanM3UE5qaHQ2UEY4aGdGM3gwWnc1UW8zNFprLTNPdUpyTzI5T01mZUJHV1M1bHZSUzVuUmlsdHNXUHZZa3BucGJfSmpMb2NEU3FCVTNsMmlacW1tcXNGT0FydTR2R1ROVk0wb0JRZWxTQTFoaUlDVmV2NURma1MyYWxscTlLRkJrdEVMSGZZNExFZ3dIOU5iNjF0ekpJX3RCbnZTM2d3aTBROU1PR3p3cy13bXc",
+   "category": "regs",
+   "source": "FreightWaves",
+   "dest": "https://haultimes.com/story/schiff-blocks-the-dalilah-law-a-bill-to-pull-commercial-licenses-from-e86e851048/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=e86e851048",
+   "caption": "Schiff Blocks The Dalilah Law, A Bill To Pull Commercial Licenses From Drivers In The Country Illegally.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-17T13:37:51.941142+00:00",
+   "published": "2026-12-17T12:15:00+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Schiff Blocks The Dalilah Law, A Bill To Pull Commercial Licenses From Drivers In The Country Illegally | HaulTimes",
+    "og:description": "Reported by FreightWaves. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/schiff-blocks-the-dalilah-law-a-bill-to-pull-commercial-licenses-from-e86e851048/"
+   },
+   "reason": "importance 55 (threshold 55), Regulations, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": true
+  },
+  "c71d577b92": {
+   "story_id": "c71d577b92",
+   "title": "Ontario fleets urged to inform drivers of accident benefits coverage changes",
+   "url_key": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRG5zbXhMS0E0RnJpeE1zbE10SzF5emRpUUNyTmJLX1FQVm9Xc0tXd2JDRWlxekdhSVR1cHpXVjFrNkxyMDZtWk9fQjNueVQ1MDlwVm9Lc2I0ZXlMS3JKbmNCMFZfMW05Zjh0Ym80Ml85b3hYSXN4NkhyWHYwYzN1dVdXY2sxb3dsTHNlLUFjcWZJT3pnOWtNci1aV1RLNktDSkNTNmFENkFDMzZ1dmJiYzA2MF9vMnBBYV9TS205dWdTcm4ySnNBeA",
+   "category": "other",
+   "source": "Truck News",
+   "dest": "https://haultimes.com/story/ontario-fleets-urged-to-inform-drivers-of-accident-benefits-coverage-c-c71d577b92/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=c71d577b92",
+   "caption": "Ontario fleets urged to inform drivers of accident benefits coverage changes.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckDrivers #Ontario #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-17T13:37:51.941142+00:00",
+   "published": "2026-12-17T11:43:28+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Ontario fleets urged to inform drivers of accident benefits coverage changes | HaulTimes",
+    "og:description": "Reported by Truck News. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/ontario-fleets-urged-to-inform-drivers-of-accident-benefits-coverage-c-c71d577b92/"
+   },
+   "reason": "importance 55 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": true
   }
  },
  "paused": null,
  "account": {
   "name": "HaulTimes",
-  "checked_at": "2026-12-16T07:43:39.033959+00:00",
+  "checked_at": "2026-12-17T13:37:51.941142+00:00",
   "checked_fp": "45e47322b1f3"
  },
  "log": [
-  {
-   "at": "2026-11-10T05:41:12.985883+00:00",
-   "msg": "posted 598d07d769"
-  },
-  {
-   "at": "2026-11-10T12:31:16.682465+00:00",
-   "msg": "posted de46b78765"
-  },
   {
    "at": "2026-11-10T13:11:13.040276+00:00",
    "msg": "posted 81d1dd3fe9"
@@ -12925,6 +13067,14 @@
   {
    "at": "2026-12-17T06:26:04.235961+00:00",
    "msg": "posted 81f3c314ce"
+  },
+  {
+   "at": "2026-12-17T13:37:51.941142+00:00",
+   "msg": "credentials OK: connected to HaulTimes"
+  },
+  {
+   "at": "2026-12-17T13:37:51.941142+00:00",
+   "msg": "posted eec81479d8"
   }
  ],
  "decided": {
@@ -14472,21 +14622,21 @@
   "b917b20206": "skipped|minor item (announcement) or low-quality source",
   "9c6b22027d": "skipped|minor item (incident) or low-quality source",
   "81f3c314ce": "posted|importance 86 (threshold 55), Equipment, trade publication; waited 357 min in queue",
-  "dfcae5fd01": "queued|importance 67 (threshold 55), Regulations, trade publication",
-  "fda7197c67": "queued|importance 67 (threshold 55), Regulations, trade publication",
-  "dcd5bd9445": "queued|importance 67 (threshold 55), Cross-Border, trade publication",
-  "85b4eefe3b": "queued|importance 66 (threshold 55), Industry, trade publication",
-  "3db4c482a3": "queued|importance 67 (threshold 55), Industry, trade publication",
+  "dfcae5fd01": "expired|stale before a slot opened (published 15h ago)",
+  "fda7197c67": "expired|stale before a slot opened (published 15h ago)",
+  "dcd5bd9445": "expired|stale before a slot opened (published 17h ago)",
+  "85b4eefe3b": "expired|stale before a slot opened (published 16h ago)",
+  "3db4c482a3": "expired|stale before a slot opened (published 18h ago)",
   "2d78e1384f": "expired|stale before a slot opened (published 13h ago)",
-  "d0b0076272": "queued|importance 63 (threshold 55), Regulations, local/other outlet",
-  "e2b4fc388c": "queued|importance 62 (threshold 55), Industry, local/other outlet",
-  "8b91509352": "queued|importance 62 (threshold 55), Regulations, established outlet",
-  "bff447e853": "queued|importance 61 (threshold 55), Industry, trade publication",
-  "8f64a3cff4": "queued|importance 61 (threshold 55), Industry, trade publication",
-  "852a5bff1e": "queued|importance 57 (threshold 55), Regulations, local/other outlet",
-  "fa5b1c6f04": "queued|importance 55 (threshold 55), Industry, trade publication",
-  "08bc339e58": "queued|importance 55 (threshold 55), Industry, trade publication",
-  "9b21e66d2c": "queued|importance 55 (threshold 55), Equipment, trade publication",
+  "d0b0076272": "expired|stale before a slot opened (published 14h ago)",
+  "e2b4fc388c": "expired|stale before a slot opened (published 16h ago)",
+  "8b91509352": "merged|superseded by a stronger report",
+  "bff447e853": "expired|stale before a slot opened (published 16h ago)",
+  "8f64a3cff4": "expired|stale before a slot opened (published 19h ago)",
+  "852a5bff1e": "expired|stale before a slot opened (published 14h ago)",
+  "fa5b1c6f04": "expired|stale before a slot opened (published 14h ago)",
+  "08bc339e58": "expired|stale before a slot opened (published 19h ago)",
+  "9b21e66d2c": "expired|stale before a slot opened (published 19h ago)",
   "8a3ef7a907": "skipped|importance 51 is below this platform's threshold (55)",
   "c29667cf78": "skipped|importance 50 is below this platform's threshold (55)",
   "3c76a5c3c9": "skipped|minor item (news) or low-quality source",
@@ -14501,9 +14651,9 @@
   "4eea741aed": "skipped|minor item (crime) or low-quality source",
   "f235b48007": "skipped|minor item (news) or low-quality source",
   "47e02eee72": "skipped|minor item (incident) or low-quality source",
-  "eec81479d8": "queued|importance 62 (threshold 55), Industry, local/other outlet",
-  "64e95eb995": "queued|importance 55 (threshold 55), Equipment, trade publication",
-  "a691fce9e2": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "eec81479d8": "posted|importance 62 (threshold 55), Industry, local/other outlet; waited 431 min in queue",
+  "64e95eb995": "expired|stale before a slot opened (published 13h ago)",
+  "a691fce9e2": "expired|stale before a slot opened (published 16h ago)",
   "2cabbbc3ec": "skipped|importance 50 is below this platform's threshold (55)",
   "5758107a31": "skipped|importance 45 is below this platform's threshold (55)",
   "8625a03484": "skipped|importance 45 is below this platform's threshold (55)",
@@ -14511,233 +14661,24 @@
   "2903951dfd": "skipped|importance 45 is below this platform's threshold (55)",
   "ff604cecb1": "skipped|importance 45 is below this platform's threshold (55)",
   "f7f9903b88": "skipped|minor item (news) or low-quality source",
-  "9d57d240aa": "skipped|minor item (incident) or low-quality source"
+  "9d57d240aa": "skipped|minor item (incident) or low-quality source",
+  "52e4b0c5e2": "queued|importance 73 (threshold 55), Regulations, trade publication",
+  "194982f880": "queued|importance 67 (threshold 55), Equipment, trade publication",
+  "8bd766b9ab": "queued|importance 61 (threshold 55), Industry, trade publication",
+  "192466cc42": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "e86e851048": "queued|importance 55 (threshold 55), Regulations, trade publication",
+  "c71d577b92": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "7efd34a441": "skipped|importance 51 is below this platform's threshold (55)",
+  "0e3f881c9c": "skipped|importance 51 is below this platform's threshold (55)",
+  "61988cd3f3": "skipped|minor item (news) or low-quality source",
+  "d229167985": "skipped|minor item (announcement) or low-quality source",
+  "f72b9bdfe8": "skipped|minor item (announcement) or low-quality source",
+  "390444b245": "skipped|importance 45 is below this platform's threshold (55)",
+  "9d8d5acb95": "skipped|importance 45 is below this platform's threshold (55)",
+  "cf481f25a3": "skipped|importance 45 is below this platform's threshold (55)",
+  "58b5c7b417": "skipped|minor item (news) or low-quality source"
  },
  "decisions": [
-  {
-   "at": "2026-11-18T20:35:41.559017+00:00",
-   "story_id": "161dbfb21f",
-   "title": "Diesel falls back below $6 across much of U.S.",
-   "action": "skipped",
-   "reason": "importance 60 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-18T20:41:23.812796+00:00",
-   "story_id": "73b332d7fd",
-   "title": "Bathroom break for truckers?",
-   "action": "skipped",
-   "reason": "minor item (news) or low-quality source"
-  },
-  {
-   "at": "2026-11-18T21:11:26.715656+00:00",
-   "story_id": "8b41eb3a27",
-   "title": "Highway charging insurers six figures to join Certified Insurance Agency network: Sources",
-   "action": "skipped",
-   "reason": "importance 50 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-18T21:21:26.253892+00:00",
-   "story_id": "abf7589eca",
-   "title": "Samsara Adds Equipment Maintenance Tools, 360-Degree Camera for Yard Operations",
-   "action": "skipped",
-   "reason": "minor item (announcement) or low-quality source"
-  },
-  {
-   "at": "2026-11-18T21:34:44.239072+00:00",
-   "story_id": "6a466d8770",
-   "title": "Nevoya developing Arizona-California I-10 electric truck route",
-   "action": "skipped",
-   "reason": "importance 55 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-18T21:41:23.890523+00:00",
-   "story_id": "9a5a49f65b",
-   "title": "Louisiana truckers push for reforms amid staged-crash trials",
-   "action": "skipped",
-   "reason": "minor item (incident) or low-quality source"
-  },
-  {
-   "at": "2026-11-18T22:41:21.611434+00:00",
-   "story_id": "62a197e800",
-   "title": "Trucking's $128 Billion Traffic Jam",
-   "action": "skipped",
-   "reason": "importance 61 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-18T23:11:28.868431+00:00",
-   "story_id": "06225626f3",
-   "title": "Truckers Against Trafficking displays mobile human trafficking awareness exhibit",
-   "action": "skipped",
-   "reason": "importance 45 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-19T00:31:17.939002+00:00",
-   "story_id": "f5854a5763",
-   "title": "Diesel prices punished shippers in September, FTR says",
-   "action": "skipped",
-   "reason": "importance 62 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-19T01:01:28.272752+00:00",
-   "story_id": "1c26952fef",
-   "title": "Roma bridge ‘fastest growing’ for truck traffic on Southwest border",
-   "action": "skipped",
-   "reason": "importance 45 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-19T01:31:22.641367+00:00",
-   "story_id": "47458eb868",
-   "title": "Trucking companies used in $7.2-million California cargo theft scheme",
-   "action": "expired",
-   "reason": "stale before a slot opened (published 12h ago)"
-  },
-  {
-   "at": "2026-11-19T01:31:22.641367+00:00",
-   "story_id": "99b95a016e",
-   "title": "NJ Panel Upholds Class Cert. In Truck Drivers' Wage Suit",
-   "action": "skipped",
-   "reason": "importance 45 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-19T02:01:54.130067+00:00",
-   "story_id": "36c1405daf",
-   "title": "Once again, an overpass in Saskatoon is hit by a semi-trailer",
-   "action": "skipped",
-   "reason": "importance 50 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-19T02:11:48.092231+00:00",
-   "story_id": "da3b07d0c8",
-   "title": "The Lag Effect: Trucking Capacity Declines as Rates Recover",
-   "action": "expired",
-   "reason": "stale before a slot opened (published 12h ago)"
-  },
-  {
-   "at": "2026-11-19T02:21:51.399476+00:00",
-   "story_id": "9d10911ef3",
-   "title": "Canadian freight volumes climb as US spot rates remain elevated",
-   "action": "expired",
-   "reason": "stale before a slot opened (published 12h ago)"
-  },
-  {
-   "at": "2026-11-19T02:41:34.387980+00:00",
-   "story_id": "5974bfaec0",
-   "title": "A Cincinnati suburb erupts over trucks, mosque and Uzbeks",
-   "action": "skipped",
-   "reason": "importance 45 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-19T03:01:54.819303+00:00",
-   "story_id": "2ab81688b4",
-   "title": "Strongsville Costco shooting victim’s family sues trucking companies, claims they ignored warning signs",
-   "action": "skipped",
-   "reason": "minor item (crime) or low-quality source"
-  },
-  {
-   "at": "2026-11-19T04:21:29.460083+00:00",
-   "story_id": "3d9a2e2be3",
-   "title": "Highway congestion cost US trucking $128 billion in 2024",
-   "action": "expired",
-   "reason": "stale before a slot opened (published 12h ago)"
-  },
-  {
-   "at": "2026-11-19T04:21:29.460083+00:00",
-   "story_id": "84be4694d7",
-   "title": "Paramvir Singh Gets 30 Months in $7.2M Cargo Theft Case",
-   "action": "skipped",
-   "reason": "importance 57 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-19T05:01:22.711840+00:00",
-   "story_id": "5cf64239b7",
-   "title": "The Trump Crackdown Aims At The Driver, However The Same Government Keeps Clearing The Company Behind Him",
-   "action": "expired",
-   "reason": "stale before a slot opened (published 12h ago)"
-  },
-  {
-   "at": "2026-11-19T05:11:33.097886+00:00",
-   "story_id": "4c5bfcedf1",
-   "title": "FMCSA computer glitch leaves Colorado trucker's USDOT# inactive",
-   "action": "expired",
-   "reason": "stale before a slot opened (published 12h ago)"
-  },
-  {
-   "at": "2026-11-19T05:41:14.889006+00:00",
-   "story_id": "7a4944bdd9",
-   "title": "Trailer orders surge in October as fleets accelerate equipment purchases",
-   "action": "expired",
-   "reason": "stale before a slot opened (published 12h ago)"
-  },
-  {
-   "at": "2026-11-19T07:11:36.294421+00:00",
-   "story_id": "5159710835",
-   "title": "Trucking Spot Rates Defy Fuel Costs: An Unexpected Market Move",
-   "action": "expired",
-   "reason": "stale before a slot opened (published 12h ago)"
-  },
-  {
-   "at": "2026-11-19T11:11:26.337669+00:00",
-   "story_id": "5254d6f2cd",
-   "title": "FMCSA Motus Backlog Swells: 25,000+ Pending Applications Stalled Without Insurance",
-   "action": "queued",
-   "reason": "importance 67 (threshold 65), Regulations, trade publication"
-  },
-  {
-   "at": "2026-11-19T11:21:32.022372+00:00",
-   "story_id": "64bdaec7ec",
-   "title": "Einride Says Contracted Revenue Grew 76% to $167 Million",
-   "action": "skipped",
-   "reason": "importance 51 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-19T12:11:51.739896+00:00",
-   "story_id": "1b3bc19f28",
-   "title": "Could microrefineries help lower diesel prices in northern Canada?",
-   "action": "skipped",
-   "reason": "minor item (news) or low-quality source"
-  },
-  {
-   "at": "2026-11-19T13:41:35.380787+00:00",
-   "story_id": "2308c68700",
-   "title": "Aetherion receives $2 million for Volvo CNG truck trials in Canada",
-   "action": "queued",
-   "reason": "importance 66 (threshold 65), Equipment, trade publication"
-  },
-  {
-   "at": "2026-11-19T14:21:44.487059+00:00",
-   "story_id": "c7e69a5d82",
-   "title": "Three supply chain trends carriers should watch heading into 2027",
-   "action": "skipped",
-   "reason": "importance 60 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-19T14:41:48.529109+00:00",
-   "story_id": "d07c5e25ad",
-   "title": "Mexico's Border Freight Needs Smarter Truck Scheduling",
-   "action": "skipped",
-   "reason": "importance 45 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-19T14:51:58.415071+00:00",
-   "story_id": "af65fa1c1b",
-   "title": "Roadrunner adds outbound LTL service for customers in Canada",
-   "action": "skipped",
-   "reason": "minor item (announcement) or low-quality source"
-  },
-  {
-   "at": "2026-11-19T15:21:28.067874+00:00",
-   "story_id": "78da8460d6",
-   "title": "Costello: Shrinking capacity, not stronger freight demand, driving trucking recovery",
-   "action": "queued",
-   "reason": "importance 67 (threshold 65), Rates & Market, trade publication"
-  },
-  {
-   "at": "2026-11-19T15:21:28.067874+00:00",
-   "story_id": "promo-20261119",
-   "title": "Freight Market reminder",
-   "action": "queued",
-   "reason": "HaulTimes update: promo"
-  },
   {
    "at": "2026-11-19T15:41:25.718707+00:00",
    "story_id": "3fbfb07934",
@@ -25013,16 +24954,240 @@
    "title": "Used US Class 8 truck sales fall 19% in November as prices surge",
    "action": "posted",
    "reason": "importance 86 (threshold 55), Equipment, trade publication; waited 357 min in queue"
+  },
+  {
+   "at": "2026-12-17T13:37:51.941142+00:00",
+   "story_id": "dfcae5fd01",
+   "title": "FMCSA faces pushback over broker transparency rule",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 15h ago)"
+  },
+  {
+   "at": "2026-12-17T13:37:51.941142+00:00",
+   "story_id": "fda7197c67",
+   "title": "Maria Cantwell to chair key Senate trucking committee",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 15h ago)"
+  },
+  {
+   "at": "2026-12-17T13:37:51.941142+00:00",
+   "story_id": "dcd5bd9445",
+   "title": "Trump tariff refunds spark disputes over court authority",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 17h ago)"
+  },
+  {
+   "at": "2026-12-17T13:37:51.941142+00:00",
+   "story_id": "85b4eefe3b",
+   "title": "USPS pushing freight to unvetted carriers: OIG report on $5B in trucking contracts",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 16h ago)"
+  },
+  {
+   "at": "2026-12-17T13:37:51.941142+00:00",
+   "story_id": "3db4c482a3",
+   "title": "Shipper flags Ohio-bound load veering to LA, triggering $1M computer parts cargo theft bust",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 18h ago)"
+  },
+  {
+   "at": "2026-12-17T13:37:51.941142+00:00",
+   "story_id": "d0b0076272",
+   "title": "From Broker Transparency to Freight Fraud: FMCSA Changes the Focus of Its Proposal",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 14h ago)"
+  },
+  {
+   "at": "2026-12-17T13:37:51.941142+00:00",
+   "story_id": "e2b4fc388c",
+   "title": "Pacoima Cargo Theft Case: Six Face Federal Charges",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 16h ago)"
+  },
+  {
+   "at": "2026-12-17T13:37:51.941142+00:00",
+   "story_id": "8b91509352",
+   "title": "FMCSA weighs requiring truck drivers to carry proof of passenger authorization",
+   "action": "merged",
+   "reason": "superseded by a stronger report: FMCSA fielding comments on proposal to require passenger-authorization docs in-c (Commercial Carrier Journal)"
+  },
+  {
+   "at": "2026-12-17T13:37:51.941142+00:00",
+   "story_id": "bff447e853",
+   "title": "Why Daily Weather Forecasts Are Failing Truckers",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 16h ago)"
+  },
+  {
+   "at": "2026-12-17T13:37:51.941142+00:00",
+   "story_id": "8f64a3cff4",
+   "title": "Weekly rail intermodal volume up 7% as steel, vehicles lead carload growth",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 19h ago)"
+  },
+  {
+   "at": "2026-12-17T13:37:51.941142+00:00",
+   "story_id": "852a5bff1e",
+   "title": "Troopers target commercial trucks in Union County enforcement blitz",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 14h ago)"
+  },
+  {
+   "at": "2026-12-17T13:37:51.941142+00:00",
+   "story_id": "fa5b1c6f04",
+   "title": "The Trends That Shaped Trucking in 2026",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 14h ago)"
+  },
+  {
+   "at": "2026-12-17T13:37:51.941142+00:00",
+   "story_id": "08bc339e58",
+   "title": "No CDL shortcuts: States tighten driver rules",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 19h ago)"
+  },
+  {
+   "at": "2026-12-17T13:37:51.941142+00:00",
+   "story_id": "9b21e66d2c",
+   "title": "Tesla targets California for driverless vehicle tests",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 19h ago)"
+  },
+  {
+   "at": "2026-12-17T13:37:51.941142+00:00",
+   "story_id": "64e95eb995",
+   "title": "Trailer orders remain strong despite November slowdown",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 13h ago)"
+  },
+  {
+   "at": "2026-12-17T13:37:51.941142+00:00",
+   "story_id": "a691fce9e2",
+   "title": "Cold water on the truck-orders boom, with diesel down, rates mixed",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 16h ago)"
+  },
+  {
+   "at": "2026-12-17T13:37:51.941142+00:00",
+   "story_id": "52e4b0c5e2",
+   "title": "FMCSA fielding comments on proposal to require passenger-authorization docs in-cab",
+   "action": "queued",
+   "reason": "importance 73 (threshold 55), Regulations, trade publication"
+  },
+  {
+   "at": "2026-12-17T13:37:51.941142+00:00",
+   "story_id": "194982f880",
+   "title": "Record Class 8 truck orders test supply chain capacity: ACT Research",
+   "action": "queued",
+   "reason": "importance 67 (threshold 55), Equipment, trade publication"
+  },
+  {
+   "at": "2026-12-17T13:37:51.941142+00:00",
+   "story_id": "8bd766b9ab",
+   "title": "Forto, Berlin digital freight forwarder once valued at $2.1 billion, files for insolvency",
+   "action": "queued",
+   "reason": "importance 61 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-17T13:37:51.941142+00:00",
+   "story_id": "192466cc42",
+   "title": "Motive’s AI turns waste truck safety cameras into accurate billing tools",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-17T13:37:51.941142+00:00",
+   "story_id": "e86e851048",
+   "title": "Schiff Blocks The Dalilah Law, A Bill To Pull Commercial Licenses From Drivers In The Country Illegally",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Regulations, trade publication"
+  },
+  {
+   "at": "2026-12-17T13:37:51.941142+00:00",
+   "story_id": "c71d577b92",
+   "title": "Ontario fleets urged to inform drivers of accident benefits coverage changes",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-17T13:37:51.941142+00:00",
+   "story_id": "7efd34a441",
+   "title": "World Insurance warns of trucking scam using its name and credentials",
+   "action": "skipped",
+   "reason": "importance 51 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-17T13:37:51.941142+00:00",
+   "story_id": "0e3f881c9c",
+   "title": "Truck driver reportedly shot dead in Beitbridge queue",
+   "action": "skipped",
+   "reason": "importance 51 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-17T13:37:51.941142+00:00",
+   "story_id": "61988cd3f3",
+   "title": "Are White-Labeled ELDs Putting Your Fleet at Risk?",
+   "action": "skipped",
+   "reason": "minor item (news) or low-quality source"
+  },
+  {
+   "at": "2026-12-17T13:37:51.941142+00:00",
+   "story_id": "d229167985",
+   "title": "Great Dane appoints Mel Cohen CEO, David Barich COO",
+   "action": "skipped",
+   "reason": "minor item (announcement) or low-quality source"
+  },
+  {
+   "at": "2026-12-17T13:37:51.941142+00:00",
+   "story_id": "f72b9bdfe8",
+   "title": "Wabash partners with Enduris for AI-powered trailer parts identification",
+   "action": "skipped",
+   "reason": "minor item (announcement) or low-quality source"
+  },
+  {
+   "at": "2026-12-17T13:37:51.941142+00:00",
+   "story_id": "390444b245",
+   "title": "NFA distributes trucks in Nueva Ecija to boost palay buying, nat’l rice stocks",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-17T13:37:51.941142+00:00",
+   "story_id": "9d8d5acb95",
+   "title": "“Death Traps”: Driverless Trucks Are Now Hauling IKEA Furniture Down Texas Highways at Night — and Truckers Say Their Jobs Are Next",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-17T13:37:51.941142+00:00",
+   "story_id": "cf481f25a3",
+   "title": "‘Unacceptable’: DOT Truckers Are Breaking DOT’s BQE Weight Rules",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-17T13:37:51.941142+00:00",
+   "story_id": "58b5c7b417",
+   "title": "Open Past Midnight, These 6 Texas 24-Hour Diners Serve Pancakes To Night Owls And Truckers",
+   "action": "skipped",
+   "reason": "minor item (news) or low-quality source"
+  },
+  {
+   "at": "2026-12-17T13:37:51.941142+00:00",
+   "story_id": "eec81479d8",
+   "title": "Europol: cargo theft gangs exploit legitimate carriers",
+   "action": "posted",
+   "reason": "importance 62 (threshold 55), Industry, local/other outlet; waited 431 min in queue"
   }
  ],
  "visibility": {
-  "post": "1476615495528085_122120572539544428",
+  "post": "1476615495528085_122120724561544428",
   "is_published": true,
   "is_hidden": false,
   "privacy": "EVERYONE",
-  "permalink": "https://www.facebook.com/122100287007544428/posts/122120572539544428",
-  "created": "2026-12-17T00:28:39+0000",
-  "at": "2026-12-17T06:26:04.235961+00:00"
+  "permalink": "https://www.facebook.com/122100287007544428/posts/122120724561544428",
+  "created": "2026-12-17T06:26:05+0000",
+  "at": "2026-12-17T13:37:51.941142+00:00"
  },
  "promo_i": 4
 }
