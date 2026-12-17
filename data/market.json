@@ -1,6 +1,6 @@
 {
  "usda_reefer": {
-  "week_ending": "2026-12-08",
+  "week_ending": "2026-12-15",
   "origins": [
    {
     "origin": "GEORGIA",
@@ -10,8 +10,40 @@
      "GA"
     ],
     "mexico": false,
-    "availability": 3,
+    "availability": 4,
     "rates": [
+     {
+      "destination": "Atlanta",
+      "distance": 420.0,
+      "low": 1250.0,
+      "high": 1450.0,
+      "mid": 1350.0,
+      "rpm": 3.21
+     },
+     {
+      "destination": "Baltimore",
+      "distance": 900.0,
+      "low": 3150.0,
+      "high": 3350.0,
+      "mid": 3250.0,
+      "rpm": 3.61
+     },
+     {
+      "destination": "Boston",
+      "distance": 1300.0,
+      "low": 4350.0,
+      "high": 5550.0,
+      "mid": 4950.0,
+      "rpm": 3.81
+     },
+     {
+      "destination": "Chicago",
+      "distance": 1100.0,
+      "low": 2550.0,
+      "high": 2750.0,
+      "mid": 2650.0,
+      "rpm": 2.41
+     },
      {
       "destination": "New York",
       "distance": 1090.0,
@@ -19,6 +51,14 @@
       "high": 3900.0,
       "mid": 3800.0,
       "rpm": 3.49
+     },
+     {
+      "destination": "Philadelphia",
+      "distance": 1000.0,
+      "low": 3550.0,
+      "high": 3750.0,
+      "mid": 3650.0,
+      "rpm": 3.65
      }
     ]
    },
@@ -36,146 +76,146 @@
      {
       "destination": "Atlanta",
       "distance": 2100.0,
-      "low": 9390.0,
-      "high": 10050.0,
-      "mid": 9720.0,
-      "rpm": 4.63
+      "low": 9100.0,
+      "high": 9735.0,
+      "mid": 9417.5,
+      "rpm": 4.48
      },
      {
       "destination": "Baltimore",
       "distance": 2600.0,
-      "low": 10800.0,
-      "high": 11700.0,
-      "mid": 11250.0,
-      "rpm": 4.33
+      "low": 10700.0,
+      "high": 11200.0,
+      "mid": 10950.0,
+      "rpm": 4.21
      },
      {
       "destination": "Boston",
       "distance": 2900.0,
-      "low": 11730.0,
-      "high": 12290.0,
-      "mid": 12010.0,
-      "rpm": 4.14
+      "low": 12250.0,
+      "high": 12700.0,
+      "mid": 12475.0,
+      "rpm": 4.3
      },
      {
       "destination": "Chicago",
       "distance": 2030.0,
-      "low": 9510.0,
-      "high": 10410.0,
-      "mid": 9960.0,
-      "rpm": 4.91
+      "low": 8230.0,
+      "high": 8625.0,
+      "mid": 8427.5,
+      "rpm": 4.15
      },
      {
       "destination": "Dallas",
       "distance": 1300.0,
-      "low": 6690.0,
-      "high": 7080.0,
-      "mid": 6885.0,
-      "rpm": 5.3
+      "low": 6510.0,
+      "high": 6820.0,
+      "mid": 6665.0,
+      "rpm": 5.13
      },
      {
       "destination": "Miami",
       "distance": 2600.0,
-      "low": 11690.0,
-      "high": 12250.0,
-      "mid": 11970.0,
-      "rpm": 4.6
+      "low": 11480.0,
+      "high": 12150.0,
+      "mid": 11815.0,
+      "rpm": 4.54
      },
      {
       "destination": "New York",
       "distance": 2700.0,
-      "low": 11200.0,
-      "high": 11900.0,
-      "mid": 11550.0,
-      "rpm": 4.28
+      "low": 11100.0,
+      "high": 11800.0,
+      "mid": 11450.0,
+      "rpm": 4.24
      },
      {
       "destination": "Philadelphia",
       "distance": 2650.0,
       "low": 10900.0,
-      "high": 11500.0,
-      "mid": 11200.0,
-      "rpm": 4.23
+      "high": 11400.0,
+      "mid": 11150.0,
+      "rpm": 4.21
      },
      {
       "destination": "Seattle",
       "distance": 1300.0,
-      "low": 7115.0,
-      "high": 7460.0,
-      "mid": 7287.5,
-      "rpm": 5.61
+      "low": 6890.0,
+      "high": 7145.0,
+      "mid": 7017.5,
+      "rpm": 5.4
      },
      {
       "destination": "Atlanta",
       "distance": 2100.0,
-      "low": 9390.0,
-      "high": 10050.0,
-      "mid": 9720.0,
-      "rpm": 4.63
+      "low": 9100.0,
+      "high": 9735.0,
+      "mid": 9417.5,
+      "rpm": 4.48
      },
      {
       "destination": "Baltimore",
       "distance": 2600.0,
-      "low": 10800.0,
-      "high": 11700.0,
-      "mid": 11250.0,
-      "rpm": 4.33
+      "low": 10700.0,
+      "high": 11200.0,
+      "mid": 10950.0,
+      "rpm": 4.21
      },
      {
       "destination": "Boston",
       "distance": 2900.0,
-      "low": 11730.0,
-      "high": 12290.0,
-      "mid": 12010.0,
-      "rpm": 4.14
+      "low": 12250.0,
+      "high": 12700.0,
+      "mid": 12475.0,
+      "rpm": 4.3
      },
      {
       "destination": "Chicago",
       "distance": 2030.0,
-      "low": 9510.0,
-      "high": 10410.0,
-      "mid": 9960.0,
-      "rpm": 4.91
+      "low": 8230.0,
+      "high": 8625.0,
+      "mid": 8427.5,
+      "rpm": 4.15
      },
      {
       "destination": "Dallas",
       "distance": 1300.0,
-      "low": 6690.0,
-      "high": 7080.0,
-      "mid": 6885.0,
-      "rpm": 5.3
+      "low": 6510.0,
+      "high": 6820.0,
+      "mid": 6665.0,
+      "rpm": 5.13
      },
      {
       "destination": "Miami",
       "distance": 2600.0,
-      "low": 11690.0,
-      "high": 12250.0,
-      "mid": 11970.0,
-      "rpm": 4.6
+      "low": 11480.0,
+      "high": 12150.0,
+      "mid": 11815.0,
+      "rpm": 4.54
      },
      {
       "destination": "New York",
       "distance": 2700.0,
-      "low": 11200.0,
-      "high": 11900.0,
-      "mid": 11550.0,
-      "rpm": 4.28
+      "low": 11100.0,
+      "high": 11800.0,
+      "mid": 11450.0,
+      "rpm": 4.24
      },
      {
       "destination": "Philadelphia",
       "distance": 2650.0,
       "low": 10900.0,
-      "high": 11500.0,
-      "mid": 11200.0,
-      "rpm": 4.23
+      "high": 11400.0,
+      "mid": 11150.0,
+      "rpm": 4.21
      },
      {
       "destination": "Seattle",
       "distance": 1300.0,
-      "low": 7115.0,
-      "high": 7460.0,
-      "mid": 7287.5,
-      "rpm": 5.61
+      "low": 6890.0,
+      "high": 7145.0,
+      "mid": 7017.5,
+      "rpm": 5.4
      }
     ]
    },
@@ -192,26 +232,26 @@
      {
       "destination": "Baltimore",
       "distance": 2660.0,
-      "low": 10300.0,
-      "high": 10900.0,
-      "mid": 10600.0,
-      "rpm": 3.98
+      "low": 10320.0,
+      "high": 10700.0,
+      "mid": 10510.0,
+      "rpm": 3.95
      },
      {
       "destination": "Chicago",
       "distance": 2030.0,
-      "low": 7290.0,
-      "high": 7795.0,
-      "mid": 7542.5,
-      "rpm": 3.72
+      "low": 6680.0,
+      "high": 7070.0,
+      "mid": 6875.0,
+      "rpm": 3.39
      },
      {
       "destination": "New York",
       "distance": 2800.0,
-      "low": 11400.0,
-      "high": 12100.0,
-      "mid": 11750.0,
-      "rpm": 4.2
+      "low": 13050.0,
+      "high": 13820.0,
+      "mid": 13435.0,
+      "rpm": 4.8
      },
      {
       "destination": "Philadelphia",
@@ -225,7 +265,7 @@
    },
    {
     "origin": "MEXICO CROSSINGS THROUGH NOGALES, ARIZONA",
-    "commodity": "ROUND BEANS GREEN, SWEET CORN, CUCUMBERS, EGGPLANT, HONEYDEWS, ANAHEIM PEPPERS, BELL PEPPERS, JALAPENO PEPPERS, SERRANO PEPPERS, ACORN SQUASH, BUTTERNUT SQUASH, GREY SQUASH, KABOCHA SQUASH, SPAGHETTI SQUASH, YELLOW SQUASH STRAIGHTNECK, ZUCCHINI SQUASH, WATERMELONS",
+    "commodity": "ROUND BEANS GREEN, SWEET CORN, CUCUMBERS, EGGPLANT, HONEYDEWS, ANAHEIM PEPPERS, BELL PEPPERS, JALAPENO PEPPERS, SERRANO PEPPERS, ACORN SQUASH, BUTTERNUT SQUASH, GREY SQUASH, KABOCHA SQUASH, SPAGHETTI SQUASH, YELLOW SQUASH STRAIGHTNECK, ZUCCHINI SQUASH, TOMATOES, GRAPE TOMATOES, PLUM TOMATOES, WATERMELONS",
     "region": "MEXICO-ARIZONA",
     "states": [
      "AZ"
@@ -236,66 +276,78 @@
      {
       "destination": "Atlanta",
       "distance": 1800.0,
-      "low": 6500.0,
-      "high": 6800.0,
-      "mid": 6650.0,
-      "rpm": 3.69
+      "low": 6300.0,
+      "high": 6600.0,
+      "mid": 6450.0,
+      "rpm": 3.58
      },
      {
       "destination": "Baltimore",
       "distance": 2350.0,
-      "low": 9600.0,
-      "high": 9800.0,
-      "mid": 9700.0,
-      "rpm": 4.13
-     },
-     {
-      "destination": "Boston",
-      "distance": 2700.0,
-      "low": 11200.0,
-      "high": 11400.0,
-      "mid": 11300.0,
-      "rpm": 4.19
+      "low": 9400.0,
+      "high": 9600.0,
+      "mid": 9500.0,
+      "rpm": 4.04
      },
      {
       "destination": "Chicago",
       "distance": 1800.0,
-      "low": 6500.0,
-      "high": 7000.0,
-      "mid": 6900.0,
-      "rpm": 3.83
+      "low": 6300.0,
+      "high": 6600.0,
+      "mid": 6450.0,
+      "rpm": 3.58
      },
      {
       "destination": "Dallas",
       "distance": 980.0,
-      "low": 3100.0,
-      "high": 3400.0,
-      "mid": 3250.0,
-      "rpm": 3.32
+      "low": 2900.0,
+      "high": 3200.0,
+      "mid": 3050.0,
+      "rpm": 3.11
      },
      {
       "destination": "Los Angeles",
       "distance": 560.0,
-      "low": 1500.0,
-      "high": 1800.0,
-      "mid": 1650.0,
-      "rpm": 2.95
+      "low": 1400.0,
+      "high": 1600.0,
+      "mid": 1500.0,
+      "rpm": 2.68
      },
      {
       "destination": "New York",
       "distance": 2500.0,
-      "low": 10200.0,
-      "high": 10400.0,
-      "mid": 10300.0,
-      "rpm": 4.12
+      "low": 10000.0,
+      "high": 10500.0,
+      "mid": 10250.0,
+      "rpm": 4.1
      },
      {
       "destination": "Philadelphia",
       "distance": 2400.0,
-      "low": 9900.0,
-      "high": 10200.0,
-      "mid": 10050.0,
-      "rpm": 4.19
+      "low": 9700.0,
+      "high": 10000.0,
+      "mid": 9850.0,
+      "rpm": 4.1
+     }
+    ]
+   },
+   {
+    "origin": "MEXICO CROSSINGS THROUGH NOGALES, ARIZONA",
+    "commodity": "ALMONDS, ROUND BEANS GREEN, SWEET CORN, CUCUMBERS, EGGPLANT, HONEYDEWS, ANAHEIM PEPPERS, BELL PEPPERS, JALAPENO PEPPERS, SERRANO PEPPERS, ACORN SQUASH, BUTTERNUT SQUASH, GREY SQUASH, KABOCHA SQUASH, SPAGHETTI SQUASH, YELLOW SQUASH STRAIGHTNECK, ZUCCHINI SQUASH, TOMATOES, GRAPE TOMATOES, PLUM TOMATOES, WATERMELONS",
+    "region": "MEXICO-ARIZONA",
+    "states": [
+     "AZ"
+    ],
+    "mexico": true,
+    "availability": 3,
+    "rates": [
+     {
+      "destination": "Boston",
+      "distance": 2700.0,
+      "low": 11000.0,
+      "high": 11300.0,
+      "mid": 11150.0,
+      "rpm": 4.13
      }
     ]
    },
@@ -312,10 +364,10 @@
      {
       "destination": "Atlanta",
       "distance": 1150.0,
-      "low": 4000.0,
-      "high": 4800.0,
-      "mid": 4500.0,
-      "rpm": 3.91
+      "low": 3800.0,
+      "high": 4600.0,
+      "mid": 4300.0,
+      "rpm": 3.74
      },
      {
       "destination": "Baltimore",
@@ -396,42 +448,42 @@
      {
       "destination": "Atlanta",
       "distance": 440.0,
-      "low": 1250.0,
-      "high": 1450.0,
-      "mid": 1350.0,
-      "rpm": 3.07
+      "low": 1200.0,
+      "high": 1400.0,
+      "mid": 1300.0,
+      "rpm": 2.95
      },
      {
       "destination": "Baltimore",
       "distance": 890.0,
-      "low": 2550.0,
-      "high": 2750.0,
-      "mid": 2650.0,
-      "rpm": 2.98
+      "low": 2650.0,
+      "high": 2850.0,
+      "mid": 2750.0,
+      "rpm": 3.09
      },
      {
       "destination": "Boston",
       "distance": 1280.0,
-      "low": 3750.0,
-      "high": 3950.0,
-      "mid": 3850.0,
-      "rpm": 3.01
+      "low": 3900.0,
+      "high": 4100.0,
+      "mid": 4000.0,
+      "rpm": 3.12
      },
      {
       "destination": "Chicago",
       "distance": 1160.0,
-      "low": 2400.0,
-      "high": 2600.0,
-      "mid": 2500.0,
-      "rpm": 2.16
+      "low": 2500.0,
+      "high": 2700.0,
+      "mid": 2600.0,
+      "rpm": 2.24
      },
      {
       "destination": "New York",
       "distance": 1070.0,
-      "low": 3200.0,
-      "high": 3400.0,
-      "mid": 3300.0,
-      "rpm": 3.08
+      "low": 3350.0,
+      "high": 3550.0,
+      "mid": 3450.0,
+      "rpm": 3.22
      }
     ]
    },
@@ -448,10 +500,10 @@
      {
       "destination": "Philadelphia",
       "distance": 990.0,
-      "low": 2600.0,
-      "high": 2800.0,
-      "mid": 2700.0,
-      "rpm": 2.73
+      "low": 2750.0,
+      "high": 2950.0,
+      "mid": 2850.0,
+      "rpm": 2.88
      }
     ]
    },
@@ -468,18 +520,18 @@
      {
       "destination": "Baltimore",
       "distance": 2700.0,
-      "low": 9850.0,
-      "high": 10500.0,
-      "mid": 10175.0,
-      "rpm": 3.77
+      "low": 12530.0,
+      "high": 13250.0,
+      "mid": 12890.0,
+      "rpm": 4.77
      },
      {
       "destination": "Philadelphia",
       "distance": 2770.0,
       "low": 10500.0,
-      "high": 11400.0,
-      "mid": 10950.0,
-      "rpm": 3.95
+      "high": 11200.0,
+      "mid": 10850.0,
+      "rpm": 3.92
      }
     ]
    },
@@ -496,34 +548,34 @@
      {
       "destination": "Baltimore",
       "distance": 2900.0,
-      "low": 10900.0,
-      "high": 11700.0,
-      "mid": 11300.0,
-      "rpm": 3.9
+      "low": 11115.0,
+      "high": 11765.0,
+      "mid": 11440.0,
+      "rpm": 3.94
      },
      {
       "destination": "Chicago",
       "distance": 2220.0,
-      "low": 8600.0,
-      "high": 9450.0,
-      "mid": 9025.0,
-      "rpm": 4.07
+      "low": 7040.0,
+      "high": 7300.0,
+      "mid": 7170.0,
+      "rpm": 3.23
      },
      {
       "destination": "New York",
       "distance": 3000.0,
-      "low": 11500.0,
-      "high": 11900.0,
-      "mid": 11700.0,
-      "rpm": 3.9
+      "low": 12335.0,
+      "high": 12790.0,
+      "mid": 12562.5,
+      "rpm": 4.19
      },
      {
       "destination": "Philadelphia",
       "distance": 2960.0,
-      "low": 11200.0,
-      "high": 11700.0,
-      "mid": 11450.0,
-      "rpm": 3.87
+      "low": 10615.0,
+      "high": 11120.0,
+      "mid": 10867.5,
+      "rpm": 3.67
      }
     ]
    },
@@ -540,80 +592,80 @@
      {
       "destination": "Atlanta",
       "distance": 2350.0,
-      "low": 9300.0,
-      "high": 10100.0,
-      "mid": 9700.0,
-      "rpm": 4.13
+      "low": 9600.0,
+      "high": 10600.0,
+      "mid": 10100.0,
+      "rpm": 4.3
      },
      {
       "destination": "Baltimore",
       "distance": 2800.0,
-      "low": 11100.0,
-      "high": 11650.0,
-      "mid": 11375.0,
-      "rpm": 4.06
+      "low": 11010.0,
+      "high": 11420.0,
+      "mid": 11215.0,
+      "rpm": 4.01
      },
      {
       "destination": "Boston",
       "distance": 3150.0,
-      "low": 11100.0,
-      "high": 11600.0,
-      "mid": 11350.0,
-      "rpm": 3.6
+      "low": 12260.0,
+      "high": 12720.0,
+      "mid": 12490.0,
+      "rpm": 3.97
      },
      {
       "destination": "Chicago",
       "distance": 2170.0,
-      "low": 7900.0,
-      "high": 8500.0,
-      "mid": 8200.0,
-      "rpm": 3.78
+      "low": 8250.0,
+      "high": 8555.0,
+      "mid": 8402.5,
+      "rpm": 3.87
      },
      {
       "destination": "Dallas",
       "distance": 1600.0,
-      "low": 6900.0,
-      "high": 7300.0,
-      "mid": 7100.0,
-      "rpm": 4.44
+      "low": 7580.0,
+      "high": 7865.0,
+      "mid": 7722.5,
+      "rpm": 4.83
      },
      {
       "destination": "Miami",
       "distance": 2900.0,
-      "low": 11500.0,
-      "high": 12100.0,
-      "mid": 11800.0,
-      "rpm": 4.07
+      "low": 12650.0,
+      "high": 13390.0,
+      "mid": 13020.0,
+      "rpm": 4.49
      },
      {
       "destination": "New York",
       "distance": 2940.0,
-      "low": 11400.0,
-      "high": 11900.0,
-      "mid": 11650.0,
-      "rpm": 3.96
+      "low": 12500.0,
+      "high": 13200.0,
+      "mid": 12850.0,
+      "rpm": 4.37
      },
      {
       "destination": "Philadelphia",
       "distance": 2870.0,
-      "low": 11100.0,
-      "high": 11600.0,
-      "mid": 11350.0,
-      "rpm": 3.95
+      "low": 11315.0,
+      "high": 11855.0,
+      "mid": 11585.0,
+      "rpm": 4.04
      },
      {
       "destination": "Seattle",
       "distance": 1050.0,
-      "low": 5200.0,
-      "high": 5600.0,
-      "mid": 5400.0,
-      "rpm": 5.14
+      "low": 5145.0,
+      "high": 5450.0,
+      "mid": 5297.5,
+      "rpm": 5.05
      }
     ]
    },
    {
     "origin": "SOUTH AND CENTRAL DISTRICT CALIFORNIA",
-    "commodity": "GRAPEFRUIT, LEMONS, ORANGES",
+    "commodity": "BLOOD ORANGE, GRAPEFRUIT, LEMONS, ORANGES",
     "region": "CALIFORNIA",
     "states": [
      "CA"
@@ -624,25 +676,25 @@
      {
       "destination": "Atlanta",
       "distance": 2100.0,
-      "low": 7700.0,
-      "high": 9200.0,
-      "mid": 8800.0,
-      "rpm": 4.19
+      "low": 7500.0,
+      "high": 9300.0,
+      "mid": 8700.0,
+      "rpm": 4.14
      },
      {
       "destination": "Boston",
       "distance": null,
-      "low": 10100.0,
-      "high": 11800.0,
-      "mid": 11100.0
+      "low": 9700.0,
+      "high": 11600.0,
+      "mid": 11000.0
      },
      {
       "destination": "Dallas",
       "distance": 1300.0,
-      "low": 5800.0,
-      "high": 6700.0,
-      "mid": 6250.0,
-      "rpm": 4.81
+      "low": 5700.0,
+      "high": 7100.0,
+      "mid": 6600.0,
+      "rpm": 5.08
      },
      {
       "destination": "Miami",
@@ -663,7 +715,7 @@
    },
    {
     "origin": "SOUTH AND CENTRAL DISTRICT CALIFORNIA",
-    "commodity": "ANISE, ARTICHOKES, AVOCADOS, BOK CHOY, BROCCOLI, BRUSSELS SPROUTS, CABBAGE, CAULIFLOWER, CELERY, CILANTRO, GRAPEFRUIT, KALE GREENS, LEMONS, GREEN LETTUCE LEAF, ICEBERG LETTUCE, RED LETTUCE LEAF, ROMAINE LETTUCE, ORANGES, RADISHES, SPINACH",
+    "commodity": "ANISE, ARTICHOKES, AVOCADOS, BLOOD ORANGE, BOK CHOY, BROCCOLI, BRUSSELS SPROUTS, CABBAGE, CAULIFLOWER, CELERY, CILANTRO, GRAPEFRUIT, KALE GREENS, LEMONS, GREEN LETTUCE LEAF, ICEBERG LETTUCE, RED LETTUCE LEAF, ROMAINE LETTUCE, ORANGES, RADISHES, SPINACH",
     "region": "CALIFORNIA",
     "states": [
      "CA"
@@ -674,32 +726,32 @@
      {
       "destination": "Baltimore",
       "distance": 2600.0,
-      "low": 10168.181818,
-      "high": 11072.727273,
-      "mid": 10606.818182,
-      "rpm": 4.08
+      "low": 11116.086957,
+      "high": 12315.217391,
+      "mid": 11750.434783,
+      "rpm": 4.52
      },
      {
       "destination": "Chicago",
       "distance": null,
-      "low": 8745.4545455,
-      "high": 9354.5454545,
-      "mid": 9056.8181818
+      "low": 7859.5652174,
+      "high": 8416.0869565,
+      "mid": 8190.0
      },
      {
       "destination": "New York",
       "distance": null,
-      "low": 10786.363636,
-      "high": 11636.363636,
-      "mid": 11197.727273
+      "low": 12181.956522,
+      "high": 13304.782609,
+      "mid": 12691.195652
      },
      {
       "destination": "Philadelphia",
       "distance": 2650.0,
-      "low": 10377.272727,
-      "high": 11127.272727,
-      "mid": 10745.454545,
-      "rpm": 4.05
+      "low": 10230.434783,
+      "high": 10952.173913,
+      "mid": 10600.0,
+      "rpm": 4.0
      }
     ]
    },
@@ -716,87 +768,87 @@
      {
       "destination": "Atlanta",
       "distance": 2550.0,
-      "low": 9500.0,
-      "high": 11800.0,
-      "mid": 10850.0,
-      "rpm": 4.25
+      "low": 9800.0,
+      "high": 11000.0,
+      "mid": 10500.0,
+      "rpm": 4.12
      },
      {
       "destination": "Baltimore",
       "distance": 2650.0,
       "low": 10800.0,
-      "high": 12300.0,
-      "mid": 11800.0,
-      "rpm": 4.45
+      "high": 12000.0,
+      "mid": 11600.0,
+      "rpm": 4.38
      },
      {
       "destination": "Boston",
       "distance": 2950.0,
-      "low": 11600.0,
-      "high": 13800.0,
-      "mid": 12800.0,
-      "rpm": 4.34
+      "low": 11000.0,
+      "high": 12700.0,
+      "mid": 12100.0,
+      "rpm": 4.1
      },
      {
       "destination": "Chicago",
       "distance": 2000.0,
-      "low": 7400.0,
-      "high": 8800.0,
-      "mid": 8250.0,
-      "rpm": 4.12
+      "low": 7200.0,
+      "high": 8500.0,
+      "mid": 7900.0,
+      "rpm": 3.95
      },
      {
       "destination": "Dallas",
       "distance": 2050.0,
-      "low": 7900.0,
-      "high": 10000.0,
-      "mid": 9250.0,
-      "rpm": 4.51
+      "low": 8200.0,
+      "high": 9900.0,
+      "mid": 9150.0,
+      "rpm": 4.46
      },
      {
       "destination": "Los Angeles",
       "distance": 1250.0,
-      "low": 4000.0,
-      "high": 5200.0,
-      "mid": 4650.0,
-      "rpm": 3.72
+      "low": 3600.0,
+      "high": 4800.0,
+      "mid": 4300.0,
+      "rpm": 3.44
      },
      {
       "destination": "Miami",
       "distance": 3225.0,
-      "low": 12500.0,
-      "high": 14800.0,
-      "mid": 13950.0,
-      "rpm": 4.33
+      "low": 11700.0,
+      "high": 12800.0,
+      "mid": 12400.0,
+      "rpm": 3.84
      },
      {
       "destination": "New York",
       "distance": 2750.0,
-      "low": 11700.0,
-      "high": 13200.0,
-      "mid": 12550.0,
-      "rpm": 4.56
+      "low": 11100.0,
+      "high": 12400.0,
+      "mid": 11750.0,
+      "rpm": 4.27
      },
      {
       "destination": "Philadelphia",
       "distance": 2700.0,
-      "low": 10600.0,
-      "high": 12400.0,
-      "mid": 11800.0,
-      "rpm": 4.37
+      "low": 10100.0,
+      "high": 11200.0,
+      "mid": 10600.0,
+      "rpm": 3.93
      },
      {
       "destination": "Seattle",
       "distance": 140.0,
-      "low": 1200.0,
-      "high": 1600.0,
-      "mid": 1450.0,
-      "rpm": 10.36
+      "low": 1000.0,
+      "high": 1500.0,
+      "mid": 1350.0,
+      "rpm": 9.64
      }
     ]
    }
   ],
-  "retrieved_at": "2026-12-17T13:37:41.996697+00:00",
+  "retrieved_at": "2026-12-17T22:30:48.326874+00:00",
   "history": {
    "2026-11-03": {
     "NORTH, CENTRAL AND SOUTH FLORIDA|OKRA, TOMATOES, CHERRY TOMATOES, GRAPE TOMATOES, PLUM TOMATOES": {
@@ -1532,9 +1584,147 @@
       "Seattle": 1425.0
      }
     }
+   },
+   "2026-12-08": {
+    "GEORGIA|TOMATOES, CHERRY TOMATOES, GRAPE TOMATOES, PLUM TOMATOES": {
+     "availability": 3,
+     "mid": {
+      "New York": 3800.0
+     }
+    },
+    "IMPERIAL, COACHELLA VALLEYS CA, CENTRAL AND WESTERN AZ, MEXICO CROSSINGS THROUGH CALEXICO AND SAN LUIS|ANISE, ARTICHOKES, BEETS, BLACKBERRIES, BLUEBERRIES, BOK CHOY, BROCCOLI, BRUSSELS SPROUTS, CABBAGE, CAULIFLOWER, CELERY, CHINESE CABBAGE, CILANTRO, KALE GREENS, GREEN LETTUCE LEAF, ICEBERG LETTUCE, RED LETTUCE LEAF, ROMAINE LETTUCE, PARSLEY, RASPBERRIES, SPINACH": {
+     "availability": 3,
+     "mid": {
+      "Atlanta": 9720.0,
+      "Baltimore": 11250.0,
+      "Boston": 12010.0,
+      "Chicago": 9960.0,
+      "Dallas": 6885.0,
+      "Miami": 11970.0,
+      "New York": 11550.0,
+      "Philadelphia": 11200.0,
+      "Seattle": 7287.5
+     }
+    },
+    "KERN DISTRICT CALIFORNIA|CARROTS": {
+     "availability": 3,
+     "mid": {
+      "Baltimore": 10600.0,
+      "Chicago": 7542.5,
+      "New York": 11750.0,
+      "Philadelphia": 10600.0
+     }
+    },
+    "MEXICO CROSSINGS THROUGH NOGALES, ARIZONA|ROUND BEANS GREEN, SWEET CORN, CUCUMBERS, EGGPLANT, HONEYDEWS, ANAHEIM PEPPERS, BELL PEPPERS, JALAPENO PEPPERS, SERRANO PEPPERS, ACORN SQUASH, BUTTERNUT SQUASH, GREY SQUASH, KABOCHA SQUASH, SPAGHETTI SQUASH, YELLOW SQUASH STRAIGHTNECK, ZUCCHINI SQUASH, WATERMELONS": {
+     "availability": 3,
+     "mid": {
+      "Atlanta": 6650.0,
+      "Baltimore": 9700.0,
+      "Boston": 11300.0,
+      "Chicago": 6900.0,
+      "Dallas": 3250.0,
+      "Los Angeles": 1650.0,
+      "New York": 10300.0,
+      "Philadelphia": 10050.0
+     }
+    },
+    "MEXICO CROSSINGS THROUGH SOUTH TEXAS|ASPARAGUS, BROCCOLI, CARROTS, CHAYOTE, CILANTRO, CUCUMBERS, GRAPEFRUIT, LIMES, ORANGES, PAPAYA, ANAHEIM PEPPERS, BELL PEPPERS, HABANERO PEPPERS, JALAPENO PEPPERS, POBLANO PEPPERS, SERRANO PEPPERS, PINEAPPLES, TOMATILLOS, TOMATOES, GRAPE TOMATOES, PLUM TOMATOES, WATERMELONS": {
+     "availability": 3,
+     "mid": {
+      "Atlanta": 4500.0,
+      "Baltimore": 5900.0,
+      "Boston": 7650.0,
+      "Chicago": 3900.0,
+      "Dallas": 2300.0,
+      "Los Angeles": 3700.0,
+      "Miami": 5900.0,
+      "New York": 7350.0,
+      "Philadelphia": 6600.0
+     }
+    },
+    "NORTH, CENTRAL AND SOUTH FLORIDA|ROUND BEANS GREEN, CUCUMBERS, EGGPLANT, OKRA, BELL PEPPERS, OTHER PEPPERS, YELLOW SQUASH CROOKNECK/STRAIGHTNECK, ZUCCHINI SQUASH, TOMATOES, CHERRY TOMATOES, GRAPE TOMATOES, PLUM TOMATOES": {
+     "availability": 3,
+     "mid": {
+      "Atlanta": 1350.0,
+      "Baltimore": 2650.0,
+      "Boston": 3850.0,
+      "Chicago": 2500.0,
+      "New York": 3300.0
+     }
+    },
+    "NORTH, CENTRAL AND SOUTH FLORIDA|ROUND BEANS GREEN, EGGPLANT, OKRA, BELL PEPPERS, OTHER PEPPERS, YELLOW SQUASH CROOKNECK/STRAIGHTNECK, ZUCCHINI SQUASH, TOMATOES, CHERRY TOMATOES, GRAPE TOMATOES, PLUM TOMATOES": {
+     "availability": 3,
+     "mid": {
+      "Philadelphia": 2700.0
+     }
+    },
+    "OXNARD DISTRICT CALIFORNIA|CELERY, CILANTRO, KALE GREENS, PARSLEY, STRAWBERRIES": {
+     "availability": 3,
+     "mid": {
+      "Baltimore": 10175.0,
+      "Philadelphia": 10950.0
+     }
+    },
+    "SALINAS-WATSONVILLE CALIFORNIA|BROCCOLI, CAULIFLOWER, BOSTON LETTUCE, GREEN LETTUCE LEAF, ICEBERG LETTUCE, RED LETTUCE LEAF, ROMAINE LETTUCE, STRAWBERRIES": {
+     "availability": 3,
+     "mid": {
+      "Baltimore": 11300.0,
+      "Chicago": 9025.0,
+      "New York": 11700.0,
+      "Philadelphia": 11450.0
+     }
+    },
+    "SANTA MARIA CALIFORNIA|BROCCOLI, CAULIFLOWER, CELERY, GREEN LETTUCE LEAF, ICEBERG LETTUCE, RED LETTUCE LEAF, ROMAINE LETTUCE, STRAWBERRIES": {
+     "availability": 3,
+     "mid": {
+      "Atlanta": 9700.0,
+      "Baltimore": 11375.0,
+      "Boston": 11350.0,
+      "Chicago": 8200.0,
+      "Dallas": 7100.0,
+      "Miami": 11800.0,
+      "New York": 11650.0,
+      "Philadelphia": 11350.0,
+      "Seattle": 5400.0
+     }
+    },
+    "SOUTH AND CENTRAL DISTRICT CALIFORNIA|GRAPEFRUIT, LEMONS, ORANGES": {
+     "availability": 3,
+     "mid": {
+      "Atlanta": 8800.0,
+      "Boston": 11100.0,
+      "Dallas": 6250.0,
+      "Miami": 12150.0,
+      "Seattle": 4200.0
+     }
+    },
+    "SOUTH AND CENTRAL DISTRICT CALIFORNIA|ANISE, ARTICHOKES, AVOCADOS, BOK CHOY, BROCCOLI, BRUSSELS SPROUTS, CABBAGE, CAULIFLOWER, CELERY, CILANTRO, GRAPEFRUIT, KALE GREENS, LEMONS, GREEN LETTUCE LEAF, ICEBERG LETTUCE, RED LETTUCE LEAF, ROMAINE LETTUCE, ORANGES, RADISHES, SPINACH": {
+     "availability": 3,
+     "mid": {
+      "Baltimore": 10606.818182,
+      "Chicago": 9056.8181818,
+      "New York": 11197.727273,
+      "Philadelphia": 10745.454545
+     }
+    },
+    "YAKIMA VALLEY AND WENATCHEE DISTRICT, WASHINGTON|APPLES, PEARS": {
+     "availability": 3,
+     "mid": {
+      "Atlanta": 10850.0,
+      "Baltimore": 11800.0,
+      "Boston": 12800.0,
+      "Chicago": 8250.0,
+      "Dallas": 9250.0,
+      "Los Angeles": 4650.0,
+      "Miami": 13950.0,
+      "New York": 12550.0,
+      "Philadelphia": 11800.0,
+      "Seattle": 1450.0
+     }
+    }
    }
   },
-  "last_attempt_at": "2026-12-17T13:37:41.996697+00:00",
+  "last_attempt_at": "2026-12-17T22:30:48.326874+00:00",
   "last_error": null,
   "source_url": "https://agtransport.usda.gov/d/acar-e3r8"
  },
@@ -1620,8 +1810,8 @@
    "CA": 6.942
   },
   "units": "US$ per gallon",
-  "retrieved_at": "2026-12-17T13:37:41.996697+00:00",
-  "last_attempt_at": "2026-12-17T13:37:41.996697+00:00",
+  "retrieved_at": "2026-12-17T22:30:48.326874+00:00",
+  "last_attempt_at": "2026-12-17T22:30:48.326874+00:00",
   "last_error": null,
   "source_url": "https://www.eia.gov/petroleum/gasdiesel/",
   "parser": 3,

@@ -1,61 +1,5 @@
 {
  "items": {
-  "2a2b102a25": {
-   "story_id": "2a2b102a25",
-   "title": "Truckload Carriers Association Outlines FMCSA Reform Strategy",
-   "url_key": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOelVPMUIzYW9Sc2M0emVOUjBINVhNVmZhcDltUlFraXpYSDIxMVBJZmd3aExUVmVsOFBxeEdMSWswYmZhRy0ydkFVdUU1eDhCR1NWTVMtODdQM2kxS3N3VUFjSXd5ZjhjT09meUw1eXNEV1RqNTZfUkJncXZqXzZhbk9vbXdlYWFTSzlLc1VPeFd5cGFtS2tBLVdUd3FmVEx0Ymd1b1lzZHFXNzZGYTBiQUlfbDlNR0tqMGc",
-   "category": "other",
-   "source": "Commercial Carrier Journal",
-   "dest": "https://haultimes.com/story/truckload-carriers-association-outlines-fmcsa-reform-strategy-2a2b102a25/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=2a2b102a25",
-   "caption": "Truckload Carriers Association Outlines FMCSA Reform Strategy.\n\nReported by Commercial Carrier Journal. The link has the details and the original article.\n\n#Trucking",
-   "status": "expired",
-   "created_at": "2026-11-17T18:41:29.612067+00:00",
-   "published": "2026-11-17T12:43:07+00:00",
-   "score": 72,
-   "attempts": 0,
-   "errors": [],
-   "post_id": null,
-   "posted_at": null,
-   "next_attempt_at": null,
-   "preview": {
-    "og:title": "Truckload Carriers Association Outlines FMCSA Reform Strategy | HaulTimes",
-    "og:description": "Reported by Commercial Carrier Journal. Read the original article and more US and Canada trucking news on HaulTimes.",
-    "og:image": "https://haultimes.com/og/a19a3d9605.png",
-    "og:url": "https://haultimes.com/story/truckload-carriers-association-outlines-fmcsa-reform-strategy-2a2b102a25/"
-   },
-   "reason": "importance 72 (threshold 65), Industry, trade publication",
-   "breaking": null,
-   "edited": false,
-   "wait_summary": false
-  },
-  "738281184c": {
-   "story_id": "738281184c",
-   "title": "Orgs offer recommendations to FMCSA to help tackle ELD fraud",
-   "url_key": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQT1dDUGU4X0VJNHEyT1o3ejZDNXVncjItOHRKa1J0MWJQWUJxWU15MU9PN25Vczg5REsyQUdINTBydndYZUpWOTBwUkFxWG02aU5rNl9sbWg1MHF1TElQNTBaV2RET2hiX2h5WkJkdV9JbkNuVktJMzNzQUtnRFZmSC1FRUpWZlVPdGFjOWhaUGROb1JSaWJzYm12X0IyNHZuS1hUaEd0UHp3RFk1UXBUaGQzejlfY3BmZ1B6allTMHpkaFd6aFgzbWt5U1VXM1gycnc",
-   "category": "regs",
-   "source": "www.overdriveonline.com",
-   "dest": "https://haultimes.com/story/orgs-offer-recommendations-to-fmcsa-to-help-tackle-eld-fraud-738281184c/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=738281184c",
-   "caption": "Orgs offer recommendations to FMCSA to help tackle ELD fraud.\n\nReported by www.overdriveonline. The link has the details and the original article.\n\n#Trucking #FMCSA",
-   "status": "expired",
-   "created_at": "2026-11-17T19:55:52.704979+00:00",
-   "published": "2026-11-17T19:51:59+00:00",
-   "score": 67,
-   "attempts": 0,
-   "errors": [],
-   "post_id": null,
-   "posted_at": null,
-   "next_attempt_at": null,
-   "preview": {
-    "og:title": "Orgs offer recommendations to FMCSA to help tackle ELD fraud | HaulTimes",
-    "og:description": "Reported by www.overdriveonline.com. Read the original article and more US and Canada trucking news on HaulTimes.",
-    "og:image": "https://haultimes.com/og/a484a822fe.png",
-    "og:url": "https://haultimes.com/story/orgs-offer-recommendations-to-fmcsa-to-help-tackle-eld-fraud-738281184c/"
-   },
-   "reason": "importance 67 (threshold 65), Regulations, trade publication",
-   "breaking": null,
-   "edited": false,
-   "wait_summary": false
-  },
   "47458eb868": {
    "story_id": "47458eb868",
    "title": "Trucking companies used in $7.2-million California cargo theft scheme",
@@ -12031,7 +11975,15 @@
    "edited": false,
    "wait_summary": false,
    "last_attempt_at": "2026-12-17T18:39:46.079544+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122120941839544428"
+   "post_url": "https://www.facebook.com/1476615495528085_122120941839544428",
+   "fb_check": {
+    "is_published": true,
+    "is_hidden": false,
+    "privacy": "EVERYONE",
+    "permalink": "https://www.facebook.com/122100287007544428/posts/122120941839544428",
+    "created": "2026-12-17T18:39:46+0000",
+    "at": "2026-12-17T22:30:54.975058+00:00"
+   }
   },
   "194982f880": {
    "story_id": "194982f880",
@@ -12115,7 +12067,7 @@
    "reason": "importance 55 (threshold 55), Industry, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": true
+   "wait_summary": false
   },
   "e86e851048": {
    "story_id": "e86e851048",
@@ -12143,7 +12095,7 @@
    "reason": "importance 55 (threshold 55), Regulations, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": true
+   "wait_summary": false
   },
   "c71d577b92": {
    "story_id": "c71d577b92",
@@ -12181,14 +12133,14 @@
    "source": "Trucking Dive",
    "dest": "https://haultimes.com/story/3-trucking-business-file-year-end-bankruptcies-in-california-illinois-dbb3032dcd/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=dbb3032dcd",
    "caption": "3 trucking business file year-end bankruptcies in California, Illinois and Pennsylvania.\n\nReported by Trucking Dive. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-17T18:39:46.079544+00:00",
    "published": "2026-12-17T15:19:13+00:00",
    "score": 75,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122121041067544428",
+   "posted_at": "2026-12-17T22:30:54.975058+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "3 trucking business file year-end bankruptcies in California, Illinois and Pennsylvania | HaulTimes",
@@ -12199,7 +12151,9 @@
    "reason": "importance 75 (threshold 55), Industry, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-17T22:30:54.975058+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122121041067544428"
   },
   "1aaee923b4": {
    "story_id": "1aaee923b4",
@@ -12424,6 +12378,118 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "00db5e9c27": {
+   "story_id": "00db5e9c27",
+   "title": "Congress Passes Foreign Connected Vehicle Ban Backed by Truckers",
+   "url_key": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM2ZHdTNTRVdSdTVTaFRHUUxZRm5IX0VoUzYyWTgxaEM0N25HZmUzRDlpeE9zMVJ3NTEzaklxb1NqOTg4eGRnUzNLcVl1cEExTTQwUWVfaGpqUE1vdnAtQkN2SzdVcjQza0J5dlg4cmI3M3RCLXY1a2c5R25CeGJ1Y0w0ZWFaa3pQQ3BZOGlhMXNzX0g4eGpPZ2FrRkN3NEhyRGZYaEZrNTFhdHM",
+   "category": "regs",
+   "source": "Dosya Haber",
+   "dest": "https://haultimes.com/story/congress-passes-foreign-connected-vehicle-ban-backed-by-truckers-00db5e9c27/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=00db5e9c27",
+   "caption": "Congress Passes Foreign Connected Vehicle Ban Backed by Truckers.\n\nReported by Dosya Haber. The link has the details and the original article.\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-17T22:30:54.975058+00:00",
+   "published": "2026-12-17T18:58:49+00:00",
+   "score": 77,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Congress Passes Foreign Connected Vehicle Ban Backed by Truckers | HaulTimes",
+    "og:description": "Reported by Dosya Haber. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/b701f8ab62.png",
+    "og:url": "https://haultimes.com/story/congress-passes-foreign-connected-vehicle-ban-backed-by-truckers-00db5e9c27/"
+   },
+   "reason": "importance 77 (threshold 55), Regulations, local/other outlet",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "86f9714e79": {
+   "story_id": "86f9714e79",
+   "title": "Banner trucking income for 2026? Keep an extra 15.3% come taxtime",
+   "url_key": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOFBJU0NpZlJndVJ2ckdkYmgyM1RmOTc0a1QycDVPMFpGNklZUmVFNkgxSjNEN3d3ZnZxUXdxTkhtZEFjSmk5R2llWm8weV9CczFLeDlZQkctRWFXaXhfelptUEdlM2lzdjJOOGJEVkxEWVhlOEotdmFiWkRLR1dfcW5XSEIybVpadXZtczNYX2VjdGdXckdMcWNZRFo5TVRWWmN4TWgxOHo3U3Zscmk3WFJ6ZFU0d2c4SkEtcVJORUc4dVJibU95TEt6Y0Q",
+   "category": "other",
+   "source": "Overdrive Magazine",
+   "dest": "https://haultimes.com/story/banner-trucking-income-for-2026-keep-an-extra-15-3-come-taxtime-86f9714e79/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=86f9714e79",
+   "caption": "Banner trucking income for 2026? Keep an extra 15.3% come taxtime.\n\nReported by Overdrive Magazine. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-17T22:30:54.975058+00:00",
+   "published": "2026-12-17T19:52:18+00:00",
+   "score": 61,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Banner trucking income for 2026? Keep an extra 15.3% come taxtime | HaulTimes",
+    "og:description": "Reported by Overdrive Magazine. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/1b92896598.png",
+    "og:url": "https://haultimes.com/story/banner-trucking-income-for-2026-keep-an-extra-15-3-come-taxtime-86f9714e79/"
+   },
+   "reason": "importance 61 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "d412ad94e9": {
+   "story_id": "d412ad94e9",
+   "title": "No deal at G20: US-Mexico freight braces for more trade uncertainty",
+   "url_key": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdzlldE82WFpROVpkZklSUTVfNUxkUV9tVnBXUjVlcFZtaUpUX2RsUGdEdV9FLUdiZFQxcmtiZjhNSVpyTkF6NUNORkRRSVNvblVwRTM4R1dCSy00TnNpclVTQVBsZFBQaVVidHZmaHVaZWtfYUhBNEd3blVuNlMwaWRndWg0ZnpQRmU0WHJhdi1hclRLT0N6cFhIVFZFUXpQVFE",
+   "category": "border",
+   "source": "FreightWaves",
+   "dest": "https://haultimes.com/story/no-deal-at-g20-us-mexico-freight-braces-for-more-trade-uncertainty-d412ad94e9/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=d412ad94e9",
+   "caption": "No deal at G20: US-Mexico freight braces for more trade uncertainty.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #CrossBorder #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-17T22:30:54.975058+00:00",
+   "published": "2026-12-17T20:19:19+00:00",
+   "score": 60,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "No deal at G20: US-Mexico freight braces for more trade uncertainty | HaulTimes",
+    "og:description": "Reported by FreightWaves. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/d1d502f225.png",
+    "og:url": "https://haultimes.com/story/no-deal-at-g20-us-mexico-freight-braces-for-more-trade-uncertainty-d412ad94e9/"
+   },
+   "reason": "importance 60 (threshold 55), Cross-Border, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": true
+  },
+  "35e1ec2026": {
+   "story_id": "35e1ec2026",
+   "title": "OTA-Joy Smith Foundation Partnership Brings Greater Scrutiny to Trucking Safety and Worker Protection through a Data Driven Approach",
+   "url_key": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbVJSQi1yNjhnb1hwOExZUUNKUDBRZHA1ZDU0RWhpSWZFcVhvX3lnRnZ4T28tMXRWMU9TWkZTb2t5U0d4QTBNc01FMzFZcEdFZmplcW5Bdk5tTDMyY1BpbXdRbXZlWFdielkySUE2dWtScU9jeUtPc1lRWXo3ckR0bmxWeFdVRmI2SHhlNGZSNFdMNWluRzI5aV80UmNMLVhxUXRYS3pMblJHcGt2clk4M3VfeEY2T1pJZEN1TE1YOFBGVGExM1o3V0tkU3FUMXYwYWNFcVVLaHZFNmhoYW1XNTd6VlhvZXUw",
+   "category": "other",
+   "source": "Ontario Trucking Association",
+   "dest": "https://haultimes.com/story/ota-joy-smith-foundation-partnership-brings-greater-scrutiny-to-trucki-35e1ec2026/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=35e1ec2026",
+   "caption": "OTA-Joy Smith Foundation Partnership Brings Greater Scrutiny to Trucking Safety and Worker Protection through a Data Driven Approach.\n\nReported by Ontario Trucking Association. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckSafety #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-17T22:30:54.975058+00:00",
+   "published": "2026-12-17T17:50:17+00:00",
+   "score": 61,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "OTA-Joy Smith Foundation Partnership Brings Greater Scrutiny to Trucking Safety and Worker Protection through a Data Driven Approach | HaulTimes",
+    "og:description": "Reported by Ontario Trucking Association. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/2c505de2df.png",
+    "og:url": "https://haultimes.com/story/ota-joy-smith-foundation-partnership-brings-greater-scrutiny-to-trucki-35e1ec2026/"
+   },
+   "reason": "importance 61 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -12433,10 +12499,6 @@
   "checked_fp": "45e47322b1f3"
  },
  "log": [
-  {
-   "at": "2026-11-10T13:31:13.945409+00:00",
-   "msg": "posted 573d91d7eb"
-  },
   {
    "at": "2026-11-10T15:21:27.051586+00:00",
    "msg": "posted promo-20261110"
@@ -13232,6 +13294,10 @@
   {
    "at": "2026-12-17T18:39:46.079544+00:00",
    "msg": "posted 52e4b0c5e2"
+  },
+  {
+   "at": "2026-12-17T22:30:54.975058+00:00",
+   "msg": "posted dbb3032dcd"
   }
  ],
  "decided": {
@@ -14834,7 +14900,7 @@
   "9d8d5acb95": "skipped|importance 45 is below this platform's threshold (55)",
   "cf481f25a3": "skipped|importance 45 is below this platform's threshold (55)",
   "58b5c7b417": "skipped|minor item (news) or low-quality source",
-  "dbb3032dcd": "queued|importance 75 (threshold 55), Industry, trade publication",
+  "dbb3032dcd": "posted|importance 75 (threshold 55), Industry, trade publication; waited 231 min in queue",
   "1aaee923b4": "queued|importance 75 (threshold 55), Industry, trade publication",
   "48f01a4c76": "queued|importance 67 (threshold 55), Regulations, trade publication",
   "b95539b1c7": "queued|importance 57 (threshold 55), Industry, local/other outlet",
@@ -14848,65 +14914,16 @@
   "11eab48ee8": "skipped|importance 45 is below this platform's threshold (55)",
   "dc3fda8b7b": "skipped|importance 45 is below this platform's threshold (55)",
   "a87256ba15": "skipped|minor item (incident) or low-quality source",
-  "cadb6358ac": "skipped|minor item (feature) or low-quality source"
+  "cadb6358ac": "skipped|minor item (feature) or low-quality source",
+  "00db5e9c27": "queued|importance 77 (threshold 55), Regulations, local/other outlet",
+  "86f9714e79": "queued|importance 61 (threshold 55), Industry, trade publication",
+  "d412ad94e9": "queued|importance 60 (threshold 55), Cross-Border, trade publication",
+  "35e1ec2026": "queued|importance 61 (threshold 55), Industry, trade publication",
+  "4b1ef0bdb4": "skipped|minor item (announcement) or low-quality source",
+  "f9b055fa20": "skipped|importance 45 is below this platform's threshold (55)",
+  "6e41168d50": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
-  {
-   "at": "2026-11-19T20:01:23.745303+00:00",
-   "story_id": "145b67c7f9",
-   "title": "4 Brampton suspects charged after $3.6 million worth of stolen tractor-trailers recovered",
-   "action": "skipped",
-   "reason": "importance 56 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-19T20:11:25.008082+00:00",
-   "story_id": "ce44cc0f60",
-   "title": "Troopers take 73% of inspected trucks out-of-service during one-day detail at Texas Motor Speedway",
-   "action": "queued",
-   "reason": "importance 76 (threshold 65), Regulations, established outlet"
-  },
-  {
-   "at": "2026-11-19T20:11:25.008082+00:00",
-   "story_id": "76bb6ac137",
-   "title": "TRUCKING INFLUENCERS, ZERO FILTERS, THE INDUSTRY GETS EXPOSED! | BRAKE CHECK - YouTube",
-   "action": "skipped",
-   "reason": "importance 45 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-19T20:11:25.008082+00:00",
-   "story_id": "266748d5a0",
-   "title": "Authorities identify driver in Waterloo freightliner crash",
-   "action": "skipped",
-   "reason": "minor item (incident) or low-quality source"
-  },
-  {
-   "at": "2026-11-19T20:21:35.883437+00:00",
-   "story_id": "abb603cb89",
-   "title": "Background check backfire: Carrier sued after truck driver kills Costco worker",
-   "action": "skipped",
-   "reason": "importance 55 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-19T20:31:25.008262+00:00",
-   "story_id": "c2ffd77903",
-   "title": "PACCAR recalls 6,185 trucks over radar braking fault",
-   "action": "queued",
-   "reason": "importance 75 (threshold 65), Equipment, trade publication"
-  },
-  {
-   "at": "2026-11-19T20:41:24.736911+00:00",
-   "story_id": "0261bd3c91",
-   "title": "Police recover stolen trucks, trailers worth $3.6 million from Brampton, Ont. yard",
-   "action": "skipped",
-   "reason": "importance 61 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-19T20:41:24.736911+00:00",
-   "story_id": "d5022cb19b",
-   "title": "New Independent Contractor Rule Gives Trucking More Clarity",
-   "action": "skipped",
-   "reason": "importance 55 is below this platform's threshold (65)"
-  },
   {
    "at": "2026-11-19T20:51:23.829720+00:00",
    "story_id": "489a260e1f",
@@ -25350,16 +25367,72 @@
    "title": "FMCSA fielding comments on proposal to require passenger-authorization docs in-cab",
    "action": "posted",
    "reason": "importance 73 (threshold 55), Regulations, trade publication; waited 301 min in queue"
+  },
+  {
+   "at": "2026-12-17T22:30:54.975058+00:00",
+   "story_id": "00db5e9c27",
+   "title": "Congress Passes Foreign Connected Vehicle Ban Backed by Truckers",
+   "action": "queued",
+   "reason": "importance 77 (threshold 55), Regulations, local/other outlet"
+  },
+  {
+   "at": "2026-12-17T22:30:54.975058+00:00",
+   "story_id": "86f9714e79",
+   "title": "Banner trucking income for 2026? Keep an extra 15.3% come taxtime",
+   "action": "queued",
+   "reason": "importance 61 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-17T22:30:54.975058+00:00",
+   "story_id": "d412ad94e9",
+   "title": "No deal at G20: US-Mexico freight braces for more trade uncertainty",
+   "action": "queued",
+   "reason": "importance 60 (threshold 55), Cross-Border, trade publication"
+  },
+  {
+   "at": "2026-12-17T22:30:54.975058+00:00",
+   "story_id": "35e1ec2026",
+   "title": "OTA-Joy Smith Foundation Partnership Brings Greater Scrutiny to Trucking Safety and Worker Protection through a Data Driven Approach",
+   "action": "queued",
+   "reason": "importance 61 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-17T22:30:54.975058+00:00",
+   "story_id": "4b1ef0bdb4",
+   "title": "Lytx launches AI suite that lets fleets build custom video safety detections",
+   "action": "skipped",
+   "reason": "minor item (announcement) or low-quality source"
+  },
+  {
+   "at": "2026-12-17T22:30:54.975058+00:00",
+   "story_id": "f9b055fa20",
+   "title": "The Hidden Cost of Holiday Deliveries: Cleaner Trucks for a Healthier Colorado",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-17T22:30:54.975058+00:00",
+   "story_id": "6e41168d50",
+   "title": "Adam Schiff fights to ensure illegal immigrants can drive big rigs",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-17T22:30:54.975058+00:00",
+   "story_id": "dbb3032dcd",
+   "title": "3 trucking business file year-end bankruptcies in California, Illinois and Pennsylvania",
+   "action": "posted",
+   "reason": "importance 75 (threshold 55), Industry, trade publication; waited 231 min in queue"
   }
  ],
  "visibility": {
-  "post": "1476615495528085_122120814171544428",
+  "post": "1476615495528085_122120941839544428",
   "is_published": true,
   "is_hidden": false,
   "privacy": "EVERYONE",
-  "permalink": "https://www.facebook.com/122100287007544428/posts/122120814171544428",
-  "created": "2026-12-17T13:37:53+0000",
-  "at": "2026-12-17T18:39:46.079544+00:00"
+  "permalink": "https://www.facebook.com/122100287007544428/posts/122120941839544428",
+  "created": "2026-12-17T18:39:46+0000",
+  "at": "2026-12-17T22:30:54.975058+00:00"
  },
  "promo_i": 4
 }
