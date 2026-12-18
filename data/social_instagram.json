@@ -1,5 +1,14 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "key": "s-4534c4de17",
+   "kind": "photo",
+   "media": "ig/s-4534c4de17.jpg",
+   "caption": "“We just want a fair contract,” Vestis truck drivers strike over pay.\n\nMore than 180 Vestis truck drivers went on strike Thursday over contract negotiations, according to KY3. A dozen of them have been out at the company's warehouse in Springfield since early Thursday morning, and the drivers are part of Teamsters Union 245.\n\nReported by KY3. Full story on haultimes.com (link in bio).\n\n#Trucking #TruckDrivers #Logistics #HaulTimes",
+   "story_id": "4534c4de17",
+   "queued_at": "2026-12-18T07:14:23.186481+00:00"
+  }
+ ],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -293,10 +302,6 @@
  "host": "https://graph.facebook.com/v25.0",
  "account": "haultimesnews",
  "log": [
-  {
-   "at": "2026-12-07T02:01:41.377080+00:00",
-   "msg": "queued s-71f0ec4cd4 (posts once the picture is live)"
-  },
   {
    "at": "2026-12-07T02:11:32.673396+00:00",
    "msg": "posted s-71f0ec4cd4"
@@ -612,6 +617,10 @@
   {
    "at": "2026-12-18T01:42:18.964622+00:00",
    "msg": "posted s-52e4b0c5e2"
+  },
+  {
+   "at": "2026-12-18T07:14:23.186481+00:00",
+   "msg": "queued s-4534c4de17 (posts once the picture is live)"
   }
  ],
  "last_posted_at": "2026-12-18T01:42:18.964622+00:00"
