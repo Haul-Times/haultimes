@@ -1,33 +1,5 @@
 {
  "items": {
-  "5159710835": {
-   "story_id": "5159710835",
-   "title": "Trucking Spot Rates Defy Fuel Costs: An Unexpected Market Move",
-   "url_key": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNEJneS1qcDhmNkd1SEZpRFR4U2NSay1Cc3A3b2NWdmhSYXR0NTR6eXR6OWUxWW54UU12ZWREVUwzWEtQSDFWMkxDMDRmRW9VVW9EVEhYSVZvVWY0UmhIallGSnhtb0kya2l6M2lTaGJTUER4RGJEbk8xdEM2RnloZ3ltbUFzSE13WjJnQmlySlRRajMyb0lvbUZKSQ",
-   "category": "rates",
-   "source": "FreightWaves",
-   "dest": "https://haultimes.com/story/trucking-spot-rates-defy-fuel-costs-an-unexpected-market-move-5159710835/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=5159710835",
-   "caption": "Trucking Spot Rates Defy Fuel Costs: An Unexpected Market Move.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #Freight",
-   "status": "expired",
-   "created_at": "2026-11-18T19:51:25.524844+00:00",
-   "published": "2026-11-18T19:10:17+00:00",
-   "score": 73,
-   "attempts": 0,
-   "errors": [],
-   "post_id": null,
-   "posted_at": null,
-   "next_attempt_at": null,
-   "preview": {
-    "og:title": "Trucking Spot Rates Defy Fuel Costs: An Unexpected Market Move | HaulTimes",
-    "og:description": "Reported by FreightWaves. Read the original article and more US and Canada trucking news on HaulTimes.",
-    "og:image": "https://haultimes.com/og/9e82860a3c.png",
-    "og:url": "https://haultimes.com/story/trucking-spot-rates-defy-fuel-costs-an-unexpected-market-move-5159710835/"
-   },
-   "reason": "importance 73 (threshold 65), Rates & Market, trade publication",
-   "breaking": null,
-   "edited": false,
-   "wait_summary": false
-  },
   "5254d6f2cd": {
    "story_id": "5254d6f2cd",
    "title": "FMCSA Motus Backlog Swells: 25,000+ Pending Applications Stalled Without Insurance",
@@ -12547,7 +12519,15 @@
    "edited": false,
    "wait_summary": false,
    "last_attempt_at": "2026-12-18T18:40:27.162479+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122121333561544428"
+   "post_url": "https://www.facebook.com/1476615495528085_122121333561544428",
+   "fb_check": {
+    "is_published": true,
+    "is_hidden": false,
+    "privacy": "EVERYONE",
+    "permalink": "https://www.facebook.com/122100287007544428/posts/122121333561544428",
+    "created": "2026-12-18T18:40:27+0000",
+    "at": "2026-12-18T22:27:29.465361+00:00"
+   }
   },
   "fce091ce51": {
    "story_id": "fce091ce51",
@@ -12557,7 +12537,7 @@
    "source": "Trans.INFO",
    "dest": "https://haultimes.com/story/holiday-cargo-theft-risks-rise-as-supply-chains-slow-fce091ce51/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=fce091ce51",
    "caption": "Holiday cargo theft risks rise as supply chains slow.\n\nReported by Trans. The link has the details and the original article.\n\n#Trucking #SupplyChain #CargoTheft #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-18T13:57:16.942749+00:00",
    "published": "2026-12-18T10:12:35+00:00",
    "score": 57,
@@ -12585,7 +12565,7 @@
    "source": "Transport Topics",
    "dest": "https://haultimes.com/story/material-control-analyst-in-sterling-heights-mi-for-penske-truck-leasi-f8652df391/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=f8652df391",
    "caption": "Material Control Analyst in Sterling Heights, MI for Penske Truck Leasing.\n\nReported by Transport Topics. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-18T13:57:16.942749+00:00",
    "published": "2026-12-18T07:53:10+00:00",
    "score": 55,
@@ -12641,14 +12621,14 @@
    "source": "Truck News",
    "dest": "https://haultimes.com/story/canadian-freight-volumes-surge-as-us-spot-market-rates-remain-elevated-ce59faf6aa/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=ce59faf6aa",
    "caption": "Canadian freight volumes surge as US spot market rates remain elevated.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #Freight #FreightRates #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-18T18:40:27.162479+00:00",
    "published": "2026-12-18T16:27:20+00:00",
    "score": 80,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122121374079544428",
+   "posted_at": "2026-12-18T22:27:29.465361+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "Canadian freight volumes surge as US spot market rates remain elevated | HaulTimes",
@@ -12659,7 +12639,9 @@
    "reason": "importance 80 (threshold 55), Rates & Market, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-18T22:27:29.465361+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122121374079544428"
   },
   "0eb5825c32": {
    "story_id": "0eb5825c32",
@@ -12743,7 +12725,7 @@
    "reason": "importance 56 (threshold 55), Industry, established outlet",
    "breaking": null,
    "edited": false,
-   "wait_summary": true
+   "wait_summary": false
   },
   "1fa1ed9b51": {
    "story_id": "1fa1ed9b51",
@@ -12771,7 +12753,7 @@
    "reason": "importance 55 (threshold 55), Industry, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": true
+   "wait_summary": false
   },
   "441bfacd90": {
    "story_id": "441bfacd90",
@@ -12977,7 +12959,7 @@
    "source": "Commercial Carrier Journal",
    "dest": "https://haultimes.com/story/trucking-rebound-2026-how-ai-capex-housing-shape-2027-freight-6b68ce50c6/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=6b68ce50c6",
    "caption": "Trucking Rebound 2026: How AI Capex & Housing Shape 2027 Freight.\n\nReported by Commercial Carrier Journal. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-18T18:40:27.162479+00:00",
    "published": "2026-12-18T08:24:48+00:00",
    "score": 55,
@@ -13017,6 +12999,258 @@
    "preview": {},
    "house": "promo",
    "reason": "HaulTimes update: promo"
+  },
+  "e2780a7158": {
+   "story_id": "e2780a7158",
+   "title": "U.S. Diesel Prices in 2026: Record Highs, Weekly Trends & Year-End Drop",
+   "url_key": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQVFQUGc0aWdEM0huR2xQUWZYcWNBVTJCbFQ3SkFaQkpOUHZWd2JiellMeTY3cFBhaF9ZRm9wbDdqRDN6Q0Ntbnk2TWVwemw5MENWTHNiWmpkNUpYX0Y1STVLaDduYWRFczZta2UwYmstWmozVnBFNG9QX2d6T2RhSjdVdFZzcFN5b1VxWkxGdXNHaFFBMGNOYnM0TTlWYWpvSVoyV0FsYUVZZnA2dy1fU1FmbENYZ0lXcGxELWZra1RSWllOdDl3dk5ORDR6OTMzZllJZVp6LS1zZw",
+   "category": "fuel",
+   "source": "Commercial Carrier Journal",
+   "dest": "https://haultimes.com/story/u-s-diesel-prices-in-2026-record-highs-weekly-trends-year-end-drop-e2780a7158/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=e2780a7158",
+   "caption": "U.S. Diesel Prices in 2026: Record Highs, Weekly Trends & Year-End Drop.\n\nReported by Commercial Carrier Journal. The link has the details and the original article.\n\n#Trucking #Diesel #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-18T22:27:29.465361+00:00",
+   "published": "2026-12-18T21:33:45+00:00",
+   "score": 92,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "U.S. Diesel Prices in 2026: Record Highs, Weekly Trends & Year-End Drop | HaulTimes",
+    "og:description": "Reported by Commercial Carrier Journal. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/5e2419a2d2.png",
+    "og:url": "https://haultimes.com/story/u-s-diesel-prices-in-2026-record-highs-weekly-trends-year-end-drop-e2780a7158/"
+   },
+   "reason": "importance 92 (threshold 55), Fuel, trade publication",
+   "breaking": "breaking: importance 92, reported by a trade publication of record",
+   "edited": false,
+   "wait_summary": false
+  },
+  "23c5243222": {
+   "story_id": "23c5243222",
+   "title": "Insider fuel theft costs rise for fleets amid record diesel prices , Relay Payments says",
+   "url_key": "https://news.google.com/rss/articles/CBMifkFVX3lxTE50RDAyQjM5dTlaREduNUtxdVdVQ3FYRHpiUjhCZ012RzhSVlAzY2pXOUNhV0JHZjl4aV9YZFBWVXEtQnRfV1d6ajJVQmd0dlNvNzVCZjY2VXlsRlg1bXYyUXlBSEdGN1M5OVFQdmNWS2xZeWItQzdBNm5CaXcwdw",
+   "category": "fuel",
+   "source": "FreightWaves",
+   "dest": "https://haultimes.com/story/insider-fuel-theft-costs-rise-for-fleets-amid-record-diesel-prices-rel-23c5243222/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=23c5243222",
+   "caption": "Insider fuel theft costs rise for fleets amid record diesel prices , Relay Payments says.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #Diesel #CargoTheft #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-18T22:27:29.465361+00:00",
+   "published": "2026-12-18T20:52:02+00:00",
+   "score": 73,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Insider fuel theft costs rise for fleets amid record diesel prices , Relay Payments says | HaulTimes",
+    "og:description": "Reported by FreightWaves. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/9e936191ce.png",
+    "og:url": "https://haultimes.com/story/insider-fuel-theft-costs-rise-for-fleets-amid-record-diesel-prices-rel-23c5243222/"
+   },
+   "reason": "importance 73 (threshold 55), Fuel, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "b9a9d1f27c": {
+   "story_id": "b9a9d1f27c",
+   "title": "C.H. Robinson request for new trial in Texas nuclear verdict rejected",
+   "url_key": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYWxKVEpVR2hYOW1pSWY0dlFvblRNOGIyb241QWNJd0Rva0F5QWYyemt4akdNcFV4T0NKdnU1RGpPZXdYNjV2WXJVZWZ6V0s0TnBnMzU4QkNqbnRpa1hWdEhjOUtwRE9menBrbUp2XzFPcVU1cE9SRE1La3YxSTM3RzduYmJ1X05RRFFRcFVCbDdsNFRuNTV5TklZWWt4WmxmaHV1Vg",
+   "category": "regs",
+   "source": "FreightWaves",
+   "dest": "https://haultimes.com/story/c-h-robinson-request-for-new-trial-in-texas-nuclear-verdict-rejected-b9a9d1f27c/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=b9a9d1f27c",
+   "caption": "C.H. Robinson request for new trial in Texas nuclear verdict rejected.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #TruckingInsurance #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-18T22:27:29.465361+00:00",
+   "published": "2026-12-18T18:58:01+00:00",
+   "score": 67,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "C.H. Robinson request for new trial in Texas nuclear verdict rejected | HaulTimes",
+    "og:description": "Reported by FreightWaves. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/ffd8060046.png",
+    "og:url": "https://haultimes.com/story/c-h-robinson-request-for-new-trial-in-texas-nuclear-verdict-rejected-b9a9d1f27c/"
+   },
+   "reason": "importance 67 (threshold 55), Regulations, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "b773148582": {
+   "story_id": "b773148582",
+   "title": "BREAKING: US sharply increases anti-dumping rates on Canadian trailers",
+   "url_key": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNalJ5Vm55SmdqNzRGWnJxUnhiaElMNTJ3dHdQRVljWndDWmt6UU5pMGtkS0xMMDBkNDF6MlR1NlRhbGtWY21nbzFGSXVuSFhWSlVYMjVhWUZ2WFM5cTAtR0ZqQzVmTUlMcDdfU1JaUTZXbnZaS1BKVVdFTFFtMEZHU0hIdEhYamxnX3ZtM2psUURyTWl0WDRHNS0zSElaTjZKb1lZZ00xNHJkLUNRZ0pVbmdMbU5odnJy",
+   "category": "equip",
+   "source": "Truck News",
+   "dest": "https://haultimes.com/story/breaking-us-sharply-increases-anti-dumping-rates-on-canadian-trailers-b773148582/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=b773148582",
+   "caption": "BREAKING: US sharply increases anti-dumping rates on Canadian trailers.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #FreightRates #TruckingEquipment #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-18T22:27:29.465361+00:00",
+   "published": "2026-12-18T22:22:28+00:00",
+   "score": 60,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "BREAKING: US sharply increases anti-dumping rates on Canadian trailers | HaulTimes",
+    "og:description": "Reported by Truck News. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/1cc6e93fe1.png",
+    "og:url": "https://haultimes.com/story/breaking-us-sharply-increases-anti-dumping-rates-on-canadian-trailers-b773148582/"
+   },
+   "reason": "importance 60 (threshold 55), Equipment, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": true
+  },
+  "c0bfd96cb0": {
+   "story_id": "c0bfd96cb0",
+   "title": "Moody’s lifts PS Logistics outlook to positive on flatbed rate strength",
+   "url_key": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeGNpZ1dJXzhJQ1N0MzhZSllkb09GUmk4OFZVYlV6amk3OENBWE85SXFpcG8waTBLeElCdEJ4X1UtOW1RbGJodGo1c1Q0bzhGUGZLUkRIYXFfcVBNVjhWV0d4djdpYllpQzZ2NmM2aUlnOXp4WFM1SmhNYjI0cHZHTXo5Smt3U0FoNVZIYTJnOG5fbUNXNzNJQVY1YU5QOHhYUmh1YTVtZw",
+   "category": "other",
+   "source": "FreightWaves",
+   "dest": "https://haultimes.com/story/moody-s-lifts-ps-logistics-outlook-to-positive-on-flatbed-rate-strengt-c0bfd96cb0/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=c0bfd96cb0",
+   "caption": "Moody’s lifts PS Logistics outlook to positive on flatbed rate strength.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-18T22:27:29.465361+00:00",
+   "published": "2026-12-18T18:46:01+00:00",
+   "score": 61,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Moody’s lifts PS Logistics outlook to positive on flatbed rate strength | HaulTimes",
+    "og:description": "Reported by FreightWaves. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/8b23a6cd11.png",
+    "og:url": "https://haultimes.com/story/moody-s-lifts-ps-logistics-outlook-to-positive-on-flatbed-rate-strengt-c0bfd96cb0/"
+   },
+   "reason": "importance 61 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "0620d52293": {
+   "story_id": "0620d52293",
+   "title": "I-64 WB closed up to 4 weeks | U.S. mail-haul broker gets federal prison for fraud",
+   "url_key": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYkdkbERaUDVqQ1h2QXU4cEdJMzNOMVFNN3hoMVJhMVloYUc3UTNKUVdLeVl2cld3Vk96TFYteGR4UFNmcEpKZk81eDZ6dTF4RElvbVdELXN3TkNLYkNrNmNlZFE2VjdJNkh3Q29rc1pRc0tuWkZTcldaNEhzZXBOUFU0QzBEb2ZtQWNSdTNicnNRSW9LWmV5X1FMNUdDWGZHMGoxTndycFhkaXNFdVpMbFNXY2JmYUhIWUpQalhyRkZlUmdMRGkxbGJB",
+   "category": "other",
+   "source": "eTrucker",
+   "dest": "https://haultimes.com/story/i-64-wb-closed-up-to-4-weeks-u-s-mail-haul-broker-gets-federal-prison-0620d52293/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=0620d52293",
+   "caption": "I-64 WB closed up to 4 weeks | U.S. mail-haul broker gets federal prison for fraud.\n\nReported by eTrucker. The link has the details and the original article.\n\n#Trucking #Freight #FreightFraud #FreightBrokers #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-18T22:27:29.465361+00:00",
+   "published": "2026-12-18T20:39:50+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "I-64 WB closed up to 4 weeks | U.S. mail-haul broker gets federal prison for fraud | HaulTimes",
+    "og:description": "Reported by eTrucker. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/i-64-wb-closed-up-to-4-weeks-u-s-mail-haul-broker-gets-federal-prison-0620d52293/"
+   },
+   "reason": "importance 55 (threshold 55), Industry, established outlet",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "d1b9dc33c6": {
+   "story_id": "d1b9dc33c6",
+   "title": "ATA Secures Major Regulatory Relief for Truckers in New NOx Rule",
+   "url_key": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZUoyRzF3aWJpa2p4QlluWWsxTk9ZelRDcVRSRkJfUXp5LUpaTTl5UEExbXozTEVJeHFoajBYMTBOX0pacEhNUVY4X3diOVBOZC1ZdF9ldElmdXRTVGxXRms1Ty1WTmVrcUU1YXFhMWNJXzctVVk2eWI0dWhrS2RKUFE4Z0p6Z3R1WFFIbUV5endibngzRU90LTBBNW4",
+   "category": "regs",
+   "source": "American Trucking Associations",
+   "dest": "https://haultimes.com/story/ata-secures-major-regulatory-relief-for-truckers-in-new-nox-rule-d1b9dc33c6/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=d1b9dc33c6",
+   "caption": "ATA Secures Major Regulatory Relief for Truckers in New NOx Rule.\n\nReported by American Trucking Associations. The link has the details and the original article.\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-18T22:27:29.465361+00:00",
+   "published": "2026-12-18T20:34:54+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "ATA Secures Major Regulatory Relief for Truckers in New NOx Rule | HaulTimes",
+    "og:description": "Reported by American Trucking Associations. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/ata-secures-major-regulatory-relief-for-truckers-in-new-nox-rule-d1b9dc33c6/"
+   },
+   "reason": "importance 55 (threshold 55), Regulations, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "0b8ff801eb": {
+   "story_id": "0b8ff801eb",
+   "title": "EPA finalizes heavy-duty truck NOx emissions rule",
+   "url_key": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16R3FjSG1FSEhqNUcxQ0pqSjdDbVVXNW11Z0JVUk9OckVnYk0wVVRVWmRLVHdOZ0ZRQWthR2lqOV9mY2VVd0VBZk5GYmpUbG5QM1RsUkFHMlR4N0FqOVplME04VXhUdw",
+   "category": "regs",
+   "source": "Transport Topics",
+   "dest": "https://haultimes.com/story/epa-finalizes-heavy-duty-truck-nox-emissions-rule-0b8ff801eb/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=0b8ff801eb",
+   "caption": "EPA finalizes heavy-duty truck NOx emissions rule.\n\nReported by Transport Topics. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-18T22:27:29.465361+00:00",
+   "published": "2026-12-18T19:10:01+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "EPA finalizes heavy-duty truck NOx emissions rule | HaulTimes",
+    "og:description": "Reported by Transport Topics. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/epa-finalizes-heavy-duty-truck-nox-emissions-rule-0b8ff801eb/"
+   },
+   "reason": "importance 55 (threshold 55), Regulations, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "667281969a": {
+   "story_id": "667281969a",
+   "title": "Mullen Group projects LTL revenue gain in 2027",
+   "url_key": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY3ZfSzdqNmRPNHgzX3FScERsU1lMVHJmYXZXbzJmanM1UjhFNHBoY3VWT3FxdTNWOHhLNE9qT0dLbnQtRW56UDdYcUpVc2RNNEpiTVF6VXU2VHV6bEFYM09telhqbU94dzlNcm5JclZrUHZGZmZOSVd6VHVHejBwSEVjZ1NWMGw2UGhUdzBfMVFkZw",
+   "category": "other",
+   "source": "Trucking Dive",
+   "dest": "https://haultimes.com/story/mullen-group-projects-ltl-revenue-gain-in-2027-667281969a/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=667281969a",
+   "caption": "Mullen Group projects LTL revenue gain in 2027.\n\nReported by Trucking Dive. The link has the details and the original article.\n\n#Trucking #TruckingBusiness #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-18T22:27:29.465361+00:00",
+   "published": "2026-12-18T19:04:34+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Mullen Group projects LTL revenue gain in 2027 | HaulTimes",
+    "og:description": "Reported by Trucking Dive. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/mullen-group-projects-ltl-revenue-gain-in-2027-667281969a/"
+   },
+   "reason": "importance 55 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -13026,10 +13260,6 @@
   "checked_fp": "45e47322b1f3"
  },
  "log": [
-  {
-   "at": "2026-11-10T18:21:34.962549+00:00",
-   "msg": "posted diesel-2026-11-09"
-  },
   {
    "at": "2026-11-10T18:41:36.825517+00:00",
    "msg": "posted 094bf8c5ce"
@@ -13825,6 +14055,10 @@
   {
    "at": "2026-12-18T18:40:27.162479+00:00",
    "msg": "posted 7d8757bbed"
+  },
+  {
+   "at": "2026-12-18T22:27:29.465361+00:00",
+   "msg": "posted ce59faf6aa"
   }
  ],
  "decided": {
@@ -15461,12 +15695,12 @@
   "6cb388a658": "expired|stale before a slot opened (published 12h ago)",
   "c3f0cc2412": "skipped|importance 50 is below this platform's threshold (55)",
   "7d8757bbed": "posted|importance 67 (threshold 55), Industry, trade publication; waited 283 min in queue",
-  "fce091ce51": "queued|importance 57 (threshold 55), Industry, local/other outlet",
-  "f8652df391": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "fce091ce51": "expired|stale before a slot opened (published 12h ago)",
+  "f8652df391": "expired|stale before a slot opened (published 15h ago)",
   "ee190637f7": "expired|stale before a slot opened (published 14h ago)",
   "46589d3801": "skipped|importance 50 is below this platform's threshold (55)",
   "9108c5fc6e": "skipped|importance 45 is below this platform's threshold (55)",
-  "ce59faf6aa": "queued|importance 80 (threshold 55), Rates & Market, trade publication",
+  "ce59faf6aa": "posted|importance 80 (threshold 55), Rates & Market, trade publication; waited 227 min in queue",
   "0eb5825c32": "queued|importance 61 (threshold 55), Industry, trade publication",
   "7fdc3149ae": "queued|importance 60 (threshold 55), Industry, trade publication",
   "4664ce3fe2": "queued|importance 56 (threshold 55), Industry, established outlet",
@@ -15480,7 +15714,7 @@
   "65910782fe": "queued|importance 55 (threshold 55), Industry, trade publication",
   "538528ee5b": "skipped|minor item (news) or low-quality source",
   "366c3de86b": "skipped|importance 50 is below this platform's threshold (55)",
-  "6b68ce50c6": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "6b68ce50c6": "expired|stale before a slot opened (published 14h ago)",
   "1441eae832": "skipped|importance 51 is below this platform's threshold (55)",
   "a45cc82d4b": "skipped|importance 50 is below this platform's threshold (55)",
   "a8e462d45f": "skipped|minor item (news) or low-quality source",
@@ -15490,149 +15724,25 @@
   "a0baf6ff4c": "skipped|minor item (crime) or low-quality source",
   "fa5f2aa059": "skipped|minor item (feature) or low-quality source",
   "31e311d2f6": "skipped|minor item (incident) or low-quality source",
-  "promo-20261218": "queued|HaulTimes update"
+  "promo-20261218": "queued|HaulTimes update",
+  "e2780a7158": "queued|importance 92 (threshold 55), Fuel, trade publication",
+  "23c5243222": "queued|importance 73 (threshold 55), Fuel, trade publication",
+  "b9a9d1f27c": "queued|importance 67 (threshold 55), Regulations, trade publication",
+  "b773148582": "queued|importance 60 (threshold 55), Equipment, trade publication",
+  "c0bfd96cb0": "queued|importance 61 (threshold 55), Industry, trade publication",
+  "0620d52293": "queued|importance 55 (threshold 55), Industry, established outlet",
+  "d1b9dc33c6": "queued|importance 55 (threshold 55), Regulations, trade publication",
+  "0b8ff801eb": "queued|importance 55 (threshold 55), Regulations, trade publication",
+  "667281969a": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "6820f252b9": "skipped|importance 45 is below this platform's threshold (55)",
+  "1f8831f71d": "skipped|importance 45 is below this platform's threshold (55)",
+  "58808d8c80": "skipped|importance 45 is below this platform's threshold (55)",
+  "1c3e9d1e34": "skipped|importance 45 is below this platform's threshold (55)",
+  "ca14df5a2b": "skipped|minor item (feature) or low-quality source",
+  "5b390d2fe9": "skipped|minor item (news) or low-quality source",
+  "fed3eb4803": "skipped|minor item (news) or low-quality source"
  },
  "decisions": [
-  {
-   "at": "2026-11-20T22:21:32.741169+00:00",
-   "story_id": "51ea421b3c",
-   "title": "Bobit Releases 2027 Fleet Fact Book",
-   "action": "skipped",
-   "reason": "minor item (announcement) or low-quality source"
-  },
-  {
-   "at": "2026-11-20T22:51:36.108013+00:00",
-   "story_id": "56898566a2",
-   "title": "New Duron Engine Oils Target Fleet Operating Costs",
-   "action": "skipped",
-   "reason": "importance 61 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-20T22:51:36.108013+00:00",
-   "story_id": "c26984b5d7",
-   "title": "Transport truck driver charged after rollerblader struck and killed in Ajax: police",
-   "action": "skipped",
-   "reason": "minor item (incident) or low-quality source"
-  },
-  {
-   "at": "2026-11-20T23:01:27.741252+00:00",
-   "story_id": "35df32a91a",
-   "title": "aught on camera | 14 men charged in $22 million cargo theft operation targeting California trains",
-   "action": "skipped",
-   "reason": "importance 63 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-20T23:21:32.548683+00:00",
-   "story_id": "9a93399240",
-   "title": "US rail traffic rises 7.3% as intermodal gains 10.7% in latest week",
-   "action": "expired",
-   "reason": "stale before a slot opened (published 12h ago)"
-  },
-  {
-   "at": "2026-11-21T00:07:02.943035+00:00",
-   "story_id": "bf2b3afa05",
-   "title": "Colorado will start allowing private vendors to offer chain-up services to truckers on I-70 this winter",
-   "action": "skipped",
-   "reason": "importance 45 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-21T00:32:14.458809+00:00",
-   "story_id": "50b1547c4e",
-   "title": "At least 36 Southern California trains burglarised in $22.5 million cargo theft racket; 14 accused allege",
-   "action": "skipped",
-   "reason": "importance 63 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-21T00:32:14.458809+00:00",
-   "story_id": "e0a2d5aa87",
-   "title": "13 suspects charged in $22M freight train cargo theft scheme in US",
-   "action": "skipped",
-   "reason": "importance 62 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-21T00:32:14.458809+00:00",
-   "story_id": "bcf2256ac9",
-   "title": "Dallas College, Goodwill Expand CDL Training Program",
-   "action": "skipped",
-   "reason": "importance 45 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-21T00:51:50.708863+00:00",
-   "story_id": "0aa4f9b6fb",
-   "title": "Sask. family speaks out after dangerous semi-truck encounter",
-   "action": "skipped",
-   "reason": "importance 50 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-21T00:51:50.708863+00:00",
-   "story_id": "aa938b1d39",
-   "title": "New fines facing unsafe trucking operators in Alberta, if legislation passes",
-   "action": "skipped",
-   "reason": "importance 50 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-21T01:02:23.465202+00:00",
-   "story_id": "43dd08328b",
-   "title": "Striking Teamsters Rally Outside Grocery Warehouse Following Unsuccessful Negotiations",
-   "action": "skipped",
-   "reason": "importance 45 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-21T02:01:29.937792+00:00",
-   "story_id": "0df12fe063",
-   "title": "14 charged in $22.5 million cargo theft ring that stopped moving freight trains",
-   "action": "expired",
-   "reason": "stale before a slot opened (published 12h ago)"
-  },
-  {
-   "at": "2026-11-21T02:11:32.493093+00:00",
-   "story_id": "b2ba83e34f",
-   "title": "Gordie Howe bridge captures 25% of commercial traffic in Windsor-Detroit corridor",
-   "action": "expired",
-   "reason": "stale before a slot opened (published 12h ago)"
-  },
-  {
-   "at": "2026-11-21T02:31:19.601205+00:00",
-   "story_id": "65e40ffb44",
-   "title": "Canadian carriers see signs of recovery, but tariffs and freight imbalances cloud 2027 outlook",
-   "action": "expired",
-   "reason": "stale before a slot opened (published 12h ago)"
-  },
-  {
-   "at": "2026-11-21T02:31:19.601205+00:00",
-   "story_id": "aaf6ac14ad",
-   "title": "TCA's Heller: Enforcement crackdown reshaping US trucking, but FMCSA needs more resources",
-   "action": "expired",
-   "reason": "stale before a slot opened (published 12h ago)"
-  },
-  {
-   "at": "2026-11-21T04:01:27.127473+00:00",
-   "story_id": "7de5f0a5c0",
-   "title": "Good Carriers, Wrong Drivers: Why Cargo Theft Is Moving Past Carrier Vetting",
-   "action": "expired",
-   "reason": "stale before a slot opened (published 12h ago)"
-  },
-  {
-   "at": "2026-11-21T04:11:32.487575+00:00",
-   "story_id": "7db84ccb46",
-   "title": "Union Pacific–Norfolk Southern Merger Draws Labor Support, Shipper Concerns",
-   "action": "expired",
-   "reason": "stale before a slot opened (published 12h ago)"
-  },
-  {
-   "at": "2026-11-21T05:01:31.731923+00:00",
-   "story_id": "f71e73d196",
-   "title": "Trucking groups press Congress for lame-duck action",
-   "action": "expired",
-   "reason": "stale before a slot opened (published 12h ago)"
-  },
-  {
-   "at": "2026-11-21T06:11:25.715246+00:00",
-   "story_id": "5c35d4a1fb",
-   "title": "CH Robinson Slams RICO Claims That It Used 'Illegal' Carriers",
-   "action": "skipped",
-   "reason": "importance 50 is below this platform's threshold (65)"
-  },
   {
    "at": "2026-11-21T07:01:24.347360+00:00",
    "story_id": "5487a067b6",
@@ -25992,16 +26102,156 @@
    "title": "Kuehne+Nagel to buy Nordic motor carrier Freja",
    "action": "posted",
    "reason": "importance 67 (threshold 55), Industry, trade publication; waited 283 min in queue"
+  },
+  {
+   "at": "2026-12-18T22:27:29.465361+00:00",
+   "story_id": "fce091ce51",
+   "title": "Holiday cargo theft risks rise as supply chains slow",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-18T22:27:29.465361+00:00",
+   "story_id": "f8652df391",
+   "title": "Material Control Analyst in Sterling Heights, MI for Penske Truck Leasing",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 15h ago)"
+  },
+  {
+   "at": "2026-12-18T22:27:29.465361+00:00",
+   "story_id": "6b68ce50c6",
+   "title": "Trucking Rebound 2026: How AI Capex & Housing Shape 2027 Freight",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 14h ago)"
+  },
+  {
+   "at": "2026-12-18T22:27:29.465361+00:00",
+   "story_id": "e2780a7158",
+   "title": "U.S. Diesel Prices in 2026: Record Highs, Weekly Trends & Year-End Drop",
+   "action": "queued",
+   "reason": "importance 92 (threshold 55), Fuel, trade publication"
+  },
+  {
+   "at": "2026-12-18T22:27:29.465361+00:00",
+   "story_id": "23c5243222",
+   "title": "Insider fuel theft costs rise for fleets amid record diesel prices , Relay Payments says",
+   "action": "queued",
+   "reason": "importance 73 (threshold 55), Fuel, trade publication"
+  },
+  {
+   "at": "2026-12-18T22:27:29.465361+00:00",
+   "story_id": "b9a9d1f27c",
+   "title": "C.H. Robinson request for new trial in Texas nuclear verdict rejected",
+   "action": "queued",
+   "reason": "importance 67 (threshold 55), Regulations, trade publication"
+  },
+  {
+   "at": "2026-12-18T22:27:29.465361+00:00",
+   "story_id": "b773148582",
+   "title": "BREAKING: US sharply increases anti-dumping rates on Canadian trailers",
+   "action": "queued",
+   "reason": "importance 60 (threshold 55), Equipment, trade publication"
+  },
+  {
+   "at": "2026-12-18T22:27:29.465361+00:00",
+   "story_id": "c0bfd96cb0",
+   "title": "Moody’s lifts PS Logistics outlook to positive on flatbed rate strength",
+   "action": "queued",
+   "reason": "importance 61 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-18T22:27:29.465361+00:00",
+   "story_id": "0620d52293",
+   "title": "I-64 WB closed up to 4 weeks | U.S. mail-haul broker gets federal prison for fraud",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Industry, established outlet"
+  },
+  {
+   "at": "2026-12-18T22:27:29.465361+00:00",
+   "story_id": "d1b9dc33c6",
+   "title": "ATA Secures Major Regulatory Relief for Truckers in New NOx Rule",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Regulations, trade publication"
+  },
+  {
+   "at": "2026-12-18T22:27:29.465361+00:00",
+   "story_id": "0b8ff801eb",
+   "title": "EPA finalizes heavy-duty truck NOx emissions rule",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Regulations, trade publication"
+  },
+  {
+   "at": "2026-12-18T22:27:29.465361+00:00",
+   "story_id": "667281969a",
+   "title": "Mullen Group projects LTL revenue gain in 2027",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-18T22:27:29.465361+00:00",
+   "story_id": "6820f252b9",
+   "title": "Morrisburg trucking company donates $50K for multi-use pad",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-18T22:27:29.465361+00:00",
+   "story_id": "1f8831f71d",
+   "title": "North Dakota Highway Patrol awarded $724,200 for truck driver in-cab alert system",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-18T22:27:29.465361+00:00",
+   "story_id": "58808d8c80",
+   "title": "Local Trucking Company says Changes Needed at North Sydney to Free Up Shipping Backlogs",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-18T22:27:29.465361+00:00",
+   "story_id": "1c3e9d1e34",
+   "title": "Helping Truckers in Need Through St. Christopher Truckers Relief Fund Part 2",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-18T22:27:29.465361+00:00",
+   "story_id": "ca14df5a2b",
+   "title": "California wins court battle over foreign truckers’ CDLs",
+   "action": "skipped",
+   "reason": "minor item (feature) or low-quality source"
+  },
+  {
+   "at": "2026-12-18T22:27:29.465361+00:00",
+   "story_id": "5b390d2fe9",
+   "title": "Weigh stations on I-10 in California to undergo $9.6 million in upgrades",
+   "action": "skipped",
+   "reason": "minor item (news) or low-quality source"
+  },
+  {
+   "at": "2026-12-18T22:27:29.465361+00:00",
+   "story_id": "fed3eb4803",
+   "title": "‘No excuses.’ Overpass slammed by truck for third time this week, spilling load and starting fire",
+   "action": "skipped",
+   "reason": "minor item (news) or low-quality source"
+  },
+  {
+   "at": "2026-12-18T22:27:29.465361+00:00",
+   "story_id": "ce59faf6aa",
+   "title": "Canadian freight volumes surge as US spot market rates remain elevated",
+   "action": "posted",
+   "reason": "importance 80 (threshold 55), Rates & Market, trade publication; waited 227 min in queue"
   }
  ],
  "visibility": {
-  "post": "1476615495528085_122121128733544428",
+  "post": "1476615495528085_122121333561544428",
   "is_published": true,
   "is_hidden": false,
   "privacy": "EVERYONE",
-  "permalink": "https://www.facebook.com/122100287007544428/posts/122121128733544428",
-  "created": "2026-12-18T07:14:16+0000",
-  "at": "2026-12-18T13:57:16.942749+00:00"
+  "permalink": "https://www.facebook.com/122100287007544428/posts/122121333561544428",
+  "created": "2026-12-18T18:40:27+0000",
+  "at": "2026-12-18T22:27:29.465361+00:00"
  },
  "promo_i": 1
 }

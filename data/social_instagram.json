@@ -1,5 +1,14 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "key": "s-ce59faf6aa",
+   "kind": "photo",
+   "media": "ig/s-ce59faf6aa.jpg",
+   "caption": "Canadian freight volumes surge as US spot market rates remain elevated.\n\nReported by Truck News. Full story on haultimes.com (link in bio).\n\n#CanadianTrucking #Trucking #Freight #FreightRates #HaulTimes",
+   "story_id": "ce59faf6aa",
+   "queued_at": "2026-12-18T22:27:36.997878+00:00"
+  }
+ ],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -304,10 +313,6 @@
  "host": "https://graph.facebook.com/v25.0",
  "account": "haultimesnews",
  "log": [
-  {
-   "at": "2026-12-07T09:31:24.166974+00:00",
-   "msg": "queued s-cebd0f3c40 (posts once the picture is live)"
-  },
   {
    "at": "2026-12-07T09:51:31.211153+00:00",
    "msg": "posted s-cebd0f3c40"
@@ -623,6 +628,10 @@
   {
    "at": "2026-12-18T18:40:36.063639+00:00",
    "msg": "posted s-4534c4de17"
+  },
+  {
+   "at": "2026-12-18T22:27:36.997878+00:00",
+   "msg": "queued s-ce59faf6aa (posts once the picture is live)"
   }
  ],
  "last_posted_at": "2026-12-18T18:40:36.063639+00:00"
