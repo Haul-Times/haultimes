@@ -1,23 +1,5 @@
 {
- "pending": [
-  {
-   "key": "reel-2026-12-18",
-   "kind": "reel",
-   "media": "ig/reel-2026-12-18.mp4",
-   "caption": "Daily Freight Briefing, Dec 18: the key developments for carriers, brokers and shippers.\n\n1. Kuehne+Nagel to buy Nordic motor carrier Freja (FreightWaves)\n2. Congress Passes Foreign Connected Vehicle Ban Backed by Truckers (Dosya Haber)\n3. 3 trucking business file year-end bankruptcies in California, Illinois and Pennsylvania (Trucking Dive)\n\nFull stories and the original reporting: haultimes.com (link in bio)\n\n#Trucking #TruckingNews #FreightNews #HaulTimes",
-   "queued_at": "2026-12-18T13:57:24.755272+00:00"
-  },
-  {
-   "key": "s-4534c4de17",
-   "kind": "photo",
-   "media": "ig/s-4534c4de17.jpg",
-   "caption": "“We just want a fair contract,” Vestis truck drivers strike over pay.\n\nMore than 180 Vestis truck drivers went on strike Thursday over contract negotiations, according to KY3. A dozen of them have been out at the company's warehouse in Springfield since early Thursday morning, and the drivers are part of Teamsters Union 245.\n\nReported by KY3. Full story on haultimes.com (link in bio).\n\n#Trucking #TruckDrivers #Logistics #HaulTimes",
-   "story_id": "4534c4de17",
-   "queued_at": "2026-12-18T07:14:23.186481+00:00",
-   "container": "18126269486286964",
-   "container_at": "2026-12-18T13:57:19.037948+00:00"
-  }
- ],
+ "pending": [],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -271,8 +253,7 @@
   },
   "s-982237b69f": {
    "kind": "photo",
-   "expired_at": "2026-12-15T16:16:59.100550+00:00",
-   "media": "ig/s-982237b69f.jpg"
+   "expired_at": "2026-12-15T16:16:59.100550+00:00"
   },
   "reel-2026-12-15": {
    "kind": "reel",
@@ -306,19 +287,23 @@
    "posted_at": "2026-12-18T01:42:18.964622+00:00",
    "media_id": "18092189996304351",
    "media": "ig/s-52e4b0c5e2.jpg"
+  },
+  "reel-2026-12-18": {
+   "kind": "reel",
+   "posted_at": "2026-12-18T18:40:36.063639+00:00",
+   "media_id": "18129420556933238",
+   "media": "ig/reel-2026-12-18.mp4"
+  },
+  "s-4534c4de17": {
+   "kind": "photo",
+   "posted_at": "2026-12-18T18:40:36.063639+00:00",
+   "media_id": "18033059738876965",
+   "media": "ig/s-4534c4de17.jpg"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
  "account": "haultimesnews",
  "log": [
-  {
-   "at": "2026-12-07T07:51:23.870895+00:00",
-   "msg": "queued s-eeed58e1d5 (posts once the picture is live)"
-  },
-  {
-   "at": "2026-12-07T08:01:23.727646+00:00",
-   "msg": "posted s-eeed58e1d5"
-  },
   {
    "at": "2026-12-07T09:31:24.166974+00:00",
    "msg": "queued s-cebd0f3c40 (posts once the picture is live)"
@@ -630,7 +615,15 @@
   {
    "at": "2026-12-18T13:57:24.755272+00:00",
    "msg": "queued today's Reel"
+  },
+  {
+   "at": "2026-12-18T18:40:36.063639+00:00",
+   "msg": "posted reel-2026-12-18"
+  },
+  {
+   "at": "2026-12-18T18:40:36.063639+00:00",
+   "msg": "posted s-4534c4de17"
   }
  ],
- "last_posted_at": "2026-12-18T01:42:18.964622+00:00"
+ "last_posted_at": "2026-12-18T18:40:36.063639+00:00"
 }
