@@ -1,33 +1,5 @@
 {
  "items": {
-  "47458eb868": {
-   "story_id": "47458eb868",
-   "title": "Trucking companies used in $7.2-million California cargo theft scheme",
-   "url_key": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY3JMd2E2d3lpYVhsZGRvSnFoMlRrRG9FbnRoZ2hzSEczc2VIclZvTGtnLVRDaUVXWXB6aTJ6MjFvaXRwam5ZbXZ2dTVXZVFQVmFTbFdMeWNwSTVsZXpiV0ZNYThicld5cVZ0VVg4XzViOWNWNTJLVWkwMUJfRExUSHdtVGtlcFB6dmlRNmJtdklHckJyX0psdFB2ZDR0SXlTUWVQZjdlZk82V3cxM2lSUmJ4M0s2Zw",
-   "category": "other",
-   "source": "Truck News",
-   "dest": "https://haultimes.com/story/trucking-companies-used-in-7-2-million-california-cargo-theft-scheme-47458eb868/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=47458eb868",
-   "caption": "Trucking companies used in $7.2-million California cargo theft scheme.\n\nReported by Truck News. The link has the details and the original article.\n\n#Trucking #Freight",
-   "status": "expired",
-   "created_at": "2026-11-18T13:31:47.427986+00:00",
-   "published": "2026-11-18T13:30:06+00:00",
-   "score": 73,
-   "attempts": 0,
-   "errors": [],
-   "post_id": null,
-   "posted_at": null,
-   "next_attempt_at": null,
-   "preview": {
-    "og:title": "Trucking companies used in $7.2-million California cargo theft scheme | HaulTimes",
-    "og:description": "Reported by Truck News. Read the original article and more US and Canada trucking news on HaulTimes.",
-    "og:image": "https://haultimes.com/og/f5a095c456.png",
-    "og:url": "https://haultimes.com/story/trucking-companies-used-in-7-2-million-california-cargo-theft-scheme-47458eb868/"
-   },
-   "reason": "importance 73 (threshold 65), Industry, trade publication",
-   "breaking": null,
-   "edited": false,
-   "wait_summary": false
-  },
   "9d10911ef3": {
    "story_id": "9d10911ef3",
    "title": "Canadian freight volumes climb as US spot rates remain elevated",
@@ -12433,7 +12405,7 @@
    "source": "Overdrive Magazine",
    "dest": "https://haultimes.com/story/banner-trucking-income-for-2026-keep-an-extra-15-3-come-taxtime-86f9714e79/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=86f9714e79",
    "caption": "Banner trucking income for 2026? Keep an extra 15.3% come taxtime.\n\nReported by Overdrive Magazine. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-17T22:30:54.975058+00:00",
    "published": "2026-12-17T19:52:18+00:00",
    "score": 61,
@@ -12461,7 +12433,7 @@
    "source": "FreightWaves",
    "dest": "https://haultimes.com/story/no-deal-at-g20-us-mexico-freight-braces-for-more-trade-uncertainty-d412ad94e9/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=d412ad94e9",
    "caption": "No deal at G20: US-Mexico freight braces for more trade uncertainty.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #CrossBorder #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-17T22:30:54.975058+00:00",
    "published": "2026-12-17T20:19:19+00:00",
    "score": 60,
@@ -12537,7 +12509,15 @@
    "edited": false,
    "wait_summary": false,
    "last_attempt_at": "2026-12-18T07:14:15.014872+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122121128733544428"
+   "post_url": "https://www.facebook.com/1476615495528085_122121128733544428",
+   "fb_check": {
+    "is_published": true,
+    "is_hidden": false,
+    "privacy": "EVERYONE",
+    "permalink": "https://www.facebook.com/122100287007544428/posts/122121128733544428",
+    "created": "2026-12-18T07:14:16+0000",
+    "at": "2026-12-18T13:57:16.942749+00:00"
+   }
   },
   "cb04b88aea": {
    "story_id": "cb04b88aea",
@@ -12575,7 +12555,7 @@
    "source": "Truck News",
    "dest": "https://haultimes.com/story/truck-watch-data-flags-potential-labor-exploitation-safety-risks-among-7e7a0cb0fc/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=7e7a0cb0fc",
    "caption": "Truck Watch data flags potential labor exploitation, safety risks among Ontario fleets.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckSafety #Ontario #HaulTimes",
-   "status": "queued",
+   "status": "merged",
    "created_at": "2026-12-18T01:42:11.510733+00:00",
    "published": "2026-12-18T01:11:56+00:00",
    "score": 61,
@@ -12659,7 +12639,7 @@
    "source": "Issuewire.com",
    "dest": "https://haultimes.com/story/new-fmcsa-broker-rules-what-us-logistics-companies-should-know-d8c53d796c/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=d8c53d796c",
    "caption": "New FMCSA Broker Rules: What US Logistics Companies Should Know.\n\nReported by Issuewire. The link has the details and the original article.\n\n#Trucking #FMCSA #FreightBrokers #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-18T07:14:15.014872+00:00",
    "published": "2026-12-18T01:10:18+00:00",
    "score": 62,
@@ -12687,7 +12667,7 @@
    "source": "Law360",
    "dest": "https://haultimes.com/story/texas-judge-denies-c-h-robinson-bid-to-toss-600m-verdict-6cb388a658/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=6cb388a658",
    "caption": "Texas Judge Denies C.H. Robinson Bid To Toss $600M Verdict.\n\nReported by Law360. The link has the details and the original article.\n\n#Trucking #TruckingInsurance #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-18T07:14:15.014872+00:00",
    "published": "2026-12-18T01:38:00+00:00",
    "score": 57,
@@ -12706,19 +12686,127 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "7d8757bbed": {
+   "story_id": "7d8757bbed",
+   "title": "Kuehne+Nagel to buy Nordic motor carrier Freja",
+   "url_key": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOb3BWZ0txSEFxMzhaa21jTF9PTlM3c1JULUlxSkFHNm0tandlOEh5VFZPZDluQkRJVWE5SGRDUVM4UTJXT1pFNUxZdVdrM29XU3lTVzdTU201Y0VYeVpVTGNyODR0ejFuZHBfS2FGbkFWd1A3b0dkUFh6NUVLOEVmdGlicWx5QQ",
+   "category": "other",
+   "source": "FreightWaves",
+   "dest": "https://haultimes.com/story/kuehne-nagel-to-buy-nordic-motor-carrier-freja-7d8757bbed/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=7d8757bbed",
+   "caption": "Kuehne+Nagel to buy Nordic motor carrier Freja.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #TruckingBusiness #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-18T13:57:16.942749+00:00",
+   "published": "2026-12-18T13:28:53+00:00",
+   "score": 67,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Kuehne+Nagel to buy Nordic motor carrier Freja | HaulTimes",
+    "og:description": "Reported by FreightWaves. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/2daae45537.png",
+    "og:url": "https://haultimes.com/story/kuehne-nagel-to-buy-nordic-motor-carrier-freja-7d8757bbed/"
+   },
+   "reason": "importance 67 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "fce091ce51": {
+   "story_id": "fce091ce51",
+   "title": "Holiday cargo theft risks rise as supply chains slow",
+   "url_key": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB0aFU4OHFoTEowTHQzVW9FT1JjTVV1dldVMTd4UmpuQXpycHFXQmt4eVlqdlI2Y3piYTNXRjVaSExLZldrZG9uMHVadW8xLURXOTZoV3IyaGFDck5RMlpBbjVHX2RZQjkwOGh1a1ZJWlVBcU4wRDBn",
+   "category": "other",
+   "source": "Trans.INFO",
+   "dest": "https://haultimes.com/story/holiday-cargo-theft-risks-rise-as-supply-chains-slow-fce091ce51/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=fce091ce51",
+   "caption": "Holiday cargo theft risks rise as supply chains slow.\n\nReported by Trans. The link has the details and the original article.\n\n#Trucking #SupplyChain #CargoTheft #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-18T13:57:16.942749+00:00",
+   "published": "2026-12-18T10:12:35+00:00",
+   "score": 57,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Holiday cargo theft risks rise as supply chains slow | HaulTimes",
+    "og:description": "Reported by Trans.INFO. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/holiday-cargo-theft-risks-rise-as-supply-chains-slow-fce091ce51/"
+   },
+   "reason": "importance 57 (threshold 55), Industry, local/other outlet",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "f8652df391": {
+   "story_id": "f8652df391",
+   "title": "Material Control Analyst in Sterling Heights, MI for Penske Truck Leasing",
+   "url_key": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZR0p3SGF6NFh2dDRycHkwNVJhdjlpTHNhTC1iTFh5S2tULXF1VUlYamFUSzZ6SWFPV296ZVlWSWdsZWRzOW14SlFwQmZlT2x6eVh0d0dqNFd4d1ZpZkVOU3VpOUR0d1hIUFhPcnhQbDR2S1E",
+   "category": "other",
+   "source": "Transport Topics",
+   "dest": "https://haultimes.com/story/material-control-analyst-in-sterling-heights-mi-for-penske-truck-leasi-f8652df391/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=f8652df391",
+   "caption": "Material Control Analyst in Sterling Heights, MI for Penske Truck Leasing.\n\nReported by Transport Topics. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-18T13:57:16.942749+00:00",
+   "published": "2026-12-18T07:53:10+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Material Control Analyst in Sterling Heights, MI for Penske Truck Leasing | HaulTimes",
+    "og:description": "Reported by Transport Topics. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/material-control-analyst-in-sterling-heights-mi-for-penske-truck-leasi-f8652df391/"
+   },
+   "reason": "importance 55 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "ee190637f7": {
+   "story_id": "ee190637f7",
+   "title": "Agency Information Collection Activities; Renewal of an Approved Information Collection: Non-Insulin-Treated Diabetes Mellitus Assessment Form, MCSA-5872",
+   "url_key": "https://federalregister.gov/documents/2026/12/18/2026-25799/agency-information-collection-activities-renewal-of-an-approved-information-collection",
+   "category": "other",
+   "source": "Federal Register (FMCSA)",
+   "dest": "https://haultimes.com/story/agency-information-collection-activities-renewal-of-an-approved-inform-ee190637f7/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=ee190637f7",
+   "caption": "Agency Information Collection Activities; Renewal of an Approved Information Collection: Non-Insulin-Treated Diabetes Mellitus Assessment Form, MCSA-5872.\n\nReported by Federal Register (FMCSA). The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-18T13:57:16.942749+00:00",
+   "published": "2026-12-18T05:00:00+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Agency Information Collection Activities; Renewal of an Approved Information Collection: Non-Insulin-Treated Diabetes Mellitus Assessment Form, MCSA-5872 | HaulTimes",
+    "og:description": "Reported by Federal Register (FMCSA). Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/agency-information-collection-activities-renewal-of-an-approved-inform-ee190637f7/"
+   },
+   "reason": "importance 55 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
  "account": {
   "name": "HaulTimes",
-  "checked_at": "2026-12-17T13:37:51.941142+00:00",
+  "checked_at": "2026-12-18T13:57:16.942749+00:00",
   "checked_fp": "45e47322b1f3"
  },
  "log": [
-  {
-   "at": "2026-11-10T17:31:18.584191+00:00",
-   "msg": "posted b743753e5c"
-  },
   {
    "at": "2026-11-10T17:51:42.287672+00:00",
    "msg": "posted fbd702a75b"
@@ -13514,6 +13602,10 @@
   {
    "at": "2026-12-18T07:14:15.014872+00:00",
    "msg": "posted 4534c4de17"
+  },
+  {
+   "at": "2026-12-18T13:57:16.942749+00:00",
+   "msg": "credentials OK: connected to HaulTimes"
   }
  ],
  "decided": {
@@ -15132,102 +15224,31 @@
   "a87256ba15": "skipped|minor item (incident) or low-quality source",
   "cadb6358ac": "skipped|minor item (feature) or low-quality source",
   "00db5e9c27": "posted|importance 77 (threshold 55), Regulations, local/other outlet; waited 191 min in queue",
-  "86f9714e79": "queued|importance 61 (threshold 55), Industry, trade publication",
-  "d412ad94e9": "queued|importance 60 (threshold 55), Cross-Border, trade publication",
+  "86f9714e79": "expired|stale before a slot opened (published 18h ago)",
+  "d412ad94e9": "expired|stale before a slot opened (published 18h ago)",
   "35e1ec2026": "expired|stale before a slot opened (published 13h ago)",
   "4b1ef0bdb4": "skipped|minor item (announcement) or low-quality source",
   "f9b055fa20": "skipped|importance 45 is below this platform's threshold (55)",
   "6e41168d50": "skipped|importance 45 is below this platform's threshold (55)",
   "4534c4de17": "posted|importance 65 (threshold 55), Drivers & Jobs, local/other outlet; waited 332 min in queue",
   "cb04b88aea": "expired|stale before a slot opened (published 13h ago)",
-  "7e7a0cb0fc": "queued|importance 61 (threshold 55), Industry, trade publication",
+  "7e7a0cb0fc": "merged|superseded by a stronger report",
   "d6c878a8ab": "expired|stale before a slot opened (published 17h ago)",
   "fca96cf008": "expired|stale before a slot opened (published 14h ago)",
   "5b2c74f0cc": "skipped|importance 50 is below this platform's threshold (55)",
   "72fa4f9626": "skipped|importance 50 is below this platform's threshold (55)",
   "c617ea2f7b": "skipped|importance 45 is below this platform's threshold (55)",
-  "d8c53d796c": "queued|importance 62 (threshold 55), Regulations, local/other outlet",
-  "6cb388a658": "queued|importance 57 (threshold 55), Regulations, local/other outlet",
-  "c3f0cc2412": "skipped|importance 50 is below this platform's threshold (55)"
+  "d8c53d796c": "expired|stale before a slot opened (published 13h ago)",
+  "6cb388a658": "expired|stale before a slot opened (published 12h ago)",
+  "c3f0cc2412": "skipped|importance 50 is below this platform's threshold (55)",
+  "7d8757bbed": "queued|importance 67 (threshold 55), Industry, trade publication",
+  "fce091ce51": "queued|importance 57 (threshold 55), Industry, local/other outlet",
+  "f8652df391": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "ee190637f7": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "46589d3801": "skipped|importance 50 is below this platform's threshold (55)",
+  "9108c5fc6e": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
-  {
-   "at": "2026-11-20T12:41:38.041831+00:00",
-   "story_id": "8573ce19e0",
-   "title": "Einride books $167M in contracted revenue, targets $250M",
-   "action": "skipped",
-   "reason": "importance 55 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-20T13:11:37.421532+00:00",
-   "story_id": "692ee1f651",
-   "title": "Descartes, Highway and Carrier411: The Technology Behind Freight Fraud Prevention",
-   "action": "skipped",
-   "reason": "importance 57 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-20T13:11:37.421532+00:00",
-   "story_id": "a02921b898",
-   "title": "Werner and Bennett turn AI dashcams toward crash prevention",
-   "action": "skipped",
-   "reason": "minor item (incident) or low-quality source"
-  },
-  {
-   "at": "2026-11-20T13:31:32.515506+00:00",
-   "story_id": "50409fd411",
-   "title": "Texas Truck Wrecks in October 2026: 18-Wheeler and Commercial Vehicle Crash Statistics in Dallas, DFW and Statewide",
-   "action": "skipped",
-   "reason": "minor item (incident) or low-quality source"
-  },
-  {
-   "at": "2026-11-20T13:41:27.016385+00:00",
-   "story_id": "826b647147",
-   "title": "Unsafe truck drivers could be public outed under new Alberta law",
-   "action": "skipped",
-   "reason": "importance 50 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-20T14:01:27.499862+00:00",
-   "story_id": "99333524cb",
-   "title": "Truckers say no to off-duty drug-test notifications",
-   "action": "skipped",
-   "reason": "importance 55 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-20T14:11:38.379651+00:00",
-   "story_id": "0df12fe063",
-   "title": "14 charged in $22.5 million cargo theft ring that stopped moving freight trains",
-   "action": "queued",
-   "reason": "importance 73 (threshold 65), Industry, trade publication"
-  },
-  {
-   "at": "2026-11-20T14:21:28.150649+00:00",
-   "story_id": "b2ba83e34f",
-   "title": "Gordie Howe bridge captures 25% of commercial traffic in Windsor-Detroit corridor",
-   "action": "queued",
-   "reason": "importance 73 (threshold 65), Cross-Border, trade publication"
-  },
-  {
-   "at": "2026-11-20T14:21:28.150649+00:00",
-   "story_id": "7a504a6a90",
-   "title": "Highway’s Q3 2026 Freight Fraud Index Highlights Compromised Communications as a Leading Theft Risk",
-   "action": "skipped",
-   "reason": "minor item (press_release) or low-quality source"
-  },
-  {
-   "at": "2026-11-20T14:31:27.760087+00:00",
-   "story_id": "9a93399240",
-   "title": "US rail traffic rises 7.3% as intermodal gains 10.7% in latest week",
-   "action": "queued",
-   "reason": "importance 66 (threshold 65), Industry, trade publication"
-  },
-  {
-   "at": "2026-11-20T14:41:29.541119+00:00",
-   "story_id": "65e40ffb44",
-   "title": "Canadian carriers see signs of recovery, but tariffs and freight imbalances cloud 2027 outlook",
-   "action": "queued",
-   "reason": "importance 78 (threshold 65), Cross-Border, trade publication"
-  },
   {
    "at": "2026-11-20T14:41:29.541119+00:00",
    "story_id": "aaf6ac14ad",
@@ -25650,16 +25671,93 @@
    "title": "“We just want a fair contract,” Vestis truck drivers strike over pay",
    "action": "posted",
    "reason": "importance 65 (threshold 55), Drivers & Jobs, local/other outlet; waited 332 min in queue"
+  },
+  {
+   "at": "2026-12-18T13:57:16.942749+00:00",
+   "story_id": "86f9714e79",
+   "title": "Banner trucking income for 2026? Keep an extra 15.3% come taxtime",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 18h ago)"
+  },
+  {
+   "at": "2026-12-18T13:57:16.942749+00:00",
+   "story_id": "d412ad94e9",
+   "title": "No deal at G20: US-Mexico freight braces for more trade uncertainty",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 18h ago)"
+  },
+  {
+   "at": "2026-12-18T13:57:16.942749+00:00",
+   "story_id": "7e7a0cb0fc",
+   "title": "Truck Watch data flags potential labor exploitation, safety risks among Ontario fleets",
+   "action": "merged",
+   "reason": "superseded by a stronger report: Watch OTA’s Newest Video Reel on Northern Ontario Truck Safety (Ontario Trucking Association)"
+  },
+  {
+   "at": "2026-12-18T13:57:16.942749+00:00",
+   "story_id": "d8c53d796c",
+   "title": "New FMCSA Broker Rules: What US Logistics Companies Should Know",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 13h ago)"
+  },
+  {
+   "at": "2026-12-18T13:57:16.942749+00:00",
+   "story_id": "6cb388a658",
+   "title": "Texas Judge Denies C.H. Robinson Bid To Toss $600M Verdict",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-18T13:57:16.942749+00:00",
+   "story_id": "7d8757bbed",
+   "title": "Kuehne+Nagel to buy Nordic motor carrier Freja",
+   "action": "queued",
+   "reason": "importance 67 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-18T13:57:16.942749+00:00",
+   "story_id": "fce091ce51",
+   "title": "Holiday cargo theft risks rise as supply chains slow",
+   "action": "queued",
+   "reason": "importance 57 (threshold 55), Industry, local/other outlet"
+  },
+  {
+   "at": "2026-12-18T13:57:16.942749+00:00",
+   "story_id": "f8652df391",
+   "title": "Material Control Analyst in Sterling Heights, MI for Penske Truck Leasing",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-18T13:57:16.942749+00:00",
+   "story_id": "ee190637f7",
+   "title": "Agency Information Collection Activities; Renewal of an Approved Information Collection: Non-Insulin-Treated Diabetes Mellitus Assessment Fo",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-18T13:57:16.942749+00:00",
+   "story_id": "46589d3801",
+   "title": "How to unmask the chameleons of trucking",
+   "action": "skipped",
+   "reason": "importance 50 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-18T13:57:16.942749+00:00",
+   "story_id": "9108c5fc6e",
+   "title": "What to expect in 2027: How Shippers Can Prepare for Ground Freight",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
   }
  ],
  "visibility": {
-  "post": "1476615495528085_122121078687544428",
+  "post": "1476615495528085_122121128733544428",
   "is_published": true,
   "is_hidden": false,
   "privacy": "EVERYONE",
-  "permalink": "https://www.facebook.com/122100287007544428/posts/122121078687544428",
-  "created": "2026-12-18T01:42:12+0000",
-  "at": "2026-12-18T07:14:15.014872+00:00"
+  "permalink": "https://www.facebook.com/122100287007544428/posts/122121128733544428",
+  "created": "2026-12-18T07:14:16+0000",
+  "at": "2026-12-18T13:57:16.942749+00:00"
  },
  "promo_i": 4
 }

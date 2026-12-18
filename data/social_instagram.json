@@ -1,12 +1,21 @@
 {
  "pending": [
   {
+   "key": "reel-2026-12-18",
+   "kind": "reel",
+   "media": "ig/reel-2026-12-18.mp4",
+   "caption": "Daily Freight Briefing, Dec 18: the key developments for carriers, brokers and shippers.\n\n1. Kuehne+Nagel to buy Nordic motor carrier Freja (FreightWaves)\n2. Congress Passes Foreign Connected Vehicle Ban Backed by Truckers (Dosya Haber)\n3. 3 trucking business file year-end bankruptcies in California, Illinois and Pennsylvania (Trucking Dive)\n\nFull stories and the original reporting: haultimes.com (link in bio)\n\n#Trucking #TruckingNews #FreightNews #HaulTimes",
+   "queued_at": "2026-12-18T13:57:24.755272+00:00"
+  },
+  {
    "key": "s-4534c4de17",
    "kind": "photo",
    "media": "ig/s-4534c4de17.jpg",
    "caption": "“We just want a fair contract,” Vestis truck drivers strike over pay.\n\nMore than 180 Vestis truck drivers went on strike Thursday over contract negotiations, according to KY3. A dozen of them have been out at the company's warehouse in Springfield since early Thursday morning, and the drivers are part of Teamsters Union 245.\n\nReported by KY3. Full story on haultimes.com (link in bio).\n\n#Trucking #TruckDrivers #Logistics #HaulTimes",
    "story_id": "4534c4de17",
-   "queued_at": "2026-12-18T07:14:23.186481+00:00"
+   "queued_at": "2026-12-18T07:14:23.186481+00:00",
+   "container": "18126269486286964",
+   "container_at": "2026-12-18T13:57:19.037948+00:00"
   }
  ],
  "done": {
@@ -302,10 +311,6 @@
  "host": "https://graph.facebook.com/v25.0",
  "account": "haultimesnews",
  "log": [
-  {
-   "at": "2026-12-07T02:11:32.673396+00:00",
-   "msg": "posted s-71f0ec4cd4"
-  },
   {
    "at": "2026-12-07T07:51:23.870895+00:00",
    "msg": "queued s-eeed58e1d5 (posts once the picture is live)"
@@ -621,6 +626,10 @@
   {
    "at": "2026-12-18T07:14:23.186481+00:00",
    "msg": "queued s-4534c4de17 (posts once the picture is live)"
+  },
+  {
+   "at": "2026-12-18T13:57:24.755272+00:00",
+   "msg": "queued today's Reel"
   }
  ],
  "last_posted_at": "2026-12-18T01:42:18.964622+00:00"
