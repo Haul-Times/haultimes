@@ -1774,8 +1774,8 @@
    "Southern Average/Moyenne du sud de l'Ontario": 206.3,
    "Northern Average/Moyenne du nord de l'Ontario": 217.2
   },
-  "retrieved_at": "2026-12-17T13:37:41.996697+00:00",
-  "last_attempt_at": "2026-12-17T13:37:41.996697+00:00",
+  "retrieved_at": "2026-12-18T01:42:01.891278+00:00",
+  "last_attempt_at": "2026-12-18T01:42:01.891278+00:00",
   "last_error": null,
   "source_url": "https://data.ontario.ca/dataset/fuels-price-survey-information"
  },
@@ -1914,8 +1914,8 @@
   "period": "2026-11",
   "value": 220.932,
   "prev": 220.672,
-  "retrieved_at": "2026-12-17T13:37:41.996697+00:00",
-  "last_attempt_at": "2026-12-17T13:37:41.996697+00:00",
+  "retrieved_at": "2026-12-18T01:42:01.891278+00:00",
+  "last_attempt_at": "2026-12-18T01:42:01.891278+00:00",
   "last_error": null,
   "source_url": "https://fred.stlouisfed.org/series/PCU484121484121"
  },
@@ -1977,8 +1977,8 @@
   "period": "2026-11",
   "value": 181.311,
   "prev": 182.035,
-  "retrieved_at": "2026-12-17T13:37:41.996697+00:00",
-  "last_attempt_at": "2026-12-17T13:37:41.996697+00:00",
+  "retrieved_at": "2026-12-18T01:42:01.891278+00:00",
+  "last_attempt_at": "2026-12-18T01:42:01.891278+00:00",
   "last_error": null,
   "source_url": "https://fred.stlouisfed.org/series/PCU484230484230"
  },
@@ -2040,8 +2040,8 @@
   "period": "2026-09",
   "value": 138.8,
   "prev": 135.7,
-  "retrieved_at": "2026-12-17T13:37:41.996697+00:00",
-  "last_attempt_at": "2026-12-17T13:37:41.996697+00:00",
+  "retrieved_at": "2026-12-18T01:42:01.891278+00:00",
+  "last_attempt_at": "2026-12-18T01:42:01.891278+00:00",
   "last_error": null,
   "source_url": "https://doi.org/10.25318/1810028101-eng",
   "label": "Truck transportation [484]"
@@ -2104,8 +2104,8 @@
   "period": "2026-10",
   "value": 447781.0,
   "prev": 449121.0,
-  "retrieved_at": "2026-12-17T13:37:41.996697+00:00",
-  "last_attempt_at": "2026-12-17T13:37:41.996697+00:00",
+  "retrieved_at": "2026-12-18T01:42:01.891278+00:00",
+  "last_attempt_at": "2026-12-18T01:42:01.891278+00:00",
   "last_error": null,
   "source_url": "https://www.bts.gov/browse-statistical-products-and-data/border-crossing-data/border-crossingentry-data"
  },
@@ -2270,8 +2270,8 @@
     }
    }
   },
-  "retrieved_at": "2026-12-17T13:37:41.996697+00:00",
-  "last_attempt_at": "2026-12-17T13:37:41.996697+00:00",
+  "retrieved_at": "2026-12-18T01:42:01.891278+00:00",
+  "last_attempt_at": "2026-12-18T01:42:01.891278+00:00",
   "last_error": null,
   "source_url": "https://doi.org/10.25318/1810000101-eng"
  }

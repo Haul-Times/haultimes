@@ -11993,7 +11993,7 @@
    "source": "Truck News",
    "dest": "https://haultimes.com/story/record-class-8-truck-orders-test-supply-chain-capacity-act-research-194982f880/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=194982f880",
    "caption": "Record Class 8 truck orders test supply chain capacity: ACT Research.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #FreightMarket #SupplyChain #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-17T13:37:51.941142+00:00",
    "published": "2026-12-17T13:13:29+00:00",
    "score": 67,
@@ -12021,7 +12021,7 @@
    "source": "FreightWaves",
    "dest": "https://haultimes.com/story/forto-berlin-digital-freight-forwarder-once-valued-at-2-1-billion-file-8bd766b9ab/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=8bd766b9ab",
    "caption": "Forto, Berlin digital freight forwarder once valued at $2.1 billion, files for insolvency.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-17T13:37:51.941142+00:00",
    "published": "2026-12-17T12:00:00+00:00",
    "score": 61,
@@ -12049,7 +12049,7 @@
    "source": "FreightWaves",
    "dest": "https://haultimes.com/story/motive-s-ai-turns-waste-truck-safety-cameras-into-accurate-billing-too-192466cc42/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=192466cc42",
    "caption": "Motive’s AI turns waste truck safety cameras into accurate billing tools.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #TruckSafety #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-17T13:37:51.941142+00:00",
    "published": "2026-12-17T12:30:00+00:00",
    "score": 55,
@@ -12077,7 +12077,7 @@
    "source": "FreightWaves",
    "dest": "https://haultimes.com/story/schiff-blocks-the-dalilah-law-a-bill-to-pull-commercial-licenses-from-e86e851048/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=e86e851048",
    "caption": "Schiff Blocks The Dalilah Law, A Bill To Pull Commercial Licenses From Drivers In The Country Illegally.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-17T13:37:51.941142+00:00",
    "published": "2026-12-17T12:15:00+00:00",
    "score": 55,
@@ -12105,7 +12105,7 @@
    "source": "Truck News",
    "dest": "https://haultimes.com/story/ontario-fleets-urged-to-inform-drivers-of-accident-benefits-coverage-c-c71d577b92/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=c71d577b92",
    "caption": "Ontario fleets urged to inform drivers of accident benefits coverage changes.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckDrivers #Ontario #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-17T13:37:51.941142+00:00",
    "published": "2026-12-17T11:43:28+00:00",
    "score": 55,
@@ -12153,7 +12153,15 @@
    "edited": false,
    "wait_summary": false,
    "last_attempt_at": "2026-12-17T22:30:54.975058+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122121041067544428"
+   "post_url": "https://www.facebook.com/1476615495528085_122121041067544428",
+   "fb_check": {
+    "is_published": true,
+    "is_hidden": false,
+    "privacy": "EVERYONE",
+    "permalink": "https://www.facebook.com/122100287007544428/posts/122121041067544428",
+    "created": "2026-12-17T22:30:56+0000",
+    "at": "2026-12-18T01:42:11.510733+00:00"
+   }
   },
   "1aaee923b4": {
    "story_id": "1aaee923b4",
@@ -12265,7 +12273,7 @@
    "reason": "importance 55 (threshold 55), Industry, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": true
   },
   "51b764a73a": {
    "story_id": "51b764a73a",
@@ -12293,7 +12301,7 @@
    "reason": "importance 55 (threshold 55), Industry, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": true
   },
   "296bb21647": {
    "story_id": "296bb21647",
@@ -12349,7 +12357,7 @@
    "reason": "importance 55 (threshold 55), Industry, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": true
   },
   "b7fad0b886": {
    "story_id": "b7fad0b886",
@@ -12387,14 +12395,14 @@
    "source": "Dosya Haber",
    "dest": "https://haultimes.com/story/congress-passes-foreign-connected-vehicle-ban-backed-by-truckers-00db5e9c27/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=00db5e9c27",
    "caption": "Congress Passes Foreign Connected Vehicle Ban Backed by Truckers.\n\nReported by Dosya Haber. The link has the details and the original article.\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-17T22:30:54.975058+00:00",
    "published": "2026-12-17T18:58:49+00:00",
    "score": 77,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122121078687544428",
+   "posted_at": "2026-12-18T01:42:11.510733+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "Congress Passes Foreign Connected Vehicle Ban Backed by Truckers | HaulTimes",
@@ -12405,7 +12413,9 @@
    "reason": "importance 77 (threshold 55), Regulations, local/other outlet",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-18T01:42:11.510733+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122121078687544428"
   },
   "86f9714e79": {
    "story_id": "86f9714e79",
@@ -12490,6 +12500,146 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "4534c4de17": {
+   "story_id": "4534c4de17",
+   "title": "“We just want a fair contract,” Vestis truck drivers strike over pay",
+   "url_key": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQODdsdFl6UGljMmtpNFA4eWZDUjBuaDFtcFp2TFpNMG56WG1EUlpwLVVNR29vRTY1MXQwMlk0Ul83d013S0hnTTNnb3dzYjJxY0hxOWJweW12RnNhZ2NSRndqMEJ5Um1qVmVJMTJlUzFvczNmOHFuV1dsN0dYLW12TmxHMDFYb0FVUml2bHNCMjd1d3lUTERLQ0RGTdIBrwFBVV95cUxOcUpLSDVZVGVKS0JMczUwa2hsaHBmLTBNOGczYzRMakJHaGNHOWlFOFMweE9BbTdMVmc5T0xkRTVMODJVcmdJdzlnWUlILV90SExKeW14cEphUzFwMU9SNVJ4QkhHQkFJa20tLWlkV1RtTTY2YUZtWk5YWTctOS0zVWp6b1pzcksxVG9NNjRCV2R0OXgxV21JY0ZzRkJHbjJQVzRYMlhWUHAtdzh4ZkFZ",
+   "category": "drivers",
+   "source": "KY3",
+   "dest": "https://haultimes.com/story/we-just-want-a-fair-contract-vestis-truck-drivers-strike-over-pay-4534c4de17/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=4534c4de17",
+   "caption": "“We just want a fair contract,” Vestis truck drivers strike over pay.\n\nMore than 180 Vestis truck drivers went on strike Thursday over contract negotiations, according to KY3. A dozen of them have been out at the company's warehouse in Springfield since early Thursday morning, and the drivers are part of Teamsters Union 245.\n\nReported by KY3. The link has the details and the original article.\n\n#Trucking #TruckDrivers #Logistics #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-18T01:42:11.510733+00:00",
+   "published": "2026-12-17T23:49:00+00:00",
+   "score": 65,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "“We just want a fair contract,” Vestis truck drivers strike over pay | HaulTimes",
+    "og:description": "Reported by KY3. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/08a2427a16.png",
+    "og:url": "https://haultimes.com/story/we-just-want-a-fair-contract-vestis-truck-drivers-strike-over-pay-4534c4de17/"
+   },
+   "reason": "importance 65 (threshold 55), Drivers & Jobs, local/other outlet",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "cb04b88aea": {
+   "story_id": "cb04b88aea",
+   "title": "Truckers to FMCSA: There’s no broker transparency with waivers",
+   "url_key": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNHZZd0YzZWd6Z202WDd5dXdCZmRDNnpUd21mY1I2U19RYXpUVVhScXdWMXVzYVdWS2QxaEpJMFlhZ0ZiQTVZMHpDRWZwcVJrYUlrdThRSDI2NG9FRzVaaXU3MG44bmhWWTh4b0N4YXhZRWZSQ1AwNVRmeUVSbTlqWHplUGFXQ2NvWE82RA",
+   "category": "regs",
+   "source": "Land Line Media",
+   "dest": "https://haultimes.com/story/truckers-to-fmcsa-there-s-no-broker-transparency-with-waivers-cb04b88aea/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=cb04b88aea",
+   "caption": "Truckers to FMCSA: There’s no broker transparency with waivers.\n\nReported by Land Line Media. The link has the details and the original article.\n\n#Trucking #FMCSA #FreightBrokers #TruckDrivers #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-18T01:42:11.510733+00:00",
+   "published": "2026-12-17T18:17:36+00:00",
+   "score": 67,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Truckers to FMCSA: There’s no broker transparency with waivers | HaulTimes",
+    "og:description": "Reported by Land Line Media. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/5eb83eb94a.png",
+    "og:url": "https://haultimes.com/story/truckers-to-fmcsa-there-s-no-broker-transparency-with-waivers-cb04b88aea/"
+   },
+   "reason": "importance 67 (threshold 55), Regulations, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "7e7a0cb0fc": {
+   "story_id": "7e7a0cb0fc",
+   "title": "Truck Watch data flags potential labor exploitation, safety risks among Ontario fleets",
+   "url_key": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeXA2b0Q4ZGNFSnNPNG1hUWhORVNmc3p6SDdDSmY3Vk1GWTBCdTlJNkVTRDIzN2ZQVVJON21KSmdRaWc1MmZjMEJ0dTlfYmliY2xxbEgtdzM4R1BySUdLVTZ2WWU3YWg0NkxTYmJCbG1LVUVyY0FpWl9BX1l4MmZBVDEzODAwVVpDdmJILXFFbkM1NHRvUm8talBxOHdQWmo3ZVBnOXdMQkRJZzN6VFoySEExUXJsNXBfZDVTQjNKbUgwOGk3OWNEbFVfTm1RVmEyZEpV",
+   "category": "other",
+   "source": "Truck News",
+   "dest": "https://haultimes.com/story/truck-watch-data-flags-potential-labor-exploitation-safety-risks-among-7e7a0cb0fc/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=7e7a0cb0fc",
+   "caption": "Truck Watch data flags potential labor exploitation, safety risks among Ontario fleets.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckSafety #Ontario #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-18T01:42:11.510733+00:00",
+   "published": "2026-12-18T01:11:56+00:00",
+   "score": 61,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Truck Watch data flags potential labor exploitation, safety risks among Ontario fleets | HaulTimes",
+    "og:description": "Reported by Truck News. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/91c1e0f6c2.png",
+    "og:url": "https://haultimes.com/story/truck-watch-data-flags-potential-labor-exploitation-safety-risks-among-7e7a0cb0fc/"
+   },
+   "reason": "importance 61 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "d6c878a8ab": {
+   "story_id": "d6c878a8ab",
+   "title": "Industry players forecast trucking’s 2027 challenges, opportunities",
+   "url_key": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeFN1Mkk1bkNlTWpzS0c3aE1nY1RyN1QyaVBzSk1sVG9zaGxRcW9RMUNvdWFyRlZRNXp5djBNNnlVT25XcXV0bnhPeTNaX1BDZm50aDFXOGNmMFBPWGpsWUluTEtiTlVSMTg2alZoR0FJY1c3ME5YaTY0dkl2Vi00QmJWRUZ5bnIzOXI3MFA4U01OaENJQUhqblZJVTdjSENVdUk3eWh1Zk9wZw",
+   "category": "other",
+   "source": "FleetOwner",
+   "dest": "https://haultimes.com/story/industry-players-forecast-trucking-s-2027-challenges-opportunities-d6c878a8ab/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=d6c878a8ab",
+   "caption": "Industry players forecast trucking’s 2027 challenges, opportunities.\n\nReported by FleetOwner. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-18T01:42:11.510733+00:00",
+   "published": "2026-12-17T14:01:48+00:00",
+   "score": 61,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Industry players forecast trucking’s 2027 challenges, opportunities | HaulTimes",
+    "og:description": "Reported by FleetOwner. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/7aef35bbfe.png",
+    "og:url": "https://haultimes.com/story/industry-players-forecast-trucking-s-2027-challenges-opportunities-d6c878a8ab/"
+   },
+   "reason": "importance 61 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "fca96cf008": {
+   "story_id": "fca96cf008",
+   "title": "A joint mistake: trucking company gets surprising delivery",
+   "url_key": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTlpTSE5VS2tBR0ZtTmlBajVnMVRHVENybFVsbUw2Y21UV2VBeVNZWTVlQm5rYUpmMzk4ZmRnZXNWVndzUHEzQUduajA1dm1FY2pVUFdqeHlPcDFQSTAtSG1ZREF5RUhjZDg2VVprSG5fX2xHMHFHYXlMQmhIWExBcDM2MDhiNTIw",
+   "category": "other",
+   "source": "Land Line Media",
+   "dest": "https://haultimes.com/story/a-joint-mistake-trucking-company-gets-surprising-delivery-fca96cf008/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=fca96cf008",
+   "caption": "A joint mistake: trucking company gets surprising delivery.\n\nReported by Land Line Media. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-18T01:42:11.510733+00:00",
+   "published": "2026-12-17T17:00:06+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "A joint mistake: trucking company gets surprising delivery | HaulTimes",
+    "og:description": "Reported by Land Line Media. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/a-joint-mistake-trucking-company-gets-surprising-delivery-fca96cf008/"
+   },
+   "reason": "importance 55 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -12499,10 +12649,6 @@
   "checked_fp": "45e47322b1f3"
  },
  "log": [
-  {
-   "at": "2026-11-10T15:21:27.051586+00:00",
-   "msg": "posted promo-20261110"
-  },
   {
    "at": "2026-11-10T16:01:25.086893+00:00",
    "msg": "posted 8fe1a28a86"
@@ -13298,6 +13444,10 @@
   {
    "at": "2026-12-17T22:30:54.975058+00:00",
    "msg": "posted dbb3032dcd"
+  },
+  {
+   "at": "2026-12-18T01:42:11.510733+00:00",
+   "msg": "posted 00db5e9c27"
   }
  ],
  "decided": {
@@ -14886,11 +15036,11 @@
   "f7f9903b88": "skipped|minor item (news) or low-quality source",
   "9d57d240aa": "skipped|minor item (incident) or low-quality source",
   "52e4b0c5e2": "posted|importance 73 (threshold 55), Regulations, trade publication; waited 301 min in queue",
-  "194982f880": "queued|importance 67 (threshold 55), Equipment, trade publication",
-  "8bd766b9ab": "queued|importance 61 (threshold 55), Industry, trade publication",
-  "192466cc42": "queued|importance 55 (threshold 55), Industry, trade publication",
-  "e86e851048": "queued|importance 55 (threshold 55), Regulations, trade publication",
-  "c71d577b92": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "194982f880": "expired|stale before a slot opened (published 12h ago)",
+  "8bd766b9ab": "expired|stale before a slot opened (published 14h ago)",
+  "192466cc42": "expired|stale before a slot opened (published 13h ago)",
+  "e86e851048": "expired|stale before a slot opened (published 13h ago)",
+  "c71d577b92": "expired|stale before a slot opened (published 14h ago)",
   "7efd34a441": "skipped|importance 51 is below this platform's threshold (55)",
   "0e3f881c9c": "skipped|importance 51 is below this platform's threshold (55)",
   "61988cd3f3": "skipped|minor item (news) or low-quality source",
@@ -14915,113 +15065,23 @@
   "dc3fda8b7b": "skipped|importance 45 is below this platform's threshold (55)",
   "a87256ba15": "skipped|minor item (incident) or low-quality source",
   "cadb6358ac": "skipped|minor item (feature) or low-quality source",
-  "00db5e9c27": "queued|importance 77 (threshold 55), Regulations, local/other outlet",
+  "00db5e9c27": "posted|importance 77 (threshold 55), Regulations, local/other outlet; waited 191 min in queue",
   "86f9714e79": "queued|importance 61 (threshold 55), Industry, trade publication",
   "d412ad94e9": "queued|importance 60 (threshold 55), Cross-Border, trade publication",
   "35e1ec2026": "queued|importance 61 (threshold 55), Industry, trade publication",
   "4b1ef0bdb4": "skipped|minor item (announcement) or low-quality source",
   "f9b055fa20": "skipped|importance 45 is below this platform's threshold (55)",
-  "6e41168d50": "skipped|importance 45 is below this platform's threshold (55)"
+  "6e41168d50": "skipped|importance 45 is below this platform's threshold (55)",
+  "4534c4de17": "queued|importance 65 (threshold 55), Drivers & Jobs, local/other outlet",
+  "cb04b88aea": "queued|importance 67 (threshold 55), Regulations, trade publication",
+  "7e7a0cb0fc": "queued|importance 61 (threshold 55), Industry, trade publication",
+  "d6c878a8ab": "queued|importance 61 (threshold 55), Industry, trade publication",
+  "fca96cf008": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "5b2c74f0cc": "skipped|importance 50 is below this platform's threshold (55)",
+  "72fa4f9626": "skipped|importance 50 is below this platform's threshold (55)",
+  "c617ea2f7b": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
-  {
-   "at": "2026-11-19T20:51:23.829720+00:00",
-   "story_id": "489a260e1f",
-   "title": "Illegal Alien Sentenced to 2.5 Years Behind Bars for $7.2M Trucking Cargo Theft Ring in California",
-   "action": "skipped",
-   "reason": "minor item (crime) or low-quality source"
-  },
-  {
-   "at": "2026-11-19T21:01:20.950935+00:00",
-   "story_id": "9415c6a294",
-   "title": "OPP charge commercial vehicle driver and company after taking unsafe vehicle off the road",
-   "action": "skipped",
-   "reason": "importance 45 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-19T21:21:35.277190+00:00",
-   "story_id": "8970c8c34f",
-   "title": "Oregon police stop 84 truckers for bypassing scale as part of three weigh station enforcement operations",
-   "action": "skipped",
-   "reason": "importance 62 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-19T21:21:35.277190+00:00",
-   "story_id": "d3abc7ab33",
-   "title": "1986 Pete 359's bounceback: 'Nothing beats an old truck'",
-   "action": "skipped",
-   "reason": "importance 55 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-19T22:01:23.049311+00:00",
-   "story_id": "a7c9f278d7",
-   "title": "The Driver Communication Problem Brokers Can’t Afford to Ignore",
-   "action": "skipped",
-   "reason": "importance 55 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-19T22:01:23.049311+00:00",
-   "story_id": "8b2733a4d4",
-   "title": "Aetherion Gets $2M to Test Gas Volvo Trucks",
-   "action": "skipped",
-   "reason": "importance 45 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-19T22:11:26.308304+00:00",
-   "story_id": "5254d6f2cd",
-   "title": "FMCSA Motus Backlog Swells: 25,000+ Pending Applications Stalled Without Insurance",
-   "action": "expired",
-   "reason": "stale before a slot opened (published 12h ago)"
-  },
-  {
-   "at": "2026-11-19T22:21:24.745159+00:00",
-   "story_id": "6343e27282",
-   "title": "Saskatchewan Highway Patrol sees increase in human trafficking involving truck drivers",
-   "action": "skipped",
-   "reason": "importance 50 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-19T22:31:33.750681+00:00",
-   "story_id": "3013e70790",
-   "title": "Paraná Civil Police arrests 13 suspects for belonging to a gang involved in cargo theft and tampering; operation also includes actions in Pa",
-   "action": "skipped",
-   "reason": "importance 57 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-19T22:41:32.077852+00:00",
-   "story_id": "4099d64729",
-   "title": "Ottawa paramedic dispatcher helps deliver baby over the phone",
-   "action": "skipped",
-   "reason": "importance 50 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-19T22:51:33.086809+00:00",
-   "story_id": "1e6f3e0b31",
-   "title": "DOL sticks with independent contractor proposal, trucking applauds",
-   "action": "skipped",
-   "reason": "importance 61 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-19T23:21:16.072825+00:00",
-   "story_id": "59b262d7bf",
-   "title": "'Fraudulent' Forza ELD back on FMCSA registry of approved devices",
-   "action": "queued",
-   "reason": "importance 67 (threshold 65), Regulations, trade publication"
-  },
-  {
-   "at": "2026-11-19T23:41:28.396751+00:00",
-   "story_id": "d87b0be554",
-   "title": "J.B. Hunt To Face Ariz. Negligent Hiring Fatal Crash Suit",
-   "action": "skipped",
-   "reason": "minor item (incident) or low-quality source"
-  },
-  {
-   "at": "2026-11-20T00:41:49.886189+00:00",
-   "story_id": "37adab6927",
-   "title": "Laredo Border Hours, Reefer Risks, Flexport AI: Week in Logistics",
-   "action": "skipped",
-   "reason": "importance 57 is below this platform's threshold (65)"
-  },
   {
    "at": "2026-11-20T00:41:49.886189+00:00",
    "story_id": "5af516eddd",
@@ -25423,16 +25483,114 @@
    "title": "3 trucking business file year-end bankruptcies in California, Illinois and Pennsylvania",
    "action": "posted",
    "reason": "importance 75 (threshold 55), Industry, trade publication; waited 231 min in queue"
+  },
+  {
+   "at": "2026-12-18T01:42:11.510733+00:00",
+   "story_id": "194982f880",
+   "title": "Record Class 8 truck orders test supply chain capacity: ACT Research",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-18T01:42:11.510733+00:00",
+   "story_id": "8bd766b9ab",
+   "title": "Forto, Berlin digital freight forwarder once valued at $2.1 billion, files for insolvency",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 14h ago)"
+  },
+  {
+   "at": "2026-12-18T01:42:11.510733+00:00",
+   "story_id": "192466cc42",
+   "title": "Motive’s AI turns waste truck safety cameras into accurate billing tools",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 13h ago)"
+  },
+  {
+   "at": "2026-12-18T01:42:11.510733+00:00",
+   "story_id": "e86e851048",
+   "title": "Schiff Blocks The Dalilah Law, A Bill To Pull Commercial Licenses From Drivers In The Country Illegally",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 13h ago)"
+  },
+  {
+   "at": "2026-12-18T01:42:11.510733+00:00",
+   "story_id": "c71d577b92",
+   "title": "Ontario fleets urged to inform drivers of accident benefits coverage changes",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 14h ago)"
+  },
+  {
+   "at": "2026-12-18T01:42:11.510733+00:00",
+   "story_id": "4534c4de17",
+   "title": "“We just want a fair contract,” Vestis truck drivers strike over pay",
+   "action": "queued",
+   "reason": "importance 65 (threshold 55), Drivers & Jobs, local/other outlet"
+  },
+  {
+   "at": "2026-12-18T01:42:11.510733+00:00",
+   "story_id": "cb04b88aea",
+   "title": "Truckers to FMCSA: There’s no broker transparency with waivers",
+   "action": "queued",
+   "reason": "importance 67 (threshold 55), Regulations, trade publication"
+  },
+  {
+   "at": "2026-12-18T01:42:11.510733+00:00",
+   "story_id": "7e7a0cb0fc",
+   "title": "Truck Watch data flags potential labor exploitation, safety risks among Ontario fleets",
+   "action": "queued",
+   "reason": "importance 61 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-18T01:42:11.510733+00:00",
+   "story_id": "d6c878a8ab",
+   "title": "Industry players forecast trucking’s 2027 challenges, opportunities",
+   "action": "queued",
+   "reason": "importance 61 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-18T01:42:11.510733+00:00",
+   "story_id": "fca96cf008",
+   "title": "A joint mistake: trucking company gets surprising delivery",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-18T01:42:11.510733+00:00",
+   "story_id": "5b2c74f0cc",
+   "title": "$20M startup aims to kill brokerages with direct freight board",
+   "action": "skipped",
+   "reason": "importance 50 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-18T01:42:11.510733+00:00",
+   "story_id": "72fa4f9626",
+   "title": "Warehouse gets special approval to post “no truck parking” signs in four different languages",
+   "action": "skipped",
+   "reason": "importance 50 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-18T01:42:11.510733+00:00",
+   "story_id": "c617ea2f7b",
+   "title": "Why Accidents Involving Out-of-State Trucking Companies Are More Complex in Spokane",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-18T01:42:11.510733+00:00",
+   "story_id": "00db5e9c27",
+   "title": "Congress Passes Foreign Connected Vehicle Ban Backed by Truckers",
+   "action": "posted",
+   "reason": "importance 77 (threshold 55), Regulations, local/other outlet; waited 191 min in queue"
   }
  ],
  "visibility": {
-  "post": "1476615495528085_122120941839544428",
+  "post": "1476615495528085_122121041067544428",
   "is_published": true,
   "is_hidden": false,
   "privacy": "EVERYONE",
-  "permalink": "https://www.facebook.com/122100287007544428/posts/122120941839544428",
-  "created": "2026-12-17T18:39:46+0000",
-  "at": "2026-12-17T22:30:54.975058+00:00"
+  "permalink": "https://www.facebook.com/122100287007544428/posts/122121041067544428",
+  "created": "2026-12-17T22:30:56+0000",
+  "at": "2026-12-18T01:42:11.510733+00:00"
  },
  "promo_i": 4
 }
