@@ -1,16 +1,5 @@
 {
- "pending": [
-  {
-   "key": "s-c9893b5be3",
-   "kind": "photo",
-   "media": "ig/s-c9893b5be3.jpg",
-   "caption": "Trucking turns the corner in 2026.\n\nReported by Transport Topics. Full story on haultimes.com (link in bio).\n\n#Trucking #TruckingNews #HaulTimes",
-   "story_id": "c9893b5be3",
-   "queued_at": "2026-12-19T13:02:36.864138+00:00",
-   "container": "18126400052286964",
-   "container_at": "2026-12-19T17:37:50.881200+00:00"
-  }
- ],
+ "pending": [],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -320,15 +309,17 @@
    "posted_at": "2026-12-19T17:37:50.881200+00:00",
    "media_id": "18139306550493693",
    "media": "ig/reel-2026-12-19.mp4"
+  },
+  "s-c9893b5be3": {
+   "kind": "photo",
+   "posted_at": "2026-12-19T20:32:28.796801+00:00",
+   "media_id": "17975489009962124",
+   "media": "ig/s-c9893b5be3.jpg"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
  "account": "haultimesnews",
  "log": [
-  {
-   "at": "2026-12-07T12:11:39.323230+00:00",
-   "msg": "posted reel-2026-12-07"
-  },
   {
    "at": "2026-12-07T14:11:35.801625+00:00",
    "msg": "queued s-3cf6078ab8 (posts once the picture is live)"
@@ -644,7 +635,11 @@
   {
    "at": "2026-12-19T17:37:50.881200+00:00",
    "msg": "posted reel-2026-12-19"
+  },
+  {
+   "at": "2026-12-19T20:32:28.796801+00:00",
+   "msg": "posted s-c9893b5be3"
   }
  ],
- "last_posted_at": "2026-12-19T06:59:42.659638+00:00"
+ "last_posted_at": "2026-12-19T20:32:28.796801+00:00"
 }
