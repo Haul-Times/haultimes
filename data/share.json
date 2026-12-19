@@ -308,5 +308,30 @@
   },
   "target": "/freight-market/#chk",
   "created": "2026-12-18T18:40:27.162479+00:00"
+ },
+ "border-sweetgrass-south-2026121820": {
+  "title": "Truck border delay",
+  "desc": "Long truck wait at the Sweetgrass–Coutts (Sweetgrass, MT - Coutts, AB): about 1 hr 30 min for commercial vehicles entering the US, per CBP, against a usual 27 min at this hour.",
+  "card": {
+   "type": "stat",
+   "kicker": "Border delay",
+   "big": "1 h 30 min",
+   "label": "Sweetgrass–Coutts (Sweetgrass, MT – Coutts, AB), trucks entering the US",
+   "details": [
+    [
+     "Usual at this hour",
+     "27 min"
+    ],
+    [
+     "Source",
+     "CBP"
+    ]
+   ],
+   "footer": "Live truck border waits",
+   "change": "+1 h 3 min",
+   "dir": "up"
+  },
+  "target": "/border-wait-times/",
+  "created": "2026-12-19T01:31:09.972143+00:00"
  }
 }

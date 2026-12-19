@@ -12641,7 +12641,15 @@
    "edited": false,
    "wait_summary": false,
    "last_attempt_at": "2026-12-18T22:27:29.465361+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122121374079544428"
+   "post_url": "https://www.facebook.com/1476615495528085_122121374079544428",
+   "fb_check": {
+    "is_published": true,
+    "is_hidden": false,
+    "privacy": "EVERYONE",
+    "permalink": "https://www.facebook.com/122100287007544428/posts/122121374079544428",
+    "created": "2026-12-18T22:27:30+0000",
+    "at": "2026-12-19T01:31:09.972143+00:00"
+   }
   },
   "0eb5825c32": {
    "story_id": "0eb5825c32",
@@ -12725,7 +12733,7 @@
    "reason": "importance 56 (threshold 55), Industry, established outlet",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": true
   },
   "1fa1ed9b51": {
    "story_id": "1fa1ed9b51",
@@ -12753,7 +12761,7 @@
    "reason": "importance 55 (threshold 55), Industry, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": true
   },
   "441bfacd90": {
    "story_id": "441bfacd90",
@@ -13008,14 +13016,14 @@
    "source": "Commercial Carrier Journal",
    "dest": "https://haultimes.com/story/u-s-diesel-prices-in-2026-record-highs-weekly-trends-year-end-drop-e2780a7158/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=e2780a7158",
    "caption": "U.S. Diesel Prices in 2026: Record Highs, Weekly Trends & Year-End Drop.\n\nReported by Commercial Carrier Journal. The link has the details and the original article.\n\n#Trucking #Diesel #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-18T22:27:29.465361+00:00",
    "published": "2026-12-18T21:33:45+00:00",
    "score": 92,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122121398415544428",
+   "posted_at": "2026-12-19T01:31:09.972143+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "U.S. Diesel Prices in 2026: Record Highs, Weekly Trends & Year-End Drop | HaulTimes",
@@ -13024,9 +13032,11 @@
     "og:url": "https://haultimes.com/story/u-s-diesel-prices-in-2026-record-highs-weekly-trends-year-end-drop-e2780a7158/"
    },
    "reason": "importance 92 (threshold 55), Fuel, trade publication",
-   "breaking": "breaking: importance 92, reported by a trade publication of record",
+   "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-19T01:31:09.972143+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122121398415544428"
   },
   "23c5243222": {
    "story_id": "23c5243222",
@@ -13166,7 +13176,7 @@
    "reason": "importance 55 (threshold 55), Industry, established outlet",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": true
   },
   "d1b9dc33c6": {
    "story_id": "d1b9dc33c6",
@@ -13194,7 +13204,7 @@
    "reason": "importance 55 (threshold 55), Regulations, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": true
   },
   "0b8ff801eb": {
    "story_id": "0b8ff801eb",
@@ -13222,7 +13232,7 @@
    "reason": "importance 55 (threshold 55), Regulations, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": true
   },
   "667281969a": {
    "story_id": "667281969a",
@@ -13250,7 +13260,113 @@
    "reason": "importance 55 (threshold 55), Industry, trade publication",
    "breaking": null,
    "edited": false,
+   "wait_summary": true
+  },
+  "e49481bcfe": {
+   "story_id": "e49481bcfe",
+   "title": "58% of commercial vehicles sidelined during North Bay enforcement blitz",
+   "url_key": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVzRtdG9naDNUNXN6RDFyS3Zha0lFdmJqekFCMG9KX3c1N0VrRm1JYWhucTctV3BZRHFEbmFZNGxPa3hfby0yeVZacW5QRWJUX0ZmR0lZVWFYMTNFQ3JBVFphQVMtQnVaRV9mRmJRNDlUM2tOQ25WbmlLNzNwUFc1NVo0STEyRkR6ZGYyS0tvM2JudVZ5c1JOQTNkaE1OUnVJdXV2TW5VTkhJRmRkbnhyaXdRbnNMYnhJQXc4UXF5MA",
+   "category": "regs",
+   "source": "Truck News",
+   "dest": "https://haultimes.com/story/58-of-commercial-vehicles-sidelined-during-north-bay-enforcement-blitz-e49481bcfe/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=e49481bcfe",
+   "caption": "58% of commercial vehicles sidelined during North Bay enforcement blitz.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-19T01:31:09.972143+00:00",
+   "published": "2026-12-18T23:11:41+00:00",
+   "score": 73,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "58% of commercial vehicles sidelined during North Bay enforcement blitz | HaulTimes",
+    "og:description": "Reported by Truck News. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/40306599dc.png",
+    "og:url": "https://haultimes.com/story/58-of-commercial-vehicles-sidelined-during-north-bay-enforcement-blitz-e49481bcfe/"
+   },
+   "reason": "importance 73 (threshold 55), Regulations, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": true
+  },
+  "07c86f99cc": {
+   "story_id": "07c86f99cc",
+   "title": "Truckers and Farmers Vindicated As EPA Eliminates DEF Shutdown Requirements",
+   "url_key": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR0NvMGpobTQ2OUg5bUhZQS1SZ0Q1MjQ3VmZjZ1hCNnhuWUtlYWtNY1ZabVh2QXJoM0NaZHh6YUlGTFVJVGN3b25zMUNOM3BkOGM1V3lBWDVPRXJ4ZVRzdmZOV0kwRTRfc0t5Q041TkRpd2E4YkpRQXhrU3Mya1VJMmdRUUJLbFd1dTY0MEFqbjlJd2wwOHkzOUwyRjMxMnZzeF8xT3RhUGZwdlUxZkE",
+   "category": "other",
+   "source": "AgWeb",
+   "dest": "https://haultimes.com/story/truckers-and-farmers-vindicated-as-epa-eliminates-def-shutdown-require-07c86f99cc/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=07c86f99cc",
+   "caption": "Truckers and Farmers Vindicated As EPA Eliminates DEF Shutdown Requirements.\n\nReported by AgWeb. The link has the details and the original article.\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-19T01:31:09.972143+00:00",
+   "published": "2026-12-19T00:10:00+00:00",
+   "score": 65,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Truckers and Farmers Vindicated As EPA Eliminates DEF Shutdown Requirements | HaulTimes",
+    "og:description": "Reported by AgWeb. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/cb27ec0105.png",
+    "og:url": "https://haultimes.com/story/truckers-and-farmers-vindicated-as-epa-eliminates-def-shutdown-require-07c86f99cc/"
+   },
+   "reason": "importance 65 (threshold 55), Industry, local/other outlet",
+   "breaking": null,
+   "edited": false,
    "wait_summary": false
+  },
+  "d854380e54": {
+   "story_id": "d854380e54",
+   "title": "Startup pitches trailer ad revenue to carriers squeezed by higher prices",
+   "url_key": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPS0JqODlnUmtlcHExSTFnXzNBenlFRzdxM2c4ZzZFSXBLWlRvQ1F3T3BmRmdMWHBWYXp4ejNUYVlkSkl1Nk9rZ01pRzVPenNpV3YzMGNiZXhudGJfeG9IUWp6Y18wUlJ1RTZBMkhhNzQ4ZnU5eXVSU0JwVVJuVlAtcDAyc2tjdw",
+   "category": "other",
+   "source": "FreightWaves",
+   "dest": "https://haultimes.com/story/startup-pitches-trailer-ad-revenue-to-carriers-squeezed-by-higher-pric-d854380e54/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=d854380e54",
+   "caption": "Startup pitches trailer ad revenue to carriers squeezed by higher prices.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #TruckingEquipment #TruckingBusiness #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-19T01:31:09.972143+00:00",
+   "published": "2026-12-18T22:38:12+00:00",
+   "score": 60,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Startup pitches trailer ad revenue to carriers squeezed by higher prices | HaulTimes",
+    "og:description": "Reported by FreightWaves. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/33e619f5b1.png",
+    "og:url": "https://haultimes.com/story/startup-pitches-trailer-ad-revenue-to-carriers-squeezed-by-higher-pric-d854380e54/"
+   },
+   "reason": "importance 60 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "border-sweetgrass-south-2026121820": {
+   "story_id": "border-sweetgrass-south-2026121820",
+   "title": "Long truck wait at the Sweetgrass–Coutts (Sweetgrass, MT - Coutts, AB): about 1 hr 30 min ",
+   "url_key": "border-sweetgrass-south-2026121820",
+   "category": "house:border",
+   "source": "HaulTimes",
+   "dest": "https://haultimes.com/s/border-sweetgrass-south-2026121820/?utm_source=facebook&utm_medium=organic_social&utm_campaign=border",
+   "caption": "Long truck wait at the Sweetgrass–Coutts (Sweetgrass, MT - Coutts, AB): about 1 hr 30 min for commercial vehicles entering the US, per CBP, against a usual 27 min at this hour.\n\nLive waits at every crossing on HaulTimes.\n\n#CrossBorder #Trucking #CanadianTrucking #BorderWaitTimes #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-19T01:31:09.972143+00:00",
+   "published": "2026-12-19T01:31:09.972143+00:00",
+   "score": 85,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {},
+   "house": "border",
+   "reason": "HaulTimes update: border",
+   "breaking": "unusual border delay"
   }
  },
  "paused": null,
@@ -13260,10 +13376,6 @@
   "checked_fp": "45e47322b1f3"
  },
  "log": [
-  {
-   "at": "2026-11-10T18:41:36.825517+00:00",
-   "msg": "posted 094bf8c5ce"
-  },
   {
    "at": "2026-11-10T19:00:44.567769+00:00",
    "msg": "posted c272484a07"
@@ -14059,6 +14171,10 @@
   {
    "at": "2026-12-18T22:27:29.465361+00:00",
    "msg": "posted ce59faf6aa"
+  },
+  {
+   "at": "2026-12-19T01:31:09.972143+00:00",
+   "msg": "posted e2780a7158"
   }
  ],
  "decided": {
@@ -15725,7 +15841,7 @@
   "fa5f2aa059": "skipped|minor item (feature) or low-quality source",
   "31e311d2f6": "skipped|minor item (incident) or low-quality source",
   "promo-20261218": "queued|HaulTimes update",
-  "e2780a7158": "queued|importance 92 (threshold 55), Fuel, trade publication",
+  "e2780a7158": "posted|importance 92 (threshold 55), Fuel, trade publication; waited 183 min in queue",
   "23c5243222": "queued|importance 73 (threshold 55), Fuel, trade publication",
   "b9a9d1f27c": "queued|importance 67 (threshold 55), Regulations, trade publication",
   "b773148582": "queued|importance 60 (threshold 55), Equipment, trade publication",
@@ -15740,65 +15856,16 @@
   "1c3e9d1e34": "skipped|importance 45 is below this platform's threshold (55)",
   "ca14df5a2b": "skipped|minor item (feature) or low-quality source",
   "5b390d2fe9": "skipped|minor item (news) or low-quality source",
-  "fed3eb4803": "skipped|minor item (news) or low-quality source"
+  "fed3eb4803": "skipped|minor item (news) or low-quality source",
+  "e49481bcfe": "queued|importance 73 (threshold 55), Regulations, trade publication",
+  "07c86f99cc": "queued|importance 65 (threshold 55), Industry, local/other outlet",
+  "d854380e54": "queued|importance 60 (threshold 55), Industry, trade publication",
+  "7aaaf7098a": "skipped|importance 50 is below this platform's threshold (55)",
+  "04dd8c572b": "skipped|importance 45 is below this platform's threshold (55)",
+  "b22aa721f0": "skipped|importance 45 is below this platform's threshold (55)",
+  "border-sweetgrass-south-2026121820": "queued|HaulTimes update"
  },
  "decisions": [
-  {
-   "at": "2026-11-21T07:01:24.347360+00:00",
-   "story_id": "5487a067b6",
-   "title": "Supply Chain Analyst in Dearborn, MI for Penske Truck Leasing",
-   "action": "skipped",
-   "reason": "importance 55 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-21T13:51:23.954067+00:00",
-   "story_id": "cfd66d1192",
-   "title": "DHL Express makes customs clearance easier for small cross-border shippers",
-   "action": "skipped",
-   "reason": "importance 55 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-21T14:51:26.467735+00:00",
-   "story_id": "71bc33b849",
-   "title": "21-year-old allegedly led $22.5 million train cargo theft scheme in California",
-   "action": "skipped",
-   "reason": "importance 63 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-21T15:41:40.120347+00:00",
-   "story_id": "955ef499f1",
-   "title": "PS Logistics Acquires East Tennessee Trucking Firm",
-   "action": "skipped",
-   "reason": "importance 57 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-21T21:21:33.899958+00:00",
-   "story_id": "c30d35c995",
-   "title": "Driver on an ABN at 56 cents a kilometre was an employee, not a subcontractor, of a Melbourne trucking company",
-   "action": "skipped",
-   "reason": "importance 45 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-21T22:51:51.297449+00:00",
-   "story_id": "a9b17e458a",
-   "title": "Alberta proposes $50K fines for unsafe trucking operators, public naming of offenders",
-   "action": "skipped",
-   "reason": "importance 55 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-22T01:51:44.049980+00:00",
-   "story_id": "7737447226",
-   "title": "Shippers’ backup plan is getting more expensive",
-   "action": "skipped",
-   "reason": "importance 55 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-22T10:51:20.872852+00:00",
-   "story_id": "b4a5097484",
-   "title": "Road Truckers: New Beginning PC Release Window Set for Q1 2027",
-   "action": "skipped",
-   "reason": "importance 50 is below this platform's threshold (65)"
-  },
   {
    "at": "2026-11-22T12:11:33.459395+00:00",
    "story_id": "72339a475b",
@@ -26242,16 +26309,72 @@
    "title": "Canadian freight volumes surge as US spot market rates remain elevated",
    "action": "posted",
    "reason": "importance 80 (threshold 55), Rates & Market, trade publication; waited 227 min in queue"
+  },
+  {
+   "at": "2026-12-19T01:31:09.972143+00:00",
+   "story_id": "e49481bcfe",
+   "title": "58% of commercial vehicles sidelined during North Bay enforcement blitz",
+   "action": "queued",
+   "reason": "importance 73 (threshold 55), Regulations, trade publication"
+  },
+  {
+   "at": "2026-12-19T01:31:09.972143+00:00",
+   "story_id": "07c86f99cc",
+   "title": "Truckers and Farmers Vindicated As EPA Eliminates DEF Shutdown Requirements",
+   "action": "queued",
+   "reason": "importance 65 (threshold 55), Industry, local/other outlet"
+  },
+  {
+   "at": "2026-12-19T01:31:09.972143+00:00",
+   "story_id": "d854380e54",
+   "title": "Startup pitches trailer ad revenue to carriers squeezed by higher prices",
+   "action": "queued",
+   "reason": "importance 60 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-19T01:31:09.972143+00:00",
+   "story_id": "7aaaf7098a",
+   "title": "Former truck drivers find new careers in Central Valley food industry",
+   "action": "skipped",
+   "reason": "importance 50 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-19T01:31:09.972143+00:00",
+   "story_id": "04dd8c572b",
+   "title": "Trucking Co. Tells 6th Circ. Driver Underpayments Aren't Fraud",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-19T01:31:09.972143+00:00",
+   "story_id": "b22aa721f0",
+   "title": "EPA Ends DEF Limp Mode on New Diesel Trucks, but Truckers Say the Warranty Cut Leaves Them Exposed",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-19T01:31:09.972143+00:00",
+   "story_id": "border-sweetgrass-south-2026121820",
+   "title": "Long truck wait at the Sweetgrass–Coutts (Sweetgrass, MT - Coutts, AB): about 1 hr 30 min ",
+   "action": "queued",
+   "reason": "HaulTimes update: border"
+  },
+  {
+   "at": "2026-12-19T01:31:09.972143+00:00",
+   "story_id": "e2780a7158",
+   "title": "U.S. Diesel Prices in 2026: Record Highs, Weekly Trends & Year-End Drop",
+   "action": "posted",
+   "reason": "importance 92 (threshold 55), Fuel, trade publication; waited 183 min in queue"
   }
  ],
  "visibility": {
-  "post": "1476615495528085_122121333561544428",
+  "post": "1476615495528085_122121374079544428",
   "is_published": true,
   "is_hidden": false,
   "privacy": "EVERYONE",
-  "permalink": "https://www.facebook.com/122100287007544428/posts/122121333561544428",
-  "created": "2026-12-18T18:40:27+0000",
-  "at": "2026-12-18T22:27:29.465361+00:00"
+  "permalink": "https://www.facebook.com/122100287007544428/posts/122121374079544428",
+  "created": "2026-12-18T22:27:30+0000",
+  "at": "2026-12-19T01:31:09.972143+00:00"
  },
  "promo_i": 1
 }
