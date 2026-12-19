@@ -1,5 +1,21 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "key": "reel-2026-12-19",
+   "kind": "reel",
+   "media": "ig/reel-2026-12-19.mp4",
+   "caption": "Daily Freight Briefing, Dec 19: the key developments for carriers, brokers and shippers.\n\n1. U.S. Diesel Prices in 2026: Record Highs, Weekly Trends & Year-End Drop (Commercial Carrier Journal)\n2. Canadian freight volumes surge as US spot market rates remain elevated (Truck News)\n3. 58% of commercial vehicles sidelined during North Bay enforcement blitz (Truck News)\n\nFull stories and the original reporting: haultimes.com (link in bio)\n\n#Trucking #TruckingNews #FreightNews #HaulTimes",
+   "queued_at": "2026-12-19T13:02:36.933181+00:00"
+  },
+  {
+   "key": "s-c9893b5be3",
+   "kind": "photo",
+   "media": "ig/s-c9893b5be3.jpg",
+   "caption": "Trucking turns the corner in 2026.\n\nReported by Transport Topics. Full story on haultimes.com (link in bio).\n\n#Trucking #TruckingNews #HaulTimes",
+   "story_id": "c9893b5be3",
+   "queued_at": "2026-12-19T13:02:36.864138+00:00"
+  }
+ ],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -257,13 +273,11 @@
   },
   "reel-2026-12-15": {
    "kind": "reel",
-   "expired_at": "2026-12-16T07:43:44.246179+00:00",
-   "media": "ig/reel-2026-12-15.mp4"
+   "expired_at": "2026-12-16T07:43:44.246179+00:00"
   },
   "s-d6add3b55b": {
    "kind": "photo",
-   "expired_at": "2026-12-16T07:43:44.246179+00:00",
-   "media": "ig/s-d6add3b55b.jpg"
+   "expired_at": "2026-12-16T07:43:44.246179+00:00"
   },
   "s-1f228129b7": {
    "kind": "photo",
@@ -310,14 +324,6 @@
  "host": "https://graph.facebook.com/v25.0",
  "account": "haultimesnews",
  "log": [
-  {
-   "at": "2026-12-07T11:21:39.544048+00:00",
-   "msg": "queued s-7759bc0d18 (posts once the picture is live)"
-  },
-  {
-   "at": "2026-12-07T11:31:34.719181+00:00",
-   "msg": "posted s-7759bc0d18"
-  },
   {
    "at": "2026-12-07T12:01:38.223196+00:00",
    "msg": "queued today's Reel"
@@ -629,6 +635,14 @@
   {
    "at": "2026-12-19T06:59:42.659638+00:00",
    "msg": "posted s-ce59faf6aa"
+  },
+  {
+   "at": "2026-12-19T13:02:36.864138+00:00",
+   "msg": "queued s-c9893b5be3 (posts once the picture is live)"
+  },
+  {
+   "at": "2026-12-19T13:02:36.933181+00:00",
+   "msg": "queued today's Reel"
   }
  ],
  "last_posted_at": "2026-12-19T06:59:42.659638+00:00"
