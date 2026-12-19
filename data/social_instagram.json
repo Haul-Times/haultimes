@@ -1,19 +1,14 @@
 {
  "pending": [
   {
-   "key": "reel-2026-12-19",
-   "kind": "reel",
-   "media": "ig/reel-2026-12-19.mp4",
-   "caption": "Daily Freight Briefing, Dec 19: the key developments for carriers, brokers and shippers.\n\n1. U.S. Diesel Prices in 2026: Record Highs, Weekly Trends & Year-End Drop (Commercial Carrier Journal)\n2. Canadian freight volumes surge as US spot market rates remain elevated (Truck News)\n3. 58% of commercial vehicles sidelined during North Bay enforcement blitz (Truck News)\n\nFull stories and the original reporting: haultimes.com (link in bio)\n\n#Trucking #TruckingNews #FreightNews #HaulTimes",
-   "queued_at": "2026-12-19T13:02:36.933181+00:00"
-  },
-  {
    "key": "s-c9893b5be3",
    "kind": "photo",
    "media": "ig/s-c9893b5be3.jpg",
    "caption": "Trucking turns the corner in 2026.\n\nReported by Transport Topics. Full story on haultimes.com (link in bio).\n\n#Trucking #TruckingNews #HaulTimes",
    "story_id": "c9893b5be3",
-   "queued_at": "2026-12-19T13:02:36.864138+00:00"
+   "queued_at": "2026-12-19T13:02:36.864138+00:00",
+   "container": "18126400052286964",
+   "container_at": "2026-12-19T17:37:50.881200+00:00"
   }
  ],
  "done": {
@@ -319,15 +314,17 @@
    "posted_at": "2026-12-19T06:59:42.659638+00:00",
    "media_id": "18659149756015907",
    "media": "ig/s-ce59faf6aa.jpg"
+  },
+  "reel-2026-12-19": {
+   "kind": "reel",
+   "posted_at": "2026-12-19T17:37:50.881200+00:00",
+   "media_id": "18139306550493693",
+   "media": "ig/reel-2026-12-19.mp4"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
  "account": "haultimesnews",
  "log": [
-  {
-   "at": "2026-12-07T12:01:38.223196+00:00",
-   "msg": "queued today's Reel"
-  },
   {
    "at": "2026-12-07T12:11:39.323230+00:00",
    "msg": "posted reel-2026-12-07"
@@ -643,6 +640,10 @@
   {
    "at": "2026-12-19T13:02:36.933181+00:00",
    "msg": "queued today's Reel"
+  },
+  {
+   "at": "2026-12-19T17:37:50.881200+00:00",
+   "msg": "posted reel-2026-12-19"
   }
  ],
  "last_posted_at": "2026-12-19T06:59:42.659638+00:00"
