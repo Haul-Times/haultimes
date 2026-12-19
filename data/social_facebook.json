@@ -1,33 +1,5 @@
 {
  "items": {
-  "59b262d7bf": {
-   "story_id": "59b262d7bf",
-   "title": "'Fraudulent' Forza ELD back on FMCSA registry of approved devices",
-   "url_key": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObjdEa2psUlZCVkpYV09NQklCX1dOT29KOWVFQzdfWFFVZkJKVndPbno3R3FfZkMxTFotMnBxWERIYzh6QmNhU1Z5R0NhRUxpYWN5M1Z0dkZ0YnB0RlB3cnFSeE9sS1BMZHRTRGl2V2ZoWDFEbV9WOFhNZ0pONE9rMkcyRWZKaWVpeW5scWRKcVQ2a1l3czJjc1RMQVE2UkFTc21Lb05KQlEtT04zMUNwc3dpTE1hbnI3dmlocEplWnNlWnBuN3hWcEEwU2ppYU9HdFJRWVJn",
-   "category": "regs",
-   "source": "www.overdriveonline.com",
-   "dest": "https://haultimes.com/story/fraudulent-forza-eld-back-on-fmcsa-registry-of-approved-devices-59b262d7bf/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=59b262d7bf",
-   "caption": "'Fraudulent' Forza ELD back on FMCSA registry of approved devices.\n\nReported by www.overdriveonline. The link has the details and the original article.\n\n#Trucking #FMCSA",
-   "status": "expired",
-   "created_at": "2026-11-19T23:21:16.072825+00:00",
-   "published": "2026-11-19T23:13:42+00:00",
-   "score": 67,
-   "attempts": 0,
-   "errors": [],
-   "post_id": null,
-   "posted_at": null,
-   "next_attempt_at": null,
-   "preview": {
-    "og:title": "'Fraudulent' Forza ELD back on FMCSA registry of approved devices | HaulTimes",
-    "og:description": "Reported by www.overdriveonline.com. Read the original article and more US and Canada trucking news on HaulTimes.",
-    "og:image": "https://haultimes.com/og/95889a90fb.png",
-    "og:url": "https://haultimes.com/story/fraudulent-forza-eld-back-on-fmcsa-registry-of-approved-devices-59b262d7bf/"
-   },
-   "reason": "importance 67 (threshold 65), Regulations, trade publication",
-   "breaking": null,
-   "edited": false,
-   "wait_summary": false
-  },
   "0df12fe063": {
    "story_id": "0df12fe063",
    "title": "14 charged in $22.5 million cargo theft ring that stopped moving freight trains",
@@ -13281,14 +13253,14 @@
    "source": "Transport Topics",
    "dest": "https://haultimes.com/story/trucking-fleets-use-ai-to-sharpen-driver-coaching-5d8f2233f1/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=5d8f2233f1",
    "caption": "Trucking fleets use AI to sharpen driver coaching.\n\nReported by Transport Topics. The link has the details and the original article.\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-19T13:02:31.926967+00:00",
    "published": "2026-12-19T12:00:00+00:00",
    "score": 55,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122121674727544428",
+   "posted_at": "2026-12-19T23:33:14.102077+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "Trucking fleets use AI to sharpen driver coaching | HaulTimes",
@@ -13299,7 +13271,9 @@
    "reason": "importance 55 (threshold 55), Industry, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-19T23:33:14.102077+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122121674727544428"
   },
   "e4305287dd": {
    "story_id": "e4305287dd",
@@ -13329,7 +13303,15 @@
    "edited": false,
    "wait_summary": false,
    "last_attempt_at": "2026-12-19T20:32:20.148547+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122121650487544428"
+   "post_url": "https://www.facebook.com/1476615495528085_122121650487544428",
+   "fb_check": {
+    "is_published": true,
+    "is_hidden": false,
+    "privacy": "EVERYONE",
+    "permalink": "https://www.facebook.com/122100287007544428/posts/122121650487544428",
+    "created": "2026-12-19T20:32:21+0000",
+    "at": "2026-12-19T23:33:14.102077+00:00"
+   }
   },
   "1815c61fc7": {
    "story_id": "1815c61fc7",
@@ -13367,10 +13349,6 @@
   "checked_fp": "45e47322b1f3"
  },
  "log": [
-  {
-   "at": "2026-11-11T03:31:21.282600+00:00",
-   "msg": "credentials OK: connected to HaulTimes"
-  },
   {
    "at": "2026-11-11T11:01:26.038332+00:00",
    "msg": "posted e00cf96993"
@@ -14166,6 +14144,10 @@
   {
    "at": "2026-12-19T20:32:20.148547+00:00",
    "msg": "posted e4305287dd"
+  },
+  {
+   "at": "2026-12-19T23:33:14.102077+00:00",
+   "msg": "posted 5d8f2233f1"
   }
  ],
  "decided": {
@@ -15858,29 +15840,16 @@
   "f7ed10ab6b": "skipped|importance 50 is below this platform's threshold (55)",
   "df365fe7da": "skipped|importance 45 is below this platform's threshold (55)",
   "c9893b5be3": "posted|importance 55 (threshold 55), Industry, trade publication; waited 275 min in queue",
-  "5d8f2233f1": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "5d8f2233f1": "posted|importance 55 (threshold 55), Industry, trade publication; waited 630 min in queue",
   "e928124e86": "skipped|importance 50 is below this platform's threshold (55)",
   "1815c61fc7": "expired|stale before a slot opened (published 13h ago)",
   "e9c18146e9": "skipped|importance 50 is below this platform's threshold (55)",
   "44a7dc36f8": "skipped|minor item (news) or low-quality source",
   "1d404f5cf5": "skipped|minor item (news) or low-quality source",
-  "d52bd57a99": "skipped|minor item (news) or low-quality source"
+  "d52bd57a99": "skipped|minor item (news) or low-quality source",
+  "c96611a888": "skipped|importance 50 is below this platform's threshold (55)"
  },
  "decisions": [
-  {
-   "at": "2026-11-23T17:01:28.701025+00:00",
-   "story_id": "1923dc73ea",
-   "title": "AI Should Make Dispatchers Better, Not Replace Them, Says PCS Software’s Villegas",
-   "action": "skipped",
-   "reason": "importance 55 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-23T17:01:28.701025+00:00",
-   "story_id": "d3b0f4f924",
-   "title": "More than 60 per cent of truck drivers screened at Malaba found with health conditions",
-   "action": "skipped",
-   "reason": "importance 45 is below this platform's threshold (65)"
-  },
   {
    "at": "2026-11-23T17:11:36.075542+00:00",
    "story_id": "5f125efbdc",
@@ -26366,16 +26335,30 @@
    "title": "Diesel Prices Are Surging. This Electric Trucking Company Is Seeing More Interest",
    "action": "posted",
    "reason": "importance 62 (threshold 55), Fuel, established outlet; waited 174 min in queue"
+  },
+  {
+   "at": "2026-12-19T23:33:14.102077+00:00",
+   "story_id": "c96611a888",
+   "title": "Train hits semi truck stuck on tracks near Portage la Prairie",
+   "action": "skipped",
+   "reason": "importance 50 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-19T23:33:14.102077+00:00",
+   "story_id": "5d8f2233f1",
+   "title": "Trucking fleets use AI to sharpen driver coaching",
+   "action": "posted",
+   "reason": "importance 55 (threshold 55), Industry, trade publication; waited 630 min in queue"
   }
  ],
  "visibility": {
-  "post": "1476615495528085_122121617379544428",
+  "post": "1476615495528085_122121650487544428",
   "is_published": true,
   "is_hidden": false,
   "privacy": "EVERYONE",
-  "permalink": "https://www.facebook.com/122100287007544428/posts/122121617379544428",
-  "created": "2026-12-19T17:37:46+0000",
-  "at": "2026-12-19T20:32:20.148547+00:00"
+  "permalink": "https://www.facebook.com/122100287007544428/posts/122121650487544428",
+  "created": "2026-12-19T20:32:21+0000",
+  "at": "2026-12-19T23:33:14.102077+00:00"
  },
  "promo_i": 1
 }
