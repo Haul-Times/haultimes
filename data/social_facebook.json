@@ -13163,7 +13163,15 @@
    "edited": false,
    "wait_summary": false,
    "last_attempt_at": "2026-12-20T19:02:46.307064+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122121904923544428"
+   "post_url": "https://www.facebook.com/1476615495528085_122121904923544428",
+   "fb_check": {
+    "is_published": true,
+    "is_hidden": false,
+    "privacy": "EVERYONE",
+    "permalink": "https://www.facebook.com/122100287007544428/posts/122121904923544428",
+    "created": "2026-12-20T19:02:46+0000",
+    "at": "2026-12-20T22:22:20.501355+00:00"
+   }
   },
   "1c105250b6": {
    "story_id": "1c105250b6",
@@ -13173,14 +13181,14 @@
    "source": "Brasil do Trecho",
    "dest": "https://haultimes.com/story/truck-driver-pay-hits-us-73-639-as-the-driver-pool-shrinks-1c105250b6/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=1c105250b6",
    "caption": "Truck Driver Pay Hits US$ 73,639 as the Driver Pool Shrinks.\n\nReported by Brasil do Trecho. The link has the details and the original article.\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-20T14:52:26.145914+00:00",
    "published": "2026-12-20T11:00:00+00:00",
    "score": 62,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122121948411544428",
+   "posted_at": "2026-12-20T22:22:20.501355+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "Truck Driver Pay Hits US$ 73,639 as the Driver Pool Shrinks | HaulTimes",
@@ -13191,7 +13199,9 @@
    "reason": "importance 62 (threshold 55), Drivers & Jobs, local/other outlet",
    "breaking": null,
    "edited": false,
-   "wait_summary": true
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-20T22:22:20.501355+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122121948411544428"
   },
   "4f25786b5f": {
    "story_id": "4f25786b5f",
@@ -13201,7 +13211,7 @@
    "source": "The Presidential Prayer Team",
    "dest": "https://haultimes.com/story/dhs-detains-illegal-aliens-in-nvidia-chip-cargo-theft-4f25786b5f/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=4f25786b5f",
    "caption": "DHS Detains Illegal Aliens in Nvidia Chip Cargo Theft.\n\nReported by The Presidential Prayer Team. The link has the details and the original article.\n\n#Trucking #Freight #CargoTheft #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-20T14:52:26.145914+00:00",
    "published": "2026-12-20T09:00:00+00:00",
    "score": 57,
@@ -13220,6 +13230,90 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "8955b863ef": {
+   "story_id": "8955b863ef",
+   "title": "G&M Editorial Board Endorses CTA Plan to Combat Chameleon Carriers; Names Report Top 5 of 2026",
+   "url_key": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdkVEQ2VaeXBId2FDckZ5M1ZfdGRCR1RhMlhBdGpldTZoRWpVV05SRHJYMFNyTmN0Qm1DLUtVNGhLWTBYZWF2Nm1mOS1CZGVzeVF4ZzB5T3RWem1lYW96WnBxM3N1RlUwTGlxNG55bVZmRElCaW9Pb3BQNVFja2piTHE4cDByYWxVSTJ3RjdWcFQ1NXNuVTJOOFE2LW54TWtBRUx1YWNTMHRPakllT19lRU9YNA",
+   "category": "other",
+   "source": "Ontario Trucking Association",
+   "dest": "https://haultimes.com/story/g-m-editorial-board-endorses-cta-plan-to-combat-chameleon-carriers-nam-8955b863ef/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=8955b863ef",
+   "caption": "G&M Editorial Board Endorses CTA Plan to Combat Chameleon Carriers; Names Report Top 5 of 2026.\n\nReported by Ontario Trucking Association. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-20T22:22:20.501355+00:00",
+   "published": "2026-12-20T17:41:31+00:00",
+   "score": 66,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "G&M Editorial Board Endorses CTA Plan to Combat Chameleon Carriers; Names Report Top 5 of 2026 | HaulTimes",
+    "og:description": "Reported by Ontario Trucking Association. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/0e8fe18d84.png",
+    "og:url": "https://haultimes.com/story/g-m-editorial-board-endorses-cta-plan-to-combat-chameleon-carriers-nam-8955b863ef/"
+   },
+   "reason": "importance 66 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "28368d8378": {
+   "story_id": "28368d8378",
+   "title": "35,000 Drivers Put Out of Service in English Proficiency Checks",
+   "url_key": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZWpyS2lXeVAyZmh3QTVvY0JrZ2xXQ21ESW10ei1xdV9YSlV2NFhablRlWEl4MDdaaml5WlRsdXBRMUZ0TjlhSkN4dllES3lieTZtWGpDTkNlVEVQTTMyRDVDamUzNXRwcWdLNmMyMldETGhSOFNqcWVjMGhyLXVzZTNtclN0VHdUenNmVUFBUGFWTUVPRnJTdHZ3",
+   "category": "regs",
+   "source": "Brasil do Trecho",
+   "dest": "https://haultimes.com/story/35-000-drivers-put-out-of-service-in-english-proficiency-checks-28368d8378/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=28368d8378",
+   "caption": "35,000 Drivers Put Out of Service in English Proficiency Checks.\n\nIn early December 2026, FMCSA reported that over 35,000 drivers had been pulled from service at roadside checks for failing English-language requirements. Over 31,000 non-domiciled commercial driver licenses had also been canceled, and the administrator said about 1,000 more were coming off each month.\n\nReported by Brasil do Trecho. The link has the details and the original article.\n\n#Trucking #FMCSA #TruckDrivers #TruckSafety #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-20T22:22:20.501355+00:00",
+   "published": "2026-12-20T14:00:00+00:00",
+   "score": 65,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "35,000 Drivers Put Out of Service in English Proficiency Checks | HaulTimes",
+    "og:description": "Reported by Brasil do Trecho. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/92cd1c54b8.png",
+    "og:url": "https://haultimes.com/story/35-000-drivers-put-out-of-service-in-english-proficiency-checks-28368d8378/"
+   },
+   "reason": "importance 65 (threshold 55), Regulations, local/other outlet",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "8534bb8aaf": {
+   "story_id": "8534bb8aaf",
+   "title": "US Senate Blocks Bill to Tighten Trucking Licenses, Highlighting California's Issuance Loopholes",
+   "url_key": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBvOFdPY1Axb1d5dFZEb3gycmV3M25XZWVrNXpxeDhuMEhHWGtPck4tUXZZUktpcmFjZ2l4c2VfYlRxMFRaMFlwd1pMeXpBMjdOekYzejh2Z0ZYVlR1SlJnQS1GeXowWEZYYjQ3UzlaQmJza09nSzlncWlLSQ",
+   "category": "regs",
+   "source": "VOCO News",
+   "dest": "https://haultimes.com/story/us-senate-blocks-bill-to-tighten-trucking-licenses-highlighting-califo-8534bb8aaf/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=8534bb8aaf",
+   "caption": "US Senate Blocks Bill to Tighten Trucking Licenses, Highlighting California's Issuance Loopholes.\n\nReported by VOCO News. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-20T22:22:20.501355+00:00",
+   "published": "2026-12-20T12:25:33+00:00",
+   "score": 62,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "US Senate Blocks Bill to Tighten Trucking Licenses, Highlighting California's Issuance Loopholes | HaulTimes",
+    "og:description": "Reported by VOCO News. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/1476543ad6.png",
+    "og:url": "https://haultimes.com/story/us-senate-blocks-bill-to-tighten-trucking-licenses-highlighting-califo-8534bb8aaf/"
+   },
+   "reason": "importance 62 (threshold 55), Regulations, local/other outlet",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -13229,10 +13323,6 @@
   "checked_fp": "45e47322b1f3"
  },
  "log": [
-  {
-   "at": "2026-11-11T14:01:29.117685+00:00",
-   "msg": "posted 61593c8ab0"
-  },
   {
    "at": "2026-11-11T14:21:43.498413+00:00",
    "msg": "posted 373e6a0d4a"
@@ -14028,6 +14118,10 @@
   {
    "at": "2026-12-20T19:02:46.307064+00:00",
    "msg": "posted a121721a87"
+  },
+  {
+   "at": "2026-12-20T22:22:20.501355+00:00",
+   "msg": "posted 1c105250b6"
   }
  ],
  "decided": {
@@ -15733,8 +15827,8 @@
   "f07e62e418": "skipped|minor item (news) or low-quality source",
   "37f6539d67": "skipped|importance 45 is below this platform's threshold (55)",
   "a121721a87": "posted|importance 73 (threshold 55), Industry, trade publication; waited 250 min in queue",
-  "1c105250b6": "queued|importance 62 (threshold 55), Drivers & Jobs, local/other outlet",
-  "4f25786b5f": "queued|importance 57 (threshold 55), Industry, local/other outlet",
+  "1c105250b6": "posted|importance 62 (threshold 55), Drivers & Jobs, local/other outlet; waited 449 min in queue",
+  "4f25786b5f": "expired|stale before a slot opened (published 13h ago)",
   "252632d3be": "skipped|importance 50 is below this platform's threshold (55)",
   "840af4815f": "skipped|importance 45 is below this platform's threshold (55)",
   "2f5b714198": "skipped|importance 45 is below this platform's threshold (55)",
@@ -15743,44 +15837,12 @@
   "c632dfb3f9": "skipped|importance 45 is below this platform's threshold (55)",
   "e10f3e5d56": "skipped|importance 45 is below this platform's threshold (55)",
   "4ce465983b": "skipped|importance 50 is below this platform's threshold (55)",
-  "c0dbf7a6af": "skipped|minor item (incident) or low-quality source"
+  "c0dbf7a6af": "skipped|minor item (incident) or low-quality source",
+  "8955b863ef": "queued|importance 66 (threshold 55), Industry, trade publication",
+  "28368d8378": "queued|importance 65 (threshold 55), Regulations, local/other outlet",
+  "8534bb8aaf": "queued|importance 62 (threshold 55), Regulations, local/other outlet"
  },
  "decisions": [
-  {
-   "at": "2026-11-23T21:12:03.451913+00:00",
-   "story_id": "c9bccac913",
-   "title": "Illegal immigrant truckers expose a deadly licensing problem",
-   "action": "skipped",
-   "reason": "importance 45 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-23T21:31:29.164083+00:00",
-   "story_id": "2f8cd12b98",
-   "title": "Little victories: Small fleets take trucking challenges head-on",
-   "action": "skipped",
-   "reason": "importance 55 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-23T21:31:29.164083+00:00",
-   "story_id": "182ae7741c",
-   "title": "Vintage Modern Expands Beyond Modern Classic Trucks With Handcrafted Fastback",
-   "action": "skipped",
-   "reason": "minor item (announcement) or low-quality source"
-  },
-  {
-   "at": "2026-11-23T21:51:24.241537+00:00",
-   "story_id": "192046fba0",
-   "title": "Five petitions to FMCSA to allow non-domiciled CDL renewals",
-   "action": "queued",
-   "reason": "importance 82 (threshold 65), Regulations, established outlet"
-  },
-  {
-   "at": "2026-11-23T22:11:33.968499+00:00",
-   "story_id": "a87be16531",
-   "title": "Saia seeks FMCSA exemption for CLP holders to haul doubles",
-   "action": "skipped",
-   "reason": "importance 62 is below this platform's threshold (65)"
-  },
   {
    "at": "2026-11-23T22:11:33.968499+00:00",
    "story_id": "5de46895ec",
@@ -26245,16 +26307,51 @@
    "title": "Borderlands Mexico: Cargo theft falls 27.6%, but violent attacks persist",
    "action": "posted",
    "reason": "importance 73 (threshold 55), Industry, trade publication; waited 250 min in queue"
+  },
+  {
+   "at": "2026-12-20T22:22:20.501355+00:00",
+   "story_id": "4f25786b5f",
+   "title": "DHS Detains Illegal Aliens in Nvidia Chip Cargo Theft",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 13h ago)"
+  },
+  {
+   "at": "2026-12-20T22:22:20.501355+00:00",
+   "story_id": "8955b863ef",
+   "title": "G&M Editorial Board Endorses CTA Plan to Combat Chameleon Carriers; Names Report Top 5 of 2026",
+   "action": "queued",
+   "reason": "importance 66 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-20T22:22:20.501355+00:00",
+   "story_id": "28368d8378",
+   "title": "35,000 Drivers Put Out of Service in English Proficiency Checks",
+   "action": "queued",
+   "reason": "importance 65 (threshold 55), Regulations, local/other outlet"
+  },
+  {
+   "at": "2026-12-20T22:22:20.501355+00:00",
+   "story_id": "8534bb8aaf",
+   "title": "US Senate Blocks Bill to Tighten Trucking Licenses, Highlighting California's Issuance Loopholes",
+   "action": "queued",
+   "reason": "importance 62 (threshold 55), Regulations, local/other outlet"
+  },
+  {
+   "at": "2026-12-20T22:22:20.501355+00:00",
+   "story_id": "1c105250b6",
+   "title": "Truck Driver Pay Hits US$ 73,639 as the Driver Pool Shrinks",
+   "action": "posted",
+   "reason": "importance 62 (threshold 55), Drivers & Jobs, local/other outlet; waited 449 min in queue"
   }
  ],
  "visibility": {
-  "post": "1476615495528085_122121759489544428",
+  "post": "1476615495528085_122121904923544428",
   "is_published": true,
   "is_hidden": false,
   "privacy": "EVERYONE",
-  "permalink": "https://www.facebook.com/122100287007544428/posts/122121759489544428",
-  "created": "2026-12-20T08:33:59+0000",
-  "at": "2026-12-20T14:52:26.145914+00:00"
+  "permalink": "https://www.facebook.com/122100287007544428/posts/122121904923544428",
+  "created": "2026-12-20T19:02:46+0000",
+  "at": "2026-12-20T22:22:20.501355+00:00"
  },
  "promo_i": 1
 }

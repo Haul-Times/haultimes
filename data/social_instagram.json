@@ -1,5 +1,14 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "key": "s-1c105250b6",
+   "kind": "photo",
+   "media": "ig/s-1c105250b6.jpg",
+   "caption": "Truck Driver Pay Hits US$ 73,639 as the Driver Pool Shrinks.\n\nReported by Brasil do Trecho. Full story on haultimes.com (link in bio).\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
+   "story_id": "1c105250b6",
+   "queued_at": "2026-12-20T22:22:27.244824+00:00"
+  }
+ ],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -336,10 +345,6 @@
  "account": "haultimesnews",
  "log": [
   {
-   "at": "2026-12-07T19:34:36.620092+00:00",
-   "msg": "queued s-3ed5d75d36 (posts once the picture is live)"
-  },
-  {
    "at": "2026-12-07T19:51:44.744009+00:00",
    "msg": "posted s-3ed5d75d36"
   },
@@ -654,6 +659,10 @@
   {
    "at": "2026-12-20T19:02:58.366111+00:00",
    "msg": "posted s-b29290a398"
+  },
+  {
+   "at": "2026-12-20T22:22:27.244824+00:00",
+   "msg": "queued s-1c105250b6 (posts once the picture is live)"
   }
  ],
  "last_posted_at": "2026-12-20T19:02:58.366111+00:00"
