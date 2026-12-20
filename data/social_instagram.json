@@ -1,14 +1,5 @@
 {
- "pending": [
-  {
-   "key": "s-5d8f2233f1",
-   "kind": "photo",
-   "media": "ig/s-5d8f2233f1.jpg",
-   "caption": "Trucking fleets use AI to sharpen driver coaching.\n\nReported by Transport Topics. Full story on haultimes.com (link in bio).\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
-   "story_id": "5d8f2233f1",
-   "queued_at": "2026-12-19T23:33:19.843446+00:00"
-  }
- ],
+ "pending": [],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -324,15 +315,17 @@
    "posted_at": "2026-12-19T20:32:28.796801+00:00",
    "media_id": "17975489009962124",
    "media": "ig/s-c9893b5be3.jpg"
+  },
+  "s-5d8f2233f1": {
+   "kind": "photo",
+   "posted_at": "2026-12-20T02:23:56.381740+00:00",
+   "media_id": "17922714633555700",
+   "media": "ig/s-5d8f2233f1.jpg"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
  "account": "haultimesnews",
  "log": [
-  {
-   "at": "2026-12-07T14:21:48.651698+00:00",
-   "msg": "posted s-3cf6078ab8"
-  },
   {
    "at": "2026-12-07T16:01:47.671525+00:00",
    "msg": "queued s-4bff3f21f5 (posts once the picture is live)"
@@ -648,7 +641,11 @@
   {
    "at": "2026-12-19T23:33:19.843446+00:00",
    "msg": "queued s-5d8f2233f1 (posts once the picture is live)"
+  },
+  {
+   "at": "2026-12-20T02:23:56.381740+00:00",
+   "msg": "posted s-5d8f2233f1"
   }
  ],
- "last_posted_at": "2026-12-19T20:32:28.796801+00:00"
+ "last_posted_at": "2026-12-20T02:23:56.381740+00:00"
 }
