@@ -13357,14 +13357,14 @@
    "source": "FreightWaves",
    "dest": "https://haultimes.com/story/why-truckload-capacity-didn-t-recover-in-2026-b29290a398/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=b29290a398",
    "caption": "Why truckload capacity didn’t recover in 2026.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #Freight #FreightMarket #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-20T02:23:55.663887+00:00",
    "published": "2026-12-20T01:30:00+00:00",
    "score": 67,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122121759489544428",
+   "posted_at": "2026-12-20T08:33:59.381852+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "Why truckload capacity didn’t recover in 2026 | HaulTimes",
@@ -13375,7 +13375,9 @@
    "reason": "importance 67 (threshold 55), Rates & Market, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-20T08:33:59.381852+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122121759489544428"
   }
  },
  "paused": null,
@@ -13385,10 +13387,6 @@
   "checked_fp": "45e47322b1f3"
  },
  "log": [
-  {
-   "at": "2026-11-11T11:01:26.038332+00:00",
-   "msg": "posted e00cf96993"
-  },
   {
    "at": "2026-11-11T12:41:24.135821+00:00",
    "msg": "posted 3ca753f2e7"
@@ -14184,6 +14182,10 @@
   {
    "at": "2026-12-19T23:33:14.102077+00:00",
    "msg": "posted 5d8f2233f1"
+  },
+  {
+   "at": "2026-12-20T08:33:59.381852+00:00",
+   "msg": "posted b29290a398"
   }
  ],
  "decided": {
@@ -15884,25 +15886,12 @@
   "1d404f5cf5": "skipped|minor item (news) or low-quality source",
   "d52bd57a99": "skipped|minor item (news) or low-quality source",
   "c96611a888": "skipped|importance 50 is below this platform's threshold (55)",
-  "b29290a398": "queued|importance 67 (threshold 55), Rates & Market, trade publication",
+  "b29290a398": "posted|importance 67 (threshold 55), Rates & Market, trade publication; waited 370 min in queue",
   "7449250ea4": "skipped|importance 45 is below this platform's threshold (55)",
-  "f07e62e418": "skipped|minor item (news) or low-quality source"
+  "f07e62e418": "skipped|minor item (news) or low-quality source",
+  "37f6539d67": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
-  {
-   "at": "2026-11-23T18:01:22.609850+00:00",
-   "story_id": "d02f76afc7",
-   "title": "Lufthansa Cargo to buy out 2nd ground agent at Frankfurt airport",
-   "action": "posted",
-   "reason": "importance 67 (threshold 65), Industry, trade publication; waited 19 min in queue"
-  },
-  {
-   "at": "2026-11-23T18:21:32.913368+00:00",
-   "story_id": "baad5f3dc7",
-   "title": "Bank challenges trucking CEO’s $8.5M Florida estate amid bankruptcy",
-   "action": "queued",
-   "reason": "importance 75 (threshold 65), Industry, trade publication"
-  },
   {
    "at": "2026-11-23T18:51:49.266746+00:00",
    "story_id": "f8953c6c2b",
@@ -26388,6 +26377,20 @@
    "title": "ICE reports arresting 16 truck drivers in California as CDL eligibility draws scrutiny",
    "action": "skipped",
    "reason": "minor item (news) or low-quality source"
+  },
+  {
+   "at": "2026-12-20T08:33:59.381852+00:00",
+   "story_id": "37f6539d67",
+   "title": "Gridlock as Sino Truck drivers block Mbarara-Ntungamo road in protest",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-20T08:33:59.381852+00:00",
+   "story_id": "b29290a398",
+   "title": "Why truckload capacity didn’t recover in 2026",
+   "action": "posted",
+   "reason": "importance 67 (threshold 55), Rates & Market, trade publication; waited 370 min in queue"
   }
  ],
  "visibility": {
