@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-20T14:51:32.359206+00:00",
- "hour_now": 9,
+ "updated": "2026-12-20T19:01:23.935659+00:00",
+ "hour_now": 14,
  "have_us": true,
- "have_ca": true,
+ "have_ca": false,
  "crossings": [
   {
    "id": "ambassador",
@@ -11,17 +11,13 @@
    "region": "on-mi",
    "south": {
     "wait": 0,
-    "fast_wait": null,
+    "fast_wait": 5,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 9:00 am EST",
+    "updated": "At 1:00 pm EST",
     "hours": "24 hrs/day"
    },
-   "north": {
-    "wait": 0,
-    "status": "No Delay",
-    "updated": "2026-12-20 09:15 EST"
-   },
+   "north": null,
    "usual": {
     "south": [
      3,
@@ -87,16 +83,12 @@
    "south": {
     "wait": 0,
     "fast_wait": null,
-    "lanes": "3",
+    "lanes": "4",
     "status": "no delay",
-    "updated": "At 6:00 am EST",
+    "updated": "At 2:00 pm EST",
     "hours": "24 hrs/day"
    },
-   "north": {
-    "wait": 0,
-    "status": "No Delay",
-    "updated": "2026-12-20 09:15 EST"
-   },
+   "north": null,
    "usual": {
     "south": [
      0,
@@ -113,7 +105,7 @@
      0,
      3,
      14,
-     17,
+     16,
      10,
      6,
      9,
@@ -164,14 +156,10 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 6:00 am EST",
+    "updated": "At 2:00 pm EST",
     "hours": "24 hrs/day"
    },
-   "north": {
-    "wait": 0,
-    "status": "No Delay",
-    "updated": "2026-12-20 08:15 EST"
-   },
+   "north": null,
    "usual": {
     "south": [
      0,
@@ -235,18 +223,14 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 0,
+    "wait": 19,
     "fast_wait": null,
     "lanes": "4",
-    "status": "no delay",
-    "updated": "At 9:37 am EST",
+    "status": "delay",
+    "updated": "At 1:47 pm EST",
     "hours": "24 hrs/day"
    },
-   "north": {
-    "wait": 3,
-    "status": "3 minutes",
-    "updated": "2026-12-20 09:40 EST"
-   },
+   "north": null,
    "usual": {
     "south": [
      0,
@@ -310,18 +294,14 @@
    "ports": "Lewiston, NY ↔ Queenston, ON",
    "region": "on-ny",
    "south": {
-    "wait": 0,
+    "wait": 16,
     "fast_wait": null,
     "lanes": "2",
-    "status": "no delay",
-    "updated": "At 9:37 am EST",
+    "status": "delay",
+    "updated": "At 1:47 pm EST",
     "hours": "24 hrs/day"
    },
-   "north": {
-    "wait": 0,
-    "status": "No Delay",
-    "updated": "2026-12-20 09:40 EST"
-   },
+   "north": null,
    "usual": {
     "south": [
      0,
@@ -385,18 +365,14 @@
    "ports": "Alexandria Bay, NY ↔ Lansdowne, ON",
    "region": "on-ny",
    "south": {
-    "wait": null,
+    "wait": 0,
     "fast_wait": null,
-    "lanes": "",
-    "status": "Update Pending",
-    "updated": "09:45:15",
+    "lanes": "3",
+    "status": "no delay",
+    "updated": "At 2:00 pm EST",
     "hours": "24 hrs/day"
    },
-   "north": {
-    "wait": 0,
-    "status": "No Delay",
-    "updated": "2026-12-20 08:15 EST"
-   },
+   "north": null,
    "usual": {
     "south": [
      5,
@@ -467,11 +443,7 @@
     "updated": "At 11:00 pm EST",
     "hours": "24 hrs/day"
    },
-   "north": {
-    "wait": 0,
-    "status": "No Delay",
-    "updated": "2026-12-20 08:15 EST"
-   },
+   "north": null,
    "usual": {
     "south": [
      0,
@@ -537,16 +509,12 @@
    "south": {
     "wait": 0,
     "fast_wait": null,
-    "lanes": "1",
+    "lanes": "3",
     "status": "no delay",
-    "updated": "At 8:00 am EST",
+    "updated": "At 3:00 pm EST",
     "hours": "24 hrs/day"
    },
-   "north": {
-    "wait": 0,
-    "status": "No Delay",
-    "updated": "2026-12-20 06:47 EST"
-   },
+   "north": null,
    "usual": {
     "south": [
      0,
@@ -614,14 +582,10 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 10:00 am CST",
+    "updated": "At 2:00 pm CST",
     "hours": "24 hrs/day"
    },
-   "north": {
-    "wait": 0,
-    "status": "No Delay",
-    "updated": "2026-12-20 08:21 CDT"
-   },
+   "north": null,
    "usual": {
     "south": [
      0,
@@ -686,17 +650,13 @@
    "region": "qc",
    "south": {
     "wait": 0,
-    "fast_wait": null,
-    "lanes": "1",
+    "fast_wait": 0,
+    "lanes": "2",
     "status": "no delay",
-    "updated": "At 9:00 am EST",
+    "updated": "At 1:00 pm EST",
     "hours": "24 hrs/day"
    },
-   "north": {
-    "wait": 0,
-    "status": "No Delay",
-    "updated": "2026-12-20 09:15 EST"
-   },
+   "north": null,
    "usual": {
     "south": [
      0,
@@ -713,7 +673,7 @@
      0,
      0,
      0,
-     4,
+     3,
      4,
      5,
      3,
@@ -764,14 +724,10 @@
     "fast_wait": null,
     "lanes": "",
     "status": "Lanes Closed",
-    "updated": "09:45:15",
+    "updated": "13:55:29",
     "hours": "24 hrs/day"
    },
-   "north": {
-    "wait": 10,
-    "status": "10 minutes",
-    "updated": "2026-12-20 09:41 EST"
-   },
+   "north": null,
    "usual": {
     "south": [
      0,
@@ -839,14 +795,10 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 9:00 am EST",
+    "updated": "At 1:00 pm EST",
     "hours": "24 hrs/day"
    },
-   "north": {
-    "wait": 0,
-    "status": "No Delay",
-    "updated": "2026-12-20 08:15 EST"
-   },
+   "north": null,
    "usual": {
     "south": [
      0,
@@ -914,14 +866,10 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 8:00 am EST",
+    "updated": "At Noon EST",
     "hours": "24 hrs/day"
    },
-   "north": {
-    "wait": 0,
-    "status": "No Delay",
-    "updated": "2026-12-20 09:15 AST"
-   },
+   "north": null,
    "usual": {
     "south": [
      0,
@@ -989,14 +937,10 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "09:45:15",
+    "updated": "13:55:29",
     "hours": "24 hrs/day"
    },
-   "north": {
-    "wait": null,
-    "status": "Not Applicable",
-    "updated": "2026-12-20 09:50 AST"
-   },
+   "north": null,
    "usual": {
     "south": [
      null,
@@ -1060,18 +1004,14 @@
    "ports": "Pembina, ND ↔ Emerson, MB",
    "region": "pra",
    "south": {
-    "wait": 15,
+    "wait": 0,
     "fast_wait": null,
-    "lanes": "1",
-    "status": "delay",
-    "updated": "At 8:00 am CST",
+    "lanes": "2",
+    "status": "no delay",
+    "updated": "At 11:00 am CST",
     "hours": "24 hrs/day"
    },
-   "north": {
-    "wait": 0,
-    "status": "No Delay",
-    "updated": "2026-12-20 09:15 CDT"
-   },
+   "north": null,
    "usual": {
     "south": [
      4,
@@ -1088,7 +1028,7 @@
      14,
      19,
      18,
-     24,
+     23,
      28,
      34,
      34,
@@ -1135,11 +1075,7 @@
    "ports": "Portal, ND ↔ North Portal, SK",
    "region": "pra",
    "south": null,
-   "north": {
-    "wait": 0,
-    "status": "No Delay",
-    "updated": "2026-12-20 08:15 CST"
-   },
+   "north": null,
    "usual": {
     "south": [
      null,
@@ -1207,14 +1143,10 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 7:00 am MST",
+    "updated": "At 8:00 am MST",
     "hours": "24 hrs/day"
    },
-   "north": {
-    "wait": 0,
-    "status": "No Delay",
-    "updated": "2026-12-20 07:54 MDT"
-   },
+   "north": null,
    "usual": {
     "south": [
      0,
@@ -1231,7 +1163,7 @@
      0,
      10,
      25,
-     26,
+     25,
      16,
      16,
      5,
@@ -1280,16 +1212,12 @@
    "south": {
     "wait": 0,
     "fast_wait": null,
-    "lanes": "1",
+    "lanes": "2",
     "status": "no delay",
-    "updated": "At 6:00 am PST",
+    "updated": "At 10:00 am PST",
     "hours": "24 hrs/day"
    },
-   "north": {
-    "wait": 5,
-    "status": "5 minutes",
-    "updated": "2026-12-20 07:40 PDT"
-   },
+   "north": null,
    "usual": {
     "south": [
      0,
@@ -1357,14 +1285,10 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 7:00 am PST",
+    "updated": "At 9:00 am PST",
     "hours": "24 hrs/day"
    },
-   "north": {
-    "wait": 0,
-    "status": "No Delay",
-    "updated": "2026-12-20 07:40 PDT"
-   },
+   "north": null,
    "usual": {
     "south": [
      0,
@@ -1472,8 +1396,8 @@
    },
    {
     "name": "Lynden",
-    "wait": null,
-    "status": "Update Pending"
+    "wait": 0,
+    "status": "no delay"
    },
    {
     "name": "Madawaska",
@@ -1486,57 +1410,6 @@
     "status": "no delay"
    }
   ],
-  "north": [
-   {
-    "name": "St. Stephen 3rd Bridge",
-    "wait": 0,
-    "status": "No Delay"
-   },
-   {
-    "name": "Edmundston",
-    "wait": 0,
-    "status": "No Delay"
-   },
-   {
-    "name": "Lacolle: Route 223",
-    "wait": 0,
-    "status": "No Delay"
-   },
-   {
-    "name": "St-Bernard-de-Lacolle",
-    "wait": 0,
-    "status": "No Delay"
-   },
-   {
-    "name": "Hemmingford",
-    "wait": 0,
-    "status": "No Delay"
-   },
-   {
-    "name": "Rainbow Bridge",
-    "wait": null,
-    "status": "Not Applicable"
-   },
-   {
-    "name": "Windsor and Detroit Tunnel",
-    "wait": 0,
-    "status": "No Delay"
-   },
-   {
-    "name": "Gordie Howe International Bridge",
-    "wait": 0,
-    "status": "No Delay"
-   },
-   {
-    "name": "Douglas",
-    "wait": null,
-    "status": "Not Applicable"
-   },
-   {
-    "name": "Boundary Bay",
-    "wait": 0,
-    "status": "No Delay"
-   }
-  ]
+  "north": []
  }
 }
