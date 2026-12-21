@@ -1,5 +1,14 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "key": "s-d3bd3615d5",
+   "kind": "photo",
+   "media": "ig/s-d3bd3615d5.jpg",
+   "caption": "Trucking groups voice support, caveats on EPA emissions final rule.\n\nReported by Trucking Dive. Full story on haultimes.com (link in bio).\n\n#Trucking #TruckingNews #HaulTimes",
+   "story_id": "d3bd3615d5",
+   "queued_at": "2026-12-21T17:14:21.617003+00:00"
+  }
+ ],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -341,10 +350,6 @@
  "account": "haultimesnews",
  "log": [
   {
-   "at": "2026-12-07T21:31:34.778436+00:00",
-   "msg": "queued s-4e2823346b (posts once the picture is live)"
-  },
-  {
    "at": "2026-12-07T21:51:32.522087+00:00",
    "msg": "posted s-4e2823346b"
   },
@@ -659,6 +664,10 @@
   {
    "at": "2026-12-21T01:27:16.436590+00:00",
    "msg": "posted s-1c105250b6"
+  },
+  {
+   "at": "2026-12-21T17:14:21.617003+00:00",
+   "msg": "queued s-d3bd3615d5 (posts once the picture is live)"
   }
  ],
  "last_posted_at": "2026-12-21T01:27:16.436590+00:00"
