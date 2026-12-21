@@ -13267,7 +13267,15 @@
    "edited": false,
    "wait_summary": false,
    "last_attempt_at": "2026-12-21T01:27:10.539333+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122121970695544428"
+   "post_url": "https://www.facebook.com/1476615495528085_122121970695544428",
+   "fb_check": {
+    "is_published": true,
+    "is_hidden": false,
+    "privacy": "EVERYONE",
+    "permalink": "https://www.facebook.com/122100287007544428/posts/122121970695544428",
+    "created": "2026-12-21T01:27:11+0000",
+    "at": "2026-12-21T07:40:16.068959+00:00"
+   }
   },
   "28368d8378": {
    "story_id": "28368d8378",
@@ -13277,7 +13285,7 @@
    "source": "Brasil do Trecho",
    "dest": "https://haultimes.com/story/35-000-drivers-put-out-of-service-in-english-proficiency-checks-28368d8378/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=28368d8378",
    "caption": "35,000 Drivers Put Out of Service in English Proficiency Checks.\n\nIn early December 2026, FMCSA reported that over 35,000 drivers had been pulled from service at roadside checks for failing English-language requirements. Over 31,000 non-domiciled commercial driver licenses had also been canceled, and the administrator said about 1,000 more were coming off each month.\n\nReported by Brasil do Trecho. The link has the details and the original article.\n\n#Trucking #FMCSA #TruckDrivers #TruckSafety #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-20T22:22:20.501355+00:00",
    "published": "2026-12-20T14:00:00+00:00",
    "score": 65,
@@ -15849,59 +15857,16 @@
   "4ce465983b": "skipped|importance 50 is below this platform's threshold (55)",
   "c0dbf7a6af": "skipped|minor item (incident) or low-quality source",
   "8955b863ef": "posted|importance 66 (threshold 55), Industry, trade publication; waited 184 min in queue",
-  "28368d8378": "queued|importance 65 (threshold 55), Regulations, local/other outlet",
-  "8534bb8aaf": "expired|stale before a slot opened (published 13h ago)"
+  "28368d8378": "expired|stale before a slot opened (published 18h ago)",
+  "8534bb8aaf": "expired|stale before a slot opened (published 13h ago)",
+  "2af7db4854": "skipped|importance 51 is below this platform's threshold (55)",
+  "76ea7c84cf": "skipped|importance 45 is below this platform's threshold (55)",
+  "5871a1bb50": "skipped|importance 45 is below this platform's threshold (55)",
+  "851a2c5832": "skipped|minor item (announcement) or low-quality source",
+  "0fbb79f33c": "skipped|minor item (news) or low-quality source",
+  "7557233e17": "skipped|minor item (news) or low-quality source"
  },
  "decisions": [
-  {
-   "at": "2026-11-23T22:15:33.166234+00:00",
-   "story_id": "2a483d4342",
-   "title": "AEB 'false positives' prompt recall of 6K Peterbilts, Kenworths",
-   "action": "queued",
-   "reason": "importance 70 (threshold 65), Equipment, established outlet"
-  },
-  {
-   "at": "2026-11-23T22:31:32.881702+00:00",
-   "story_id": "ec39d44703",
-   "title": "Trucker who suddenly went blind center of fundraiser to get his family through the holidays",
-   "action": "skipped",
-   "reason": "importance 50 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-23T23:01:32.509407+00:00",
-   "story_id": "2a483d4342",
-   "title": "AEB 'false positives' prompt recall of 6K Peterbilts, Kenworths",
-   "action": "posted",
-   "reason": "importance 70 (threshold 65), Equipment, established outlet; waited 45 min in queue"
-  },
-  {
-   "at": "2026-11-23T23:21:30.095683+00:00",
-   "story_id": "0e4452b890",
-   "title": "Refrigerated trucking rates rising for the holidays despite falling produce volumes",
-   "action": "skipped",
-   "reason": "importance 51 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-23T23:41:32.728626+00:00",
-   "story_id": "5c25dc2917",
-   "title": "Diesel prices soar as Silicon Valley startup unveils cab-less trucking solution",
-   "action": "queued",
-   "reason": "importance 82 (threshold 65), Fuel, established outlet"
-  },
-  {
-   "at": "2026-11-23T23:51:39.514369+00:00",
-   "story_id": "5c25dc2917",
-   "title": "Diesel prices soar as Silicon Valley startup unveils cab-less trucking solution",
-   "action": "posted",
-   "reason": "importance 82 (threshold 65), Fuel, established outlet; waited 10 min in queue"
-  },
-  {
-   "at": "2026-11-24T01:11:34.628341+00:00",
-   "story_id": "dcc5f006b3",
-   "title": "CRST Drivers Win $1.8M In Truck Lease Case",
-   "action": "skipped",
-   "reason": "importance 45 is below this platform's threshold (65)"
-  },
   {
    "at": "2026-11-24T02:21:26.212472+00:00",
    "story_id": "f8a9ee82be",
@@ -26352,16 +26317,65 @@
    "title": "G&M Editorial Board Endorses CTA Plan to Combat Chameleon Carriers; Names Report Top 5 of 2026",
    "action": "posted",
    "reason": "importance 66 (threshold 55), Industry, trade publication; waited 184 min in queue"
+  },
+  {
+   "at": "2026-12-21T07:40:16.068959+00:00",
+   "story_id": "28368d8378",
+   "title": "35,000 Drivers Put Out of Service in English Proficiency Checks",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 18h ago)"
+  },
+  {
+   "at": "2026-12-21T07:40:16.068959+00:00",
+   "story_id": "2af7db4854",
+   "title": "EPA Ends DEF Derates on New Trucks, Citing $18 Billion in Savings",
+   "action": "skipped",
+   "reason": "importance 51 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-21T07:40:16.068959+00:00",
+   "story_id": "76ea7c84cf",
+   "title": "Geotab provides proactive safety to drivers and trucks",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-21T07:40:16.068959+00:00",
+   "story_id": "5871a1bb50",
+   "title": "Rwizi Police Dismiss Political Claims Over Mbarara Truck Drivers' Road Blockade",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-21T07:40:16.068959+00:00",
+   "story_id": "851a2c5832",
+   "title": "Truck Parking Club Adds Tim Wroblewski As Chief Success Officer",
+   "action": "skipped",
+   "reason": "minor item (announcement) or low-quality source"
+  },
+  {
+   "at": "2026-12-21T07:40:16.068959+00:00",
+   "story_id": "0fbb79f33c",
+   "title": "Historic US-Canada border crossing closes until 2028 as major renovations begin in Vermont",
+   "action": "skipped",
+   "reason": "minor item (news) or low-quality source"
+  },
+  {
+   "at": "2026-12-21T07:40:16.068959+00:00",
+   "story_id": "7557233e17",
+   "title": "Truckers Know The Billboard, But The Homemade Rolls Are Why They Stop At This North Texas Cafe",
+   "action": "skipped",
+   "reason": "minor item (news) or low-quality source"
   }
  ],
  "visibility": {
-  "post": "1476615495528085_122121948411544428",
+  "post": "1476615495528085_122121970695544428",
   "is_published": true,
   "is_hidden": false,
   "privacy": "EVERYONE",
-  "permalink": "https://www.facebook.com/122100287007544428/posts/122121948411544428",
-  "created": "2026-12-20T22:22:21+0000",
-  "at": "2026-12-21T01:27:10.539333+00:00"
+  "permalink": "https://www.facebook.com/122100287007544428/posts/122121970695544428",
+  "created": "2026-12-21T01:27:11+0000",
+  "at": "2026-12-21T07:40:16.068959+00:00"
  },
  "promo_i": 1
 }
