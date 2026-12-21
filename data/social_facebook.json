@@ -13201,7 +13201,15 @@
    "edited": false,
    "wait_summary": false,
    "last_attempt_at": "2026-12-20T22:22:20.501355+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122121948411544428"
+   "post_url": "https://www.facebook.com/1476615495528085_122121948411544428",
+   "fb_check": {
+    "is_published": true,
+    "is_hidden": false,
+    "privacy": "EVERYONE",
+    "permalink": "https://www.facebook.com/122100287007544428/posts/122121948411544428",
+    "created": "2026-12-20T22:22:21+0000",
+    "at": "2026-12-21T01:27:10.539333+00:00"
+   }
   },
   "4f25786b5f": {
    "story_id": "4f25786b5f",
@@ -13239,14 +13247,14 @@
    "source": "Ontario Trucking Association",
    "dest": "https://haultimes.com/story/g-m-editorial-board-endorses-cta-plan-to-combat-chameleon-carriers-nam-8955b863ef/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=8955b863ef",
    "caption": "G&M Editorial Board Endorses CTA Plan to Combat Chameleon Carriers; Names Report Top 5 of 2026.\n\nReported by Ontario Trucking Association. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-20T22:22:20.501355+00:00",
    "published": "2026-12-20T17:41:31+00:00",
    "score": 66,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122121970695544428",
+   "posted_at": "2026-12-21T01:27:10.539333+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "G&M Editorial Board Endorses CTA Plan to Combat Chameleon Carriers; Names Report Top 5 of 2026 | HaulTimes",
@@ -13257,7 +13265,9 @@
    "reason": "importance 66 (threshold 55), Industry, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-21T01:27:10.539333+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122121970695544428"
   },
   "28368d8378": {
    "story_id": "28368d8378",
@@ -13295,7 +13305,7 @@
    "source": "VOCO News",
    "dest": "https://haultimes.com/story/us-senate-blocks-bill-to-tighten-trucking-licenses-highlighting-califo-8534bb8aaf/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=8534bb8aaf",
    "caption": "US Senate Blocks Bill to Tighten Trucking Licenses, Highlighting California's Issuance Loopholes.\n\nReported by VOCO News. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-20T22:22:20.501355+00:00",
    "published": "2026-12-20T12:25:33+00:00",
    "score": 62,
@@ -13323,10 +13333,6 @@
   "checked_fp": "45e47322b1f3"
  },
  "log": [
-  {
-   "at": "2026-11-11T14:21:43.498413+00:00",
-   "msg": "posted 373e6a0d4a"
-  },
   {
    "at": "2026-11-11T14:59:46.380956+00:00",
    "msg": "posted 8626e29029"
@@ -14122,6 +14128,10 @@
   {
    "at": "2026-12-20T22:22:20.501355+00:00",
    "msg": "posted 1c105250b6"
+  },
+  {
+   "at": "2026-12-21T01:27:10.539333+00:00",
+   "msg": "posted 8955b863ef"
   }
  ],
  "decided": {
@@ -15838,25 +15848,11 @@
   "e10f3e5d56": "skipped|importance 45 is below this platform's threshold (55)",
   "4ce465983b": "skipped|importance 50 is below this platform's threshold (55)",
   "c0dbf7a6af": "skipped|minor item (incident) or low-quality source",
-  "8955b863ef": "queued|importance 66 (threshold 55), Industry, trade publication",
+  "8955b863ef": "posted|importance 66 (threshold 55), Industry, trade publication; waited 184 min in queue",
   "28368d8378": "queued|importance 65 (threshold 55), Regulations, local/other outlet",
-  "8534bb8aaf": "queued|importance 62 (threshold 55), Regulations, local/other outlet"
+  "8534bb8aaf": "expired|stale before a slot opened (published 13h ago)"
  },
  "decisions": [
-  {
-   "at": "2026-11-23T22:11:33.968499+00:00",
-   "story_id": "5de46895ec",
-   "title": "Four truckers with 100 collective years of driving successfully deliver this year’s US Capitol Christmas Tree",
-   "action": "skipped",
-   "reason": "importance 55 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-23T22:11:33.968499+00:00",
-   "story_id": "192046fba0",
-   "title": "Five petitions to FMCSA to allow non-domiciled CDL renewals",
-   "action": "posted",
-   "reason": "importance 82 (threshold 65), Regulations, established outlet; waited 20 min in queue"
-  },
   {
    "at": "2026-11-23T22:15:33.166234+00:00",
    "story_id": "2a483d4342",
@@ -26342,16 +26338,30 @@
    "title": "Truck Driver Pay Hits US$ 73,639 as the Driver Pool Shrinks",
    "action": "posted",
    "reason": "importance 62 (threshold 55), Drivers & Jobs, local/other outlet; waited 449 min in queue"
+  },
+  {
+   "at": "2026-12-21T01:27:10.539333+00:00",
+   "story_id": "8534bb8aaf",
+   "title": "US Senate Blocks Bill to Tighten Trucking Licenses, Highlighting California's Issuance Loopholes",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 13h ago)"
+  },
+  {
+   "at": "2026-12-21T01:27:10.539333+00:00",
+   "story_id": "8955b863ef",
+   "title": "G&M Editorial Board Endorses CTA Plan to Combat Chameleon Carriers; Names Report Top 5 of 2026",
+   "action": "posted",
+   "reason": "importance 66 (threshold 55), Industry, trade publication; waited 184 min in queue"
   }
  ],
  "visibility": {
-  "post": "1476615495528085_122121904923544428",
+  "post": "1476615495528085_122121948411544428",
   "is_published": true,
   "is_hidden": false,
   "privacy": "EVERYONE",
-  "permalink": "https://www.facebook.com/122100287007544428/posts/122121904923544428",
-  "created": "2026-12-20T19:02:46+0000",
-  "at": "2026-12-20T22:22:20.501355+00:00"
+  "permalink": "https://www.facebook.com/122100287007544428/posts/122121948411544428",
+  "created": "2026-12-20T22:22:21+0000",
+  "at": "2026-12-21T01:27:10.539333+00:00"
  },
  "promo_i": 1
 }
