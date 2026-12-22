@@ -13361,7 +13361,15 @@
    "edited": false,
    "wait_summary": false,
    "last_attempt_at": "2026-12-21T23:40:18.008552+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122122263735544428"
+   "post_url": "https://www.facebook.com/1476615495528085_122122263735544428",
+   "fb_check": {
+    "is_published": true,
+    "is_hidden": false,
+    "privacy": "EVERYONE",
+    "permalink": "https://www.facebook.com/122100287007544428/posts/122122263735544428",
+    "created": "2026-12-21T23:40:18+0000",
+    "at": "2026-12-22T04:15:37.758665+00:00"
+   }
   },
   "7ac52d28f2": {
    "story_id": "7ac52d28f2",
@@ -13371,14 +13379,14 @@
    "source": "FreightWaves",
    "dest": "https://haultimes.com/story/trade-court-extends-ieepa-tariff-refunds-to-importers-who-never-sued-o-7ac52d28f2/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=7ac52d28f2",
    "caption": "Trade court extends IEEPA tariff refunds to importers who never sued, opening door to $30 billion.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #CrossBorder #Tariffs #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-21T17:14:21.450340+00:00",
    "published": "2026-12-21T16:16:05+00:00",
    "score": 73,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122122299573544428",
+   "posted_at": "2026-12-22T04:15:37.758665+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "Trade court extends IEEPA tariff refunds to importers who never sued, opening door to $30 billion | HaulTimes",
@@ -13389,7 +13397,9 @@
    "reason": "importance 73 (threshold 55), Cross-Border, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-22T04:15:37.758665+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122122299573544428"
   },
   "0586f6d717": {
    "story_id": "0586f6d717",
@@ -13399,7 +13409,7 @@
    "source": "FreightWaves",
    "dest": "https://haultimes.com/story/110-6-million-in-cargo-thefts-and-what-two-cases-reveal-about-carrier-0586f6d717/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=0586f6d717",
    "caption": "$110.6 million in cargo thefts and what two cases reveal about carrier vetting.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #Freight #CargoTheft #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-21T17:14:21.450340+00:00",
    "published": "2026-12-21T15:57:19+00:00",
    "score": 73,
@@ -13455,7 +13465,7 @@
    "source": "Truck News",
    "dest": "https://haultimes.com/story/six-charged-in-3-4-million-cargo-theft-scheme-involving-carrier-impers-0126af678d/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=0126af678d",
    "caption": "Six charged in $3.4 million cargo theft scheme involving carrier impersonation.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #Freight #CargoTheft #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-21T17:14:21.450340+00:00",
    "published": "2026-12-21T14:17:15+00:00",
    "score": 73,
@@ -13483,7 +13493,7 @@
    "source": "Journal of Commerce",
    "dest": "https://haultimes.com/story/truckload-carriers-racing-toward-more-rate-hikes-as-capacity-remains-t-fa336538e7/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=fa336538e7",
    "caption": "Truckload carriers racing toward more rate hikes as capacity remains tight.\n\nReported by Journal of Commerce. The link has the details and the original article.\n\n#Trucking #FreightMarket #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-21T17:14:21.450340+00:00",
    "published": "2026-12-21T15:20:00+00:00",
    "score": 72,
@@ -13511,7 +13521,7 @@
    "source": "TheTrucker.com",
    "dest": "https://haultimes.com/story/dat-van-and-reefer-linehaul-rates-hit-new-2026-highs-as-truck-posts-fa-1de3818bc8/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=1de3818bc8",
    "caption": "DAT: Van and reefer linehaul rates hit new 2026 highs as truck posts fall 6%.\n\nDAT Freight & Analytics said national average van and reefer linehaul rates reached 2026 weekly highs for the Dec. 12-18 period.\n\nReported by TheTrucker. The link has the details and the original article.\n\n#Trucking #Diesel #FreightRates #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-21T17:14:21.450340+00:00",
    "published": "2026-12-21T16:04:08+00:00",
    "score": 56,
@@ -13585,7 +13595,7 @@
    "reason": "importance 55 (threshold 55), Industry, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": true
+   "wait_summary": false
   },
   "7c721fbc0d": {
    "story_id": "7c721fbc0d",
@@ -13613,7 +13623,7 @@
    "reason": "importance 55 (threshold 55), Industry, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": true
+   "wait_summary": false
   },
   "15b810351e": {
    "story_id": "15b810351e",
@@ -13641,7 +13651,7 @@
    "reason": "importance 55 (threshold 55), Industry, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": true
+   "wait_summary": false
   },
   "f049d7c7ad": {
    "story_id": "f049d7c7ad",
@@ -13651,7 +13661,7 @@
    "source": "Truck News",
    "dest": "https://haultimes.com/story/irs-extends-dyed-diesel-fuel-relief-through-march-2027-f049d7c7ad/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=f049d7c7ad",
    "caption": "IRS extends dyed diesel fuel relief through March 2027.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #Diesel #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-21T17:14:21.450340+00:00",
    "published": "2026-12-21T14:57:59+00:00",
    "score": 55,
@@ -13707,7 +13717,7 @@
    "source": "Transport Topics",
    "dest": "https://haultimes.com/story/parcel-carrier-uniuni-suspends-deliveries-before-christmas-26f04e56a2/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=26f04e56a2",
    "caption": "Parcel carrier UniUni suspends deliveries before Christmas.\n\nReported by Transport Topics. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-21T17:14:21.450340+00:00",
    "published": "2026-12-21T14:18:53+00:00",
    "score": 55,
@@ -13735,7 +13745,7 @@
    "source": "Truck News",
    "dest": "https://haultimes.com/story/wabash-recognizes-nine-top-performing-dealers-3a063e88f9/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=3a063e88f9",
    "caption": "Wabash recognizes nine top-performing dealers.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-21T17:14:21.450340+00:00",
    "published": "2026-12-21T11:58:00+00:00",
    "score": 55,
@@ -13831,6 +13841,566 @@
    "preview": {},
    "house": "promo",
    "reason": "HaulTimes update: promo"
+  },
+  "ed5dbd2b98": {
+   "story_id": "ed5dbd2b98",
+   "title": "Freight Market Alert: Rejection Rates Surge",
+   "url_key": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZERMN1p1b3hsbzNFQ3lkdF9DazdKVjh2U1R5Y1h6clM0VHNvT2ZsWFlyaklicWs3QmxyZlduZjZrTWw1SFFnTHhjNXpWR196S2QyNTFKWG1TdFBJY0hhd0hfN0RqcEhOX3ROdk9kVTJzaVB1NHBHNGhKR0xVWEpLbUtn",
+   "category": "rates",
+   "source": "FreightWaves",
+   "dest": "https://haultimes.com/story/freight-market-alert-rejection-rates-surge-ed5dbd2b98/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=ed5dbd2b98",
+   "caption": "Freight Market Alert: Rejection Rates Surge.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #Freight #FreightRates #FreightMarket #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-22T04:15:37.758665+00:00",
+   "published": "2026-12-21T18:51:48+00:00",
+   "score": 75,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Freight Market Alert: Rejection Rates Surge | HaulTimes",
+    "og:description": "Reported by FreightWaves. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/bac3b66cee.png",
+    "og:url": "https://haultimes.com/story/freight-market-alert-rejection-rates-surge-ed5dbd2b98/"
+   },
+   "reason": "importance 75 (threshold 55), Rates & Market, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "9b5634f6e8": {
+   "story_id": "9b5634f6e8",
+   "title": "U.S. Sets Final Van-Type Trailer Tariffs on Canada and Mexico",
+   "url_key": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONmgtRVZQU1pIY1I3bVdSTGZxUGZONDhlTHFyaHdLQmI4Y2phVHNSR2lCR3ZDa3h2aUhYN0tHZ3E3SWpwdTl5TnAxTmJYdk44cThxekhEMEFwNzdfSXo1SjZGbEpqY1AzUW9pNEZTQk5NRWt3cUF4RWNXNUdfMnZCekxMODZOalhTV2lVRmJ2MGphQ1JZMVpHaVBBcjQxeTJFaF9XemZYTU93NGwzSnkwMGVjelBLb3lyX2c",
+   "category": "border",
+   "source": "Commercial Carrier Journal",
+   "dest": "https://haultimes.com/story/u-s-sets-final-van-type-trailer-tariffs-on-canada-and-mexico-9b5634f6e8/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=9b5634f6e8",
+   "caption": "U.S. Sets Final Van-Type Trailer Tariffs on Canada and Mexico.\n\nReported by Commercial Carrier Journal. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #CrossBorder #Tariffs #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-22T04:15:37.758665+00:00",
+   "published": "2026-12-21T19:46:16+00:00",
+   "score": 72,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "U.S. Sets Final Van-Type Trailer Tariffs on Canada and Mexico | HaulTimes",
+    "og:description": "Reported by Commercial Carrier Journal. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/62795a4cec.png",
+    "og:url": "https://haultimes.com/story/u-s-sets-final-van-type-trailer-tariffs-on-canada-and-mexico-9b5634f6e8/"
+   },
+   "reason": "importance 72 (threshold 55), Cross-Border, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "0b08e2ffaa": {
+   "story_id": "0b08e2ffaa",
+   "title": "Bessent voices support for Iranian truckers in strike against regime",
+   "url_key": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOXRpVzhUa1FYUTEwMGc1N1FXNzJNdUVxbjRhRGVLdHFLS3VvemcwRkw3UDZfWDgyT3U2TjNPZEx3WUIwd3MxRi12cXNUekxEQjlwQW4wMjY1dnlaYXNqeUF4QjhqWW1fbTI1RTd2VVB3b2VzM3ZscWxfZEdoRzhQVlVTYWhFTlJpNWJZeVhtMlpXTmtSZlF1ZEtfc09nZ3EwVmNTT3ZfaFBnRlZZc2s2THAtbw",
+   "category": "drivers",
+   "source": "Just The News",
+   "dest": "https://haultimes.com/story/bessent-voices-support-for-iranian-truckers-in-strike-against-regime-0b08e2ffaa/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=0b08e2ffaa",
+   "caption": "Bessent voices support for Iranian truckers in strike against regime.\n\nReported by Just The News. The link has the details and the original article.\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-22T04:15:37.758665+00:00",
+   "published": "2026-12-22T02:23:59+00:00",
+   "score": 65,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Bessent voices support for Iranian truckers in strike against regime | HaulTimes",
+    "og:description": "Reported by Just The News. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/5e09436be8.png",
+    "og:url": "https://haultimes.com/story/bessent-voices-support-for-iranian-truckers-in-strike-against-regime-0b08e2ffaa/"
+   },
+   "reason": "importance 65 (threshold 55), Drivers & Jobs, local/other outlet",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": true
+  },
+  "b7f3a7de16": {
+   "story_id": "b7f3a7de16",
+   "title": "Bolton, Ont., commercial vehicle enforcement blitz yields 60 charges",
+   "url_key": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUHB3VVptYlQ1RlBkWlh3SXlienJmd1Y2QjVyTERrRzFkbHRzVC1UdmppZTdyY1oyOWZ2VjFzTjdXeU9sekhNZzVCVEJLSXV5MU96b1hRMU01TTZVWlFrM3NYN012RXowUFVmMU9GOHptcmROS3RwbHNrbE1udlFzTTZkWEYySVV1Y1RBSUFiMUpSV0NEZGNaNTBkam5zMUc4b2hhaGtMbDBqdF82QnJPeW5TQkpiUQ",
+   "category": "regs",
+   "source": "Truck News",
+   "dest": "https://haultimes.com/story/bolton-ont-commercial-vehicle-enforcement-blitz-yields-60-charges-b7f3a7de16/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=b7f3a7de16",
+   "caption": "Bolton, Ont., commercial vehicle enforcement blitz yields 60 charges.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-22T04:15:37.758665+00:00",
+   "published": "2026-12-21T20:52:25+00:00",
+   "score": 67,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Bolton, Ont., commercial vehicle enforcement blitz yields 60 charges | HaulTimes",
+    "og:description": "Reported by Truck News. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/0a3abaede8.png",
+    "og:url": "https://haultimes.com/story/bolton-ont-commercial-vehicle-enforcement-blitz-yields-60-charges-b7f3a7de16/"
+   },
+   "reason": "importance 67 (threshold 55), Regulations, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": true
+  },
+  "f8965f470c": {
+   "story_id": "f8965f470c",
+   "title": "Why TQL’s $396M Verdict Changes Freight Liability Forever",
+   "url_key": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdHNHQlQ5ejF5Zm5uQVNfdDYxUUVpbDRHT05XZ29EbzNoX3VTXzF1WDdqOFpGR2FLT1Nmc0RGTl96MmtySmphc1lpakhVRWJfdHZPX1lDNVMtaDRLdGV1UGlvV1ljZ0RQbnZSakJZa18zRktLdnZwUjlJdktoRTV2VHVZMHd0M2Y2ZHFJai02ZWNncGc",
+   "category": "regs",
+   "source": "FreightWaves",
+   "dest": "https://haultimes.com/story/why-tql-s-396m-verdict-changes-freight-liability-forever-f8965f470c/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=f8965f470c",
+   "caption": "Why TQL’s $396M Verdict Changes Freight Liability Forever.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #TruckingInsurance #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-22T04:15:37.758665+00:00",
+   "published": "2026-12-21T18:54:36+00:00",
+   "score": 67,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Why TQL’s $396M Verdict Changes Freight Liability Forever | HaulTimes",
+    "og:description": "Reported by FreightWaves. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/de7c46fa6c.png",
+    "og:url": "https://haultimes.com/story/why-tql-s-396m-verdict-changes-freight-liability-forever-f8965f470c/"
+   },
+   "reason": "importance 67 (threshold 55), Regulations, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "ffc1729507": {
+   "story_id": "ffc1729507",
+   "title": "Refrigerated truckload spot rates hit November record",
+   "url_key": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KbXA4Tk9taGNDYVFaZnZHekY2NHJQcG9Yd2tKVnpPbTRmSWNYNzR5QmpiUzd0OWFyNDRZWHBjYkM3UjluS1VhMERTRTlVUnRVbFd5Sm5PTUhmQXI3NVJ4Y01kQQ",
+   "category": "rates",
+   "source": "Transport Topics",
+   "dest": "https://haultimes.com/story/refrigerated-truckload-spot-rates-hit-november-record-ffc1729507/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=ffc1729507",
+   "caption": "Refrigerated truckload spot rates hit November record.\n\nReported by Transport Topics. The link has the details and the original article.\n\n#Trucking #Freight #FreightRates #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-22T04:15:37.758665+00:00",
+   "published": "2026-12-21T18:15:57+00:00",
+   "score": 67,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Refrigerated truckload spot rates hit November record | HaulTimes",
+    "og:description": "Reported by Transport Topics. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/a00f0fb2b8.png",
+    "og:url": "https://haultimes.com/story/refrigerated-truckload-spot-rates-hit-november-record-ffc1729507/"
+   },
+   "reason": "importance 67 (threshold 55), Rates & Market, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "7fe0d6b928": {
+   "story_id": "7fe0d6b928",
+   "title": "Manac CEO says US trailer duties amount to ‘a second lock on a door that is already nailed shut’",
+   "url_key": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNVFJaWhMUGJEZ3d0eGU2UzMyNG1FQU5veHR0MGxnQWZzNzJrdGZOakp2cjljQWNkMjd0a09MMkN5SUUzOHQwdmxkV3Z4YzVkUGdoeEFXdTAtVm02UlZ2S1JBLXYza19jeFNGMjVoU01FcjJKYnFoVDJhQXlQRVdMUFRlQUE3d3pRaFBZcGhEWkFqdlBrcUkydGRwcVhmVzl6WHIzdHJGd1dUal9pYWJma0NnU0dXVnlkTFBadC1nbm5LWGdYSzVSSndvOWE2RjFiYTFOT25vUWI0dw",
+   "category": "border",
+   "source": "Truck News",
+   "dest": "https://haultimes.com/story/manac-ceo-says-us-trailer-duties-amount-to-a-second-lock-on-a-door-tha-7fe0d6b928/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=7fe0d6b928",
+   "caption": "Manac CEO says US trailer duties amount to ‘a second lock on a door that is already nailed shut’.\n\nReported by Truck News. The link has the details and the original article.\n\n#Trucking #CrossBorder #TruckingEquipment #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-22T04:15:37.758665+00:00",
+   "published": "2026-12-22T00:07:28+00:00",
+   "score": 60,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Manac CEO says US trailer duties amount to ‘a second lock on a door that is already nailed shut’ | HaulTimes",
+    "og:description": "Reported by Truck News. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/d2a6f25afc.png",
+    "og:url": "https://haultimes.com/story/manac-ceo-says-us-trailer-duties-amount-to-a-second-lock-on-a-door-tha-7fe0d6b928/"
+   },
+   "reason": "importance 60 (threshold 55), Cross-Border, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": true
+  },
+  "a1b2bdc291": {
+   "story_id": "a1b2bdc291",
+   "title": "Motor carriers using EB-3 visas to hire non-citizen drivers",
+   "url_key": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb1l0S3VjcWNqVS03enQ4ZVEwOVhhajhlT2ZPdXNTRFRTajhoSF92U3VBLWZCaE00SWc3U1dyd0ZiVlVBM1BqS21DUW1tMlh1dDcyb3pBVWoycy15OXllWTRwMlMza1ZteXlnTjRTY05xUWRtM3pSN1dUYlhnYWM4d2lEanFNSzl1ZnIxeXR0QkR6US1iTjR2b1ZRZXlGRXlIbDFrWjlmZFlUWmotMXgzWkpDdU1jUWRXMnc",
+   "category": "other",
+   "source": "Overdrive Magazine",
+   "dest": "https://haultimes.com/story/motor-carriers-using-eb-3-visas-to-hire-non-citizen-drivers-a1b2bdc291/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=a1b2bdc291",
+   "caption": "Motor carriers using EB-3 visas to hire non-citizen drivers.\n\nReported by Overdrive Magazine. The link has the details and the original article.\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-22T04:15:37.758665+00:00",
+   "published": "2026-12-21T22:40:55+00:00",
+   "score": 60,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Motor carriers using EB-3 visas to hire non-citizen drivers | HaulTimes",
+    "og:description": "Reported by Overdrive Magazine. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/8ad6141d9a.png",
+    "og:url": "https://haultimes.com/story/motor-carriers-using-eb-3-visas-to-hire-non-citizen-drivers-a1b2bdc291/"
+   },
+   "reason": "importance 60 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": true
+  },
+  "8001518ded": {
+   "story_id": "8001518ded",
+   "title": "Tender Rejections Hit 15.87%: 1 in 6 Loads Rejected",
+   "url_key": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcUFPSV84YWpUc0ktd2ZmTUl0QTBSd05UMlpjcDVBRzNoa2dCMTVpeVp1ZnhJbGNmLXd0QTFSU2RYOVI4a1NwRTFOazV2Y0Rpc0xJZTlOSS1iU3c1OUFWLUZWNkxsVl9FSUI5QTRhb3JUZWo0ZkhWcF9iMk4tcTFpYkRIaWROc2Qyb3VJ",
+   "category": "rates",
+   "source": "FreightWaves",
+   "dest": "https://haultimes.com/story/tender-rejections-hit-15-87-1-in-6-loads-rejected-8001518ded/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=8001518ded",
+   "caption": "Tender Rejections Hit 15.87%: 1 in 6 Loads Rejected.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #Freight #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-22T04:15:37.758665+00:00",
+   "published": "2026-12-21T18:52:16+00:00",
+   "score": 61,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Tender Rejections Hit 15.87%: 1 in 6 Loads Rejected | HaulTimes",
+    "og:description": "Reported by FreightWaves. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/4d523bbfa3.png",
+    "og:url": "https://haultimes.com/story/tender-rejections-hit-15-87-1-in-6-loads-rejected-8001518ded/"
+   },
+   "reason": "importance 61 (threshold 55), Rates & Market, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": true
+  },
+  "dd8d33913f": {
+   "story_id": "dd8d33913f",
+   "title": "Give brokers and truck carriers one federal safety standard",
+   "url_key": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR19vMzZIYW1MZG9GV3ZCZm44UnlsZmstcFdFUjNHZ3RHa1ZlUlk5RHpKVVc0SlMzRWxKY1pMS3R2RGhpNEc4UmxkeDFmb18yc3dOV0RhQmtOWGlmSFNPNzVFNXJ5Z3VYYjdHeE16eWRCa0s3eGdmbzljY19iR3NSbXFubEVlSFBISFVGOG9QVWEteE9UakNRaFJENA",
+   "category": "regs",
+   "source": "Journal of Commerce",
+   "dest": "https://haultimes.com/story/give-brokers-and-truck-carriers-one-federal-safety-standard-dd8d33913f/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=dd8d33913f",
+   "caption": "Give brokers and truck carriers one federal safety standard.\n\nReported by Journal of Commerce. The link has the details and the original article.\n\n#Trucking #FreightBrokers #TruckSafety #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-22T04:15:37.758665+00:00",
+   "published": "2026-12-21T18:30:00+00:00",
+   "score": 60,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Give brokers and truck carriers one federal safety standard | HaulTimes",
+    "og:description": "Reported by Journal of Commerce. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/8b76bbd881.png",
+    "og:url": "https://haultimes.com/story/give-brokers-and-truck-carriers-one-federal-safety-standard-dd8d33913f/"
+   },
+   "reason": "importance 60 (threshold 55), Regulations, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": true
+  },
+  "56c390c5b6": {
+   "story_id": "56c390c5b6",
+   "title": "Logistics Analyst ? Financial Support & Cargo Claims in Beachwood, OH for Penske Truck Leasing",
+   "url_key": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUkRaZUgyLWZ4bjJUUWRNdXhHakZmN0pIU19USDVKdDZabTVyS1F0ZlAxM1daSnViQkIwWUVjUndSX1kwQmRlZHB6ajJJVGk5bS0zUFQzV1ZONFZZSC16aVg1NHBLdVpFSkxFUV9JSVlNMU9wQ0NkOUVxb2k3MmxmcUNzQzB4b0M5NXVGV1BTTmRGc2dOSm9SXw",
+   "category": "other",
+   "source": "Transport Topics",
+   "dest": "https://haultimes.com/story/logistics-analyst-financial-support-cargo-claims-in-beachwood-oh-for-p-56c390c5b6/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=56c390c5b6",
+   "caption": "Logistics Analyst ? Financial Support & Cargo Claims in Beachwood, OH for Penske Truck Leasing.\n\nReported by Transport Topics. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-22T04:15:37.758665+00:00",
+   "published": "2026-12-22T01:53:36+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Logistics Analyst ? Financial Support & Cargo Claims in Beachwood, OH for Penske Truck Leasing | HaulTimes",
+    "og:description": "Reported by Transport Topics. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/logistics-analyst-financial-support-cargo-claims-in-beachwood-oh-for-p-56c390c5b6/"
+   },
+   "reason": "importance 55 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "443fa6dd94": {
+   "story_id": "443fa6dd94",
+   "title": "Navigating Tariffs and Rules in Mexico's Class 8 Fleet Transition",
+   "url_key": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUlpmbDVUNERLOHgxSGEwLVVnRkcteF9TTHhpQ3lHcUFxZmhteUtDcm5jQ2dWQ3JSVE8yWi1XeG9oQl9uOGszT0pMNzduNV9xdGxfOGVLS2V6aTZEQWN3amFvYlZ6bFZVbkxGM3FxcVJ6MGItNlZMQ2JqWFRGUnlaMGp0ellKcWpFNGZiSWNVMzQ1MGpTOWtzRW5MbnRlNGlpSzQ4cE94eThyc2k4OXRaQWxCaEpnZw",
+   "category": "border",
+   "source": "Mexico Business News",
+   "dest": "https://haultimes.com/story/navigating-tariffs-and-rules-in-mexico-s-class-8-fleet-transition-443fa6dd94/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=443fa6dd94",
+   "caption": "Navigating Tariffs and Rules in Mexico's Class 8 Fleet Transition.\n\nReported by Mexico Business News. The link has the details and the original article.\n\n#Trucking #CrossBorder #Tariffs #TruckingEquipment #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-22T04:15:37.758665+00:00",
+   "published": "2026-12-21T22:26:38+00:00",
+   "score": 57,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Navigating Tariffs and Rules in Mexico's Class 8 Fleet Transition | HaulTimes",
+    "og:description": "Reported by Mexico Business News. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/navigating-tariffs-and-rules-in-mexico-s-class-8-fleet-transition-443fa6dd94/"
+   },
+   "reason": "importance 57 (threshold 55), Cross-Border, local/other outlet",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "25cee89353": {
+   "story_id": "25cee89353",
+   "title": "Feds uncover massive cargo theft ring with $8M in stolen goods just before holidays",
+   "url_key": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOckxPeDVscmx3S1BGZDRaQ3Z6cW8yaFMtYVZtMzM3dTRxam1fc3NLRTljQklJSTBTNFVwVndHMllnM1lQSFlZS24xSkthemhkaExTbWoxbXU2b2VfTVNSWmFYSGpoUWhlWW9PZmdDWkd6cUtCS3o5bHROVTJBdEV6SWN5YUJ0QWJiSmxtQVF0OUNKdlp4Q241TlFkR0JaUVFraW0wWVdhdVh2Q09X",
+   "category": "other",
+   "source": "New York Post",
+   "dest": "https://haultimes.com/story/feds-uncover-massive-cargo-theft-ring-with-8m-in-stolen-goods-just-bef-25cee89353/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=25cee89353",
+   "caption": "Feds uncover massive cargo theft ring with $8M in stolen goods just before holidays.\n\nReported by New York Post. The link has the details and the original article.\n\n#Trucking #Freight #CargoTheft #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-22T04:15:37.758665+00:00",
+   "published": "2026-12-21T21:37:00+00:00",
+   "score": 57,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Feds uncover massive cargo theft ring with $8M in stolen goods just before holidays | HaulTimes",
+    "og:description": "Reported by New York Post. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/feds-uncover-massive-cargo-theft-ring-with-8m-in-stolen-goods-just-bef-25cee89353/"
+   },
+   "reason": "importance 57 (threshold 55), Industry, local/other outlet",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "025b9e9c74": {
+   "story_id": "025b9e9c74",
+   "title": "2026’s Top 10 Truck Maintenance Stories",
+   "url_key": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNT05ISkNKd0xUQVIwRmZPUGdUaG9LdFZIUEtka3l2Mmp2N1lPc0oxTDVMNkxMUHZtQm51RkE5dGlWUkUwS0poN21BVnRlcXU4QzZSYUVPX3RaVF9VXzdyVzNKbi1VY0U5anFwTk1SNzIzcjVLYUdPM2RiUTN6Tm8yTTVn",
+   "category": "equip",
+   "source": "Heavy Duty Trucking",
+   "dest": "https://haultimes.com/story/2026-s-top-10-truck-maintenance-stories-025b9e9c74/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=025b9e9c74",
+   "caption": "2026’s Top 10 Truck Maintenance Stories.\n\nReported by Heavy Duty Trucking. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-22T04:15:37.758665+00:00",
+   "published": "2026-12-21T22:40:37+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "2026’s Top 10 Truck Maintenance Stories | HaulTimes",
+    "og:description": "Reported by Heavy Duty Trucking. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/2026-s-top-10-truck-maintenance-stories-025b9e9c74/"
+   },
+   "reason": "importance 55 (threshold 55), Equipment, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "61c687a88f": {
+   "story_id": "61c687a88f",
+   "title": "Phillips Connect, A21 launch free human trafficking training for fleets",
+   "url_key": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLXltOFRQQjR0aFVYZklYYWd1ODNlZWtaTl9ldW91bEliVG9fbC1KWWxtNzUzRnVQazk1RTJxYXBwQWFVWUN3dmpnNzVKQnZpYjRMTWJxeFprMmQ4UUJyQmtEbVNKeVQ2WUxrb3lWYlZZbDZHV2RyallVVUVkUGNOX2RJVjFNTFM0WjU1VXk0T1hEX0dvQjJlNG1BbEVkdGhQNklMdnJFMFgzeHljbUJaaTRpX0w0RUU3b1N3Y2dSTQ",
+   "category": "drivers",
+   "source": "Truck News",
+   "dest": "https://haultimes.com/story/phillips-connect-a21-launch-free-human-trafficking-training-for-fleets-61c687a88f/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=61c687a88f",
+   "caption": "Phillips Connect, A21 launch free human trafficking training for fleets.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckDrivers #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-22T04:15:37.758665+00:00",
+   "published": "2026-12-21T20:52:25+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Phillips Connect, A21 launch free human trafficking training for fleets | HaulTimes",
+    "og:description": "Reported by Truck News. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/phillips-connect-a21-launch-free-human-trafficking-training-for-fleets-61c687a88f/"
+   },
+   "reason": "importance 55 (threshold 55), Drivers & Jobs, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "5d20cc8916": {
+   "story_id": "5d20cc8916",
+   "title": "Fleet Safety Best Practices: Combining Tech, Training & Leadership",
+   "url_key": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQR3lwdGNSNHdPOWNmSzRWUUxjVElQRWt2c0NXd0wyNUc4WkM0dUg4Nk80RG5IY0FrSF9ha0tuMXNJTmxQUlh3RDY5czhDY1ZqSi1JbmVmR0llSWZyRlNZangzOGRlbTRBMnJMZno4ODI5MklJVGgwbWpLUFhMMU43ZG9mbEZTMERNb3lkaVZqd2Q5Z1ItUWkwbnZ3N0N4TGlPQ2Y0N1pTMU9CZXhLQk9oRlU1YmhwQ05FcXFncThzamhxd1VORmkxWEdR",
+   "category": "drivers",
+   "source": "Commercial Carrier Journal",
+   "dest": "https://haultimes.com/story/fleet-safety-best-practices-combining-tech-training-leadership-5d20cc8916/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=5d20cc8916",
+   "caption": "Fleet Safety Best Practices: Combining Tech, Training & Leadership.\n\nReported by Commercial Carrier Journal. The link has the details and the original article.\n\n#Trucking #TruckDrivers #TruckSafety #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-22T04:15:37.758665+00:00",
+   "published": "2026-12-21T20:30:22+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Fleet Safety Best Practices: Combining Tech, Training & Leadership | HaulTimes",
+    "og:description": "Reported by Commercial Carrier Journal. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/fleet-safety-best-practices-combining-tech-training-leadership-5d20cc8916/"
+   },
+   "reason": "importance 55 (threshold 55), Drivers & Jobs, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "16c17ca1f3": {
+   "story_id": "16c17ca1f3",
+   "title": "Port truckers face rail backlogs despite import decline",
+   "url_key": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45X1IwOUJyd3BSUEdoQWtKZTBEaVFzUW5ZNXpEcm54ZjM4c0FxeE9BSlF2aTN1Yk1NZGFXRnBpd200OEZsOWFjSEtiNnRrUWRqbVlaeDZYSzZ5YjYxV1pCXzlRSl9VZVpwSm8w",
+   "category": "other",
+   "source": "Transport Topics",
+   "dest": "https://haultimes.com/story/port-truckers-face-rail-backlogs-despite-import-decline-16c17ca1f3/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=16c17ca1f3",
+   "caption": "Port truckers face rail backlogs despite import decline.\n\nReported by Transport Topics. The link has the details and the original article.\n\n#Trucking #TruckDrivers #TruckingEquipment #Logistics #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-22T04:15:37.758665+00:00",
+   "published": "2026-12-21T19:41:53+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Port truckers face rail backlogs despite import decline | HaulTimes",
+    "og:description": "Reported by Transport Topics. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/port-truckers-face-rail-backlogs-despite-import-decline-16c17ca1f3/"
+   },
+   "reason": "importance 55 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "88b425cf36": {
+   "story_id": "88b425cf36",
+   "title": "Automating 10,000 Unanswered Emails in Freight",
+   "url_key": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYnlpd1doUVZMTUFxd1JGWGtLa2RHbkh3NW5Qa29GOUFFOTA3NDZqZlk5RExtMVB0UUM5RjN5TTZIMldJWkt6Vy01YmdfRmFhVDZrMVdpRjd5ZC1CM2p0LWhoTV9iZGQxY210RXNDODlkamFnOFlPRkk4Znc3QlEtdWVTbnlGZw",
+   "category": "other",
+   "source": "FreightWaves",
+   "dest": "https://haultimes.com/story/automating-10-000-unanswered-emails-in-freight-88b425cf36/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=88b425cf36",
+   "caption": "Automating 10,000 Unanswered Emails in Freight.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-22T04:15:37.758665+00:00",
+   "published": "2026-12-21T19:23:39+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Automating 10,000 Unanswered Emails in Freight | HaulTimes",
+    "og:description": "Reported by FreightWaves. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/automating-10-000-unanswered-emails-in-freight-88b425cf36/"
+   },
+   "reason": "importance 55 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "c89c2ecf4b": {
+   "story_id": "c89c2ecf4b",
+   "title": "Shippers Panic as Tender Rejections Jump Before Christmas",
+   "url_key": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPd0VfaVVxSE9GeVNqb2doV0dVXzdGcExEckNBcXdVNHZTZDNlOGk2UXpKcjUtd2E3bzRYZllFNjdZYXdzN0E5cTJ0b21iOXRfYXlEYWNpd3g0RU1FS0Zqc3BQUE80dWhSTjJMVXRma2gwRFM5V21YVmh3YVVLNXRpaGl1dEVvUEFWSTh6ZnJxaFJYY3pLSGc",
+   "category": "rates",
+   "source": "FreightWaves",
+   "dest": "https://haultimes.com/story/shippers-panic-as-tender-rejections-jump-before-christmas-c89c2ecf4b/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=c89c2ecf4b",
+   "caption": "Shippers Panic as Tender Rejections Jump Before Christmas.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #Freight #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-22T04:15:37.758665+00:00",
+   "published": "2026-12-21T19:22:07+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Shippers Panic as Tender Rejections Jump Before Christmas | HaulTimes",
+    "og:description": "Reported by FreightWaves. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/shippers-panic-as-tender-rejections-jump-before-christmas-c89c2ecf4b/"
+   },
+   "reason": "importance 55 (threshold 55), Rates & Market, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "a3dfe7b940": {
+   "story_id": "a3dfe7b940",
+   "title": "Bank seeks to foreclose on R&R trucking CEO’s $8.5M Florida estate",
+   "url_key": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWnczdFozaVFZMVNZbXluLXFHS1E3OWJtOFBteGlwMzVMRWdxVDY2ZDUydWJSQ1BFUDBORWtROGtQZGZ1Y3ZiV0VfMmVVOE5KMi1UZkJIbDN2MGZKazN5U05feklnYWlNQkRFUVM1OVJBSEVuMmFabHFqSkZtLWVldmJBOFhKdFBZaEZfQ1VLczNEOG1Eb3lQWjdSZWM2Zw",
+   "category": "other",
+   "source": "FreightWaves",
+   "dest": "https://haultimes.com/story/bank-seeks-to-foreclose-on-r-r-trucking-ceo-s-8-5m-florida-estate-a3dfe7b940/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=a3dfe7b940",
+   "caption": "Bank seeks to foreclose on R&R trucking CEO’s $8.5M Florida estate.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-22T04:15:37.758665+00:00",
+   "published": "2026-12-21T17:24:21+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Bank seeks to foreclose on R&R trucking CEO’s $8.5M Florida estate | HaulTimes",
+    "og:description": "Reported by FreightWaves. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/bank-seeks-to-foreclose-on-r-r-trucking-ceo-s-8-5m-florida-estate-a3dfe7b940/"
+   },
+   "reason": "importance 55 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -13840,10 +14410,6 @@
   "checked_fp": "45e47322b1f3"
  },
  "log": [
-  {
-   "at": "2026-11-11T23:21:57.270121+00:00",
-   "msg": "posted dc0f50efeb"
-  },
   {
    "at": "2026-11-12T03:31:21.313704+00:00",
    "msg": "credentials OK: connected to HaulTimes"
@@ -14639,6 +15205,10 @@
   {
    "at": "2026-12-21T23:40:18.008552+00:00",
    "msg": "posted d3bd3615d5"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "msg": "posted 7ac52d28f2"
   }
  ],
  "decided": {
@@ -16365,20 +16935,20 @@
   "0fbb79f33c": "skipped|minor item (news) or low-quality source",
   "7557233e17": "skipped|minor item (news) or low-quality source",
   "d3bd3615d5": "posted|importance 75 (threshold 55), Regulations, trade publication; waited 385 min in queue",
-  "7ac52d28f2": "queued|importance 73 (threshold 55), Cross-Border, trade publication",
-  "0586f6d717": "queued|importance 73 (threshold 55), Industry, trade publication",
+  "7ac52d28f2": "posted|importance 73 (threshold 55), Cross-Border, trade publication; waited 661 min in queue",
+  "0586f6d717": "expired|stale before a slot opened (published 12h ago)",
   "5d04b5acde": "queued|importance 72 (threshold 55), Cross-Border, trade publication",
-  "0126af678d": "queued|importance 73 (threshold 55), Industry, trade publication",
-  "fa336538e7": "queued|importance 72 (threshold 55), Industry, trade publication",
-  "1de3818bc8": "queued|importance 56 (threshold 55), Industry, established outlet",
+  "0126af678d": "expired|stale before a slot opened (published 14h ago)",
+  "fa336538e7": "expired|stale before a slot opened (published 13h ago)",
+  "1de3818bc8": "expired|stale before a slot opened (published 12h ago)",
   "e435cea47e": "queued|importance 55 (threshold 55), Industry, trade publication",
   "159c804b9a": "queued|importance 55 (threshold 55), Industry, trade publication",
   "7c721fbc0d": "queued|importance 55 (threshold 55), Industry, trade publication",
   "15b810351e": "queued|importance 55 (threshold 55), Industry, trade publication",
-  "f049d7c7ad": "queued|importance 55 (threshold 55), Fuel, trade publication",
+  "f049d7c7ad": "expired|stale before a slot opened (published 13h ago)",
   "9ca9b756a3": "expired|stale before a slot opened (published 12h ago)",
-  "26f04e56a2": "queued|importance 55 (threshold 55), Industry, trade publication",
-  "3a063e88f9": "queued|importance 55 (threshold 55), Equipment, trade publication",
+  "26f04e56a2": "expired|stale before a slot opened (published 14h ago)",
+  "3a063e88f9": "expired|stale before a slot opened (published 16h ago)",
   "4b1b0f3509": "expired|stale before a slot opened (published 16h ago)",
   "b23ec1e7ee": "expired|stale before a slot opened (published 13h ago)",
   "9a64b0dce2": "skipped|importance 50 is below this platform's threshold (55)",
@@ -16391,331 +16961,47 @@
   "123ccbb57a": "skipped|minor item (news) or low-quality source",
   "7256f2b12a": "skipped|minor item (incident) or low-quality source",
   "2899851455": "skipped|minor item (feature) or low-quality source",
-  "promo-20261221": "queued|HaulTimes update"
+  "promo-20261221": "queued|HaulTimes update",
+  "ed5dbd2b98": "queued|importance 75 (threshold 55), Rates & Market, trade publication",
+  "9b5634f6e8": "queued|importance 72 (threshold 55), Cross-Border, trade publication",
+  "0b08e2ffaa": "queued|importance 65 (threshold 55), Drivers & Jobs, local/other outlet",
+  "b7f3a7de16": "queued|importance 67 (threshold 55), Regulations, trade publication",
+  "f8965f470c": "queued|importance 67 (threshold 55), Regulations, trade publication",
+  "ffc1729507": "queued|importance 67 (threshold 55), Rates & Market, trade publication",
+  "7fe0d6b928": "queued|importance 60 (threshold 55), Cross-Border, trade publication",
+  "a1b2bdc291": "queued|importance 60 (threshold 55), Industry, trade publication",
+  "8001518ded": "queued|importance 61 (threshold 55), Rates & Market, trade publication",
+  "dd8d33913f": "queued|importance 60 (threshold 55), Regulations, trade publication",
+  "56c390c5b6": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "443fa6dd94": "queued|importance 57 (threshold 55), Cross-Border, local/other outlet",
+  "25cee89353": "queued|importance 57 (threshold 55), Industry, local/other outlet",
+  "025b9e9c74": "queued|importance 55 (threshold 55), Equipment, trade publication",
+  "61c687a88f": "queued|importance 55 (threshold 55), Drivers & Jobs, trade publication",
+  "5d20cc8916": "queued|importance 55 (threshold 55), Drivers & Jobs, trade publication",
+  "16c17ca1f3": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "88b425cf36": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "c89c2ecf4b": "queued|importance 55 (threshold 55), Rates & Market, trade publication",
+  "a3dfe7b940": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "3a62729bc4": "skipped|minor item (announcement) or low-quality source",
+  "331e2c7d8d": "skipped|importance 50 is below this platform's threshold (55)",
+  "3ab071f55d": "skipped|minor item (news) or low-quality source",
+  "bb079ed1be": "skipped|importance 45 is below this platform's threshold (55)",
+  "4b30df7bd2": "skipped|importance 50 is below this platform's threshold (55)",
+  "b5b62e601f": "skipped|importance 45 is below this platform's threshold (55)",
+  "0b8dc613df": "skipped|importance 50 is below this platform's threshold (55)",
+  "891abf7b7e": "skipped|importance 45 is below this platform's threshold (55)",
+  "4aea20fe69": "skipped|minor item (announcement) or low-quality source",
+  "a63e409686": "skipped|importance 45 is below this platform's threshold (55)",
+  "f18e22beb9": "skipped|minor item (news) or low-quality source",
+  "d4a6e75dcf": "skipped|importance 45 is below this platform's threshold (55)",
+  "f0bc5b5f0f": "skipped|minor item (incident) or low-quality source",
+  "3c35a7f7cb": "skipped|minor item (news) or low-quality source",
+  "49e22828b7": "skipped|minor item (news) or low-quality source",
+  "8c246309af": "skipped|minor item (news) or low-quality source",
+  "47bc0f4cbd": "skipped|minor item (incident) or low-quality source",
+  "958be4b46e": "skipped|minor item (incident) or low-quality source"
  },
  "decisions": [
-  {
-   "at": "2026-11-24T18:11:20.855818+00:00",
-   "story_id": "a5be8b825e",
-   "title": "Reefer spot rates surge ahead of Thanksgiving",
-   "action": "queued",
-   "reason": "importance 87 (threshold 65), Rates & Market, trade publication"
-  },
-  {
-   "at": "2026-11-24T18:11:20.855818+00:00",
-   "story_id": "7ee0c01dac",
-   "title": "Reefer Rejections DOUBLE YoY: Holiday Capacity Crisis Looms",
-   "action": "queued",
-   "reason": "importance 67 (threshold 65), Rates & Market, trade publication"
-  },
-  {
-   "at": "2026-11-24T18:11:20.855818+00:00",
-   "story_id": "08096d293c",
-   "title": "Trucking industry to deliver wreaths to Arlington National Cemetery",
-   "action": "skipped",
-   "reason": "importance 60 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-24T18:21:50.079527+00:00",
-   "story_id": "cb5127494b",
-   "title": "Rail Merger Risks Soaring Costs for Small Shippers",
-   "action": "queued",
-   "reason": "importance 73 (threshold 65), Industry, trade publication"
-  },
-  {
-   "at": "2026-11-24T18:21:50.079527+00:00",
-   "story_id": "a5be8b825e",
-   "title": "Reefer spot rates surge ahead of Thanksgiving",
-   "action": "posted",
-   "reason": "breaking: importance 87, reported by a trade publication of record; waited 10 min in queue"
-  },
-  {
-   "at": "2026-11-24T19:11:54.789441+00:00",
-   "story_id": "e913a2bb1c",
-   "title": "Thanksgiving Cargo Theft Doubles from 2021 as Verisk",
-   "action": "skipped",
-   "reason": "minor item (press_release) or low-quality source"
-  },
-  {
-   "at": "2026-11-24T19:11:54.789441+00:00",
-   "story_id": "c5c2fbf307",
-   "title": "Diesel Price Surge Squeezes Small U.S. Trucking Companies",
-   "action": "posted",
-   "reason": "importance 82 (threshold 65), Fuel, local/other outlet; waited 70 min in queue"
-  },
-  {
-   "at": "2026-11-24T19:31:31.546935+00:00",
-   "story_id": "ed3d435a6d",
-   "title": "J.B. Hunt urges STB to reject Union Pacific–Norfolk Southern merger",
-   "action": "queued",
-   "reason": "importance 67 (threshold 65), Industry, trade publication"
-  },
-  {
-   "at": "2026-11-24T19:41:38.391489+00:00",
-   "story_id": "d75a175090",
-   "title": "Peterbilt expands Red Oval Certified Pre-Owned Program",
-   "action": "skipped",
-   "reason": "minor item (announcement) or low-quality source"
-  },
-  {
-   "at": "2026-11-24T19:51:43.902581+00:00",
-   "story_id": "74f1a0fa9b",
-   "title": "Walmart, Nova Lines Truckers Face Homicide Charges In Icy I-80 Crash Near Evanston",
-   "action": "skipped",
-   "reason": "minor item (incident) or low-quality source"
-  },
-  {
-   "at": "2026-11-24T20:01:19.337261+00:00",
-   "story_id": "cb5127494b",
-   "title": "Rail Merger Risks Soaring Costs for Small Shippers",
-   "action": "posted",
-   "reason": "importance 73 (threshold 65), Industry, trade publication; waited 99 min in queue"
-  },
-  {
-   "at": "2026-11-24T20:11:27.172370+00:00",
-   "story_id": "1477dd8615",
-   "title": "Trucking Tightens as Rail Volume Surges",
-   "action": "skipped",
-   "reason": "importance 55 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-24T20:21:49.840060+00:00",
-   "story_id": "e036662536",
-   "title": "CargoNet warns of fraudulent hires, high-value freight theft ahead of Thanksgiving",
-   "action": "skipped",
-   "reason": "minor item (announcement) or low-quality source"
-  },
-  {
-   "at": "2026-11-24T20:21:49.840060+00:00",
-   "story_id": "afae035d53",
-   "title": "Attention truckers: Brace for Thanksgiving traffic as nearly 73 million travelers hit the road",
-   "action": "skipped",
-   "reason": "minor item (news) or low-quality source"
-  },
-  {
-   "at": "2026-11-24T20:31:44.281432+00:00",
-   "story_id": "fe8c0dd2ce",
-   "title": "Diesel prices down in Nova Scotia, P.E.I.",
-   "action": "skipped",
-   "reason": "importance 62 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-24T20:31:44.281432+00:00",
-   "story_id": "df4b5b94a9",
-   "title": "Stop Fleet Fraud! AI Voice Agents Streamline Repairs",
-   "action": "skipped",
-   "reason": "importance 55 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-24T20:31:44.281432+00:00",
-   "story_id": "9399a9955b",
-   "title": "RICO Lawsuit: Are Major Freight Brokers Manipulating the Market?",
-   "action": "skipped",
-   "reason": "minor item (news) or low-quality source"
-  },
-  {
-   "at": "2026-11-24T20:31:44.281432+00:00",
-   "story_id": "8c96129662",
-   "title": "Staged Crashes and Litigation Funding Drive Trucking Verdicts, ILR says",
-   "action": "skipped",
-   "reason": "minor item (incident) or low-quality source"
-  },
-  {
-   "at": "2026-11-24T20:31:44.281432+00:00",
-   "story_id": "2c5a6f7161",
-   "title": "Truck driver posts bond after shooting at homeowner who wanted him out of their driveway",
-   "action": "skipped",
-   "reason": "minor item (crime) or low-quality source"
-  },
-  {
-   "at": "2026-11-24T20:41:47.884711+00:00",
-   "story_id": "fb05f474c5",
-   "title": "Alta Equipment Group to acquire Jackson Group Peterbilt for $399 million",
-   "action": "queued",
-   "reason": "importance 73 (threshold 65), Equipment, trade publication"
-  },
-  {
-   "at": "2026-11-24T20:51:32.442977+00:00",
-   "story_id": "ed3d435a6d",
-   "title": "J.B. Hunt urges STB to reject Union Pacific–Norfolk Southern merger",
-   "action": "posted",
-   "reason": "importance 67 (threshold 65), Industry, trade publication; waited 80 min in queue"
-  },
-  {
-   "at": "2026-11-24T21:01:25.410765+00:00",
-   "story_id": "3add49d499",
-   "title": "Imports bolster October freight market flows",
-   "action": "skipped",
-   "reason": "importance 55 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-24T21:43:46.282596+00:00",
-   "story_id": "fb05f474c5",
-   "title": "Alta Equipment Group to acquire Jackson Group Peterbilt for $399 million",
-   "action": "posted",
-   "reason": "importance 73 (threshold 65), Equipment, trade publication; waited 61 min in queue"
-  },
-  {
-   "at": "2026-11-24T21:51:24.955826+00:00",
-   "story_id": "b00cab0323",
-   "title": "DTNA weighs Texas option for largest U.S. plant",
-   "action": "skipped",
-   "reason": "importance 60 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-24T22:01:19.209940+00:00",
-   "story_id": "1c8f335dde",
-   "title": "Diesel price declines picking up pace",
-   "action": "queued",
-   "reason": "importance 67 (threshold 65), Fuel, trade publication"
-  },
-  {
-   "at": "2026-11-24T22:31:25.092338+00:00",
-   "story_id": "033ad2067e",
-   "title": "Who is hauling all the cheap freight? ELD fraud, trucking impacts",
-   "action": "skipped",
-   "reason": "importance 55 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-24T22:31:25.092338+00:00",
-   "story_id": "0b3d668851",
-   "title": "US Visa Revocations Pressure Mexico’s Cross-Border Trucking",
-   "action": "skipped",
-   "reason": "importance 50 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-24T22:41:30.642077+00:00",
-   "story_id": "d5d24517d6",
-   "title": "Diesel price drop good news for Maritime truckers",
-   "action": "skipped",
-   "reason": "importance 62 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-24T23:01:33.020870+00:00",
-   "story_id": "817fe092c4",
-   "title": "Diesel-tax evasion scheme lands California man in prison",
-   "action": "skipped",
-   "reason": "importance 50 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-24T23:11:29.727995+00:00",
-   "story_id": "a8533f7e47",
-   "title": "Trucks & coffee drive great community event",
-   "action": "skipped",
-   "reason": "importance 45 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-24T23:21:34.947433+00:00",
-   "story_id": "79084dab06",
-   "title": "Truck Tonnage Slips, Carrier Outlook Improves",
-   "action": "skipped",
-   "reason": "importance 61 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-24T23:21:34.947433+00:00",
-   "story_id": "8ae0367a6a",
-   "title": "Where Electric Trucks Can Charge Now",
-   "action": "skipped",
-   "reason": "importance 55 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-25T01:21:44.920698+00:00",
-   "story_id": "4fa34f3502",
-   "title": "Fuel Prices Top Trucking Industry Concerns List",
-   "action": "skipped",
-   "reason": "importance 50 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-25T01:36:55.711756+00:00",
-   "story_id": "938bce4458",
-   "title": "GRAND THEFT FREIGHT: THE TRUCKERS STRIKE BACK! | BRAKE CHECK - YouTube",
-   "action": "queued",
-   "reason": "importance 65 (threshold 65), Drivers & Jobs, local/other outlet"
-  },
-  {
-   "at": "2026-11-25T03:31:41.035006+00:00",
-   "story_id": "0366727d9b",
-   "title": "Ohio truck driver sentenced for sexually assaulting 13-year-old girl in Cumberland County",
-   "action": "skipped",
-   "reason": "minor item (crime) or low-quality source"
-  },
-  {
-   "at": "2026-11-25T05:41:22.042622+00:00",
-   "story_id": "ac6e13a91f",
-   "title": "Truck drivers can now send bedtime stories from the road",
-   "action": "skipped",
-   "reason": "importance 45 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-25T05:51:24.692683+00:00",
-   "story_id": "7ee0c01dac",
-   "title": "Reefer Rejections DOUBLE YoY: Holiday Capacity Crisis Looms",
-   "action": "expired",
-   "reason": "stale before a slot opened (published 12h ago)"
-  },
-  {
-   "at": "2026-11-25T05:51:24.692683+00:00",
-   "story_id": "938bce4458",
-   "title": "GRAND THEFT FREIGHT: THE TRUCKERS STRIKE BACK! | BRAKE CHECK - YouTube",
-   "action": "expired",
-   "reason": "stale before a slot opened (published 12h ago)"
-  },
-  {
-   "at": "2026-11-25T06:01:29.959935+00:00",
-   "story_id": "834f2e1f07",
-   "title": "Harbinger to ramp up truck production, expand manufacturing capacity",
-   "action": "expired",
-   "reason": "stale before a slot opened (published 12h ago)"
-  },
-  {
-   "at": "2026-11-25T06:01:29.959935+00:00",
-   "story_id": "923bddca0b",
-   "title": "US truck tonnage slips 1.8% in October",
-   "action": "expired",
-   "reason": "stale before a slot opened (published 12h ago)"
-  },
-  {
-   "at": "2026-11-25T06:21:43.420188+00:00",
-   "story_id": "6ccaaf0228",
-   "title": "High diesel prices squeeze small truckers",
-   "action": "skipped",
-   "reason": "importance 57 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-25T06:31:42.025450+00:00",
-   "story_id": "c3200155fa",
-   "title": "Iranian truckers strike threatens to crash regime’s faltering economy",
-   "action": "skipped",
-   "reason": "minor item (incident) or low-quality source"
-  },
-  {
-   "at": "2026-11-25T08:31:31.312643+00:00",
-   "story_id": "0432ac6450",
-   "title": "New tactics from cargo thieves make Thanksgiving operations more vulnerable",
-   "action": "skipped",
-   "reason": "importance 55 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-25T09:31:25.223190+00:00",
-   "story_id": "d246bab939",
-   "title": "Truckload Prices Climb and the Intermodal Discount Widens Sharply",
-   "action": "skipped",
-   "reason": "importance 45 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-25T09:41:28.903536+00:00",
-   "story_id": "956555d6d9",
-   "title": "Gas and diesel prices fall ahead of Thanksgiving, offering relief to truckers and travelers",
-   "action": "skipped",
-   "reason": "importance 57 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-25T09:51:31.790018+00:00",
-   "story_id": "1c8f335dde",
-   "title": "Diesel price declines picking up pace",
-   "action": "expired",
-   "reason": "stale before a slot opened (published 12h ago)"
-  },
   {
    "at": "2026-11-25T11:11:54.068853+00:00",
    "story_id": "7f86818477",
@@ -26893,16 +27179,338 @@
    "title": "Trucking groups voice support, caveats on EPA emissions final rule",
    "action": "posted",
    "reason": "importance 75 (threshold 55), Regulations, trade publication; waited 385 min in queue"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "0586f6d717",
+   "title": "$110.6 million in cargo thefts and what two cases reveal about carrier vetting",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "0126af678d",
+   "title": "Six charged in $3.4 million cargo theft scheme involving carrier impersonation",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 14h ago)"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "fa336538e7",
+   "title": "Truckload carriers racing toward more rate hikes as capacity remains tight",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 13h ago)"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "1de3818bc8",
+   "title": "DAT: Van and reefer linehaul rates hit new 2026 highs as truck posts fall 6%",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 12h ago)"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "f049d7c7ad",
+   "title": "IRS extends dyed diesel fuel relief through March 2027",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 13h ago)"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "26f04e56a2",
+   "title": "Parcel carrier UniUni suspends deliveries before Christmas",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 14h ago)"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "3a063e88f9",
+   "title": "Wabash recognizes nine top-performing dealers",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 16h ago)"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "ed5dbd2b98",
+   "title": "Freight Market Alert: Rejection Rates Surge",
+   "action": "queued",
+   "reason": "importance 75 (threshold 55), Rates & Market, trade publication"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "9b5634f6e8",
+   "title": "U.S. Sets Final Van-Type Trailer Tariffs on Canada and Mexico",
+   "action": "queued",
+   "reason": "importance 72 (threshold 55), Cross-Border, trade publication"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "0b08e2ffaa",
+   "title": "Bessent voices support for Iranian truckers in strike against regime",
+   "action": "queued",
+   "reason": "importance 65 (threshold 55), Drivers & Jobs, local/other outlet"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "b7f3a7de16",
+   "title": "Bolton, Ont., commercial vehicle enforcement blitz yields 60 charges",
+   "action": "queued",
+   "reason": "importance 67 (threshold 55), Regulations, trade publication"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "f8965f470c",
+   "title": "Why TQL’s $396M Verdict Changes Freight Liability Forever",
+   "action": "queued",
+   "reason": "importance 67 (threshold 55), Regulations, trade publication"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "ffc1729507",
+   "title": "Refrigerated truckload spot rates hit November record",
+   "action": "queued",
+   "reason": "importance 67 (threshold 55), Rates & Market, trade publication"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "7fe0d6b928",
+   "title": "Manac CEO says US trailer duties amount to ‘a second lock on a door that is already nailed shut’",
+   "action": "queued",
+   "reason": "importance 60 (threshold 55), Cross-Border, trade publication"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "a1b2bdc291",
+   "title": "Motor carriers using EB-3 visas to hire non-citizen drivers",
+   "action": "queued",
+   "reason": "importance 60 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "8001518ded",
+   "title": "Tender Rejections Hit 15.87%: 1 in 6 Loads Rejected",
+   "action": "queued",
+   "reason": "importance 61 (threshold 55), Rates & Market, trade publication"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "dd8d33913f",
+   "title": "Give brokers and truck carriers one federal safety standard",
+   "action": "queued",
+   "reason": "importance 60 (threshold 55), Regulations, trade publication"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "56c390c5b6",
+   "title": "Logistics Analyst ? Financial Support & Cargo Claims in Beachwood, OH for Penske Truck Leasing",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "443fa6dd94",
+   "title": "Navigating Tariffs and Rules in Mexico's Class 8 Fleet Transition",
+   "action": "queued",
+   "reason": "importance 57 (threshold 55), Cross-Border, local/other outlet"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "25cee89353",
+   "title": "Feds uncover massive cargo theft ring with $8M in stolen goods just before holidays",
+   "action": "queued",
+   "reason": "importance 57 (threshold 55), Industry, local/other outlet"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "025b9e9c74",
+   "title": "2026’s Top 10 Truck Maintenance Stories",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Equipment, trade publication"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "61c687a88f",
+   "title": "Phillips Connect, A21 launch free human trafficking training for fleets",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Drivers & Jobs, trade publication"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "5d20cc8916",
+   "title": "Fleet Safety Best Practices: Combining Tech, Training & Leadership",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Drivers & Jobs, trade publication"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "16c17ca1f3",
+   "title": "Port truckers face rail backlogs despite import decline",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "88b425cf36",
+   "title": "Automating 10,000 Unanswered Emails in Freight",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "c89c2ecf4b",
+   "title": "Shippers Panic as Tender Rejections Jump Before Christmas",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Rates & Market, trade publication"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "a3dfe7b940",
+   "title": "Bank seeks to foreclose on R&R trucking CEO’s $8.5M Florida estate",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "3a62729bc4",
+   "title": "Nova Scotia unveils $502-million highway improvement plan",
+   "action": "skipped",
+   "reason": "minor item (announcement) or low-quality source"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "331e2c7d8d",
+   "title": "Truckstop, FTR: Spot rate changes mixed by equipment type",
+   "action": "skipped",
+   "reason": "importance 50 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "3ab071f55d",
+   "title": "Logistics AI Jobs: What Actually Changes First?",
+   "action": "skipped",
+   "reason": "minor item (news) or low-quality source"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "bb079ed1be",
+   "title": "High winds hit southern Colorado as truck drivers react; Black Hills Energy lifts power shutoff watch",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "4b30df7bd2",
+   "title": "US Treasury secretary says world must hear the voices of striking Iranian truckers",
+   "action": "skipped",
+   "reason": "importance 50 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "b5b62e601f",
+   "title": "Truck drivers navigate snow and chain requirements over Donner Pass",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "0b8dc613df",
+   "title": "Cargo thieves expected to be busy throughout this holiday period",
+   "action": "skipped",
+   "reason": "importance 50 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "891abf7b7e",
+   "title": "Why trucks keep hitting bridge near start of Merritt Parkway at Greenwich-NY border despite warnings",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "4aea20fe69",
+   "title": "Connecticut man used trucking business names to defraud food suppliers",
+   "action": "skipped",
+   "reason": "minor item (announcement) or low-quality source"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "a63e409686",
+   "title": "JT Logistics - Integrated supply chain services",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "f18e22beb9",
+   "title": "Trump extended a diesel tax break. Did it actually lower prices?",
+   "action": "skipped",
+   "reason": "minor item (news) or low-quality source"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "d4a6e75dcf",
+   "title": "EPA rule welcome news for truckers, farmers",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "f0bc5b5f0f",
+   "title": "Tow crew spots package after Illinois truck crash, leading police to 110 pounds of suspected drugs",
+   "action": "skipped",
+   "reason": "minor item (incident) or low-quality source"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "3c35a7f7cb",
+   "title": "Watch as driver leaves trail of packages and half a trailer behind in NYC days before Christmas",
+   "action": "skipped",
+   "reason": "minor item (news) or low-quality source"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "49e22828b7",
+   "title": "Four Times the Swing: What a Decade of Diesel and CNG Prices Means for Class 7 and 8 Fleets",
+   "action": "skipped",
+   "reason": "minor item (news) or low-quality source"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "8c246309af",
+   "title": "Truck driver caught trying to hide drugs along train tracks after misjudging height of railroad bridge",
+   "action": "skipped",
+   "reason": "minor item (news) or low-quality source"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "47bc0f4cbd",
+   "title": "Widow, children sue trucking company over deadly U.S. 59 crash in Lufkin",
+   "action": "skipped",
+   "reason": "minor item (incident) or low-quality source"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "958be4b46e",
+   "title": "Semi truck prompts emergency response at Colorado mall after rolling over retaining wall, causing fuel spill",
+   "action": "skipped",
+   "reason": "minor item (incident) or low-quality source"
+  },
+  {
+   "at": "2026-12-22T04:15:37.758665+00:00",
+   "story_id": "7ac52d28f2",
+   "title": "Trade court extends IEEPA tariff refunds to importers who never sued, opening door to $30 billion",
+   "action": "posted",
+   "reason": "importance 73 (threshold 55), Cross-Border, trade publication; waited 661 min in queue"
   }
  ],
  "visibility": {
-  "post": "1476615495528085_122121970695544428",
+  "post": "1476615495528085_122122263735544428",
   "is_published": true,
   "is_hidden": false,
   "privacy": "EVERYONE",
-  "permalink": "https://www.facebook.com/122100287007544428/posts/122121970695544428",
-  "created": "2026-12-21T01:27:11+0000",
-  "at": "2026-12-21T07:40:16.068959+00:00"
+  "permalink": "https://www.facebook.com/122100287007544428/posts/122122263735544428",
+  "created": "2026-12-21T23:40:18+0000",
+  "at": "2026-12-22T04:15:37.758665+00:00"
  },
  "promo_i": 2
 }
