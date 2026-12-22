@@ -1,5 +1,14 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "key": "s-7fe0d6b928",
+   "kind": "photo",
+   "media": "ig/s-7fe0d6b928.jpg",
+   "caption": "Manac CEO says US trailer duties amount to ‘a second lock on a door that is already nailed shut’.\n\nReported by Truck News. Full story on haultimes.com (link in bio).\n\n#Trucking #CrossBorder #TruckingEquipment #HaulTimes",
+   "story_id": "7fe0d6b928",
+   "queued_at": "2026-12-22T11:43:37.431406+00:00"
+  }
+ ],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -295,8 +304,7 @@
   "s-ce59faf6aa": {
    "kind": "photo",
    "posted_at": "2026-12-19T06:59:42.659638+00:00",
-   "media_id": "18659149756015907",
-   "media": "ig/s-ce59faf6aa.jpg"
+   "media_id": "18659149756015907"
   },
   "reel-2026-12-19": {
    "kind": "reel",
@@ -344,10 +352,6 @@
  "host": "https://graph.facebook.com/v25.0",
  "account": "haultimesnews",
  "log": [
-  {
-   "at": "2026-12-08T05:01:45.227239+00:00",
-   "msg": "queued s-df2666ce6a (posts once the picture is live)"
-  },
   {
    "at": "2026-12-08T05:21:32.444307+00:00",
    "msg": "posted s-df2666ce6a"
@@ -663,6 +667,10 @@
   {
    "at": "2026-12-22T04:15:43.530125+00:00",
    "msg": "posted s-d3bd3615d5"
+  },
+  {
+   "at": "2026-12-22T11:43:37.431406+00:00",
+   "msg": "queued s-7fe0d6b928 (posts once the picture is live)"
   }
  ],
  "last_posted_at": "2026-12-22T04:15:43.530125+00:00"
