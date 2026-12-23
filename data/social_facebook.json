@@ -1,33 +1,5 @@
 {
  "items": {
-  "d3853ba36b": {
-   "story_id": "d3853ba36b",
-   "title": "Calls for overpass safety crackdown as semi-trailer accidents spike",
-   "url_key": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONV9HTFpPSkd5V1ZFRUd4ZW9YZTR2cWFySExsaUVEYXFCV0RKc2diMENDTGpLUEw1UmNCTkhLRWpseVdMQVE2OEJKX184MFd5cVFucnpuZlVhWkpOQS0wcDRuVnRILU1NOElOZDM1dG5OZHdWRUIxOWdpT1MyRFpuY3lvT2I1RDQ2VnE2UmRoUjR2eUhMcGZOR0VKSmZvM3lIUXI1SWNRamw",
-   "category": "regs",
-   "source": "Global News",
-   "dest": "https://haultimes.com/story/calls-for-overpass-safety-crackdown-as-semi-trailer-accidents-spike-d3853ba36b/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=d3853ba36b",
-   "caption": "Calls for overpass safety crackdown as semi-trailer accidents spike.\n\nReported by Global News. The link has the details and the original article.\n\n#CanadianTrucking",
-   "status": "expired",
-   "created_at": "2026-11-23T02:41:31.247634+00:00",
-   "published": "2026-11-23T01:52:38+00:00",
-   "score": 82,
-   "attempts": 0,
-   "errors": [],
-   "post_id": null,
-   "posted_at": null,
-   "next_attempt_at": null,
-   "preview": {
-    "og:title": "Calls for overpass safety crackdown as semi-trailer accidents spike | HaulTimes",
-    "og:description": "Reported by Global News. Read the original article and more US and Canada trucking news on HaulTimes.",
-    "og:image": "https://haultimes.com/og/3c72359076.png",
-    "og:url": "https://haultimes.com/story/calls-for-overpass-safety-crackdown-as-semi-trailer-accidents-spike-d3853ba36b/"
-   },
-   "reason": "importance 82 (threshold 65), Regulations, established outlet",
-   "breaking": null,
-   "edited": false,
-   "wait_summary": false
-  },
   "4c14233b45": {
    "story_id": "4c14233b45",
    "title": "ATRI finds highway congestion costs trucking industry $128.2 billion",
@@ -14409,7 +14381,15 @@
    "edited": false,
    "wait_summary": false,
    "last_attempt_at": "2026-12-22T23:26:56.454131+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122122577523544428"
+   "post_url": "https://www.facebook.com/1476615495528085_122122577523544428",
+   "fb_check": {
+    "is_published": true,
+    "is_hidden": false,
+    "privacy": "EVERYONE",
+    "permalink": "https://www.facebook.com/122100287007544428/posts/122122577523544428",
+    "created": "2026-12-22T23:26:57+0000",
+    "at": "2026-12-23T03:30:26.914291+00:00"
+   }
   },
   "9108464f75": {
    "story_id": "9108464f75",
@@ -14493,7 +14473,7 @@
    "reason": "importance 55 (threshold 55), Equipment, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": true
   },
   "03dc2b7afd": {
    "story_id": "03dc2b7afd",
@@ -14503,7 +14483,7 @@
    "source": "FreightWaves",
    "dest": "https://haultimes.com/story/the-year-in-freight-told-through-the-stories-you-couldn-t-stop-reading-03dc2b7afd/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=03dc2b7afd",
    "caption": "The Year In Freight, Told Through The Stories You Couldn’t Stop Reading.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-22T18:18:49.653958+00:00",
    "published": "2026-12-22T14:56:12+00:00",
    "score": 55,
@@ -14531,7 +14511,7 @@
    "source": "FreightWaves",
    "dest": "https://haultimes.com/story/highway-hustlin-christmas-party-brings-more-than-250-trucking-professi-58dc25062a/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=58dc25062a",
    "caption": "Highway Hustlin' Christmas Party Brings More Than 250 Trucking Professionals Together in Villa Rica.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-22T18:18:49.653958+00:00",
    "published": "2026-12-22T14:34:20+00:00",
    "score": 55,
@@ -14559,7 +14539,7 @@
    "source": "Truck News",
    "dest": "https://haultimes.com/story/calgary-police-find-seven-defective-tires-faulty-brakes-on-truck-f8a634fd60/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=f8a634fd60",
    "caption": "Calgary police find seven defective tires, faulty brakes on truck.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #Alberta #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-22T18:18:49.653958+00:00",
    "published": "2026-12-22T12:52:32+00:00",
    "score": 55,
@@ -14587,14 +14567,14 @@
    "source": "Truck News",
    "dest": "https://haultimes.com/story/trucking-t4a-payments-surge-to-15-1-billion-as-cra-ramps-up-enforcemen-4cd2af7ae5/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=4cd2af7ae5",
    "caption": "Trucking T4A payments surge to $15.1 billion as CRA ramps up enforcement.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-22T23:26:56.454131+00:00",
    "published": "2026-12-22T20:17:41+00:00",
    "score": 93,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122122609611544428",
+   "posted_at": "2026-12-23T03:30:26.914291+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "Trucking T4A payments surge to $15.1 billion as CRA ramps up enforcement | HaulTimes",
@@ -14605,7 +14585,9 @@
    "reason": "importance 93 (threshold 55), Industry, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-23T03:30:26.914291+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122122609611544428"
   },
   "5a5607b375": {
    "story_id": "5a5607b375",
@@ -14717,7 +14699,7 @@
    "reason": "importance 61 (threshold 55), Industry, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": true
+   "wait_summary": false
   },
   "9be516dc99": {
    "story_id": "9be516dc99",
@@ -14745,7 +14727,7 @@
    "reason": "importance 61 (threshold 55), Equipment, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": true
+   "wait_summary": false
   },
   "d446fc0ef6": {
    "story_id": "d446fc0ef6",
@@ -14773,7 +14755,7 @@
    "reason": "importance 61 (threshold 55), Industry, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": true
+   "wait_summary": false
   },
   "6023e92833": {
    "story_id": "6023e92833",
@@ -14801,7 +14783,7 @@
    "reason": "importance 60 (threshold 55), Fuel, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": true
   },
   "dec02db352": {
    "story_id": "dec02db352",
@@ -14829,7 +14811,7 @@
    "reason": "importance 55 (threshold 55), Industry, established outlet",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": true
   },
   "0cc532d250": {
    "story_id": "0cc532d250",
@@ -14857,7 +14839,7 @@
    "reason": "importance 55 (threshold 55), Rates & Market, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": true
   },
   "9c4fd9265c": {
    "story_id": "9c4fd9265c",
@@ -14885,7 +14867,7 @@
    "reason": "importance 55 (threshold 55), Industry, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": true
   },
   "3027142ebf": {
    "story_id": "3027142ebf",
@@ -14913,24 +14895,100 @@
    "reason": "importance 55 (threshold 55), Industry, trade publication",
    "breaking": null,
    "edited": false,
+   "wait_summary": true
+  },
+  "9d65c25e43": {
+   "story_id": "9d65c25e43",
+   "title": "FMCSA Updates Broker Transparency Proposal",
+   "url_key": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxTWRMdi0wX0dvNWxlWjBlNE56cmtCdlhDUXVDTUJOVlF2TExDSnBEaWFIX1lKWXBjOXJzcVJQd0xwLW5qTE5LWllUejVSWUszVG1TRURVelgzRk5Cd2x5OHViRUVzZE5KcXd6c0p3UHJrLUQzV2dvTW9TT2s1SHc",
+   "category": "regs",
+   "source": "Fleet Equipment Magazine",
+   "dest": "https://haultimes.com/story/fmcsa-updates-broker-transparency-proposal-9d65c25e43/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=9d65c25e43",
+   "caption": "FMCSA Updates Broker Transparency Proposal.\n\nReported by Fleet Equipment Magazine. The link has the details and the original article.\n\n#Trucking #FMCSA #FreightBrokers #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-23T03:30:26.914291+00:00",
+   "published": "2026-12-22T19:05:07+00:00",
+   "score": 68,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "FMCSA Updates Broker Transparency Proposal | HaulTimes",
+    "og:description": "Reported by Fleet Equipment Magazine. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/52d2fd9eb9.png",
+    "og:url": "https://haultimes.com/story/fmcsa-updates-broker-transparency-proposal-9d65c25e43/"
+   },
+   "reason": "importance 68 (threshold 55), Regulations, established outlet",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "70e2007e84": {
+   "story_id": "70e2007e84",
+   "title": "Industry insiders warn this one factor could create ideal conditions for cargo thieves",
+   "url_key": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQXzVpNXJDbUNnTWRsWkRYS3JWMU9ZMnlZeGtGSnhIam5pNUlUb2xsaGtwWnJESG1wejRxSl9LOEtiMDJLbE5oZGRkVDNCOGV1R19KX3AzSXUxYUZDUEhxMEdXZ2Y5WWlITVBQbGZxOEQ3ZlNpdm5SUzlld19PcGcwWE5iN0Q0VFBhWmxZTl81Zm5aVGpwbVhSMWFCejhpYm5qS3pIRzQ2NGxfb1l5NnFB",
+   "category": "other",
+   "source": "Land Line Media",
+   "dest": "https://haultimes.com/story/industry-insiders-warn-this-one-factor-could-create-ideal-conditions-f-70e2007e84/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=70e2007e84",
+   "caption": "Industry insiders warn this one factor could create ideal conditions for cargo thieves.\n\nReported by Land Line Media. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-23T03:30:26.914291+00:00",
+   "published": "2026-12-22T17:32:58+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Industry insiders warn this one factor could create ideal conditions for cargo thieves | HaulTimes",
+    "og:description": "Reported by Land Line Media. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/industry-insiders-warn-this-one-factor-could-create-ideal-conditions-f-70e2007e84/"
+   },
+   "reason": "importance 55 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "4f2927c2d4": {
+   "story_id": "4f2927c2d4",
+   "title": "CTA Welcomes New CRA Trucking Compliance Numbers, Calls Results an “Opening Salvo” and Urges Direct Accountability for Scheme Organizers",
+   "url_key": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPNkRwM3RYWElVanJQV1NoX0NuSWoyNmVNZTl5WGZnaXh5TkpsaGhVbVpBUDZRUVljZUtxUzZTRHdFY0N4S2x6WnNGY3pvLTlUemtERUp4ZXZGdFhGRFYxcFdKRFkwamEtUlI4TW9lR0w1b0RvbnNQQ2ZOWWZpdkZweDVSRk1FSVhXNGhZU3VwWkp6NGJneU1oRVVCMUFHVDAxclU1ajE3RVBWQzc1TXg4WG5LOS1XaGI0THEtWDc0M2NYUEdYVk1yLXdHS2pOMGJaSGlHRTdVNV80dllvQ1FTbFpIS1NWNTBFaWc",
+   "category": "regs",
+   "source": "Ontario Trucking Association",
+   "dest": "https://haultimes.com/story/cta-welcomes-new-cra-trucking-compliance-numbers-calls-results-an-open-4f2927c2d4/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=4f2927c2d4",
+   "caption": "CTA Welcomes New CRA Trucking Compliance Numbers, Calls Results an “Opening Salvo” and Urges Direct Accountability for Scheme Organizers.\n\nReported by Ontario Trucking Association. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-23T03:30:26.914291+00:00",
+   "published": "2026-12-22T16:08:57+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "CTA Welcomes New CRA Trucking Compliance Numbers, Calls Results an “Opening Salvo” and Urges Direct Accountability for Scheme Organizers | HaulTimes",
+    "og:description": "Reported by Ontario Trucking Association. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/cta-welcomes-new-cra-trucking-compliance-numbers-calls-results-an-open-4f2927c2d4/"
+   },
+   "reason": "importance 55 (threshold 55), Regulations, trade publication",
+   "breaking": null,
+   "edited": false,
    "wait_summary": false
   }
  },
  "paused": null,
  "account": {
   "name": "HaulTimes",
-  "checked_at": "2026-12-21T23:40:18.008552+00:00",
+  "checked_at": "2026-12-23T03:30:26.914291+00:00",
   "checked_fp": "45e47322b1f3"
  },
  "log": [
-  {
-   "at": "2026-11-12T14:41:30.186048+00:00",
-   "msg": "posted 0772a5c257"
-  },
-  {
-   "at": "2026-11-12T15:51:27.263903+00:00",
-   "msg": "posted f585cc86d2"
-  },
   {
    "at": "2026-11-12T16:11:37.906772+00:00",
    "msg": "posted bfb543a788"
@@ -15722,6 +15780,14 @@
   {
    "at": "2026-12-22T23:26:56.454131+00:00",
    "msg": "posted af9cbb918f"
+  },
+  {
+   "at": "2026-12-23T03:30:26.914291+00:00",
+   "msg": "credentials OK: connected to HaulTimes"
+  },
+  {
+   "at": "2026-12-23T03:30:26.914291+00:00",
+   "msg": "posted 4cd2af7ae5"
   }
  ],
  "decided": {
@@ -17522,14 +17588,14 @@
   "9108464f75": "queued|importance 55 (threshold 55), Industry, established outlet",
   "52e63782e9": "queued|importance 55 (threshold 55), Industry, trade publication",
   "a3885f71d1": "queued|importance 55 (threshold 55), Equipment, trade publication",
-  "03dc2b7afd": "queued|importance 55 (threshold 55), Industry, trade publication",
-  "58dc25062a": "queued|importance 55 (threshold 55), Industry, trade publication",
-  "f8a634fd60": "queued|importance 55 (threshold 55), Equipment, trade publication",
+  "03dc2b7afd": "expired|stale before a slot opened (published 13h ago)",
+  "58dc25062a": "expired|stale before a slot opened (published 13h ago)",
+  "f8a634fd60": "expired|stale before a slot opened (published 15h ago)",
   "7a2d4655d9": "skipped|importance 45 is below this platform's threshold (55)",
   "0477979464": "skipped|importance 45 is below this platform's threshold (55)",
   "df2ca8cdb9": "skipped|importance 45 is below this platform's threshold (55)",
   "d27b2267c0": "skipped|importance 45 is below this platform's threshold (55)",
-  "4cd2af7ae5": "queued|importance 93 (threshold 55), Industry, trade publication",
+  "4cd2af7ae5": "posted|importance 93 (threshold 55), Industry, trade publication; waited 243 min in queue",
   "5a5607b375": "queued|importance 72 (threshold 55), Regulations, trade publication",
   "ed0145c587": "queued|importance 67 (threshold 55), Fuel, trade publication",
   "72911a341f": "queued|importance 67 (threshold 55), Rates & Market, trade publication",
@@ -17546,79 +17612,15 @@
   "f65c85da5c": "skipped|minor item (announcement) or low-quality source",
   "acb689c6ae": "skipped|importance 45 is below this platform's threshold (55)",
   "c83b402752": "skipped|minor item (crime) or low-quality source",
-  "a17ddba84c": "skipped|minor item (news) or low-quality source"
+  "a17ddba84c": "skipped|minor item (news) or low-quality source",
+  "9d65c25e43": "queued|importance 68 (threshold 55), Regulations, established outlet",
+  "70e2007e84": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "4f2927c2d4": "queued|importance 55 (threshold 55), Regulations, trade publication",
+  "84a55874e9": "skipped|importance 45 is below this platform's threshold (55)",
+  "ddcbb2d51f": "skipped|importance 45 is below this platform's threshold (55)",
+  "ebc16134e4": "skipped|minor item (news) or low-quality source"
  },
  "decisions": [
-  {
-   "at": "2026-11-26T15:51:35.370640+00:00",
-   "story_id": "0aa914cd63",
-   "title": "Charges laid by the CBSA in connection with the illegal importation of cigarette manufacturing equipment",
-   "action": "posted",
-   "reason": "importance 67 (threshold 65), Cross-Border, trade publication; waited 39 min in queue"
-  },
-  {
-   "at": "2026-11-26T16:31:21.264295+00:00",
-   "story_id": "6bda17dfce",
-   "title": "Surrey, B.C., orders audit into awarding of truck parking permits",
-   "action": "skipped",
-   "reason": "importance 55 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-26T16:41:30.150751+00:00",
-   "story_id": "c506ed1f8d",
-   "title": "5 non-domiciled drivers want CDLs reinstated as battle separately moves through courts",
-   "action": "posted",
-   "reason": "importance 75 (threshold 65), Regulations, trade publication; waited 59 min in queue"
-  },
-  {
-   "at": "2026-11-26T17:31:26.022067+00:00",
-   "story_id": "1b8a99e04b",
-   "title": "CBSA seizes over $25 million in nicotine products across Southern Ontario",
-   "action": "posted",
-   "reason": "importance 73 (threshold 65), Cross-Border, trade publication; waited 109 min in queue"
-  },
-  {
-   "at": "2026-11-26T18:31:36.416991+00:00",
-   "story_id": "80f7379008",
-   "title": "Coaldale, Lethbridge County release results of 2-month commercial vehicle inspections",
-   "action": "skipped",
-   "reason": "importance 50 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-26T19:31:22.057959+00:00",
-   "story_id": "74863be98b",
-   "title": "CBSA Reopens Courier Low Value Shipment Program Applications",
-   "action": "queued",
-   "reason": "importance 67 (threshold 65), Cross-Border, trade publication"
-  },
-  {
-   "at": "2026-11-26T19:51:25.538138+00:00",
-   "story_id": "74863be98b",
-   "title": "CBSA Reopens Courier Low Value Shipment Program Applications",
-   "action": "posted",
-   "reason": "importance 67 (threshold 65), Cross-Border, trade publication; waited 20 min in queue"
-  },
-  {
-   "at": "2026-11-26T20:41:35.953940+00:00",
-   "story_id": "c8c1f65512",
-   "title": "Hijacked Carrier Credentials Drive Surge in U.S. Cargo Theft Values",
-   "action": "queued",
-   "reason": "importance 82 (threshold 65), Industry, local/other outlet"
-  },
-  {
-   "at": "2026-11-26T20:51:26.581657+00:00",
-   "story_id": "9e5490fcc0",
-   "title": "Six Maryland Roadside Diners Where Truckers And Farmers Have Shared The Same Counter For Decades",
-   "action": "skipped",
-   "reason": "minor item (news) or low-quality source"
-  },
-  {
-   "at": "2026-11-26T20:52:44.465083+00:00",
-   "story_id": "c8c1f65512",
-   "title": "Hijacked Carrier Credentials Drive Surge in U.S. Cargo Theft Values",
-   "action": "posted",
-   "reason": "importance 82 (threshold 65), Industry, local/other outlet; waited 11 min in queue"
-  },
   {
    "at": "2026-11-27T00:21:41.485024+00:00",
    "story_id": "2ec104765a",
@@ -28048,16 +28050,86 @@
    "title": "Cargo theft losses climb as organized crime exploits gaps in freight security",
    "action": "posted",
    "reason": "importance 67 (threshold 55), Industry, trade publication; waited 308 min in queue"
+  },
+  {
+   "at": "2026-12-23T03:30:26.914291+00:00",
+   "story_id": "03dc2b7afd",
+   "title": "The Year In Freight, Told Through The Stories You Couldn’t Stop Reading",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 13h ago)"
+  },
+  {
+   "at": "2026-12-23T03:30:26.914291+00:00",
+   "story_id": "58dc25062a",
+   "title": "Highway Hustlin' Christmas Party Brings More Than 250 Trucking Professionals Together in Villa Rica",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 13h ago)"
+  },
+  {
+   "at": "2026-12-23T03:30:26.914291+00:00",
+   "story_id": "f8a634fd60",
+   "title": "Calgary police find seven defective tires, faulty brakes on truck",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 15h ago)"
+  },
+  {
+   "at": "2026-12-23T03:30:26.914291+00:00",
+   "story_id": "9d65c25e43",
+   "title": "FMCSA Updates Broker Transparency Proposal",
+   "action": "queued",
+   "reason": "importance 68 (threshold 55), Regulations, established outlet"
+  },
+  {
+   "at": "2026-12-23T03:30:26.914291+00:00",
+   "story_id": "70e2007e84",
+   "title": "Industry insiders warn this one factor could create ideal conditions for cargo thieves",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-23T03:30:26.914291+00:00",
+   "story_id": "4f2927c2d4",
+   "title": "CTA Welcomes New CRA Trucking Compliance Numbers, Calls Results an “Opening Salvo” and Urges Direct Accountability for Scheme Organizers",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Regulations, trade publication"
+  },
+  {
+   "at": "2026-12-23T03:30:26.914291+00:00",
+   "story_id": "84a55874e9",
+   "title": "Appeal tossed in trucking case that would have led to ‘endless paper trail’",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-23T03:30:26.914291+00:00",
+   "story_id": "ddcbb2d51f",
+   "title": "Truckers asking drivers to keep a safe distance",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-23T03:30:26.914291+00:00",
+   "story_id": "ebc16134e4",
+   "title": "15 Suspects Indicted In $8.2M California Cargo Theft Ring, Six Still On The Run",
+   "action": "skipped",
+   "reason": "minor item (news) or low-quality source"
+  },
+  {
+   "at": "2026-12-23T03:30:26.914291+00:00",
+   "story_id": "4cd2af7ae5",
+   "title": "Trucking T4A payments surge to $15.1 billion as CRA ramps up enforcement",
+   "action": "posted",
+   "reason": "importance 93 (threshold 55), Industry, trade publication; waited 243 min in queue"
   }
  ],
  "visibility": {
-  "post": "1476615495528085_122122524417544428",
+  "post": "1476615495528085_122122577523544428",
   "is_published": true,
   "is_hidden": false,
   "privacy": "EVERYONE",
-  "permalink": "https://www.facebook.com/122100287007544428/posts/122122524417544428",
-  "created": "2026-12-22T18:18:53+0000",
-  "at": "2026-12-22T23:26:56.454131+00:00"
+  "permalink": "https://www.facebook.com/122100287007544428/posts/122122577523544428",
+  "created": "2026-12-22T23:26:57+0000",
+  "at": "2026-12-23T03:30:26.914291+00:00"
  },
  "promo_i": 2
 }

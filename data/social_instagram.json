@@ -1,5 +1,14 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "key": "s-4cd2af7ae5",
+   "kind": "photo",
+   "media": "ig/s-4cd2af7ae5.jpg",
+   "caption": "Trucking T4A payments surge to $15.1 billion as CRA ramps up enforcement.\n\nReported by Truck News. Full story on haultimes.com (link in bio).\n\n#CanadianTrucking #Trucking #TruckingNews #HaulTimes",
+   "story_id": "4cd2af7ae5",
+   "queued_at": "2026-12-23T03:30:33.162402+00:00"
+  }
+ ],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -310,8 +319,7 @@
   "s-5d8f2233f1": {
    "kind": "photo",
    "posted_at": "2026-12-20T02:23:56.381740+00:00",
-   "media_id": "17922714633555700",
-   "media": "ig/s-5d8f2233f1.jpg"
+   "media_id": "17922714633555700"
   },
   "reel-2026-12-20": {
    "kind": "reel",
@@ -347,10 +355,6 @@
  "host": "https://graph.facebook.com/v25.0",
  "account": "haultimesnews",
  "log": [
-  {
-   "at": "2026-12-08T06:51:34.670394+00:00",
-   "msg": "queued s-d6c93fd6bc (posts once the picture is live)"
-  },
   {
    "at": "2026-12-08T07:01:30.756712+00:00",
    "msg": "posted s-d6c93fd6bc"
@@ -666,6 +670,10 @@
   {
    "at": "2026-12-22T23:27:03.101886+00:00",
    "msg": "posted s-7fe0d6b928"
+  },
+  {
+   "at": "2026-12-23T03:30:33.162402+00:00",
+   "msg": "queued s-4cd2af7ae5 (posts once the picture is live)"
   }
  ],
  "last_posted_at": "2026-12-22T23:27:03.101886+00:00"
