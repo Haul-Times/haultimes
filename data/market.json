@@ -1811,7 +1811,7 @@
   },
   "units": "US$ per gallon",
   "retrieved_at": "2026-12-18T13:57:06.013200+00:00",
-  "last_attempt_at": "2026-12-23T17:37:23.231478+00:00",
+  "last_attempt_at": "2026-12-23T22:14:01.206396+00:00",
   "last_error": "EIA: HTTPError: HTTP Error 403: Forbidden",
   "source_url": "https://www.eia.gov/petroleum/gasdiesel/",
   "parser": 3,
