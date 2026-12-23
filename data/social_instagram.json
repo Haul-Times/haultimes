@@ -1,5 +1,14 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "key": "s-a94261a5c9",
+   "kind": "photo",
+   "media": "ig/s-a94261a5c9.jpg",
+   "caption": "Hazmat fleet petitions FMCSA to allow flashing brake-light module.\n\nReported by Commercial Carrier Journal. Full story on haultimes.com (link in bio).\n\n#Trucking #FMCSA #TruckingNews #HaulTimes",
+   "story_id": "a94261a5c9",
+   "queued_at": "2026-12-23T17:37:37.684283+00:00"
+  }
+ ],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -353,10 +362,6 @@
  "account": "haultimesnews",
  "log": [
   {
-   "at": "2026-12-08T08:31:34.404112+00:00",
-   "msg": "queued s-e781dd7658 (posts once the picture is live)"
-  },
-  {
    "at": "2026-12-08T08:36:21.976754+00:00",
    "msg": "posted s-e781dd7658"
   },
@@ -671,6 +676,10 @@
   {
    "at": "2026-12-23T10:45:37.276800+00:00",
    "msg": "posted s-4cd2af7ae5"
+  },
+  {
+   "at": "2026-12-23T17:37:37.684283+00:00",
+   "msg": "queued s-a94261a5c9 (posts once the picture is live)"
   }
  ],
  "last_posted_at": "2026-12-23T10:45:37.276800+00:00"

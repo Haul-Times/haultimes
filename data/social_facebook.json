@@ -1,43 +1,5 @@
 {
  "items": {
-  "4c14233b45": {
-   "story_id": "4c14233b45",
-   "title": "ATRI finds highway congestion costs trucking industry $128.2 billion",
-   "url_key": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRG9qX2JRQUh0cm9sWjRPNGoxS2g0eVVwLWR4RTNDX1hHQmRBbHkzNEZLVjl6OFliUi12X0FQZ0VjRjZEUXpMWGpDbmFFSDB2eUt6UV9ydDZlSlJzekRSTV82blBneGdJb3dYU05XZFRPVWg5UXV5TXlncDJ1SldQWjIwbWNqUWxpMHgxSWxXUGRMUXlscTY2dy1Rc2ZmeDdxZjBHRnBienVVQkFidUJaY3dlb1BSX0Nq",
-   "category": "other",
-   "source": "FleetOwner",
-   "dest": "https://haultimes.com/story/atri-finds-highway-congestion-costs-trucking-industry-128-2-billion-4c14233b45/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=4c14233b45",
-   "caption": "ATRI finds highway congestion costs trucking industry $128.2 billion.\n\nReported by FleetOwner. The link has the details and the original article.\n\n#Trucking",
-   "status": "posted",
-   "created_at": "2026-11-23T13:51:44.351290+00:00",
-   "published": "2026-11-23T13:46:30+00:00",
-   "score": 66,
-   "attempts": 1,
-   "errors": [],
-   "post_id": "1476615495528085_122111335371544428",
-   "posted_at": "2026-11-23T14:33:31.304265+00:00",
-   "next_attempt_at": null,
-   "preview": {
-    "og:title": "ATRI finds highway congestion costs trucking industry $128.2 billion | HaulTimes",
-    "og:description": "Reported by FleetOwner. Read the original article and more US and Canada trucking news on HaulTimes.",
-    "og:image": "https://haultimes.com/og/292cc17402.png",
-    "og:url": "https://haultimes.com/story/atri-finds-highway-congestion-costs-trucking-industry-128-2-billion-4c14233b45/"
-   },
-   "reason": "importance 66 (threshold 65), Industry, trade publication",
-   "breaking": null,
-   "edited": false,
-   "wait_summary": false,
-   "last_attempt_at": "2026-11-23T14:33:31.304265+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122111335371544428",
-   "fb_check": {
-    "is_published": true,
-    "is_hidden": false,
-    "privacy": "EVERYONE",
-    "permalink": "https://www.facebook.com/122100287007544428/posts/122111335371544428",
-    "created": "2026-11-23T14:33:32+0000",
-    "at": "2026-11-23T14:41:27.508617+00:00"
-   }
-  },
   "d02f76afc7": {
    "story_id": "d02f76afc7",
    "title": "Lufthansa Cargo to buy out 2nd ground agent at Frankfurt airport",
@@ -14997,14 +14959,14 @@
    "source": "Commercial Carrier Journal",
    "dest": "https://haultimes.com/story/hazmat-fleet-petitions-fmcsa-to-allow-flashing-brake-light-module-a94261a5c9/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=a94261a5c9",
    "caption": "Hazmat fleet petitions FMCSA to allow flashing brake-light module.\n\nReported by Commercial Carrier Journal. The link has the details and the original article.\n\n#Trucking #FMCSA #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-23T10:45:36.672075+00:00",
    "published": "2026-12-23T06:40:03+00:00",
    "score": 67,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122122835157544428",
+   "posted_at": "2026-12-23T17:37:31.424499+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "Hazmat fleet petitions FMCSA to allow flashing brake-light module | HaulTimes",
@@ -15015,7 +14977,9 @@
    "reason": "importance 67 (threshold 55), Regulations, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-23T17:37:31.424499+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122122835157544428"
   },
   "c23a872c70": {
    "story_id": "c23a872c70",
@@ -15025,7 +14989,7 @@
    "source": "The Australia Today",
    "dest": "https://haultimes.com/story/international-students-and-illegal-migrants-caught-working-as-truck-dr-c23a872c70/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=c23a872c70",
    "caption": "International students and illegal migrants caught working as truck drivers in visa breach crackdown.\n\nReported by The Australia Today. The link has the details and the original article.\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-23T10:45:36.672075+00:00",
    "published": "2026-12-23T05:05:57+00:00",
    "score": 57,
@@ -15044,6 +15008,118 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "1a508ded3b": {
+   "story_id": "1a508ded3b",
+   "title": "Broker transparency: Another line of defense against cargo theft",
+   "url_key": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNXzNPN25rRXBha0JhbXY4djU1NUVfSVdJbkVudDFjM3YtcUNCcjRsRXQyeVZnMC1yMERyaUkyZ3hnWjg3V1FkXzF4ZzA4WS1XbV9UdFFnOXphMTZoMUpoTmNEdkdoYTMtN3c3a1I2MDN2WUlSWEs1Q2I1RHo1d2NNNURuT211TmRHRzIzRnBiNko",
+   "category": "other",
+   "source": "Land Line Media",
+   "dest": "https://haultimes.com/story/broker-transparency-another-line-of-defense-against-cargo-theft-1a508ded3b/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=1a508ded3b",
+   "caption": "Broker transparency: Another line of defense against cargo theft.\n\nReported by Land Line Media. The link has the details and the original article.\n\n#Trucking #Freight #CargoTheft #FreightBrokers #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-23T17:37:31.424499+00:00",
+   "published": "2026-12-23T17:05:44+00:00",
+   "score": 67,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Broker transparency: Another line of defense against cargo theft | HaulTimes",
+    "og:description": "Reported by Land Line Media. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/aebde6c393.png",
+    "og:url": "https://haultimes.com/story/broker-transparency-another-line-of-defense-against-cargo-theft-1a508ded3b/"
+   },
+   "reason": "importance 67 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "b85b48a79f": {
+   "story_id": "b85b48a79f",
+   "title": "Crackdown on illegal immigrant truckers in Arkansas under scrutiny",
+   "url_key": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQU1k1NFdVODN2RTlqaFBwcVVfM3YwZEF2MzduY0IyWTRORjh1SWhRTlhBelN6T1ZNSUd6anFRM09ZNjJfMEFlUVk0OHJTWTFKT1F2dXlSNjRqRjRwQW81RDZEYVRFRkp0cjAyT291Z0tLWFp6M3Z0MWRoTm5nenZ3WG1WQkZSajFBcUhvc2JMWE50YXByWE5kb092YlhMcTRZOVBJ",
+   "category": "regs",
+   "source": "Oklahoma Energy Today",
+   "dest": "https://haultimes.com/story/crackdown-on-illegal-immigrant-truckers-in-arkansas-under-scrutiny-b85b48a79f/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=b85b48a79f",
+   "caption": "Crackdown on illegal immigrant truckers in Arkansas under scrutiny.\n\nReported by Oklahoma Energy Today. The link has the details and the original article.\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-23T17:37:31.424499+00:00",
+   "published": "2026-12-23T16:11:50+00:00",
+   "score": 57,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Crackdown on illegal immigrant truckers in Arkansas under scrutiny | HaulTimes",
+    "og:description": "Reported by Oklahoma Energy Today. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/crackdown-on-illegal-immigrant-truckers-in-arkansas-under-scrutiny-b85b48a79f/"
+   },
+   "reason": "importance 57 (threshold 55), Regulations, local/other outlet",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": true
+  },
+  "3e2b789569": {
+   "story_id": "3e2b789569",
+   "title": "Truckload profit margins fell 24% from 2023 to 2025",
+   "url_key": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc1dzSVE3bXRVMGFhWUw4SUtYU2YzaWhIX0xncWxXa215OThUc0NTUmhoalZSQ2dkamd3SlJCbF8wd19aUWx0N0FzV2lrV1Y0SUlqZGRsTzdzRUFMQTV4TFNRaG5YT1dlcTZGY1hqUlZQZjI4Z0hURDhDUm45d2x1d2xtNmVvN0tqaXllZnFSVEEtZEJOMFdJRzBvWFRlMldXSWNJ",
+   "category": "other",
+   "source": "DC Velocity",
+   "dest": "https://haultimes.com/story/truckload-profit-margins-fell-24-from-2023-to-2025-3e2b789569/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=3e2b789569",
+   "caption": "Truckload profit margins fell 24% from 2023 to 2025.\n\nReported by DC Velocity. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-23T17:37:31.424499+00:00",
+   "published": "2026-12-23T16:51:29+00:00",
+   "score": 56,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Truckload profit margins fell 24% from 2023 to 2025 | HaulTimes",
+    "og:description": "Reported by DC Velocity. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/truckload-profit-margins-fell-24-from-2023-to-2025-3e2b789569/"
+   },
+   "reason": "importance 56 (threshold 55), Industry, established outlet",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "6f583d4351": {
+   "story_id": "6f583d4351",
+   "title": "A carrier’s guide to vetting freight brokers",
+   "url_key": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zWHlvS3RyN05mUzZuLWJkUTlxb3l4ZlNWTWJMdlNOTEpLbURVNEdybWZoOWJFVEZ2Q1hyRXVhbWRoRHFOU2FyRVAyWGctMjlUdzVJVE5VOUoxU0NPUmxNMTI0MEkxWkk",
+   "category": "other",
+   "source": "Transport Topics",
+   "dest": "https://haultimes.com/story/a-carrier-s-guide-to-vetting-freight-brokers-6f583d4351/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=6f583d4351",
+   "caption": "A carrier’s guide to vetting freight brokers.\n\nReported by Transport Topics. The link has the details and the original article.\n\n#Trucking #Freight #FreightBrokers #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-23T17:37:31.424499+00:00",
+   "published": "2026-12-23T15:27:07+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "A carrier’s guide to vetting freight brokers | HaulTimes",
+    "og:description": "Reported by Transport Topics. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/a-carrier-s-guide-to-vetting-freight-brokers-6f583d4351/"
+   },
+   "reason": "importance 55 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -15053,10 +15129,6 @@
   "checked_fp": "45e47322b1f3"
  },
  "log": [
-  {
-   "at": "2026-11-12T16:11:37.906772+00:00",
-   "msg": "posted bfb543a788"
-  },
   {
    "at": "2026-11-12T16:31:27.395939+00:00",
    "msg": "posted ef81365aa2"
@@ -15852,6 +15924,10 @@
   {
    "at": "2026-12-23T03:30:26.914291+00:00",
    "msg": "posted 4cd2af7ae5"
+  },
+  {
+   "at": "2026-12-23T17:37:31.424499+00:00",
+   "msg": "posted a94261a5c9"
   }
  ],
  "decided": {
@@ -17683,143 +17759,33 @@
   "84a55874e9": "skipped|importance 45 is below this platform's threshold (55)",
   "ddcbb2d51f": "skipped|importance 45 is below this platform's threshold (55)",
   "ebc16134e4": "skipped|minor item (news) or low-quality source",
-  "a94261a5c9": "queued|importance 67 (threshold 55), Regulations, trade publication",
-  "c23a872c70": "queued|importance 57 (threshold 55), Industry, local/other outlet",
+  "a94261a5c9": "posted|importance 67 (threshold 55), Regulations, trade publication; waited 411 min in queue",
+  "c23a872c70": "expired|stale before a slot opened (published 13h ago)",
   "677b79958b": "skipped|importance 45 is below this platform's threshold (55)",
   "e9dd43b21f": "skipped|importance 50 is below this platform's threshold (55)",
   "b6ead08f74": "skipped|importance 45 is below this platform's threshold (55)",
   "ec72ab6599": "skipped|importance 45 is below this platform's threshold (55)",
   "98ffe80d17": "skipped|importance 45 is below this platform's threshold (55)",
   "789473e5f1": "skipped|importance 45 is below this platform's threshold (55)",
-  "314254c5e4": "skipped|minor item (crime) or low-quality source"
+  "314254c5e4": "skipped|minor item (crime) or low-quality source",
+  "1a508ded3b": "queued|importance 67 (threshold 55), Industry, trade publication",
+  "b85b48a79f": "queued|importance 57 (threshold 55), Regulations, local/other outlet",
+  "3e2b789569": "queued|importance 56 (threshold 55), Industry, established outlet",
+  "6f583d4351": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "a3e5c03f9d": "skipped|minor item (announcement) or low-quality source",
+  "9a60bb33a8": "skipped|importance 45 is below this platform's threshold (55)",
+  "2b295f1845": "skipped|importance 45 is below this platform's threshold (55)",
+  "928a8897b7": "skipped|importance 45 is below this platform's threshold (55)",
+  "36986151d5": "skipped|minor item (incident) or low-quality source",
+  "050fda5afc": "skipped|minor item (press_release) or low-quality source",
+  "5ebd37305a": "skipped|minor item (incident) or low-quality source",
+  "034cc18ff8": "skipped|minor item (incident) or low-quality source",
+  "a0669cddaf": "skipped|minor item (incident) or low-quality source",
+  "73ddd5e2a7": "skipped|minor item (incident) or low-quality source",
+  "a086eecb0b": "skipped|minor item (incident) or low-quality source",
+  "5e3d6bdc29": "skipped|minor item (incident) or low-quality source"
  },
  "decisions": [
-  {
-   "at": "2026-11-28T15:21:29.321168+00:00",
-   "story_id": "6a40c4c585",
-   "title": "Peterbilt 2026 Workplace Recognition Marks Ninth WIT Honor",
-   "action": "skipped",
-   "reason": "importance 50 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-28T15:41:20.776027+00:00",
-   "story_id": "promo-20261128",
-   "title": "Freight Market reminder",
-   "action": "queued",
-   "reason": "HaulTimes update: promo"
-  },
-  {
-   "at": "2026-11-28T15:51:23.373902+00:00",
-   "story_id": "promo-20261128",
-   "title": "Freight Market reminder",
-   "action": "posted",
-   "reason": "HaulTimes update: promo; waited 10 min in queue"
-  },
-  {
-   "at": "2026-11-28T18:21:27.945363+00:00",
-   "story_id": "7e13932782",
-   "title": "Cargo Theft Alert: Inside the $22.5 Million Train Heist Playbook — What The Truck?!?",
-   "action": "skipped",
-   "reason": "minor item (news) or low-quality source"
-  },
-  {
-   "at": "2026-11-28T18:31:28.621516+00:00",
-   "story_id": "3164b38c54",
-   "title": "Deal with the case of Truck Drivers Our truck drivers are frequenlry harrassed, arrested and slaughtered like chickens in the DRC!",
-   "action": "skipped",
-   "reason": "minor item (crime) or low-quality source"
-  },
-  {
-   "at": "2026-11-28T20:01:26.022480+00:00",
-   "story_id": "ad3a592bfc",
-   "title": "Watch CBS Saturday Morning: Train cargo theft crackdown",
-   "action": "skipped",
-   "reason": "importance 57 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-28T20:01:26.022480+00:00",
-   "story_id": "3073c36d3a",
-   "title": "XPO: 3 Key Takeaways for Long-Term Investors",
-   "action": "skipped",
-   "reason": "importance 50 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-28T22:31:25.503528+00:00",
-   "story_id": "6db8d7d902",
-   "title": "Gov. Reynolds extends hours-of-service suspension for fuel deliveries in Iowa through Dec. 12",
-   "action": "skipped",
-   "reason": "importance 45 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-29T12:21:23.999345+00:00",
-   "story_id": "d444149e2b",
-   "title": "Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground",
-   "action": "queued",
-   "reason": "importance 67 (threshold 65), Cross-Border, trade publication"
-  },
-  {
-   "at": "2026-11-29T12:31:26.317141+00:00",
-   "story_id": "d444149e2b",
-   "title": "Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground",
-   "action": "posted",
-   "reason": "importance 67 (threshold 65), Cross-Border, trade publication; waited 10 min in queue"
-  },
-  {
-   "at": "2026-11-29T14:21:44.802346+00:00",
-   "story_id": "fd61ddd25f",
-   "title": "Port of Oakland Opens Heavy-Duty Electric Truck Charging Depot",
-   "action": "skipped",
-   "reason": "minor item (announcement) or low-quality source"
-  },
-  {
-   "at": "2026-11-29T15:11:43.511616+00:00",
-   "story_id": "fcc55b6c74",
-   "title": "Transportation Department Announces 2,301 New Regulations to Combat Overregulation in Trucking WASHINGTON - The Department of Transportation",
-   "action": "skipped",
-   "reason": "importance 50 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-29T15:11:43.511616+00:00",
-   "story_id": "5b376cf570",
-   "title": "Big rig leaves scene of Arkansas fatality",
-   "action": "skipped",
-   "reason": "minor item (news) or low-quality source"
-  },
-  {
-   "at": "2026-11-29T18:11:26.851087+00:00",
-   "story_id": "border-sweetgrass-south-2026112913",
-   "title": "Long truck wait at the Sweetgrass–Coutts (Sweetgrass, MT - Coutts, AB): about 1 hr 30 min ",
-   "action": "queued",
-   "reason": "HaulTimes update: border"
-  },
-  {
-   "at": "2026-11-29T18:31:23.102209+00:00",
-   "story_id": "border-sweetgrass-south-2026112913",
-   "title": "Long truck wait at the Sweetgrass–Coutts (Sweetgrass, MT - Coutts, AB): about 1 hr 30 min ",
-   "action": "posted",
-   "reason": "unusual border delay; waited 19 min in queue"
-  },
-  {
-   "at": "2026-11-29T21:41:37.266686+00:00",
-   "story_id": "aa5155f7a4",
-   "title": "El Paso police find 268 commercial vehicle violations during Transmountain truck patrols",
-   "action": "skipped",
-   "reason": "importance 50 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-29T23:01:23.412970+00:00",
-   "story_id": "3c7bf9fc74",
-   "title": "Nova Scotia says project to protect vital transport corridor will be completed by 2034",
-   "action": "skipped",
-   "reason": "importance 55 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-11-29T23:41:27.377792+00:00",
-   "story_id": "99efd15ce7",
-   "title": "Cargo theft goes strategic as AI hardware boom strains insurers",
-   "action": "skipped",
-   "reason": "importance 57 is below this platform's threshold (65)"
-  },
   {
    "at": "2026-11-30T00:41:26.414589+00:00",
    "story_id": "8560b2551b",
@@ -28193,6 +28159,132 @@
    "title": "Three truck drivers arrested after colleague dies following Greater Noida depot fight",
    "action": "skipped",
    "reason": "minor item (crime) or low-quality source"
+  },
+  {
+   "at": "2026-12-23T17:37:31.424499+00:00",
+   "story_id": "c23a872c70",
+   "title": "International students and illegal migrants caught working as truck drivers in visa breach crackdown",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 13h ago)"
+  },
+  {
+   "at": "2026-12-23T17:37:31.424499+00:00",
+   "story_id": "1a508ded3b",
+   "title": "Broker transparency: Another line of defense against cargo theft",
+   "action": "queued",
+   "reason": "importance 67 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-23T17:37:31.424499+00:00",
+   "story_id": "b85b48a79f",
+   "title": "Crackdown on illegal immigrant truckers in Arkansas under scrutiny",
+   "action": "queued",
+   "reason": "importance 57 (threshold 55), Regulations, local/other outlet"
+  },
+  {
+   "at": "2026-12-23T17:37:31.424499+00:00",
+   "story_id": "3e2b789569",
+   "title": "Truckload profit margins fell 24% from 2023 to 2025",
+   "action": "queued",
+   "reason": "importance 56 (threshold 55), Industry, established outlet"
+  },
+  {
+   "at": "2026-12-23T17:37:31.424499+00:00",
+   "story_id": "6f583d4351",
+   "title": "A carrier’s guide to vetting freight brokers",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-23T17:37:31.424499+00:00",
+   "story_id": "a3e5c03f9d",
+   "title": "St. Christopher Truckers Relief Fund names 2 board members",
+   "action": "skipped",
+   "reason": "minor item (announcement) or low-quality source"
+  },
+  {
+   "at": "2026-12-23T17:37:31.424499+00:00",
+   "story_id": "9a60bb33a8",
+   "title": "17 Himachal truckers stranded near Zoji La Pass for a month amid snowfall, face financial distress",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-23T17:37:31.424499+00:00",
+   "story_id": "2b295f1845",
+   "title": "Transport organisation urges border authorities to address truck congestion",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-23T17:37:31.424499+00:00",
+   "story_id": "928a8897b7",
+   "title": "Oregon Allows 12-Hour Driving Limits for Qualifying Intrastate Truckers",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-23T17:37:31.424499+00:00",
+   "story_id": "36986151d5",
+   "title": "2 suspected of cargo theft killed in wrong-way crash on I-95 near Pennsylvania Welcome Center",
+   "action": "skipped",
+   "reason": "minor item (incident) or low-quality source"
+  },
+  {
+   "at": "2026-12-23T17:37:31.424499+00:00",
+   "story_id": "050fda5afc",
+   "title": "More Than 222,000 Truck Drivers Are Banned for Drugs or Alcohol. The Safeguard Only Works If Trucking Companies Check",
+   "action": "skipped",
+   "reason": "minor item (press_release) or low-quality source"
+  },
+  {
+   "at": "2026-12-23T17:37:31.424499+00:00",
+   "story_id": "5ebd37305a",
+   "title": "Two dead and a Pa. trooper critically injured after a cargo theft investigation ended in a Delco highway crash",
+   "action": "skipped",
+   "reason": "minor item (incident) or low-quality source"
+  },
+  {
+   "at": "2026-12-23T17:37:31.424499+00:00",
+   "story_id": "034cc18ff8",
+   "title": "Suspected cargo theft ends in deadly I-95 crash; Trooper seriously hurt",
+   "action": "skipped",
+   "reason": "minor item (incident) or low-quality source"
+  },
+  {
+   "at": "2026-12-23T17:37:31.424499+00:00",
+   "story_id": "a0669cddaf",
+   "title": "Judge Lets $711 Million Truck-Crash Bill Stand Against C.H. Robinson",
+   "action": "skipped",
+   "reason": "minor item (incident) or low-quality source"
+  },
+  {
+   "at": "2026-12-23T17:37:31.424499+00:00",
+   "story_id": "73ddd5e2a7",
+   "title": "What Evidence Disappears First After an 18-Wheeler Crash in Houston?",
+   "action": "skipped",
+   "reason": "minor item (incident) or low-quality source"
+  },
+  {
+   "at": "2026-12-23T17:37:31.424499+00:00",
+   "story_id": "a086eecb0b",
+   "title": "Three Killed, Including Two Children, as School Van Crushed Between Two Trucks in West Bengal's Nadia; 20 Injured",
+   "action": "skipped",
+   "reason": "minor item (incident) or low-quality source"
+  },
+  {
+   "at": "2026-12-23T17:37:31.424499+00:00",
+   "story_id": "5e3d6bdc29",
+   "title": "Arkansas trucker dies in North Dakota crash",
+   "action": "skipped",
+   "reason": "minor item (incident) or low-quality source"
+  },
+  {
+   "at": "2026-12-23T17:37:31.424499+00:00",
+   "story_id": "a94261a5c9",
+   "title": "Hazmat fleet petitions FMCSA to allow flashing brake-light module",
+   "action": "posted",
+   "reason": "importance 67 (threshold 55), Regulations, trade publication; waited 411 min in queue"
   }
  ],
  "visibility": {
