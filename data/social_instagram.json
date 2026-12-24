@@ -1,19 +1,14 @@
 {
  "pending": [
   {
-   "key": "reel-2026-12-24",
-   "kind": "reel",
-   "media": "ig/reel-2026-12-24.mp4",
-   "caption": "Daily Freight Briefing, Dec 24: the key developments for carriers, brokers and shippers.\n\n1. Anti-trafficking push by CVSA on passengers open for FMCSA comments (FreightWaves)\n2. Truck Orders Surge as Fleets Replace Equipment (Heavy Duty Trucking)\n3. BidRight helps carriers speed up freight bid pricing (Commercial Carrier Journal)\n\nFull stories and the original reporting: haultimes.com (link in bio)\n\n#Trucking #TruckingNews #FreightNews #HaulTimes",
-   "queued_at": "2026-12-24T16:43:01.119867+00:00"
-  },
-  {
    "key": "s-1a4082fa96",
    "kind": "photo",
    "media": "ig/s-1a4082fa96.jpg",
    "caption": "Truck tonnage on pace for best year-over-year gain since 2022.\n\nReported by Commercial Carrier Journal. Full story on haultimes.com (link in bio).\n\n#Trucking #FreightMarket #TruckingNews #HaulTimes",
    "story_id": "1a4082fa96",
-   "queued_at": "2026-12-24T16:43:01.059846+00:00"
+   "queued_at": "2026-12-24T16:43:01.059846+00:00",
+   "container": "18126923804286964",
+   "container_at": "2026-12-24T21:36:55.307291+00:00"
   }
  ],
  "done": {
@@ -371,15 +366,17 @@
    "kind": "photo",
    "expired_at": "2026-12-24T16:43:01.059846+00:00",
    "media": "ig/s-71912a65c7.jpg"
+  },
+  "reel-2026-12-24": {
+   "kind": "reel",
+   "posted_at": "2026-12-24T21:36:55.307291+00:00",
+   "media_id": "18393324778229073",
+   "media": "ig/reel-2026-12-24.mp4"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
  "account": "haultimesnews",
  "log": [
-  {
-   "at": "2026-12-08T12:11:42.425418+00:00",
-   "msg": "queued s-decbf3d103 (posts once the picture is live)"
-  },
   {
    "at": "2026-12-08T12:31:27.693859+00:00",
    "msg": "posted s-decbf3d103"
@@ -695,6 +692,10 @@
   {
    "at": "2026-12-24T16:43:01.119867+00:00",
    "msg": "queued today's Reel"
+  },
+  {
+   "at": "2026-12-24T21:36:55.307291+00:00",
+   "msg": "posted reel-2026-12-24"
   }
  ],
  "last_posted_at": "2026-12-23T22:14:12.159094+00:00"
