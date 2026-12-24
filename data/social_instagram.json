@@ -1,5 +1,14 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "key": "s-71912a65c7",
+   "kind": "photo",
+   "media": "ig/s-71912a65c7.jpg",
+   "caption": "Truck Orders Surge as Fleets Replace Equipment.\n\nReported by Heavy Duty Trucking. Full story on haultimes.com (link in bio).\n\n#Trucking #TruckingEquipment #TruckingNews #HaulTimes",
+   "story_id": "71912a65c7",
+   "queued_at": "2026-12-24T02:41:51.773520+00:00"
+  }
+ ],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -325,8 +334,7 @@
   "s-1c105250b6": {
    "kind": "photo",
    "posted_at": "2026-12-21T01:27:16.436590+00:00",
-   "media_id": "18134104903882621",
-   "media": "ig/s-1c105250b6.jpg"
+   "media_id": "18134104903882621"
   },
   "s-d3bd3615d5": {
    "kind": "photo",
@@ -356,10 +364,6 @@
  "host": "https://graph.facebook.com/v25.0",
  "account": "haultimesnews",
  "log": [
-  {
-   "at": "2026-12-08T10:11:31.111984+00:00",
-   "msg": "queued s-e535cf1d8c (posts once the picture is live)"
-  },
   {
    "at": "2026-12-08T10:31:30.306014+00:00",
    "msg": "posted s-e535cf1d8c"
@@ -675,6 +679,10 @@
   {
    "at": "2026-12-23T22:14:12.159094+00:00",
    "msg": "posted s-a94261a5c9"
+  },
+  {
+   "at": "2026-12-24T02:41:51.773520+00:00",
+   "msg": "queued s-71912a65c7 (posts once the picture is live)"
   }
  ],
  "last_posted_at": "2026-12-23T22:14:12.159094+00:00"
