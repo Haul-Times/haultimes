@@ -1,12 +1,21 @@
 {
  "pending": [
   {
+   "key": "reel-2026-12-25",
+   "kind": "reel",
+   "media": "ig/reel-2026-12-25.mp4",
+   "caption": "Daily Freight Briefing, Dec 25: the key developments for carriers, brokers and shippers.\n\n1. Driver loses control on westbound I-90, strikes truckers removing chains: WSP (KOMO)\n2. How Lightweight Semi-Trailers Solve Electric Truck Payload Limits (Commercial Carrier Journal)\n3. Schneider touts first-year success of Fast Track intermodal program (Commercial Carrier Journal)\n\nFull stories and the original reporting: haultimes.com (link in bio)\n\n#Trucking #TruckingNews #FreightNews #HaulTimes",
+   "queued_at": "2026-12-25T15:59:33.855984+00:00"
+  },
+  {
    "key": "s-a8b07bc3e5",
    "kind": "photo",
    "media": "ig/s-a8b07bc3e5.jpg",
    "caption": "Driver loses control on westbound I-90, strikes truckers removing chains: WSP.\n\nReported by KOMO. Full story on haultimes.com (link in bio).\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
    "story_id": "a8b07bc3e5",
-   "queued_at": "2026-12-25T08:32:15.351148+00:00"
+   "queued_at": "2026-12-25T08:32:15.351148+00:00",
+   "container": "18127018865286964",
+   "container_at": "2026-12-25T15:59:28.045857+00:00"
   }
  ],
  "done": {
@@ -381,10 +390,6 @@
  "account": "haultimesnews",
  "log": [
   {
-   "at": "2026-12-08T14:11:28.609614+00:00",
-   "msg": "posted s-06956a84d5"
-  },
-  {
    "at": "2026-12-08T15:41:51.611598+00:00",
    "msg": "queued s-c4234157a8 (posts once the picture is live)"
   },
@@ -699,6 +704,10 @@
   {
    "at": "2026-12-25T08:32:15.351148+00:00",
    "msg": "queued s-a8b07bc3e5 (posts once the picture is live)"
+  },
+  {
+   "at": "2026-12-25T15:59:33.855984+00:00",
+   "msg": "queued today's Reel"
   }
  ],
  "last_posted_at": "2026-12-25T01:51:10.789121+00:00"

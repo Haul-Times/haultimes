@@ -1,22 +1,4 @@
 {
- "promo-20261204": {
-  "title": "HaulTimes Freight Market: Is that load offer fair?",
-  "desc": "Is that load offer fair? Check any lane against what other carriers reported this week: dry van, reefer, flatbed and step deck, across the US and Canada. Free and anonymous on HaulTimes Freight Market.",
-  "card": {
-   "type": "promo",
-   "kicker": "Freight Market",
-   "headline": "Is that load offer fair?",
-   "sub": "Check any lane against what carriers reported this week.",
-   "chips": [
-    "Dry van",
-    "Reefer",
-    "Flatbed",
-    "Step deck"
-   ]
-  },
-  "target": "/freight-market/#chk",
-  "created": "2026-12-04T15:41:31.776621+00:00"
- },
  "promo-20261207": {
   "title": "HaulTimes Freight Market: How's your market this week?",
   "desc": "How's your market this week? Tell us in one tap: Hot, Normal or Slow. Every answer adds to a live load-market map for the US and Canada. No name, no email.",
@@ -236,5 +218,22 @@
   },
   "target": "/freight-market/#poll",
   "created": "2026-12-21T23:40:18.008552+00:00"
+ },
+ "promo-20261225": {
+  "title": "HaulTimes Freight Market: Hauled a load this week?",
+  "desc": "Hauled a load this week? Share the rate, anonymously. The more carriers report, the clearer the picture of what each lane really pays, for everyone.",
+  "card": {
+   "type": "promo",
+   "kicker": "Freight Market",
+   "headline": "Hauled a load this week?",
+   "sub": "Share the rate anonymously. Every report makes each lane clearer.",
+   "chips": [
+    "No name",
+    "No email",
+    "US & Canada"
+   ]
+  },
+  "target": "/freight-market/#rep",
+  "created": "2026-12-25T15:59:21.233874+00:00"
  }
 }
