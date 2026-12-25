@@ -15072,7 +15072,7 @@
    "source": "Overdrive Magazine",
    "dest": "https://haultimes.com/story/47-year-livestock-hauler-s-rebuilt-1985-peterbilt-359-d5eeb34bca/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=d5eeb34bca",
    "caption": "47-year livestock hauler's rebuilt 1985 Peterbilt 359.\n\nReported by Overdrive Magazine. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-24T16:42:55.325064+00:00",
    "published": "2026-12-24T15:53:00+00:00",
    "score": 55,
@@ -15176,7 +15176,15 @@
    "edited": false,
    "wait_summary": false,
    "last_attempt_at": "2026-12-25T01:51:05.825662+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122123186199544428"
+   "post_url": "https://www.facebook.com/1476615495528085_122123186199544428",
+   "fb_check": {
+    "is_published": true,
+    "is_hidden": false,
+    "privacy": "EVERYONE",
+    "permalink": "https://www.facebook.com/122100287007544428/posts/122123186199544428",
+    "created": "2026-12-25T01:51:06+0000",
+    "at": "2026-12-25T08:32:09.456325+00:00"
+   }
   },
   "a8b07bc3e5": {
    "story_id": "a8b07bc3e5",
@@ -15186,14 +15194,14 @@
    "source": "KOMO",
    "dest": "https://haultimes.com/story/driver-loses-control-on-westbound-i-90-strikes-truckers-removing-chain-a8b07bc3e5/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=a8b07bc3e5",
    "caption": "Driver loses control on westbound I-90, strikes truckers removing chains: WSP.\n\nReported by KOMO. The link has the details and the original article.\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-25T01:51:05.825662+00:00",
    "published": "2026-12-25T00:35:54+00:00",
    "score": 65,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122123258175544428",
+   "posted_at": "2026-12-25T08:32:09.456325+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "Driver loses control on westbound I-90, strikes truckers removing chains: WSP | HaulTimes",
@@ -15204,7 +15212,9 @@
    "reason": "importance 65 (threshold 55), Drivers & Jobs, local/other outlet",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-25T08:32:09.456325+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122123258175544428"
   },
   "ed755c3f30": {
    "story_id": "ed755c3f30",
@@ -15214,7 +15224,7 @@
    "source": "The New York Times",
    "dest": "https://haultimes.com/story/diesel-prices-dip-below-5-for-first-time-in-months-ed755c3f30/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=ed755c3f30",
    "caption": "Diesel Prices Dip Below $5 for First Time in Months.\n\nReported by The New York Times. The link has the details and the original article.\n\n#Trucking #Diesel #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-25T01:51:05.825662+00:00",
    "published": "2026-12-24T19:05:33+00:00",
    "score": 62,
@@ -15270,7 +15280,7 @@
    "source": "fox56.com",
    "dest": "https://haultimes.com/story/diesel-prices-fall-below-5-nationally-but-pennsylvania-drivers-are-sti-6854428c1a/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=6854428c1a",
    "caption": "Diesel prices fall below $5 nationally, but Pennsylvania drivers are still paying more.\n\nReported by fox56. The link has the details and the original article.\n\n#Trucking #Diesel #TruckDrivers #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-25T01:51:05.825662+00:00",
    "published": "2026-12-24T15:36:36+00:00",
    "score": 62,
@@ -15289,6 +15299,62 @@
    "breaking": null,
    "edited": false,
    "wait_summary": false
+  },
+  "d6b54866f8": {
+   "story_id": "d6b54866f8",
+   "title": "How Lightweight Semi-Trailers Solve Electric Truck Payload Limits",
+   "url_key": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOeElHVHNDMjNmbk9mQ1NMVlZadk1QTUFlNWRYdEQtdGJRTmNXeUZjS2g1ZlBRZkI3aWlSWkg5OFQxNThlWGl5WVZ1ZHUtTUZJNVhKXzFxN1ZnazZQQ0NTRGs0cnRlV0hYclBlbmt1cWEwVUZLNlAzQVZ6M0s3UFd3Wmx3RFJZSkF2T1lCMDZPSmhNcmhackFoM3hncWlIUVRJLTliY3RlQmZRYTJhaUxaSVB0THNwblJTQjZIb0VQSno3Qm10LVBvbjdOQ1JaVHRPRjZlaDJIaklxeTA",
+   "category": "equip",
+   "source": "Commercial Carrier Journal",
+   "dest": "https://haultimes.com/story/how-lightweight-semi-trailers-solve-electric-truck-payload-limits-d6b54866f8/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=d6b54866f8",
+   "caption": "How Lightweight Semi-Trailers Solve Electric Truck Payload Limits.\n\nReported by Commercial Carrier Journal. The link has the details and the original article.\n\n#Trucking #TruckingEquipment #ElectricTrucks #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-25T08:32:09.456325+00:00",
+   "published": "2026-12-25T07:57:48+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "How Lightweight Semi-Trailers Solve Electric Truck Payload Limits | HaulTimes",
+    "og:description": "Reported by Commercial Carrier Journal. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/how-lightweight-semi-trailers-solve-electric-truck-payload-limits-d6b54866f8/"
+   },
+   "reason": "importance 55 (threshold 55), Equipment, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "c1807f6c00": {
+   "story_id": "c1807f6c00",
+   "title": "Schneider touts first-year success of Fast Track intermodal program",
+   "url_key": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQmllYzk5Sl9CeVpDVUVneXlOQ3NtTXg2WVRwVGFZSV9aNFRHWVhiN0pwd0VTSG4wajRBbTNLdDZ4cVlGLTVrN0VoYWVuYlMyeDJpRTMtWXNTWVVWTFhhdWRhYWxZWno5dmRQUlQwaTdBamprMnN0ZHdSdWt0R050djdFS3F2djBIdG1IcjJWZzd5dmc2cFF2VkNxTWpRVWRYVW4wb3NsQVdla00xRkFxUWYzeVlZSXExbTdF",
+   "category": "other",
+   "source": "Commercial Carrier Journal",
+   "dest": "https://haultimes.com/story/schneider-touts-first-year-success-of-fast-track-intermodal-program-c1807f6c00/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=c1807f6c00",
+   "caption": "Schneider touts first-year success of Fast Track intermodal program.\n\nReported by Commercial Carrier Journal. The link has the details and the original article.\n\n#Trucking #Logistics #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-25T08:32:09.456325+00:00",
+   "published": "2026-12-25T07:41:15+00:00",
+   "score": 55,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Schneider touts first-year success of Fast Track intermodal program | HaulTimes",
+    "og:description": "Reported by Commercial Carrier Journal. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/schneider-touts-first-year-success-of-fast-track-intermodal-program-c1807f6c00/"
+   },
+   "reason": "importance 55 (threshold 55), Industry, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -15298,10 +15364,6 @@
   "checked_fp": "45e47322b1f3"
  },
  "log": [
-  {
-   "at": "2026-11-13T12:51:42.261400+00:00",
-   "msg": "posted 51dbe61157"
-  },
   {
    "at": "2026-11-13T14:21:24.253291+00:00",
    "msg": "posted c016fd3619"
@@ -16097,6 +16159,10 @@
   {
    "at": "2026-12-25T01:51:05.825662+00:00",
    "msg": "posted 307060646b"
+  },
+  {
+   "at": "2026-12-25T08:32:09.456325+00:00",
+   "msg": "posted a8b07bc3e5"
   }
  ],
  "decided": {
@@ -17991,7 +18057,7 @@
   "cbf6564314": "posted|importance 67 (threshold 55), Regulations, trade publication; waited 293 min in queue",
   "9c02d95014": "skipped|minor item (news) or low-quality source",
   "2fa4f89625": "expired|stale before a slot opened (published 13h ago)",
-  "d5eeb34bca": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "d5eeb34bca": "expired|stale before a slot opened (published 17h ago)",
   "46a23992e9": "skipped|no longer on the site",
   "142f6876bd": "skipped|importance 50 is below this platform's threshold (55)",
   "71e704bd2e": "skipped|importance 45 is below this platform's threshold (55)",
@@ -18004,73 +18070,21 @@
   "307060646b": "posted|importance 57 (threshold 55), Regulations, local/other outlet; waited 254 min in queue",
   "acb729bbb5": "skipped|importance 45 is below this platform's threshold (55)",
   "6b6e7b9d20": "skipped|importance 45 is below this platform's threshold (55)",
-  "a8b07bc3e5": "queued|importance 65 (threshold 55), Drivers & Jobs, local/other outlet",
-  "ed755c3f30": "queued|importance 62 (threshold 55), Fuel, established outlet",
+  "a8b07bc3e5": "posted|importance 65 (threshold 55), Drivers & Jobs, local/other outlet; waited 401 min in queue",
+  "ed755c3f30": "expired|stale before a slot opened (published 13h ago)",
   "cb580bd91a": "queued|importance 57 (threshold 55), Industry, local/other outlet",
-  "6854428c1a": "queued|importance 62 (threshold 55), Fuel, local/other outlet",
+  "6854428c1a": "expired|stale before a slot opened (published 17h ago)",
   "6b417ebd16": "skipped|minor item (news) or low-quality source",
   "81e96afc49": "skipped|importance 50 is below this platform's threshold (55)",
   "dd7bc2fcb6": "skipped|importance 45 is below this platform's threshold (55)",
   "34d8ac0936": "skipped|minor item (news) or low-quality source",
-  "d00ead9cb3": "skipped|minor item (incident) or low-quality source"
+  "d00ead9cb3": "skipped|minor item (incident) or low-quality source",
+  "d6b54866f8": "queued|importance 55 (threshold 55), Equipment, trade publication",
+  "c1807f6c00": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "b3cfe789d0": "skipped|importance 45 is below this platform's threshold (55)",
+  "2b1e1f0074": "skipped|minor item (news) or low-quality source"
  },
  "decisions": [
-  {
-   "at": "2026-12-01T15:51:24.694732+00:00",
-   "story_id": "129abb0a6e",
-   "title": "Five cargo aircraft damaged in airport mishaps since September",
-   "action": "skipped",
-   "reason": "importance 55 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-12-01T15:51:24.694732+00:00",
-   "story_id": "39103c7f4b",
-   "title": "Kodiak rolls out updated driverless safety report ahead of IKEA launch",
-   "action": "skipped",
-   "reason": "minor item (announcement) or low-quality source"
-  },
-  {
-   "at": "2026-12-01T16:21:20.913906+00:00",
-   "story_id": "promo-20261201",
-   "title": "Freight Market reminder",
-   "action": "posted",
-   "reason": "HaulTimes update: promo; waited 39 min in queue"
-  },
-  {
-   "at": "2026-12-01T16:31:35.172337+00:00",
-   "story_id": "bdf8370757",
-   "title": "Trucking Tech: AI Monitoring, Trimble Updates & Apps",
-   "action": "skipped",
-   "reason": "importance 55 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-12-01T17:31:30.678974+00:00",
-   "story_id": "6e8d0d7cb7",
-   "title": "FMCSA recognizes young artists for promoting truck safety",
-   "action": "queued",
-   "reason": "importance 67 (threshold 65), Regulations, trade publication"
-  },
-  {
-   "at": "2026-12-01T17:31:30.678974+00:00",
-   "story_id": "203d861ebe",
-   "title": "Pulse check: FMCSA grants Liberty Bulk an Intellistop exemption",
-   "action": "skipped",
-   "reason": "importance 62 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-12-01T17:31:30.678974+00:00",
-   "story_id": "b000eb445d",
-   "title": "Augment raises $100 million for logistics AI software",
-   "action": "skipped",
-   "reason": "importance 61 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-12-01T17:41:30.774963+00:00",
-   "story_id": "6e8d0d7cb7",
-   "title": "FMCSA recognizes young artists for promoting truck safety",
-   "action": "posted",
-   "reason": "importance 67 (threshold 65), Regulations, trade publication; waited 10 min in queue"
-  },
   {
    "at": "2026-12-01T17:51:35.129935+00:00",
    "story_id": "0a22f62c3d",
@@ -28514,16 +28528,72 @@
    "title": "The Rise of Nuclear Verdicts in Trucking Litigation",
    "action": "posted",
    "reason": "importance 57 (threshold 55), Regulations, local/other outlet; waited 254 min in queue"
+  },
+  {
+   "at": "2026-12-25T08:32:09.456325+00:00",
+   "story_id": "d5eeb34bca",
+   "title": "47-year livestock hauler's rebuilt 1985 Peterbilt 359",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 17h ago)"
+  },
+  {
+   "at": "2026-12-25T08:32:09.456325+00:00",
+   "story_id": "ed755c3f30",
+   "title": "Diesel Prices Dip Below $5 for First Time in Months",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 13h ago)"
+  },
+  {
+   "at": "2026-12-25T08:32:09.456325+00:00",
+   "story_id": "6854428c1a",
+   "title": "Diesel prices fall below $5 nationally, but Pennsylvania drivers are still paying more",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 17h ago)"
+  },
+  {
+   "at": "2026-12-25T08:32:09.456325+00:00",
+   "story_id": "d6b54866f8",
+   "title": "How Lightweight Semi-Trailers Solve Electric Truck Payload Limits",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Equipment, trade publication"
+  },
+  {
+   "at": "2026-12-25T08:32:09.456325+00:00",
+   "story_id": "c1807f6c00",
+   "title": "Schneider touts first-year success of Fast Track intermodal program",
+   "action": "queued",
+   "reason": "importance 55 (threshold 55), Industry, trade publication"
+  },
+  {
+   "at": "2026-12-25T08:32:09.456325+00:00",
+   "story_id": "b3cfe789d0",
+   "title": "Logistics News Navi [Dec 25, 2026 Issue] Waiting times revealed during the G-Men intensive monitoring month: Are the cargo and the people ac",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-25T08:32:09.456325+00:00",
+   "story_id": "2b1e1f0074",
+   "title": "Landowner blocks power company from running new lines across his property with strategic parking of two semi trailers",
+   "action": "skipped",
+   "reason": "minor item (news) or low-quality source"
+  },
+  {
+   "at": "2026-12-25T08:32:09.456325+00:00",
+   "story_id": "a8b07bc3e5",
+   "title": "Driver loses control on westbound I-90, strikes truckers removing chains: WSP",
+   "action": "posted",
+   "reason": "importance 65 (threshold 55), Drivers & Jobs, local/other outlet; waited 401 min in queue"
   }
  ],
  "visibility": {
-  "post": "1476615495528085_122123144943544428",
+  "post": "1476615495528085_122123186199544428",
   "is_published": true,
   "is_hidden": false,
   "privacy": "EVERYONE",
-  "permalink": "https://www.facebook.com/122100287007544428/posts/122123144943544428",
-  "created": "2026-12-24T21:36:48+0000",
-  "at": "2026-12-25T01:51:05.825662+00:00"
+  "permalink": "https://www.facebook.com/122100287007544428/posts/122123186199544428",
+  "created": "2026-12-25T01:51:06+0000",
+  "at": "2026-12-25T08:32:09.456325+00:00"
  },
  "promo_i": 2
 }
