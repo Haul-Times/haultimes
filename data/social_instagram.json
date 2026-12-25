@@ -1,16 +1,5 @@
 {
- "pending": [
-  {
-   "key": "s-1a4082fa96",
-   "kind": "photo",
-   "media": "ig/s-1a4082fa96.jpg",
-   "caption": "Truck tonnage on pace for best year-over-year gain since 2022.\n\nReported by Commercial Carrier Journal. Full story on haultimes.com (link in bio).\n\n#Trucking #FreightMarket #TruckingNews #HaulTimes",
-   "story_id": "1a4082fa96",
-   "queued_at": "2026-12-24T16:43:01.059846+00:00",
-   "container": "18126923804286964",
-   "container_at": "2026-12-24T21:36:55.307291+00:00"
-  }
- ],
+ "pending": [],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -372,15 +361,17 @@
    "posted_at": "2026-12-24T21:36:55.307291+00:00",
    "media_id": "18393324778229073",
    "media": "ig/reel-2026-12-24.mp4"
+  },
+  "s-1a4082fa96": {
+   "kind": "photo",
+   "posted_at": "2026-12-25T01:51:10.789121+00:00",
+   "media_id": "17962177971323567",
+   "media": "ig/s-1a4082fa96.jpg"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
  "account": "haultimesnews",
  "log": [
-  {
-   "at": "2026-12-08T12:31:27.693859+00:00",
-   "msg": "posted s-decbf3d103"
-  },
   {
    "at": "2026-12-08T14:03:42.017251+00:00",
    "msg": "queued s-06956a84d5 (posts once the picture is live)"
@@ -696,7 +687,11 @@
   {
    "at": "2026-12-24T21:36:55.307291+00:00",
    "msg": "posted reel-2026-12-24"
+  },
+  {
+   "at": "2026-12-25T01:51:10.789121+00:00",
+   "msg": "posted s-1a4082fa96"
   }
  ],
- "last_posted_at": "2026-12-23T22:14:12.159094+00:00"
+ "last_posted_at": "2026-12-25T01:51:10.789121+00:00"
 }

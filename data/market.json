@@ -848,7 +848,7 @@
     ]
    }
   ],
-  "retrieved_at": "2026-12-24T16:42:50.256543+00:00",
+  "retrieved_at": "2026-12-25T01:50:58.707885+00:00",
   "history": {
    "2026-11-03": {
     "NORTH, CENTRAL AND SOUTH FLORIDA|OKRA, TOMATOES, CHERRY TOMATOES, GRAPE TOMATOES, PLUM TOMATOES": {
@@ -1724,7 +1724,7 @@
     }
    }
   },
-  "last_attempt_at": "2026-12-24T16:42:50.256543+00:00",
+  "last_attempt_at": "2026-12-25T01:50:58.707885+00:00",
   "last_error": null,
   "source_url": "https://agtransport.usda.gov/d/acar-e3r8"
  },
@@ -1811,7 +1811,7 @@
   },
   "units": "US$ per gallon",
   "retrieved_at": "2026-12-18T13:57:06.013200+00:00",
-  "last_attempt_at": "2026-12-24T21:36:39.501630+00:00",
+  "last_attempt_at": "2026-12-25T01:50:58.707885+00:00",
   "last_error": "EIA: HTTPError: HTTP Error 403: Forbidden",
   "source_url": "https://www.eia.gov/petroleum/gasdiesel/",
   "parser": 3,
@@ -2105,7 +2105,7 @@
   "value": 447781.0,
   "prev": 449121.0,
   "retrieved_at": "2026-12-24T09:24:02.819518+00:00",
-  "last_attempt_at": "2026-12-24T21:36:39.501630+00:00",
+  "last_attempt_at": "2026-12-25T01:50:58.707885+00:00",
   "last_error": "BTS: HTTPError: HTTP Error 503: Service Unavailable",
   "source_url": "https://www.bts.gov/browse-statistical-products-and-data/border-crossing-data/border-crossingentry-data"
  },
