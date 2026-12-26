@@ -1,19 +1,14 @@
 {
  "pending": [
   {
-   "key": "reel-2026-12-26",
-   "kind": "reel",
-   "media": "ig/reel-2026-12-26.mp4",
-   "caption": "Daily Freight Briefing, Dec 26: the key developments for carriers, brokers and shippers.\n\n1. The surprising gap in Congress that an Ohio freshman just filled — and why truckers across America are grateful (Cleveland)\n2. Trucker earned $220,000 in a year hauling loads for data centers (FlipItMoney)\n3. 🇸🇴 Truckers in Somalia would rather drive through AL-SHABAB territory than the government's. \"They are better organized and disciplined than the government is.\" Amb. Larry André says the terrorists search your truck, charge a fee and hand you a receipt that (X)\n\nFull stories and the original reporting: haultimes.com (link in bio)\n\n#Trucking #TruckingNews #FreightNews #HaulTimes",
-   "queued_at": "2026-12-26T14:22:20.291269+00:00"
-  },
-  {
    "key": "s-3b329e6986",
    "kind": "photo",
    "media": "ig/s-3b329e6986.jpg",
    "caption": "The surprising gap in Congress that an Ohio freshman just filled — and why truckers across America are grateful.\n\nReported by Cleveland. Full story on haultimes.com (link in bio).\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
    "story_id": "3b329e6986",
-   "queued_at": "2026-12-26T14:22:20.203802+00:00"
+   "queued_at": "2026-12-26T14:22:20.203802+00:00",
+   "container": "18127146164286964",
+   "container_at": "2026-12-26T19:00:04.175771+00:00"
   }
  ],
  "done": {
@@ -397,15 +392,17 @@
    "posted_at": "2026-12-26T07:18:16.240091+00:00",
    "media_id": "18177185224510373",
    "media": "ig/s-d6b54866f8.jpg"
+  },
+  "reel-2026-12-26": {
+   "kind": "reel",
+   "posted_at": "2026-12-26T19:00:04.175771+00:00",
+   "media_id": "18135918325892532",
+   "media": "ig/reel-2026-12-26.mp4"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
  "account": "haultimesnews",
  "log": [
-  {
-   "at": "2026-12-09T07:31:40.023029+00:00",
-   "msg": "queued s-d2fccb83ea (posts once the picture is live)"
-  },
   {
    "at": "2026-12-09T07:41:31.079638+00:00",
    "msg": "posted s-d2fccb83ea"
@@ -721,6 +718,10 @@
   {
    "at": "2026-12-26T14:22:20.291269+00:00",
    "msg": "queued today's Reel"
+  },
+  {
+   "at": "2026-12-26T19:00:04.175771+00:00",
+   "msg": "posted reel-2026-12-26"
   }
  ],
  "last_posted_at": "2026-12-26T07:18:16.240091+00:00"
