@@ -15075,6 +15075,34 @@
     "created": "2026-12-25T21:12:55+0000",
     "at": "2026-12-26T01:12:25.260715+00:00"
    }
+  },
+  "3b329e6986": {
+   "story_id": "3b329e6986",
+   "title": "The surprising gap in Congress that an Ohio freshman just filled — and why truckers across America are grateful",
+   "url_key": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNnp3XzlndnFwZ0w5NF9RSWhOWGVUTlB4ckhlcmVRUC1jRzh5Ung5T2IxS2s0VWh2Ymk4VWwxNUhzRER4SUE2aWRHcjNadHVaRGt2V1V4Qk9mUWhYcU10LXhFUGtBVkNOMWhKemRab3VfQWxTOGRPMHFuSzNwT3ZxbkNIeEthWmNib2VqeFFKWFhPVUZKNkZrZEItSE9Va2tnMHFpTjRLMFljODdFMXZsN0l6UVdZQkE5dnJhTlRJTzdhTGh3NlE0N0tnX2U",
+   "category": "regs",
+   "source": "Cleveland.com",
+   "dest": "https://haultimes.com/story/the-surprising-gap-in-congress-that-an-ohio-freshman-just-filled-and-w-3b329e6986/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=3b329e6986",
+   "caption": "The surprising gap in Congress that an Ohio freshman just filled — and why truckers across America are grateful.\n\nReported by Cleveland. The link has the details and the original article.\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-26T14:22:20.048243+00:00",
+   "published": "2026-12-26T10:00:00+00:00",
+   "score": 57,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "The surprising gap in Congress that an Ohio freshman just filled — and why truckers across America are grateful | HaulTimes",
+    "og:description": "Reported by Cleveland.com. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/static/og-square.png?v=a57b9d9a",
+    "og:url": "https://haultimes.com/story/the-surprising-gap-in-congress-that-an-ohio-freshman-just-filled-and-w-3b329e6986/"
+   },
+   "reason": "importance 57 (threshold 55), Regulations, local/other outlet",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -17808,65 +17836,17 @@
   "promo-20261225": "posted|HaulTimes update",
   "ed2353d71f": "skipped|importance 45 is below this platform's threshold (55)",
   "3bee4e596c": "skipped|importance 45 is below this platform's threshold (55)",
-  "61fbc536ed": "skipped|minor item (incident) or low-quality source"
+  "61fbc536ed": "skipped|minor item (incident) or low-quality source",
+  "3b329e6986": "queued|importance 57 (threshold 55), Regulations, local/other outlet",
+  "f9f86446a4": "skipped|importance 51 is below this platform's threshold (55)",
+  "4ed2b5a0ff": "skipped|minor item (news) or low-quality source",
+  "3b30d09612": "skipped|importance 45 is below this platform's threshold (55)",
+  "a8595ca08d": "skipped|importance 45 is below this platform's threshold (55)",
+  "3708523451": "skipped|importance 45 is below this platform's threshold (55)",
+  "f2c470391c": "skipped|minor item (news) or low-quality source",
+  "31afc5bfa7": "skipped|minor item (incident) or low-quality source"
  },
  "decisions": [
-  {
-   "at": "2026-12-01T19:11:24.056220+00:00",
-   "story_id": "e06d9e2054",
-   "title": "Today’s Trucking December 2026",
-   "action": "skipped",
-   "reason": "importance 55 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-12-01T19:21:25.243677+00:00",
-   "story_id": "29a46ad627",
-   "title": "Internal trade barriers amount to 10% tariff on Canadian transportation services: Deloitte",
-   "action": "queued",
-   "reason": "importance 78 (threshold 65), Cross-Border, trade publication"
-  },
-  {
-   "at": "2026-12-01T19:21:25.243677+00:00",
-   "story_id": "06969df022",
-   "title": "UPCOMING | Navigating the 2027 Freight Outlook with ATA's Bob Costello",
-   "action": "skipped",
-   "reason": "importance 61 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-12-01T19:21:25.243677+00:00",
-   "story_id": "ddb6193d65",
-   "title": "Ontario police knock big rig hauling crane out-of-service after seeing load moving on the trailer",
-   "action": "posted",
-   "reason": "importance 70 (threshold 65), Regulations, established outlet; waited 29 min in queue"
-  },
-  {
-   "at": "2026-12-01T19:41:28.394843+00:00",
-   "story_id": "d2fb901e80",
-   "title": "Ohio Senator demands FBI investigate link between shady trucking companies, cargo theft, and Medicaid fraud",
-   "action": "skipped",
-   "reason": "importance 62 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-12-01T20:01:31.712206+00:00",
-   "story_id": "07bb55d181",
-   "title": "Ohio State expands heavy-duty truck testing research",
-   "action": "skipped",
-   "reason": "minor item (announcement) or low-quality source"
-  },
-  {
-   "at": "2026-12-01T20:11:24.049991+00:00",
-   "story_id": "diesel-2026-11-30",
-   "title": "Diesel prices, week of 2026-11-30",
-   "action": "queued",
-   "reason": "HaulTimes update: diesel"
-  },
-  {
-   "at": "2026-12-01T20:11:24.049991+00:00",
-   "story_id": "29a46ad627",
-   "title": "Internal trade barriers amount to 10% tariff on Canadian transportation services: Deloitte",
-   "action": "posted",
-   "reason": "importance 78 (threshold 65), Cross-Border, trade publication; waited 49 min in queue"
-  },
   {
    "at": "2026-12-01T20:31:39.222172+00:00",
    "story_id": "31e233eca1",
@@ -28308,6 +28288,62 @@
    "at": "2026-12-26T07:18:16.069462+00:00",
    "story_id": "61fbc536ed",
    "title": "Truck driver struck, killed while removing chains near North Bend, WA",
+   "action": "skipped",
+   "reason": "minor item (incident) or low-quality source"
+  },
+  {
+   "at": "2026-12-26T14:22:20.048243+00:00",
+   "story_id": "3b329e6986",
+   "title": "The surprising gap in Congress that an Ohio freshman just filled — and why truckers across America are grateful",
+   "action": "queued",
+   "reason": "importance 57 (threshold 55), Regulations, local/other outlet"
+  },
+  {
+   "at": "2026-12-26T14:22:20.048243+00:00",
+   "story_id": "f9f86446a4",
+   "title": "Trucker earned $220,000 in a year hauling loads for data centers",
+   "action": "skipped",
+   "reason": "importance 51 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-26T14:22:20.048243+00:00",
+   "story_id": "4ed2b5a0ff",
+   "title": "Customs duties on Canadian cars.. Will Trump raise the rate to 50% on January 1?",
+   "action": "skipped",
+   "reason": "minor item (news) or low-quality source"
+  },
+  {
+   "at": "2026-12-26T14:22:20.048243+00:00",
+   "story_id": "3b30d09612",
+   "title": "🇸🇴 Truckers in Somalia would rather drive through AL-SHABAB territory than the government's. \"They are better organized and disciplined than",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-26T14:22:20.048243+00:00",
+   "story_id": "a8595ca08d",
+   "title": "‘Why was there an encounter?’ Hooghly truck drivers question police action, demand fair investigation into accident",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-26T14:22:20.048243+00:00",
+   "story_id": "3708523451",
+   "title": "Truck drivers can get exemption even without international trips: what conditions the employer must meet from January 5",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-26T14:22:20.048243+00:00",
+   "story_id": "f2c470391c",
+   "title": "You sent a few bucks to Canada’s truckers. Why should the CIA care?",
+   "action": "skipped",
+   "reason": "minor item (news) or low-quality source"
+  },
+  {
+   "at": "2026-12-26T14:22:20.048243+00:00",
+   "story_id": "31afc5bfa7",
+   "title": "Bengal truck drivers protest encounter of crash-accused driver",
    "action": "skipped",
    "reason": "minor item (incident) or low-quality source"
   }
