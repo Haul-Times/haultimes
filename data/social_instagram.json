@@ -1,16 +1,5 @@
 {
- "pending": [
-  {
-   "key": "s-d6b54866f8",
-   "kind": "photo",
-   "media": "ig/s-d6b54866f8.jpg",
-   "caption": "How Lightweight Semi-Trailers Solve Electric Truck Payload Limits.\n\nReported by Commercial Carrier Journal. Full story on haultimes.com (link in bio).\n\n#Trucking #TruckingEquipment #ElectricTrucks #HaulTimes",
-   "story_id": "d6b54866f8",
-   "queued_at": "2026-12-25T21:13:01.732052+00:00",
-   "container": "18127058924286964",
-   "container_at": "2026-12-26T01:12:25.937475+00:00"
-  }
- ],
+ "pending": [],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -387,15 +376,17 @@
    "kind": "photo",
    "expired_at": "2026-12-25T21:13:01.732052+00:00",
    "media": "ig/s-a8b07bc3e5.jpg"
+  },
+  "s-d6b54866f8": {
+   "kind": "photo",
+   "posted_at": "2026-12-26T07:18:16.240091+00:00",
+   "media_id": "18177185224510373",
+   "media": "ig/s-d6b54866f8.jpg"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
  "account": "haultimesnews",
  "log": [
-  {
-   "at": "2026-12-08T17:51:27.385447+00:00",
-   "msg": "posted s-6a7b29fb9f"
-  },
   {
    "at": "2026-12-09T05:51:39.105100+00:00",
    "msg": "queued s-415c0f8f4a (posts once the picture is live)"
@@ -711,7 +702,11 @@
   {
    "at": "2026-12-25T21:13:01.732052+00:00",
    "msg": "queued s-d6b54866f8 (posts once the picture is live)"
+  },
+  {
+   "at": "2026-12-26T07:18:16.240091+00:00",
+   "msg": "posted s-d6b54866f8"
   }
  ],
- "last_posted_at": "2026-12-25T01:51:10.789121+00:00"
+ "last_posted_at": "2026-12-26T07:18:16.240091+00:00"
 }
