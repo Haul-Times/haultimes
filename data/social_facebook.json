@@ -15136,7 +15136,15 @@
    "house": "promo",
    "reason": "HaulTimes update: promo",
    "last_attempt_at": "2026-12-25T21:12:53.973274+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122123388543544428"
+   "post_url": "https://www.facebook.com/1476615495528085_122123388543544428",
+   "fb_check": {
+    "is_published": true,
+    "is_hidden": false,
+    "privacy": "EVERYONE",
+    "permalink": "https://www.facebook.com/122100287007544428/posts/122123388543544428",
+    "created": "2026-12-25T21:12:55+0000",
+    "at": "2026-12-26T01:12:25.260715+00:00"
+   }
   }
  },
  "paused": null,
@@ -17867,16 +17875,10 @@
   "2b1e1f0074": "skipped|minor item (news) or low-quality source",
   "cb1eace590": "skipped|importance 45 is below this platform's threshold (55)",
   "bdd5a3d7b6": "skipped|minor item (crime) or low-quality source",
-  "promo-20261225": "posted|HaulTimes update"
+  "promo-20261225": "posted|HaulTimes update",
+  "ed2353d71f": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
-  {
-   "at": "2026-12-01T18:41:27.804712+00:00",
-   "story_id": "df24535310",
-   "title": "Cross Border Logistics Summit 2026",
-   "action": "skipped",
-   "reason": "minor item (event) or low-quality source"
-  },
   {
    "at": "2026-12-01T18:51:43.033463+00:00",
    "story_id": "ddb6193d65",
@@ -28369,16 +28371,23 @@
    "title": "Freight Market reminder",
    "action": "posted",
    "reason": "HaulTimes update: promo; waited 313 min in queue"
+  },
+  {
+   "at": "2026-12-26T01:12:25.260715+00:00",
+   "story_id": "ed2353d71f",
+   "title": "Trump administration sidelines 36,000 truckers who failed English rules and shuts 110 CDL schools",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
   }
  ],
  "visibility": {
-  "post": "1476615495528085_122123342703544428",
+  "post": "1476615495528085_122123388543544428",
   "is_published": true,
   "is_hidden": false,
   "privacy": "EVERYONE",
-  "permalink": "https://www.facebook.com/122100287007544428/posts/122123342703544428",
-  "created": "2026-12-25T15:59:22+0000",
-  "at": "2026-12-25T21:12:53.973274+00:00"
+  "permalink": "https://www.facebook.com/122100287007544428/posts/122123388543544428",
+  "created": "2026-12-25T21:12:55+0000",
+  "at": "2026-12-26T01:12:25.260715+00:00"
  },
  "promo_i": 3
 }

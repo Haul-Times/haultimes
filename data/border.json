@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T21:12:28.369574+00:00",
- "hour_now": 16,
+ "updated": "2026-12-26T01:12:01.512345+00:00",
+ "hour_now": 20,
  "have_us": true,
  "have_ca": true,
  "crossings": [
@@ -14,13 +14,13 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 4:00 pm EST",
+    "updated": "At 8:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 0,
-    "status": "No Delay",
-    "updated": "2026-12-25 15:36 EST"
+    "wait": 5,
+    "status": "5 minutes",
+    "updated": "2026-12-25 20:02 EST"
    },
    "usual": {
     "south": [
@@ -89,13 +89,13 @@
     "fast_wait": null,
     "lanes": "3",
     "status": "no delay",
-    "updated": "At 4:00 pm EST",
+    "updated": "At 8:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-25 14:31 EST"
+    "updated": "2026-12-25 18:15 EST"
    },
    "usual": {
     "south": [
@@ -164,13 +164,13 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 5:00 pm EST",
+    "updated": "At 8:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-25 14:15 EST"
+    "updated": "2026-12-25 18:15 EST"
    },
    "usual": {
     "south": [
@@ -239,13 +239,13 @@
     "fast_wait": null,
     "lanes": "4",
     "status": "no delay",
-    "updated": "At 4:07 pm EST",
+    "updated": "At 8:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 5,
-    "status": "5 minutes",
-    "updated": "2026-12-25 16:00 EST"
+    "wait": 1,
+    "status": "1 minute",
+    "updated": "2026-12-25 20:00 EST"
    },
    "usual": {
     "south": [
@@ -295,7 +295,7 @@
      14,
      15,
      13,
-     15,
+     14,
      17,
      11,
      7
@@ -314,13 +314,13 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 4:07 pm EST",
+    "updated": "At 8:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-25 16:00 EST"
+    "updated": "2026-12-25 20:00 EST"
    },
    "usual": {
     "south": [
@@ -370,7 +370,7 @@
      7,
      18,
      23,
-     30,
+     28,
      28,
      11,
      9
@@ -395,7 +395,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-25 14:21 EST"
+    "updated": "2026-12-25 18:15 EST"
    },
    "usual": {
     "south": [
@@ -464,13 +464,13 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 6:00 pm EST",
+    "updated": "At 10:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-25 15:15 EST"
+    "updated": "2026-12-25 19:15 EST"
    },
    "usual": {
     "south": [
@@ -539,7 +539,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 5:00 pm EST",
+    "updated": "At 9:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -614,7 +614,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 4:00 pm CST",
+    "updated": "At 6:00 pm CST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -686,16 +686,16 @@
    "region": "qc",
    "south": {
     "wait": 0,
-    "fast_wait": 0,
-    "lanes": "2",
+    "fast_wait": null,
+    "lanes": "1",
     "status": "no delay",
-    "updated": "At 4:00 pm EST",
+    "updated": "At 7:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-25 14:26 EST"
+    "updated": "2026-12-25 16:55 EST"
    },
    "usual": {
     "south": [
@@ -764,13 +764,13 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 3:00 pm EST",
+    "updated": "At 7:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-25 15:15 EST"
+    "updated": "2026-12-25 19:15 EST"
    },
    "usual": {
     "south": [
@@ -839,13 +839,13 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 7:00 am EST",
+    "updated": "At 7:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-25 15:15 EST"
+    "updated": "2026-12-25 19:15 EST"
    },
    "usual": {
     "south": [
@@ -914,7 +914,7 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 4:00 pm EST",
+    "updated": "At 8:00 pm EST",
     "hours": "24 hrs/day"
    },
    "north": {
@@ -989,13 +989,13 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "16:11:36",
+    "updated": "20:06:53",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": null,
     "status": "Not Applicable",
-    "updated": "2026-12-25 16:59 AST"
+    "updated": "2026-12-25 20:54 AST"
    },
    "usual": {
     "south": [
@@ -1064,13 +1064,13 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 3:00 pm CST",
+    "updated": "At 6:00 pm CST",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-25 15:15 CDT"
+    "updated": "2026-12-25 19:59 CDT"
    },
    "usual": {
     "south": [
@@ -1138,7 +1138,7 @@
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-25 13:15 CST"
+    "updated": "2026-12-25 17:26 CST"
    },
    "usual": {
     "south": [
@@ -1203,17 +1203,17 @@
    "ports": "Sweetgrass, MT ↔ Coutts, AB",
    "region": "pra",
    "south": {
-    "wait": 0,
+    "wait": 10,
     "fast_wait": null,
     "lanes": "1",
-    "status": "no delay",
-    "updated": "At 9:00 am MST",
+    "status": "delay",
+    "updated": "At 6:00 pm MST",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": 0,
     "status": "No Delay",
-    "updated": "2026-12-25 14:15 MDT"
+    "updated": "2026-12-25 18:15 MDT"
    },
    "usual": {
     "south": [
@@ -1237,7 +1237,7 @@
      6,
      6,
      17,
-     27,
+     26,
      24,
      11,
      8
@@ -1278,17 +1278,17 @@
    "ports": "Blaine, WA ↔ Surrey, BC",
    "region": "bc",
    "south": {
-    "wait": 0,
+    "wait": null,
     "fast_wait": null,
-    "lanes": "3",
-    "status": "no delay",
-    "updated": "At 1:00 pm PST",
+    "lanes": "",
+    "status": "Lanes Closed",
+    "updated": "17:06:53",
     "hours": "24 hrs/day"
    },
    "north": {
     "wait": 5,
     "status": "5 minutes",
-    "updated": "2026-12-25 14:00 PDT"
+    "updated": "2026-12-25 18:00 PDT"
    },
    "usual": {
     "south": [
@@ -1357,13 +1357,13 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 10:00 am PST",
+    "updated": "At 6:00 pm PST",
     "hours": "24 hrs/day"
    },
    "north": {
-    "wait": 0,
-    "status": "No Delay",
-    "updated": "2026-12-25 14:00 PDT"
+    "wait": null,
+    "status": "Closed",
+    "updated": "2026-12-25 18:00 PDT"
    },
    "usual": {
     "south": [
@@ -1482,8 +1482,8 @@
    },
    {
     "name": "Norton",
-    "wait": null,
-    "status": "Update Pending"
+    "wait": 0,
+    "status": "no delay"
    }
   ],
   "north": [
@@ -1494,11 +1494,6 @@
    },
    {
     "name": "Edmundston",
-    "wait": 0,
-    "status": "No Delay"
-   },
-   {
-    "name": "Lacolle: Route 223",
     "wait": 0,
     "status": "No Delay"
    },
@@ -1519,8 +1514,8 @@
    },
    {
     "name": "Windsor and Detroit Tunnel",
-    "wait": 20,
-    "status": "20 minutes"
+    "wait": 10,
+    "status": "10 minutes"
    },
    {
     "name": "Gordie Howe International Bridge",
@@ -1529,8 +1524,8 @@
    },
    {
     "name": "Aldergrove",
-    "wait": null,
-    "status": "Temporarily closed"
+    "wait": 0,
+    "status": "No Delay"
    },
    {
     "name": "Douglas",
