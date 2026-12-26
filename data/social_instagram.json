@@ -1,16 +1,5 @@
 {
- "pending": [
-  {
-   "key": "s-3b329e6986",
-   "kind": "photo",
-   "media": "ig/s-3b329e6986.jpg",
-   "caption": "The surprising gap in Congress that an Ohio freshman just filled — and why truckers across America are grateful.\n\nReported by Cleveland. Full story on haultimes.com (link in bio).\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
-   "story_id": "3b329e6986",
-   "queued_at": "2026-12-26T14:22:20.203802+00:00",
-   "container": "18127146164286964",
-   "container_at": "2026-12-26T19:00:04.175771+00:00"
-  }
- ],
+ "pending": [],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -356,8 +345,7 @@
   "s-a94261a5c9": {
    "kind": "photo",
    "posted_at": "2026-12-23T22:14:12.159094+00:00",
-   "media_id": "17959666863036300",
-   "media": "ig/s-a94261a5c9.jpg"
+   "media_id": "17959666863036300"
   },
   "s-71912a65c7": {
    "kind": "photo",
@@ -398,15 +386,17 @@
    "posted_at": "2026-12-26T19:00:04.175771+00:00",
    "media_id": "18135918325892532",
    "media": "ig/reel-2026-12-26.mp4"
+  },
+  "s-3b329e6986": {
+   "kind": "photo",
+   "posted_at": "2026-12-26T22:41:36.828011+00:00",
+   "media_id": "17919907884483277",
+   "media": "ig/s-3b329e6986.jpg"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
  "account": "haultimesnews",
  "log": [
-  {
-   "at": "2026-12-09T07:41:31.079638+00:00",
-   "msg": "posted s-d2fccb83ea"
-  },
   {
    "at": "2026-12-09T09:11:38.131567+00:00",
    "msg": "queued s-dd0562103e (posts once the picture is live)"
@@ -722,7 +712,11 @@
   {
    "at": "2026-12-26T19:00:04.175771+00:00",
    "msg": "posted reel-2026-12-26"
+  },
+  {
+   "at": "2026-12-26T22:41:36.828011+00:00",
+   "msg": "posted s-3b329e6986"
   }
  ],
- "last_posted_at": "2026-12-26T07:18:16.240091+00:00"
+ "last_posted_at": "2026-12-26T22:41:36.828011+00:00"
 }
