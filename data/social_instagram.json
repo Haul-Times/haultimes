@@ -1,19 +1,14 @@
 {
  "pending": [
   {
-   "key": "reel-2026-12-27",
-   "kind": "reel",
-   "media": "ig/reel-2026-12-27.mp4",
-   "caption": "Daily Freight Briefing, Dec 27: the key developments for carriers, brokers and shippers.\n\n1. Diesel Prices Hit a Long-Awaited Milestone After Months of Soaring Fuel Costs (en.econostrum)\n2. US diesel prices fall below $5, but Gulf refinery damage keeps fuel supply risks in focus (Business Upturn)\n3. Borderlands Mexico: US risks alienating key trade partners (FreightWaves)\n\nFull stories and the original reporting: haultimes.com (link in bio)\n\n#Trucking #TruckingNews #FreightNews #HaulTimes",
-   "queued_at": "2026-12-27T15:20:13.833538+00:00"
-  },
-  {
    "key": "s-df8bbb80dc",
    "kind": "photo",
    "media": "ig/s-df8bbb80dc.jpg",
    "caption": "20 numbers that tell the story of trucking in 2026.\n\nReported by Truck News. Full story on haultimes.com (link in bio).\n\n#CanadianTrucking #Trucking #TruckingNews #HaulTimes",
    "story_id": "df8bbb80dc",
-   "queued_at": "2026-12-27T15:20:13.740868+00:00"
+   "queued_at": "2026-12-27T15:20:13.740868+00:00",
+   "container": "18127256429286964",
+   "container_at": "2026-12-27T19:56:32.028844+00:00"
   }
  ],
  "done": {
@@ -365,8 +360,7 @@
   },
   "s-71912a65c7": {
    "kind": "photo",
-   "expired_at": "2026-12-24T16:43:01.059846+00:00",
-   "media": "ig/s-71912a65c7.jpg"
+   "expired_at": "2026-12-24T16:43:01.059846+00:00"
   },
   "reel-2026-12-24": {
    "kind": "reel",
@@ -414,15 +408,17 @@
    "posted_at": "2026-12-27T08:08:05.872230+00:00",
    "media_id": "18117009815220149",
    "media": "ig/s-dda2040167.jpg"
+  },
+  "reel-2026-12-27": {
+   "kind": "reel",
+   "posted_at": "2026-12-27T19:56:32.028844+00:00",
+   "media_id": "18397332547227858",
+   "media": "ig/reel-2026-12-27.mp4"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
  "account": "haultimesnews",
  "log": [
-  {
-   "at": "2026-12-09T12:01:36.779369+00:00",
-   "msg": "queued today's Reel"
-  },
   {
    "at": "2026-12-09T12:11:44.641666+00:00",
    "msg": "posted reel-2026-12-09"
@@ -738,6 +734,10 @@
   {
    "at": "2026-12-27T15:20:13.833538+00:00",
    "msg": "queued today's Reel"
+  },
+  {
+   "at": "2026-12-27T19:56:32.028844+00:00",
+   "msg": "posted reel-2026-12-27"
   }
  ],
  "last_posted_at": "2026-12-27T08:08:05.872230+00:00"
