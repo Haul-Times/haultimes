@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-26T22:41:04.783895+00:00",
- "hour_now": 17,
+ "updated": "2026-12-27T01:55:07.933716+00:00",
+ "hour_now": 20,
  "have_us": true,
- "have_ca": false,
+ "have_ca": true,
  "crossings": [
   {
    "id": "ambassador",
@@ -12,12 +12,16 @@
    "south": {
     "wait": 0,
     "fast_wait": null,
-    "lanes": "3",
+    "lanes": "2",
     "status": "no delay",
-    "updated": "At 5:00 pm EST",
+    "updated": "At 8:00 pm EST",
     "hours": "24 hrs/day"
    },
-   "north": null,
+   "north": {
+    "wait": 0,
+    "status": "No Delay",
+    "updated": "2026-12-26 19:22 EST"
+   },
    "usual": {
     "south": [
      2,
@@ -85,10 +89,14 @@
     "fast_wait": null,
     "lanes": "3",
     "status": "no delay",
-    "updated": "At 5:00 pm EST",
+    "updated": "At 7:00 pm EST",
     "hours": "24 hrs/day"
    },
-   "north": null,
+   "north": {
+    "wait": 0,
+    "status": "No Delay",
+    "updated": "2026-12-26 19:54 EST"
+   },
    "usual": {
     "south": [
      0,
@@ -156,10 +164,14 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 5:00 pm EST",
+    "updated": "At 8:00 pm EST",
     "hours": "24 hrs/day"
    },
-   "north": null,
+   "north": {
+    "wait": 0,
+    "status": "No Delay",
+    "updated": "2026-12-25 22:15 EST"
+   },
    "usual": {
     "south": [
      0,
@@ -223,14 +235,18 @@
    "ports": "Buffalo, NY ↔ Fort Erie, ON",
    "region": "on-ny",
    "south": {
-    "wait": 19,
+    "wait": 16,
     "fast_wait": null,
     "lanes": "4",
     "status": "delay",
-    "updated": "At 5:27 pm EST",
+    "updated": "At 8:37 pm EST",
     "hours": "24 hrs/day"
    },
-   "north": null,
+   "north": {
+    "wait": 2,
+    "status": "2 minutes",
+    "updated": "2026-12-26 20:40 EST"
+   },
    "usual": {
     "south": [
      9,
@@ -298,10 +314,14 @@
     "fast_wait": null,
     "lanes": "2",
     "status": "no delay",
-    "updated": "At 5:27 pm EST",
+    "updated": "At 8:37 pm EST",
     "hours": "24 hrs/day"
    },
-   "north": null,
+   "north": {
+    "wait": 0,
+    "status": "No Delay",
+    "updated": "2026-12-26 20:40 EST"
+   },
    "usual": {
     "south": [
      0,
@@ -372,7 +392,11 @@
     "updated": "At 6:00 am EST",
     "hours": "24 hrs/day"
    },
-   "north": null,
+   "north": {
+    "wait": 0,
+    "status": "No Delay",
+    "updated": "2026-12-26 20:15 EST"
+   },
    "usual": {
     "south": [
      0,
@@ -440,10 +464,14 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 7:00 pm EST",
+    "updated": "At 10:00 pm EST",
     "hours": "24 hrs/day"
    },
-   "north": null,
+   "north": {
+    "wait": 0,
+    "status": "No Delay",
+    "updated": "2026-12-26 19:15 EST"
+   },
    "usual": {
     "south": [
      0,
@@ -511,10 +539,14 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 6:00 pm EST",
+    "updated": "At 7:00 pm EST",
     "hours": "24 hrs/day"
    },
-   "north": null,
+   "north": {
+    "wait": 0,
+    "status": "No Delay",
+    "updated": "2026-12-26 19:15 EST"
+   },
    "usual": {
     "south": [
      0,
@@ -582,10 +614,14 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 6:00 pm CST",
+    "updated": "At 9:00 pm CST",
     "hours": "24 hrs/day"
    },
-   "north": null,
+   "north": {
+    "wait": 0,
+    "status": "No Delay",
+    "updated": "2026-12-26 20:15 CDT"
+   },
    "usual": {
     "south": [
      0,
@@ -650,13 +686,17 @@
    "region": "qc",
    "south": {
     "wait": 0,
-    "fast_wait": 0,
-    "lanes": "2",
+    "fast_wait": null,
+    "lanes": "1",
     "status": "no delay",
-    "updated": "At 5:00 pm EST",
+    "updated": "At 7:00 pm EST",
     "hours": "24 hrs/day"
    },
-   "north": null,
+   "north": {
+    "wait": 0,
+    "status": "No Delay",
+    "updated": "2026-12-26 20:15 EST"
+   },
    "usual": {
     "south": [
      0,
@@ -724,10 +764,14 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 4:00 pm EST",
+    "updated": "At 7:00 pm EST",
     "hours": "24 hrs/day"
    },
-   "north": null,
+   "north": {
+    "wait": 0,
+    "status": "No Delay",
+    "updated": "2026-12-26 19:15 EST"
+   },
    "usual": {
     "south": [
      0,
@@ -795,10 +839,14 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 4:00 pm EST",
+    "updated": "At 8:00 pm EST",
     "hours": "24 hrs/day"
    },
-   "north": null,
+   "north": {
+    "wait": 0,
+    "status": "No Delay",
+    "updated": "2026-12-26 19:15 EST"
+   },
    "usual": {
     "south": [
      0,
@@ -866,10 +914,14 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "no delay",
-    "updated": "At 5:00 pm EST",
+    "updated": "At 8:00 pm EST",
     "hours": "24 hrs/day"
    },
-   "north": null,
+   "north": {
+    "wait": 0,
+    "status": "No Delay",
+    "updated": "2026-12-26 21:15 AST"
+   },
    "usual": {
     "south": [
      0,
@@ -937,10 +989,14 @@
     "fast_wait": null,
     "lanes": "",
     "status": "N/A",
-    "updated": "17:38:07",
+    "updated": "20:48:13",
     "hours": "24 hrs/day"
    },
-   "north": null,
+   "north": {
+    "wait": null,
+    "status": "Not Applicable",
+    "updated": "2026-12-26 19:55 AST"
+   },
    "usual": {
     "south": [
      null,
@@ -1011,7 +1067,11 @@
     "updated": "At 1:00 pm CST",
     "hours": "24 hrs/day"
    },
-   "north": null,
+   "north": {
+    "wait": 0,
+    "status": "No Delay",
+    "updated": "2026-12-26 19:15 CDT"
+   },
    "usual": {
     "south": [
      3,
@@ -1075,7 +1135,11 @@
    "ports": "Portal, ND ↔ North Portal, SK",
    "region": "pra",
    "south": null,
-   "north": null,
+   "north": {
+    "wait": 0,
+    "status": "No Delay",
+    "updated": "2026-12-26 19:15 CST"
+   },
    "usual": {
     "south": [
      null,
@@ -1143,10 +1207,14 @@
     "fast_wait": null,
     "lanes": "1",
     "status": "delay",
-    "updated": "At 3:00 pm MST",
+    "updated": "At 4:00 pm MST",
     "hours": "24 hrs/day"
    },
-   "north": null,
+   "north": {
+    "wait": 0,
+    "status": "No Delay",
+    "updated": "2026-12-26 18:15 MDT"
+   },
    "usual": {
     "south": [
      0,
@@ -1169,7 +1237,7 @@
      4,
      0,
      7,
-     7,
+     10,
      3,
      0,
      0
@@ -1212,12 +1280,16 @@
    "south": {
     "wait": 0,
     "fast_wait": null,
-    "lanes": "2",
+    "lanes": "1",
     "status": "no delay",
-    "updated": "At 2:00 pm PST",
+    "updated": "At 5:00 pm PST",
     "hours": "24 hrs/day"
    },
-   "north": null,
+   "north": {
+    "wait": 5,
+    "status": "5 minutes",
+    "updated": "2026-12-26 18:40 PDT"
+   },
    "usual": {
     "south": [
      0,
@@ -1288,7 +1360,11 @@
     "updated": "At 10:00 am PST",
     "hours": "24 hrs/day"
    },
-   "north": null,
+   "north": {
+    "wait": null,
+    "status": "Closed",
+    "updated": "2026-12-26 18:40 PDT"
+   },
    "usual": {
     "south": [
      0,
@@ -1410,6 +1486,57 @@
     "status": "no delay"
    }
   ],
-  "north": []
+  "north": [
+   {
+    "name": "St. Stephen 3rd Bridge",
+    "wait": 0,
+    "status": "No Delay"
+   },
+   {
+    "name": "Edmundston",
+    "wait": 0,
+    "status": "No Delay"
+   },
+   {
+    "name": "St-Bernard-de-Lacolle",
+    "wait": 0,
+    "status": "No Delay"
+   },
+   {
+    "name": "Hemmingford",
+    "wait": 0,
+    "status": "No Delay"
+   },
+   {
+    "name": "Rainbow Bridge",
+    "wait": null,
+    "status": "Not Applicable"
+   },
+   {
+    "name": "Windsor and Detroit Tunnel",
+    "wait": 15,
+    "status": "15 minutes"
+   },
+   {
+    "name": "Gordie Howe International Bridge",
+    "wait": 0,
+    "status": "No Delay"
+   },
+   {
+    "name": "Aldergrove",
+    "wait": 0,
+    "status": "No Delay"
+   },
+   {
+    "name": "Douglas",
+    "wait": null,
+    "status": "Not Applicable"
+   },
+   {
+    "name": "Boundary Bay",
+    "wait": 0,
+    "status": "No Delay"
+   }
+  ]
  }
 }
