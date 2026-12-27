@@ -1,16 +1,5 @@
 {
- "pending": [
-  {
-   "key": "s-df8bbb80dc",
-   "kind": "photo",
-   "media": "ig/s-df8bbb80dc.jpg",
-   "caption": "20 numbers that tell the story of trucking in 2026.\n\nReported by Truck News. Full story on haultimes.com (link in bio).\n\n#CanadianTrucking #Trucking #TruckingNews #HaulTimes",
-   "story_id": "df8bbb80dc",
-   "queued_at": "2026-12-27T15:20:13.740868+00:00",
-   "container": "18127256429286964",
-   "container_at": "2026-12-27T19:56:32.028844+00:00"
-  }
- ],
+ "pending": [],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -365,8 +354,7 @@
   "reel-2026-12-24": {
    "kind": "reel",
    "posted_at": "2026-12-24T21:36:55.307291+00:00",
-   "media_id": "18393324778229073",
-   "media": "ig/reel-2026-12-24.mp4"
+   "media_id": "18393324778229073"
   },
   "s-1a4082fa96": {
    "kind": "photo",
@@ -414,15 +402,17 @@
    "posted_at": "2026-12-27T19:56:32.028844+00:00",
    "media_id": "18397332547227858",
    "media": "ig/reel-2026-12-27.mp4"
+  },
+  "s-df8bbb80dc": {
+   "kind": "photo",
+   "posted_at": "2026-12-27T23:28:39.410325+00:00",
+   "media_id": "18436851319157522",
+   "media": "ig/s-df8bbb80dc.jpg"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
  "account": "haultimesnews",
  "log": [
-  {
-   "at": "2026-12-09T12:11:44.641666+00:00",
-   "msg": "posted reel-2026-12-09"
-  },
   {
    "at": "2026-12-09T13:01:39.422941+00:00",
    "msg": "queued s-bcdaf6140b (posts once the picture is live)"
@@ -738,7 +728,11 @@
   {
    "at": "2026-12-27T19:56:32.028844+00:00",
    "msg": "posted reel-2026-12-27"
+  },
+  {
+   "at": "2026-12-27T23:28:39.410325+00:00",
+   "msg": "posted s-df8bbb80dc"
   }
  ],
- "last_posted_at": "2026-12-27T08:08:05.872230+00:00"
+ "last_posted_at": "2026-12-27T23:28:39.410325+00:00"
 }
