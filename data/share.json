@@ -1,21 +1,4 @@
 {
- "promo-20261207": {
-  "title": "HaulTimes Freight Market: How's your market this week?",
-  "desc": "How's your market this week? Tell us in one tap: Hot, Normal or Slow. Every answer adds to a live load-market map for the US and Canada. No name, no email.",
-  "card": {
-   "type": "promo",
-   "kicker": "Freight Market",
-   "headline": "How's your market this week?",
-   "sub": "Hot, normal or slow? One tap adds to the live load-market map.",
-   "chips": [
-    "Hot",
-    "Normal",
-    "Slow"
-   ]
-  },
-  "target": "/freight-market/#poll",
-  "created": "2026-12-07T15:41:47.146752+00:00"
- },
  "border-peace-south-2026120722": {
   "title": "Truck border delay",
   "desc": "Long truck wait at the Peace Bridge (Buffalo, NY - Fort Erie, ON): about 1 hr 44 min for commercial vehicles entering the US, per CBP, against a usual 19 min at this hour.",
@@ -235,5 +218,23 @@
   },
   "target": "/freight-market/#rep",
   "created": "2026-12-25T15:59:21.233874+00:00"
+ },
+ "promo-20261228": {
+  "title": "HaulTimes Freight Market: See what your lane is paying",
+  "desc": "Before you book, see what your lane is paying. Typical all-in rates from real reports by carriers and brokers, for dry van, reefer, flatbed and step deck.",
+  "card": {
+   "type": "promo",
+   "kicker": "Freight Market",
+   "headline": "See what your lane is paying",
+   "sub": "Typical all-in rates from real carrier and broker reports.",
+   "chips": [
+    "Dry van",
+    "Reefer",
+    "Flatbed",
+    "Step deck"
+   ]
+  },
+  "target": "/freight-market/#chk",
+  "created": "2026-12-28T21:38:56.362012+00:00"
  }
 }

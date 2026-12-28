@@ -1,5 +1,14 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "key": "s-b2e56002fa",
+   "kind": "photo",
+   "media": "ig/s-b2e56002fa.jpg",
+   "caption": "Police link truck driver to $1.27M in cargo theft reports across six states.\n\nReported by FreightWaves. Full story on haultimes.com (link in bio).\n\n#Trucking #Freight #CargoTheft #TruckDrivers #HaulTimes",
+   "story_id": "b2e56002fa",
+   "queued_at": "2026-12-28T21:38:56.841194+00:00"
+  }
+ ],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -364,13 +373,11 @@
   "reel-2026-12-25": {
    "kind": "reel",
    "posted_at": "2026-12-25T21:13:01.732052+00:00",
-   "media_id": "18132019310513988",
-   "media": "ig/reel-2026-12-25.mp4"
+   "media_id": "18132019310513988"
   },
   "s-a8b07bc3e5": {
    "kind": "photo",
-   "expired_at": "2026-12-25T21:13:01.732052+00:00",
-   "media": "ig/s-a8b07bc3e5.jpg"
+   "expired_at": "2026-12-25T21:13:01.732052+00:00"
   },
   "s-d6b54866f8": {
    "kind": "photo",
@@ -418,10 +425,6 @@
  "host": "https://graph.facebook.com/v25.0",
  "account": "haultimesnews",
  "log": [
-  {
-   "at": "2026-12-09T14:51:37.358553+00:00",
-   "msg": "queued s-d50ae6640e (posts once the picture is live)"
-  },
   {
    "at": "2026-12-09T15:01:31.289803+00:00",
    "msg": "posted s-d50ae6640e"
@@ -737,6 +740,10 @@
   {
    "at": "2026-12-28T11:25:06.441818+00:00",
    "msg": "posted s-4e06b18789"
+  },
+  {
+   "at": "2026-12-28T21:38:56.841194+00:00",
+   "msg": "queued s-b2e56002fa (posts once the picture is live)"
   }
  ],
  "last_posted_at": "2026-12-28T11:25:06.441818+00:00"
