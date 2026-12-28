@@ -14996,7 +14996,7 @@
    "source": "Dosya Haber",
    "dest": "https://haultimes.com/story/u-s-diesel-prices-fall-below-5-for-first-time-since-july-efde062856/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=efde062856",
    "caption": "U.S. Diesel Prices Fall Below $5 for First Time Since July.\n\nU.S. average diesel prices fell below $5 a gallon on Thursday for the first time since July 15, according to AAA. The national average was $4.99, down from $5.80 a month earlier and well under September's record of $6.53.\n\nReported by Dosya Haber. The link has the details and the original article.\n\n#Trucking #Diesel #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-28T03:08:28.421400+00:00",
    "published": "2026-12-27T20:17:23+00:00",
    "score": 62,
@@ -17778,46 +17778,15 @@
   "28ad83ad65": "skipped|minor item (news) or low-quality source",
   "ed8ae8e4a5": "skipped|importance 45 is below this platform's threshold (55)",
   "5d8d56c464": "skipped|minor item (incident) or low-quality source",
-  "efde062856": "queued|importance 62 (threshold 55), Fuel, local/other outlet",
+  "efde062856": "expired|stale before a slot opened (published 15h ago)",
   "a9f8495d8b": "skipped|importance 45 is below this platform's threshold (55)",
-  "246da9c34b": "skipped|minor item (incident) or low-quality source"
+  "246da9c34b": "skipped|minor item (incident) or low-quality source",
+  "084a620abf": "skipped|importance 50 is below this platform's threshold (55)",
+  "c664666158": "skipped|importance 45 is below this platform's threshold (55)",
+  "c125ad94d9": "skipped|minor item (announcement) or low-quality source",
+  "5c34bc005f": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
-  {
-   "at": "2026-12-02T15:01:48.824862+00:00",
-   "story_id": "ebee326f79",
-   "title": "Oregon, Texas sideline 63 trucks as safety enforcement intensifies",
-   "action": "queued",
-   "reason": "importance 67 (threshold 65), Regulations, trade publication"
-  },
-  {
-   "at": "2026-12-02T15:01:48.824862+00:00",
-   "story_id": "69a490eb8b",
-   "title": "Cargo Theft Losses Climb, ENFORCER(R) Maker Invests Millions in Fleet Security",
-   "action": "skipped",
-   "reason": "minor item (press_release) or low-quality source"
-  },
-  {
-   "at": "2026-12-02T15:01:48.824862+00:00",
-   "story_id": "c6fa0fe720",
-   "title": "Freight Spot Rates: Why Diesel’s Drop Isn’t Lowering Costs",
-   "action": "posted",
-   "reason": "importance 73 (threshold 65), Rates & Market, trade publication; waited 10 min in queue"
-  },
-  {
-   "at": "2026-12-02T15:11:34.222574+00:00",
-   "story_id": "d8a045a00e",
-   "title": "Diesel Price SHOCK: Futures Soar 16 Cents Amid Market Chaos",
-   "action": "queued",
-   "reason": "importance 87 (threshold 65), Fuel, trade publication"
-  },
-  {
-   "at": "2026-12-02T15:11:34.222574+00:00",
-   "story_id": "25c6de98d6",
-   "title": "New U.S. tariffs on China goods sets up another trans-Pacific shipping rush",
-   "action": "queued",
-   "reason": "importance 72 (threshold 65), Cross-Border, trade publication"
-  },
   {
    "at": "2026-12-02T15:21:26.211758+00:00",
    "story_id": "c4bf8dde4b",
@@ -28282,6 +28251,41 @@
    "title": "Trucker killed in Bengal police firing; transport service hit, BJP leadership split",
    "action": "skipped",
    "reason": "minor item (incident) or low-quality source"
+  },
+  {
+   "at": "2026-12-28T11:25:06.310474+00:00",
+   "story_id": "efde062856",
+   "title": "U.S. Diesel Prices Fall Below $5 for First Time Since July",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 15h ago)"
+  },
+  {
+   "at": "2026-12-28T11:25:06.310474+00:00",
+   "story_id": "084a620abf",
+   "title": "FedEx Stock Has Gained About Twice as Much as UPS Stock in 2026. Here's the One I Think Looks Better for 2027.",
+   "action": "skipped",
+   "reason": "importance 50 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-28T11:25:06.310474+00:00",
+   "story_id": "c664666158",
+   "title": "Calcutta High Court Orders CID Probe into Truck Drivers Encounter by Police",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-28T11:25:06.310474+00:00",
+   "story_id": "c125ad94d9",
+   "title": "Midwest Logistics Systems expands CNG fleet",
+   "action": "skipped",
+   "reason": "minor item (announcement) or low-quality source"
+  },
+  {
+   "at": "2026-12-28T11:25:06.310474+00:00",
+   "story_id": "5c34bc005f",
+   "title": "Freight Trucking Market Growth, Share and Trends",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
   }
  ],
  "visibility": {
