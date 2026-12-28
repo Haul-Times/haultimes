@@ -14818,7 +14818,7 @@
    "source": "Business Upturn",
    "dest": "https://haultimes.com/story/us-diesel-prices-fall-below-5-but-gulf-refinery-damage-keeps-fuel-supp-8464f4e901/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=8464f4e901",
    "caption": "US diesel prices fall below $5, but Gulf refinery damage keeps fuel supply risks in focus.\n\nReported by Business Upturn. The link has the details and the original article.\n\n#Trucking #Diesel #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-27T15:20:04.330117+00:00",
    "published": "2026-12-27T11:47:00+00:00",
    "score": 62,
@@ -14846,7 +14846,7 @@
    "source": "FreightWaves",
    "dest": "https://haultimes.com/story/borderlands-mexico-us-risks-alienating-key-trade-partners-b3e0978031/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=b3e0978031",
    "caption": "Borderlands Mexico: US risks alienating key trade partners.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #CrossBorder #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-27T15:20:04.330117+00:00",
    "published": "2026-12-27T12:00:00+00:00",
    "score": 60,
@@ -14874,7 +14874,7 @@
    "source": "www.thehawk.in",
    "dest": "https://haultimes.com/story/bus-truck-drivers-protest-in-bengal-as-crackdown-continues-2704b9b293/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=2704b9b293",
    "caption": "Bus, truck drivers protest in Bengal as crackdown continues.\n\nReported by www.thehawk.in. The link has the details and the original article.\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-27T15:20:04.330117+00:00",
    "published": "2026-12-27T12:51:06+00:00",
    "score": 57,
@@ -14978,7 +14978,43 @@
    "edited": false,
    "wait_summary": false,
    "last_attempt_at": "2026-12-27T23:28:32.381701+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122124090783544428"
+   "post_url": "https://www.facebook.com/1476615495528085_122124090783544428",
+   "fb_check": {
+    "is_published": true,
+    "is_hidden": false,
+    "privacy": "EVERYONE",
+    "permalink": "https://www.facebook.com/122100287007544428/posts/122124090783544428",
+    "created": "2026-12-27T23:28:33+0000",
+    "at": "2026-12-28T03:08:28.421400+00:00"
+   }
+  },
+  "efde062856": {
+   "story_id": "efde062856",
+   "title": "U.S. Diesel Prices Fall Below $5 for First Time Since July",
+   "url_key": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTzZyY1hzMXdkTFhDU0dnSXdNeHRGTk9oendZUVFoQTIyTUdnOERtdGJMc0F5MW5SRzEwYjZZaUtHMExtS19DRkFlYTJCX3BEZ0RfY0NEWlBYeDR3Y0hody1wUk01dy1xUjU1VHVVcEtTRmZCWGJncS1VZ25lamItWFEzQm13UzBmaURPX3BKY3lERWxFWFhMS3dUbWtEekdD",
+   "category": "fuel",
+   "source": "Dosya Haber",
+   "dest": "https://haultimes.com/story/u-s-diesel-prices-fall-below-5-for-first-time-since-july-efde062856/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=efde062856",
+   "caption": "U.S. Diesel Prices Fall Below $5 for First Time Since July.\n\nU.S. average diesel prices fell below $5 a gallon on Thursday for the first time since July 15, according to AAA. The national average was $4.99, down from $5.80 a month earlier and well under September's record of $6.53.\n\nReported by Dosya Haber. The link has the details and the original article.\n\n#Trucking #Diesel #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2026-12-28T03:08:28.421400+00:00",
+   "published": "2026-12-27T20:17:23+00:00",
+   "score": 62,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "U.S. Diesel Prices Fall Below $5 for First Time Since July | HaulTimes",
+    "og:description": "Reported by Dosya Haber. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/7ca2fdfe86.png",
+    "og:url": "https://haultimes.com/story/u-s-diesel-prices-fall-below-5-for-first-time-since-july-efde062856/"
+   },
+   "reason": "importance 62 (threshold 55), Fuel, local/other outlet",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
@@ -17732,60 +17768,21 @@
   "df8bbb80dc": "posted|importance 55 (threshold 55), Industry, trade publication; waited 431 min in queue",
   "69b731d000": "skipped|importance 45 is below this platform's threshold (55)",
   "b40e691b88": "posted|importance 63 (threshold 55), Fuel, local/other outlet; waited 276 min in queue",
-  "8464f4e901": "queued|importance 62 (threshold 55), Fuel, local/other outlet",
-  "b3e0978031": "queued|importance 60 (threshold 55), Cross-Border, trade publication",
-  "2704b9b293": "queued|importance 57 (threshold 55), Industry, local/other outlet",
+  "8464f4e901": "expired|stale before a slot opened (published 15h ago)",
+  "b3e0978031": "expired|stale before a slot opened (published 15h ago)",
+  "2704b9b293": "expired|stale before a slot opened (published 14h ago)",
   "1507c63e6d": "skipped|no longer on the site",
   "962f47c85f": "expired|stale before a slot opened (published 12h ago)",
   "66be6146dd": "skipped|importance 45 is below this platform's threshold (55)",
   "4e06b18789": "posted|importance 65 (threshold 55), Drivers & Jobs, local/other outlet; waited 212 min in queue",
   "28ad83ad65": "skipped|minor item (news) or low-quality source",
   "ed8ae8e4a5": "skipped|importance 45 is below this platform's threshold (55)",
-  "5d8d56c464": "skipped|minor item (incident) or low-quality source"
+  "5d8d56c464": "skipped|minor item (incident) or low-quality source",
+  "efde062856": "queued|importance 62 (threshold 55), Fuel, local/other outlet",
+  "a9f8495d8b": "skipped|importance 45 is below this platform's threshold (55)",
+  "246da9c34b": "skipped|minor item (incident) or low-quality source"
  },
  "decisions": [
-  {
-   "at": "2026-12-02T12:41:32.684005+00:00",
-   "story_id": "c9d07a0df7",
-   "title": "Electric trucks can compete on cost on select runs in California, Texas",
-   "action": "skipped",
-   "reason": "importance 55 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-12-02T14:11:32.129428+00:00",
-   "story_id": "c438bc1deb",
-   "title": "East Coast Warehouse & Distribution Acquires Assets of P. Judge & Sons Trucking and Port Elizabeth Terminal & Warehouse Corp",
-   "action": "skipped",
-   "reason": "minor item (press_release) or low-quality source"
-  },
-  {
-   "at": "2026-12-02T14:21:21.887963+00:00",
-   "story_id": "9ec7edd317",
-   "title": "Hundreds of truckers still park on US highway ramps nightly",
-   "action": "skipped",
-   "reason": "importance 60 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-12-02T14:41:31.994024+00:00",
-   "story_id": "f8ee612d8f",
-   "title": "Trucking Announcements: Leadership changes at FST, Truck-Lite, Utility Trailer, Cargobull and Wellington",
-   "action": "skipped",
-   "reason": "importance 55 is below this platform's threshold (65)"
-  },
-  {
-   "at": "2026-12-02T14:51:29.546815+00:00",
-   "story_id": "c6fa0fe720",
-   "title": "Freight Spot Rates: Why Diesel’s Drop Isn’t Lowering Costs",
-   "action": "queued",
-   "reason": "importance 73 (threshold 65), Rates & Market, trade publication"
-  },
-  {
-   "at": "2026-12-02T14:51:29.546815+00:00",
-   "story_id": "a6fcd6b61e",
-   "title": "Trucking Finance: Is Industry Health FINALLY Returning?",
-   "action": "skipped",
-   "reason": "minor item (news) or low-quality source"
-  },
   {
    "at": "2026-12-02T15:01:48.824862+00:00",
    "story_id": "ebee326f79",
@@ -28243,16 +28240,58 @@
    "title": "NH4 Truckers Call Off Strike at Baratang Following Administration’s Assurance",
    "action": "posted",
    "reason": "importance 65 (threshold 55), Drivers & Jobs, local/other outlet; waited 212 min in queue"
+  },
+  {
+   "at": "2026-12-28T03:08:28.421400+00:00",
+   "story_id": "8464f4e901",
+   "title": "US diesel prices fall below $5, but Gulf refinery damage keeps fuel supply risks in focus",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 15h ago)"
+  },
+  {
+   "at": "2026-12-28T03:08:28.421400+00:00",
+   "story_id": "b3e0978031",
+   "title": "Borderlands Mexico: US risks alienating key trade partners",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 15h ago)"
+  },
+  {
+   "at": "2026-12-28T03:08:28.421400+00:00",
+   "story_id": "2704b9b293",
+   "title": "Bus, truck drivers protest in Bengal as crackdown continues",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 14h ago)"
+  },
+  {
+   "at": "2026-12-28T03:08:28.421400+00:00",
+   "story_id": "efde062856",
+   "title": "U.S. Diesel Prices Fall Below $5 for First Time Since July",
+   "action": "queued",
+   "reason": "importance 62 (threshold 55), Fuel, local/other outlet"
+  },
+  {
+   "at": "2026-12-28T03:08:28.421400+00:00",
+   "story_id": "a9f8495d8b",
+   "title": "Gville trucking company collecting for S. Ga. flood victims",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-28T03:08:28.421400+00:00",
+   "story_id": "246da9c34b",
+   "title": "Trucker killed in Bengal police firing; transport service hit, BJP leadership split",
+   "action": "skipped",
+   "reason": "minor item (incident) or low-quality source"
   }
  ],
  "visibility": {
-  "post": "1476615495528085_122124050343544428",
+  "post": "1476615495528085_122124090783544428",
   "is_published": true,
   "is_hidden": false,
   "privacy": "EVERYONE",
-  "permalink": "https://www.facebook.com/122100287007544428/posts/122124050343544428",
-  "created": "2026-12-27T19:56:26+0000",
-  "at": "2026-12-27T23:28:32.381701+00:00"
+  "permalink": "https://www.facebook.com/122100287007544428/posts/122124090783544428",
+  "created": "2026-12-27T23:28:33+0000",
+  "at": "2026-12-28T03:08:28.421400+00:00"
  },
  "promo_i": 3
 }

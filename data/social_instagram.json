@@ -1,5 +1,14 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "key": "s-4e06b18789",
+   "kind": "photo",
+   "media": "ig/s-4e06b18789.jpg",
+   "caption": "NH4 Truckers Call Off Strike at Baratang Following Administration’s Assurance.\n\nReported by ANDAMAN SHEEKHA. Full story on haultimes.com (link in bio).\n\n#Trucking #TruckDrivers #TruckingNews #HaulTimes",
+   "story_id": "4e06b18789",
+   "queued_at": "2026-12-28T03:08:29.049176+00:00"
+  }
+ ],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -359,8 +368,7 @@
   "s-1a4082fa96": {
    "kind": "photo",
    "posted_at": "2026-12-25T01:51:10.789121+00:00",
-   "media_id": "17962177971323567",
-   "media": "ig/s-1a4082fa96.jpg"
+   "media_id": "17962177971323567"
   },
   "reel-2026-12-25": {
    "kind": "reel",
@@ -413,10 +421,6 @@
  "host": "https://graph.facebook.com/v25.0",
  "account": "haultimesnews",
  "log": [
-  {
-   "at": "2026-12-09T13:01:39.422941+00:00",
-   "msg": "queued s-bcdaf6140b (posts once the picture is live)"
-  },
   {
    "at": "2026-12-09T13:11:40.429012+00:00",
    "msg": "posted s-bcdaf6140b"
@@ -732,6 +736,10 @@
   {
    "at": "2026-12-27T23:28:39.410325+00:00",
    "msg": "posted s-df8bbb80dc"
+  },
+  {
+   "at": "2026-12-28T03:08:29.049176+00:00",
+   "msg": "queued s-4e06b18789 (posts once the picture is live)"
   }
  ],
  "last_posted_at": "2026-12-27T23:28:39.410325+00:00"
