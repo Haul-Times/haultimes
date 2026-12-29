@@ -1,29 +1,4 @@
 {
- "border-peace-south-2026120722": {
-  "title": "Truck border delay",
-  "desc": "Long truck wait at the Peace Bridge (Buffalo, NY - Fort Erie, ON): about 1 hr 44 min for commercial vehicles entering the US, per CBP, against a usual 19 min at this hour.",
-  "card": {
-   "type": "stat",
-   "kicker": "Border delay",
-   "big": "1 h 44 min",
-   "label": "Peace Bridge (Buffalo, NY – Fort Erie, ON), trucks entering the US",
-   "details": [
-    [
-     "Usual at this hour",
-     "19 min"
-    ],
-    [
-     "Source",
-     "CBP"
-    ]
-   ],
-   "footer": "Live truck border waits",
-   "change": "+1 h 25 min",
-   "dir": "up"
-  },
-  "target": "/border-wait-times/",
-  "created": "2026-12-08T03:21:33.265087+00:00"
- },
  "diesel-2026-12-07": {
   "title": "US & Canada diesel prices: week of December 7",
   "desc": "US diesel averaged $5.29 a gallon for the week of December 7, down 19¢ from the week before, according to the US Energy Information Administration. Highest: California at $6.94. Lowest: Gulf Coast at $4.94.",
