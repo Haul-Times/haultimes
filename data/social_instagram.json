@@ -1,19 +1,14 @@
 {
  "pending": [
   {
-   "key": "reel-2026-12-29",
-   "kind": "reel",
-   "media": "ig/reel-2026-12-29.mp4",
-   "caption": "Daily Freight Briefing, Dec 29: the key developments for carriers, brokers and shippers.\n\n1. CRA reports revenue surge after crackdown on trucking companies’ use of self-employed drivers (The Globe and Mail)\n2. Truckers seek to bypass non-domiciled CDL rule through exemptions (Land Line Media)\n3. Police link truck driver to $1.27M in cargo theft reports across six states (FreightWaves)\n\nFull stories and the original reporting: haultimes.com (link in bio)\n\n#Trucking #TruckingNews #FreightNews #HaulTimes",
-   "queued_at": "2026-12-29T12:30:01.617687+00:00"
-  },
-  {
    "key": "s-34cf766755",
    "kind": "photo",
    "media": "ig/s-34cf766755.jpg",
    "caption": "The Top 10 trucking news stories of 2026.\n\nReported by Truck News. Full story on haultimes.com (link in bio).\n\n#CanadianTrucking #Trucking #TruckingNews #HaulTimes",
    "story_id": "34cf766755",
-   "queued_at": "2026-12-29T12:30:01.545732+00:00"
+   "queued_at": "2026-12-29T12:30:01.545732+00:00",
+   "container": "18127454093286964",
+   "container_at": "2026-12-29T20:23:05.024293+00:00"
   }
  ],
  "done": {
@@ -394,8 +389,7 @@
   "reel-2026-12-26": {
    "kind": "reel",
    "posted_at": "2026-12-26T19:00:04.175771+00:00",
-   "media_id": "18135918325892532",
-   "media": "ig/reel-2026-12-26.mp4"
+   "media_id": "18135918325892532"
   },
   "s-3b329e6986": {
    "kind": "photo",
@@ -431,15 +425,17 @@
    "kind": "photo",
    "expired_at": "2026-12-29T12:30:01.545732+00:00",
    "media": "ig/s-b2e56002fa.jpg"
+  },
+  "reel-2026-12-29": {
+   "kind": "reel",
+   "posted_at": "2026-12-29T20:23:05.024293+00:00",
+   "media_id": "17905015020681617",
+   "media": "ig/reel-2026-12-29.mp4"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
  "account": "haultimesnews",
  "log": [
-  {
-   "at": "2026-12-09T18:21:32.378356+00:00",
-   "msg": "queued s-dd4dab82b6 (posts once the picture is live)"
-  },
   {
    "at": "2026-12-09T18:31:35.504371+00:00",
    "msg": "posted s-dd4dab82b6"
@@ -755,6 +751,10 @@
   {
    "at": "2026-12-29T12:30:01.617687+00:00",
    "msg": "queued today's Reel"
+  },
+  {
+   "at": "2026-12-29T20:23:05.024293+00:00",
+   "msg": "posted reel-2026-12-29"
   }
  ],
  "last_posted_at": "2026-12-28T11:25:06.441818+00:00"

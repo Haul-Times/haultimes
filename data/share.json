@@ -1,33 +1,4 @@
 {
- "diesel-2026-12-07": {
-  "title": "US & Canada diesel prices: week of December 7",
-  "desc": "US diesel averaged $5.29 a gallon for the week of December 7, down 19¢ from the week before, according to the US Energy Information Administration. Highest: California at $6.94. Lowest: Gulf Coast at $4.94.",
-  "card": {
-   "type": "stat",
-   "kicker": "Diesel",
-   "big": "$5.29",
-   "label": "US average per gallon, week of Dec 7 (US EIA)",
-   "footer": "Weekly diesel prices · US & Canada",
-   "details": [
-    [
-     "Highest",
-     "California $6.94"
-    ],
-    [
-     "Lowest",
-     "Gulf Coast $4.94"
-    ],
-    [
-     "Ontario",
-     "215.7¢/L"
-    ]
-   ],
-   "change": "19¢",
-   "dir": "down"
-  },
-  "target": "/freight-market/#fuel-h",
-  "created": "2026-12-08T16:41:40.759718+00:00"
- },
  "border-peace-south-2026120822": {
   "title": "Truck border delay",
   "desc": "Long truck wait at the Peace Bridge (Buffalo, NY - Fort Erie, ON): about 2 hr 4 min for commercial vehicles entering the US, per CBP, against a usual 17 min at this hour.",
