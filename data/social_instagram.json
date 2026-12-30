@@ -1,14 +1,5 @@
 {
- "pending": [
-  {
-   "key": "s-3b39b1955a",
-   "kind": "photo",
-   "media": "ig/s-3b39b1955a.jpg",
-   "caption": "SONAR PPI Falls to 71 as Holiday Shutdown Pushes Spot Rates to Record High.\n\nReported by FreightWaves. Full story on haultimes.com (link in bio).\n\n#Trucking #FreightRates #TruckingNews #HaulTimes",
-   "story_id": "3b39b1955a",
-   "queued_at": "2026-12-30T01:27:32.184410+00:00"
-  }
- ],
+ "pending": [],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -397,8 +388,7 @@
   "s-dda2040167": {
    "kind": "photo",
    "posted_at": "2026-12-27T08:08:05.872230+00:00",
-   "media_id": "18117009815220149",
-   "media": "ig/s-dda2040167.jpg"
+   "media_id": "18117009815220149"
   },
   "reel-2026-12-27": {
    "kind": "reel",
@@ -433,15 +423,17 @@
    "kind": "photo",
    "expired_at": "2026-12-30T01:27:32.184410+00:00",
    "media": "ig/s-34cf766755.jpg"
+  },
+  "s-3b39b1955a": {
+   "kind": "photo",
+   "posted_at": "2026-12-30T08:19:37.970685+00:00",
+   "media_id": "18020786111993707",
+   "media": "ig/s-3b39b1955a.jpg"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
  "account": "haultimesnews",
  "log": [
-  {
-   "at": "2026-12-11T01:49:10.060140+00:00",
-   "msg": "gave up on s-4d8a914228 (not published within 12 hours)"
-  },
   {
    "at": "2026-12-11T01:49:10.060140+00:00",
    "msg": "queued s-6e7e64431e (posts once the picture is live)"
@@ -757,7 +749,11 @@
   {
    "at": "2026-12-30T01:27:32.184410+00:00",
    "msg": "queued s-3b39b1955a (posts once the picture is live)"
+  },
+  {
+   "at": "2026-12-30T08:19:37.970685+00:00",
+   "msg": "posted s-3b39b1955a"
   }
  ],
- "last_posted_at": "2026-12-28T11:25:06.441818+00:00"
+ "last_posted_at": "2026-12-30T08:19:37.970685+00:00"
 }
