@@ -1,19 +1,14 @@
 {
  "pending": [
   {
-   "key": "reel-2026-12-30",
-   "kind": "reel",
-   "media": "ig/reel-2026-12-30.mp4",
-   "caption": "Daily Freight Briefing, Dec 30: the key developments for carriers, brokers and shippers.\n\n1. Reefer Capacity Is Breaking Away From Van, and Higher Rates Aren’t Bringing Trucks Back (FreightWaves)\n2. Capacity Crunch Drove Trucking in 2026 (Commercial Carrier Journal)\n3. Truck driver Anmoljeet Singh Bhullar charged over alleged $1.27 million cargo thefts across six US states (The Australia Today)\n\nFull stories and the original reporting: haultimes.com (link in bio)\n\n#Trucking #TruckingNews #FreightNews #HaulTimes",
-   "queued_at": "2026-12-30T16:23:37.302349+00:00"
-  },
-  {
    "key": "s-cc603f863b",
    "kind": "photo",
    "media": "ig/s-cc603f863b.jpg",
    "caption": "Reefer Capacity Is Breaking Away From Van, and Higher Rates Aren’t Bringing Trucks Back.\n\nReported by FreightWaves. Full story on haultimes.com (link in bio).\n\n#Trucking #Freight #FreightRates #FreightMarket #HaulTimes",
    "story_id": "cc603f863b",
-   "queued_at": "2026-12-30T16:23:37.246106+00:00"
+   "queued_at": "2026-12-30T16:23:37.246106+00:00",
+   "container": "18127552919286964",
+   "container_at": "2026-12-30T22:18:43.082741+00:00"
   }
  ],
  "done": {
@@ -409,8 +404,7 @@
   "reel-2026-12-27": {
    "kind": "reel",
    "posted_at": "2026-12-27T19:56:32.028844+00:00",
-   "media_id": "18397332547227858",
-   "media": "ig/reel-2026-12-27.mp4"
+   "media_id": "18397332547227858"
   },
   "s-df8bbb80dc": {
    "kind": "photo",
@@ -445,15 +439,17 @@
    "posted_at": "2026-12-30T08:19:37.970685+00:00",
    "media_id": "18020786111993707",
    "media": "ig/s-3b39b1955a.jpg"
+  },
+  "reel-2026-12-30": {
+   "kind": "reel",
+   "posted_at": "2026-12-30T22:18:43.082741+00:00",
+   "media_id": "18080558354760300",
+   "media": "ig/reel-2026-12-30.mp4"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
  "account": "haultimesnews",
  "log": [
-  {
-   "at": "2026-12-11T17:36:04.344222+00:00",
-   "msg": "queued s-fac0f9d2bc (posts once the picture is live)"
-  },
   {
    "at": "2026-12-12T08:58:20.616133+00:00",
    "msg": "gave up on s-fac0f9d2bc (not published within 12 hours)"
@@ -769,6 +765,10 @@
   {
    "at": "2026-12-30T16:23:37.302349+00:00",
    "msg": "queued today's Reel"
+  },
+  {
+   "at": "2026-12-30T22:18:43.082741+00:00",
+   "msg": "posted reel-2026-12-30"
   }
  ],
  "last_posted_at": "2026-12-30T08:19:37.970685+00:00"
