@@ -1,5 +1,14 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "key": "s-0c8a70a569",
+   "kind": "photo",
+   "media": "ig/s-0c8a70a569.jpg",
+   "caption": "EPA27 uncertainty complicates truck replacement decisions.\n\nReported by Truck News. Full story on haultimes.com (link in bio).\n\n#CanadianTrucking #Trucking #TruckingNews #HaulTimes",
+   "story_id": "0c8a70a569",
+   "queued_at": "2026-12-31T10:08:40.807743+00:00"
+  }
+ ],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -445,10 +454,6 @@
  "account": "haultimesnews",
  "log": [
   {
-   "at": "2026-12-13T14:13:39.644008+00:00",
-   "msg": "queued s-ee33712587 (posts once the picture is live)"
-  },
-  {
    "at": "2026-12-13T14:13:39.711954+00:00",
    "msg": "queued today's Reel"
   },
@@ -763,6 +768,10 @@
   {
    "at": "2026-12-31T02:54:50.490893+00:00",
    "msg": "posted s-cc603f863b"
+  },
+  {
+   "at": "2026-12-31T10:08:40.807743+00:00",
+   "msg": "queued s-0c8a70a569 (posts once the picture is live)"
   }
  ],
  "last_posted_at": "2026-12-31T02:54:50.490893+00:00"
