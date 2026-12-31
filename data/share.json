@@ -157,5 +157,48 @@
   },
   "target": "/freight-market/#chk",
   "created": "2026-12-28T21:38:56.362012+00:00"
+ },
+ "border-champlain-north-2026123118": {
+  "title": "Truck border delay",
+  "desc": "Long truck wait at the Champlain–Lacolle (Champlain, NY - Lacolle, QC): about 1 hr 30 min for commercial vehicles entering Canada, per CBSA, against a usual 5 min at this hour.",
+  "card": {
+   "type": "stat",
+   "kicker": "Border delay",
+   "big": "1 h 30 min",
+   "label": "Champlain–Lacolle (Champlain, NY – Lacolle, QC), trucks entering Canada",
+   "details": [
+    [
+     "Usual at this hour",
+     "5 min"
+    ],
+    [
+     "Source",
+     "CBSA"
+    ]
+   ],
+   "footer": "Live truck border waits",
+   "change": "+1 h 25 min",
+   "dir": "up"
+  },
+  "target": "/border-wait-times/",
+  "created": "2026-12-31T23:06:41.094316+00:00"
+ },
+ "promo-20261231": {
+  "title": "HaulTimes Freight Market: Is that load offer fair?",
+  "desc": "Is that load offer fair? Check any lane against what other carriers reported this week: dry van, reefer, flatbed and step deck, across the US and Canada. Free and anonymous on HaulTimes Freight Market.",
+  "card": {
+   "type": "promo",
+   "kicker": "Freight Market",
+   "headline": "Is that load offer fair?",
+   "sub": "Check any lane against what carriers reported this week.",
+   "chips": [
+    "Dry van",
+    "Reefer",
+    "Flatbed",
+    "Step deck"
+   ]
+  },
+  "target": "/freight-market/#chk",
+  "created": "2026-12-31T23:06:41.094316+00:00"
  }
 }
