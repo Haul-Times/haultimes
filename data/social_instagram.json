@@ -1,16 +1,5 @@
 {
- "pending": [
-  {
-   "key": "s-cc603f863b",
-   "kind": "photo",
-   "media": "ig/s-cc603f863b.jpg",
-   "caption": "Reefer Capacity Is Breaking Away From Van, and Higher Rates Aren’t Bringing Trucks Back.\n\nReported by FreightWaves. Full story on haultimes.com (link in bio).\n\n#Trucking #Freight #FreightRates #FreightMarket #HaulTimes",
-   "story_id": "cc603f863b",
-   "queued_at": "2026-12-30T16:23:37.246106+00:00",
-   "container": "18127552919286964",
-   "container_at": "2026-12-30T22:18:43.082741+00:00"
-  }
- ],
+ "pending": [],
  "done": {
   "s-0fe69dad27": {
    "kind": "photo",
@@ -409,8 +398,7 @@
   "s-df8bbb80dc": {
    "kind": "photo",
    "posted_at": "2026-12-27T23:28:39.410325+00:00",
-   "media_id": "18436851319157522",
-   "media": "ig/s-df8bbb80dc.jpg"
+   "media_id": "18436851319157522"
   },
   "s-4e06b18789": {
    "kind": "photo",
@@ -445,15 +433,17 @@
    "posted_at": "2026-12-30T22:18:43.082741+00:00",
    "media_id": "18080558354760300",
    "media": "ig/reel-2026-12-30.mp4"
+  },
+  "s-cc603f863b": {
+   "kind": "photo",
+   "posted_at": "2026-12-31T02:54:50.490893+00:00",
+   "media_id": "18357701290268723",
+   "media": "ig/s-cc603f863b.jpg"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
  "account": "haultimesnews",
  "log": [
-  {
-   "at": "2026-12-12T08:58:20.616133+00:00",
-   "msg": "gave up on s-fac0f9d2bc (not published within 12 hours)"
-  },
   {
    "at": "2026-12-13T14:13:39.644008+00:00",
    "msg": "queued s-ee33712587 (posts once the picture is live)"
@@ -769,7 +759,11 @@
   {
    "at": "2026-12-30T22:18:43.082741+00:00",
    "msg": "posted reel-2026-12-30"
+  },
+  {
+   "at": "2026-12-31T02:54:50.490893+00:00",
+   "msg": "posted s-cc603f863b"
   }
  ],
- "last_posted_at": "2026-12-30T08:19:37.970685+00:00"
+ "last_posted_at": "2026-12-31T02:54:50.490893+00:00"
 }

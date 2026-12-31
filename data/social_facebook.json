@@ -1,33 +1,5 @@
 {
  "items": {
-  "db1497d325": {
-   "story_id": "db1497d325",
-   "title": "Non-domiciled drivers make new push to defeat FMCSA's CDL ban",
-   "url_key": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSG9NVU8wX0dKbnJTY05GQWo5bHd4RmRJNUI3Rm5ZeW5rSENfSk54MkhVNFN3UWFEcTRfRW1DcUJ6R0c4RUVTRFRlY3BsNnVaaXdtQTRGWFJPclhYWnQ2YmpUWFlBR2VlX1dwQ2lzZUdXUEM4VUtKMXpjRWU2Rm9yaGZ5R2FKcTFKd0h1b0c4ZDlxNGs4SURraVZveUsyUzhFUVV1QnJCR3d5VDN1RG9QXzczdENncUJIc2dYRg",
-   "category": "regs",
-   "source": "eTrucker",
-   "dest": "https://haultimes.com/story/non-domiciled-drivers-make-new-push-to-defeat-fmcsa-s-cdl-ban-db1497d325/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=db1497d325",
-   "caption": "Non-domiciled drivers make new push to defeat FMCSA's CDL ban.\n\nReported by eTrucker. The link has the details and the original article.\n\n#Trucking #FMCSA #TruckDrivers #HaulTimes",
-   "status": "expired",
-   "created_at": "2026-11-30T22:51:24.946607+00:00",
-   "published": "2026-11-30T22:42:56+00:00",
-   "score": 82,
-   "attempts": 0,
-   "errors": [],
-   "post_id": null,
-   "posted_at": null,
-   "next_attempt_at": null,
-   "preview": {
-    "og:title": "Non-domiciled drivers make new push to defeat FMCSA's CDL ban | HaulTimes",
-    "og:description": "Reported by eTrucker. Read the original article and more US and Canada trucking news on HaulTimes.",
-    "og:image": "https://haultimes.com/og/765cafe207.png",
-    "og:url": "https://haultimes.com/story/non-domiciled-drivers-make-new-push-to-defeat-fmcsa-s-cdl-ban-db1497d325/"
-   },
-   "reason": "importance 82 (threshold 65), Regulations, established outlet",
-   "breaking": null,
-   "edited": false,
-   "wait_summary": false
-  },
   "59e61064e9": {
    "story_id": "59e61064e9",
    "title": "Transportation capacity tightens, supply chain costs surge in November",
@@ -16054,7 +16026,15 @@
    "edited": false,
    "wait_summary": false,
    "last_attempt_at": "2026-12-30T22:18:37.107730+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122124743073544428"
+   "post_url": "https://www.facebook.com/1476615495528085_122124743073544428",
+   "fb_check": {
+    "is_published": true,
+    "is_hidden": false,
+    "privacy": "EVERYONE",
+    "permalink": "https://www.facebook.com/122100287007544428/posts/122124743073544428",
+    "created": "2026-12-30T22:18:37+0000",
+    "at": "2026-12-31T02:54:44.526274+00:00"
+   }
   },
   "308a618e4a": {
    "story_id": "308a618e4a",
@@ -16064,7 +16044,7 @@
    "source": "Commercial Carrier Journal",
    "dest": "https://haultimes.com/story/capacity-crunch-drove-trucking-in-2026-308a618e4a/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=308a618e4a",
    "caption": "Capacity Crunch Drove Trucking in 2026.\n\nReported by Commercial Carrier Journal. The link has the details and the original article.\n\n#Trucking #Freight #FreightMarket #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-30T16:23:36.554201+00:00",
    "published": "2026-12-30T14:02:34+00:00",
    "score": 67,
@@ -16092,7 +16072,7 @@
    "source": "Truck News",
    "dest": "https://haultimes.com/story/trucking-insurance-outlook-softer-market-but-premiums-still-rising-in-e9ef587204/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=e9ef587204",
    "caption": "Trucking Insurance Outlook: Softer market, but premiums still rising in 2027.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckingInsurance #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-30T16:23:36.554201+00:00",
    "published": "2026-12-30T14:09:22+00:00",
    "score": 61,
@@ -16138,7 +16118,7 @@
    "reason": "importance 56 (threshold 55), Industry, established outlet",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": true
   },
   "6b576bc681": {
    "story_id": "6b576bc681",
@@ -16288,14 +16268,14 @@
    "source": "Truck News",
    "dest": "https://haultimes.com/story/driver-flees-after-stolen-excavator-strikes-b-c-highway-overpass-33e2d14471/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=33e2d14471",
    "caption": "Driver flees after stolen excavator strikes B.C. highway overpass.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckDrivers #BritishColumbia #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-30T22:18:37.107730+00:00",
    "published": "2026-12-30T20:39:31+00:00",
    "score": 75,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122124774249544428",
+   "posted_at": "2026-12-31T02:54:44.526274+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "Driver flees after stolen excavator strikes B.C. highway overpass | HaulTimes",
@@ -16306,7 +16286,9 @@
    "reason": "importance 75 (threshold 55), Drivers & Jobs, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2026-12-31T02:54:44.526274+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122124774249544428"
   },
   "ee93a212dc": {
    "story_id": "ee93a212dc",
@@ -16399,7 +16381,7 @@
    "category": "other",
    "source": "Distribution Strategy Group",
    "dest": "https://haultimes.com/story/trucking-costs-rise-as-carrier-capacity-tightens-despite-falling-diese-951e375266/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=951e375266",
-   "caption": "Trucking Costs Rise as Carrier Capacity Tightens Despite Falling Diesel Prices.\n\nReported by Distribution Strategy Group. The link has the details and the original article.\n\n#Trucking #Diesel #FreightMarket #HaulTimes",
+   "caption": "Trucking Costs Rise as Carrier Capacity Tightens Despite Falling Diesel Prices.\n\nU.S. truckload spot rates rose to $3.92 per mile, according to a Dec. 29 SONAR report cited by FreightWaves. That is up from $3.81 on Dec. 22 and $3.72 on Dec. 1, a 5.4% gain in under a month.\n\nReported by Distribution Strategy Group. The link has the details and the original article.\n\n#Trucking #Diesel #FreightRates #FreightMarket #HaulTimes",
    "status": "queued",
    "created_at": "2026-12-30T22:18:37.107730+00:00",
    "published": "2026-12-30T16:57:39+00:00",
@@ -16418,7 +16400,7 @@
    "reason": "importance 63 (threshold 55), Industry, local/other outlet",
    "breaking": null,
    "edited": false,
-   "wait_summary": true
+   "wait_summary": false
   },
   "b3c815763e": {
    "story_id": "b3c815763e",
@@ -16446,7 +16428,7 @@
    "reason": "importance 61 (threshold 55), Industry, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": true
+   "wait_summary": false
   },
   "a71a103555": {
    "story_id": "a71a103555",
@@ -16455,7 +16437,7 @@
    "category": "regs",
    "source": "CDLLife",
    "dest": "https://haultimes.com/story/fmcsa-denies-exemption-request-from-five-with-implantable-heart-defibr-a71a103555/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=a71a103555",
-   "caption": "FMCSA denies exemption request from five with implantable heart defibrillators seeking to drive commercial vehicles.\n\nReported by CDLLife. The link has the details and the original article.\n\n#Trucking #FMCSA #TruckingNews #HaulTimes",
+   "caption": "FMCSA denies exemption request from five with implantable heart defibrillators seeking to drive commercial vehicles.\n\nThe Federal Motor Carrier Safety Administration denied five exemption applications from individuals with implantable cardioverter defibrillators (ICDs) who wanted to drive commercial motor vehicles. The agency announced the decision on December 30, 2026.\n\nReported by CDLLife. The link has the details and the original article.\n\n#Trucking #FMCSA #TruckDrivers #TruckSafety #HaulTimes",
    "status": "queued",
    "created_at": "2026-12-30T22:18:37.107730+00:00",
    "published": "2026-12-30T16:58:41+00:00",
@@ -16474,7 +16456,7 @@
    "reason": "importance 62 (threshold 55), Regulations, established outlet",
    "breaking": null,
    "edited": false,
-   "wait_summary": true
+   "wait_summary": false
   },
   "41f23b661b": {
    "story_id": "41f23b661b",
@@ -16530,7 +16512,7 @@
    "reason": "importance 57 (threshold 55), Industry, local/other outlet",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": true
   },
   "5dc039ade1": {
    "story_id": "5dc039ade1",
@@ -16558,7 +16540,7 @@
    "reason": "importance 55 (threshold 55), Regulations, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": true
   },
   "e5ef5875a4": {
    "story_id": "e5ef5875a4",
@@ -16586,7 +16568,7 @@
    "reason": "importance 55 (threshold 55), Industry, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": true
   },
   "79510bc2da": {
    "story_id": "79510bc2da",
@@ -16614,7 +16596,7 @@
    "reason": "importance 55 (threshold 55), Industry, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": true
   },
   "ba09ee457f": {
    "story_id": "ba09ee457f",
@@ -16642,7 +16624,7 @@
    "reason": "importance 56 (threshold 55), Industry, local/other outlet",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": true
   },
   "1b7a4c4e0e": {
    "story_id": "1b7a4c4e0e",
@@ -16708,7 +16690,7 @@
    "source": "FreightWaves",
    "dest": "https://haultimes.com/story/fmc-urged-to-modernize-nvocc-rules-for-lcl-shipping-ef7e3b83b1/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=ef7e3b83b1",
    "caption": "FMC urged to modernize NVOCC rules for LCL shipping.\n\nReported by FreightWaves. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-30T22:18:37.107730+00:00",
    "published": "2026-12-30T14:22:00+00:00",
    "score": 55,
@@ -16732,18 +16714,10 @@
  "paused": null,
  "account": {
   "name": "HaulTimes",
-  "checked_at": "2026-12-30T01:27:26.963403+00:00",
+  "checked_at": "2026-12-31T02:54:44.526274+00:00",
   "checked_fp": "45e47322b1f3"
  },
  "log": [
-  {
-   "at": "2026-11-16T18:54:15.030333+00:00",
-   "msg": "posted 37742997b4"
-  },
-  {
-   "at": "2026-11-16T19:31:26.040095+00:00",
-   "msg": "posted 648d8b13ab"
-  },
   {
    "at": "2026-11-16T21:02:53.785878+00:00",
    "msg": "posted 807d7939c7"
@@ -17535,6 +17509,14 @@
   {
    "at": "2026-12-30T22:18:37.107730+00:00",
    "msg": "posted cc603f863b"
+  },
+  {
+   "at": "2026-12-31T02:54:44.526274+00:00",
+   "msg": "credentials OK: connected to HaulTimes"
+  },
+  {
+   "at": "2026-12-31T02:54:44.526274+00:00",
+   "msg": "posted 33e2d14471"
   }
  ],
  "decided": {
@@ -19587,8 +19569,8 @@
   "bcc20ab396": "skipped|minor item (crime) or low-quality source",
   "f6476f7dbe": "skipped|minor item (news) or low-quality source",
   "cc603f863b": "posted|importance 67 (threshold 55), Rates & Market, trade publication; waited 355 min in queue",
-  "308a618e4a": "queued|importance 67 (threshold 55), Rates & Market, trade publication",
-  "e9ef587204": "queued|importance 61 (threshold 55), Industry, trade publication",
+  "308a618e4a": "expired|stale before a slot opened (published 13h ago)",
+  "e9ef587204": "expired|stale before a slot opened (published 13h ago)",
   "6045e0f6c9": "queued|importance 56 (threshold 55), Industry, established outlet",
   "6b576bc681": "merged|superseded by a stronger report",
   "906502a212": "queued|importance 55 (threshold 55), Industry, trade publication",
@@ -19600,7 +19582,7 @@
   "9c824af80b": "skipped|minor item (announcement) or low-quality source",
   "b71131acb7": "skipped|minor item (event) or low-quality source",
   "dfc7089a80": "skipped|minor item (feature) or low-quality source",
-  "33e2d14471": "queued|importance 75 (threshold 55), Drivers & Jobs, trade publication",
+  "33e2d14471": "posted|importance 75 (threshold 55), Drivers & Jobs, trade publication; waited 276 min in queue",
   "ee93a212dc": "queued|importance 67 (threshold 55), Industry, trade publication",
   "4ccbbcefa9": "queued|importance 67 (threshold 55), Drivers & Jobs, trade publication",
   "3e9ed4b298": "queued|importance 67 (threshold 55), Regulations, trade publication",
@@ -19615,75 +19597,17 @@
   "ba09ee457f": "queued|importance 56 (threshold 55), Industry, local/other outlet",
   "1b7a4c4e0e": "queued|importance 55 (threshold 55), Industry, trade publication",
   "0a7709132c": "queued|importance 55 (threshold 55), Regulations, trade publication",
-  "ef7e3b83b1": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "ef7e3b83b1": "expired|stale before a slot opened (published 13h ago)",
   "9a2bc51b06": "skipped|importance 51 is below this platform's threshold (55)",
   "69f05f4d25": "skipped|importance 45 is below this platform's threshold (55)",
-  "cf5f0704d6": "skipped|minor item (press_release) or low-quality source"
+  "cf5f0704d6": "skipped|minor item (press_release) or low-quality source",
+  "e6ee353ce5": "skipped|minor item (announcement) or low-quality source",
+  "50c075e58e": "skipped|importance 45 is below this platform's threshold (55)",
+  "2809e2ebed": "skipped|importance 45 is below this platform's threshold (55)",
+  "dfec117e8e": "skipped|importance 45 is below this platform's threshold (55)",
+  "9e5f7bafc4": "skipped|minor item (news) or low-quality source"
  },
  "decisions": [
-  {
-   "at": "2026-12-04T16:04:59.543899+00:00",
-   "story_id": "f49f6e24fe",
-   "title": "Agency Information Collection Activities; Renewal of an Approved Information Collection Request: Emergency Exemptions Under 49 CFR 390.25",
-   "action": "queued",
-   "reason": "importance 55 (threshold 55), Industry, trade publication"
-  },
-  {
-   "at": "2026-12-04T16:04:59.543899+00:00",
-   "story_id": "e07e959f95",
-   "title": "Kodiak AI Issues Statement on BUILD America 250 Act Bill Supporting Autonomous Trucks",
-   "action": "skipped",
-   "reason": "importance 50 is below this platform's threshold (55)"
-  },
-  {
-   "at": "2026-12-04T16:04:59.543899+00:00",
-   "story_id": "17b75cbf60",
-   "title": "The TPS weekly trucking employment report for Nov. 29, 2026",
-   "action": "skipped",
-   "reason": "importance 51 is below this platform's threshold (55)"
-  },
-  {
-   "at": "2026-12-04T16:04:59.543899+00:00",
-   "story_id": "ab0098e124",
-   "title": "Truckers for Tots gives $10,000 in toys",
-   "action": "skipped",
-   "reason": "importance 45 is below this platform's threshold (55)"
-  },
-  {
-   "at": "2026-12-04T16:04:59.543899+00:00",
-   "story_id": "ee043da6c9",
-   "title": "Commercial truck drivers must carry chains in Colorado as winter weather season begins",
-   "action": "skipped",
-   "reason": "importance 45 is below this platform's threshold (55)"
-  },
-  {
-   "at": "2026-12-04T16:04:59.543899+00:00",
-   "story_id": "d38b7f0010",
-   "title": "Volvo Trucks and Delhivery Cross 1,000-Truck Milestone",
-   "action": "skipped",
-   "reason": "importance 45 is below this platform's threshold (55)"
-  },
-  {
-   "at": "2026-12-04T16:04:59.543899+00:00",
-   "story_id": "2ccd8527a5",
-   "title": "The future of trucks looks like this... or at least for short distances ᐉ News from Fakti.bg - Technozone",
-   "action": "skipped",
-   "reason": "importance 45 is below this platform's threshold (55)"
-  },
-  {
-   "at": "2026-12-04T16:11:39.813418+00:00",
-   "story_id": "c9e2cebc0b",
-   "title": "Court slashes Cummins damages in C3 AI case below $1.5M",
-   "action": "queued",
-   "reason": "importance 55 (threshold 55), Regulations, trade publication"
-  },
-  {
-   "at": "2026-12-04T16:11:39.813418+00:00",
-   "story_id": "ccf98b184b",
-   "title": "Saia’s November tonnage result tempered by tough prior-year comp",
-   "action": "queued",
-   "reason": "importance 55 (threshold 55), Industry, trade publication"
-  },
   {
    "at": "2026-12-04T16:11:39.813418+00:00",
    "story_id": "eb290b1040",
@@ -30120,16 +30044,79 @@
    "title": "Reefer Capacity Is Breaking Away From Van, and Higher Rates Aren’t Bringing Trucks Back",
    "action": "posted",
    "reason": "importance 67 (threshold 55), Rates & Market, trade publication; waited 355 min in queue"
+  },
+  {
+   "at": "2026-12-31T02:54:44.526274+00:00",
+   "story_id": "308a618e4a",
+   "title": "Capacity Crunch Drove Trucking in 2026",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 13h ago)"
+  },
+  {
+   "at": "2026-12-31T02:54:44.526274+00:00",
+   "story_id": "e9ef587204",
+   "title": "Trucking Insurance Outlook: Softer market, but premiums still rising in 2027",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 13h ago)"
+  },
+  {
+   "at": "2026-12-31T02:54:44.526274+00:00",
+   "story_id": "ef7e3b83b1",
+   "title": "FMC urged to modernize NVOCC rules for LCL shipping",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 13h ago)"
+  },
+  {
+   "at": "2026-12-31T02:54:44.526274+00:00",
+   "story_id": "e6ee353ce5",
+   "title": "Isuzu Announces Updated Cummins DEF Software for F-Series Trucks",
+   "action": "skipped",
+   "reason": "minor item (announcement) or low-quality source"
+  },
+  {
+   "at": "2026-12-31T02:54:44.526274+00:00",
+   "story_id": "50c075e58e",
+   "title": "Tesla Semi rollout tests electric trucks’ potential to transform trucking",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-31T02:54:44.526274+00:00",
+   "story_id": "2809e2ebed",
+   "title": "Wi-Fi Security Guide for Trucking Maintenance Bays",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-31T02:54:44.526274+00:00",
+   "story_id": "dfec117e8e",
+   "title": "Former Hudson’s Bay Warehouse in Richmond to Become Mullen Group Logistics Hub",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2026-12-31T02:54:44.526274+00:00",
+   "story_id": "9e5f7bafc4",
+   "title": "Lancaster Warehouse Fight Ends With $7M Habitat Fund, 72 Truck Chargers",
+   "action": "skipped",
+   "reason": "minor item (news) or low-quality source"
+  },
+  {
+   "at": "2026-12-31T02:54:44.526274+00:00",
+   "story_id": "33e2d14471",
+   "title": "Driver flees after stolen excavator strikes B.C. highway overpass",
+   "action": "posted",
+   "reason": "importance 75 (threshold 55), Drivers & Jobs, trade publication; waited 276 min in queue"
   }
  ],
  "visibility": {
-  "post": "1476615495528085_122124608541544428",
+  "post": "1476615495528085_122124743073544428",
   "is_published": true,
   "is_hidden": false,
   "privacy": "EVERYONE",
-  "permalink": "https://www.facebook.com/122100287007544428/posts/122124608541544428",
-  "created": "2026-12-30T08:19:33+0000",
-  "at": "2026-12-30T16:23:36.554201+00:00"
+  "permalink": "https://www.facebook.com/122100287007544428/posts/122124743073544428",
+  "created": "2026-12-30T22:18:37+0000",
+  "at": "2026-12-31T02:54:44.526274+00:00"
  },
  "promo_i": 4
 }
