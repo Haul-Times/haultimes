@@ -16466,7 +16466,15 @@
    "edited": false,
    "wait_summary": false,
    "last_attempt_at": "2026-12-31T23:06:41.094316+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122124977121544428"
+   "post_url": "https://www.facebook.com/1476615495528085_122124977121544428",
+   "fb_check": {
+    "is_published": true,
+    "is_hidden": false,
+    "privacy": "EVERYONE",
+    "permalink": "https://www.facebook.com/122100287007544428/posts/122124977121544428",
+    "created": "2026-12-31T23:06:42+0000",
+    "at": "2027-01-01T03:48:36.937465+00:00"
+   }
   },
   "c3a42a647b": {
    "story_id": "c3a42a647b",
@@ -16532,7 +16540,7 @@
    "source": "Truck News",
    "dest": "https://haultimes.com/story/brampton-ont-truck-driver-acquitted-in-233-kg-cocaine-smuggling-case-3a12a6e087/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=3a12a6e087",
    "caption": "Brampton, Ont., truck driver acquitted in 233-kg cocaine smuggling case.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckDrivers #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-31T17:53:44.496760+00:00",
    "published": "2026-12-31T14:45:38+00:00",
    "score": 55,
@@ -16560,7 +16568,7 @@
    "source": "Overdrive Magazine",
    "dest": "https://haultimes.com/story/she-wouldn-t-let-her-dad-s-1972-kenworth-w900-be-abandoned-d96b0971f2/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=d96b0971f2",
    "caption": "She wouldn't let her dad's 1972 Kenworth W900 be abandoned.\n\nReported by Overdrive Magazine. The link has the details and the original article.\n\n#Trucking #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-31T17:53:44.496760+00:00",
    "published": "2026-12-31T14:42:56+00:00",
    "score": 55,
@@ -16588,7 +16596,7 @@
    "source": "Truck News",
    "dest": "https://haultimes.com/story/bridging-the-gap-between-truck-driver-licensing-and-job-readiness-b134f9cc36/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=b134f9cc36",
    "caption": "Bridging the gap between truck driver licensing and job readiness.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #TruckDrivers #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-31T17:53:44.496760+00:00",
    "published": "2026-12-31T11:29:34+00:00",
    "score": 55,
@@ -16644,14 +16652,14 @@
    "source": "Truck News",
    "dest": "https://haultimes.com/story/auto-sector-braces-for-impact-as-us-tariff-deadline-approaches-ad5e187f1d/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=ad5e187f1d",
    "caption": "Auto sector braces for impact as US tariff deadline approaches.\n\nReported by Truck News. The link has the details and the original article.\n\n#Trucking #Tariffs #TruckingNews #HaulTimes",
-   "status": "queued",
+   "status": "posted",
    "created_at": "2026-12-31T23:06:41.094316+00:00",
    "published": "2026-12-31T20:45:44+00:00",
    "score": 72,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122125017507544428",
+   "posted_at": "2027-01-01T03:48:36.937465+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "Auto sector braces for impact as US tariff deadline approaches | HaulTimes",
@@ -16662,7 +16670,9 @@
    "reason": "importance 72 (threshold 55), Industry, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "last_attempt_at": "2027-01-01T03:48:36.937465+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122125017507544428"
   },
   "fe5739c6a1": {
    "story_id": "fe5739c6a1",
@@ -16718,7 +16728,7 @@
    "reason": "importance 55 (threshold 55), Industry, trade publication",
    "breaking": null,
    "edited": false,
-   "wait_summary": true
+   "wait_summary": false
   },
   "border-champlain-north-2026123118": {
    "story_id": "border-champlain-north-2026123118",
@@ -16728,7 +16738,7 @@
    "source": "HaulTimes",
    "dest": "https://haultimes.com/s/border-champlain-north-2026123118/?utm_source=facebook&utm_medium=organic_social&utm_campaign=border",
    "caption": "Long truck wait at the Champlain–Lacolle (Champlain, NY - Lacolle, QC): about 1 hr 30 min for commercial vehicles entering Canada, per CBSA, against a usual 5 min at this hour.\n\nLive waits at every crossing on HaulTimes.\n\n#CrossBorder #Trucking #CanadianTrucking #BorderWaitTimes #HaulTimes",
-   "status": "queued",
+   "status": "expired",
    "created_at": "2026-12-31T23:06:41.094316+00:00",
    "published": "2026-12-31T23:06:41.094316+00:00",
    "score": 85,
@@ -16762,23 +16772,99 @@
    "preview": {},
    "house": "promo",
    "reason": "HaulTimes update: promo"
+  },
+  "9eed90c2f5": {
+   "story_id": "9eed90c2f5",
+   "title": "Trump to hit Canada with 35% tariff on passenger vehicles, auto parts",
+   "url_key": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaG9pQzc4VDB1WUFhb0F5eVVxV1JRSlo4aVZBNmNIVUQ2c2RVU2NHQ3QtMDZYSVV3OXozbHpLdHloOGhZSmx2ZkpFbVAxT21SS2VEd3NrUVZQS3F4NThjZkdtQVFhUGZ3SG9oanpxNUJPVEdZQnZxbTZrWmRzODFLYkQ0TW1nLWI1Qmw0cW5leG5QejlfTlV4ZWMxZm9aLTk2OXJacVVIbTZGaXphV2R0M1oyTWxHeFlUVFFiTWIzSnZ2ekE",
+   "category": "border",
+   "source": "Truck News",
+   "dest": "https://haultimes.com/story/trump-to-hit-canada-with-35-tariff-on-passenger-vehicles-auto-parts-9eed90c2f5/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=9eed90c2f5",
+   "caption": "Trump to hit Canada with 35% tariff on passenger vehicles, auto parts.\n\nReported by Truck News. The link has the details and the original article.\n\n#CanadianTrucking #Trucking #CrossBorder #Tariffs #HaulTimes",
+   "status": "queued",
+   "created_at": "2027-01-01T03:48:36.937465+00:00",
+   "published": "2026-12-31T23:45:46+00:00",
+   "score": 78,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Trump to hit Canada with 35% tariff on passenger vehicles, auto parts | HaulTimes",
+    "og:description": "Reported by Truck News. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/dd78f53ae6.png",
+    "og:url": "https://haultimes.com/story/trump-to-hit-canada-with-35-tariff-on-passenger-vehicles-auto-parts-9eed90c2f5/"
+   },
+   "reason": "importance 78 (threshold 55), Cross-Border, trade publication",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "df24343965": {
+   "story_id": "df24343965",
+   "title": "Merger proposed to help compete with trucking industry",
+   "url_key": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQWg2U3lxem9FeDVwNnpvQi1MaUdQUU8tNTNXeElSZko1MERHMjRhOFJLOFRmcEpoMGVuWkFnVVh6N0FRdXVqX19EbnNFemRsNy01SnJBbWV5cW1LOW0wamx0UlhkS21VLTh0MGtfdEFkYzJXMlFac2hPd2JELWdQTEE3NDU4czNaNkJvVTFEV0ZLYmhvMzR0NEdWWDc1MzFMUjBKSlBsLW8",
+   "category": "other",
+   "source": "Agri News",
+   "dest": "https://haultimes.com/story/merger-proposed-to-help-compete-with-trucking-industry-df24343965/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=df24343965",
+   "caption": "Merger proposed to help compete with trucking industry.\n\nUnion Pacific has proposed a merger with Norfolk Southern, senior director of public affairs Tom Evenson said at a meeting of The Chicago Farmers. The railroad says a combined network would create a coast-to-coast line that could better compete with trucks.\n\nReported by Agri News. The link has the details and the original article.\n\n#Trucking #SupplyChain #TruckingBusiness #Logistics #HaulTimes",
+   "status": "queued",
+   "created_at": "2027-01-01T03:48:36.937465+00:00",
+   "published": "2027-01-01T00:53:47+00:00",
+   "score": 68,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Merger proposed to help compete with trucking industry | HaulTimes",
+    "og:description": "Reported by Agri News. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/d827b0b1dd.png",
+    "og:url": "https://haultimes.com/story/merger-proposed-to-help-compete-with-trucking-industry-df24343965/"
+   },
+   "reason": "importance 68 (threshold 55), Industry, local/other outlet",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
+  },
+  "45100ef5c4": {
+   "story_id": "45100ef5c4",
+   "title": "Briefly: Diesel prices continue to inch down; forecast calls for $4.66 in 2027",
+   "url_key": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWnVwUTdOUmU0X1ZQTTZaRW9tVnIyLWlOaWEwN1dMZjJQQ1NvTjgycEpCWW1Kc0hDZlI1ZWlTVkI0SExQNWNPaXBZcEVLc25LRU9zOGtvZ3dyaE40dWlySkt1WkhJekhFUVBzNkd1aWRXcEcwRGxheDJWREt0d0pfQkFrOEI4R2N4ZHRycmdwV0M2RmZ0aGdOc1RZa3g3WjhfX2NITEFJY043SkpDYlVLMk4xRFJBUGRvQmNPTHZjV3BPaU0",
+   "category": "fuel",
+   "source": "Truckers News",
+   "dest": "https://haultimes.com/story/briefly-diesel-prices-continue-to-inch-down-forecast-calls-for-4-66-in-45100ef5c4/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=45100ef5c4",
+   "caption": "Briefly: Diesel prices continue to inch down; forecast calls for $4.66 in 2027.\n\nReported by Truckers News. The link has the details and the original article.\n\n#Trucking #Diesel #TruckingNews #HaulTimes",
+   "status": "queued",
+   "created_at": "2027-01-01T03:48:36.937465+00:00",
+   "published": "2026-12-31T20:53:19+00:00",
+   "score": 68,
+   "attempts": 0,
+   "errors": [],
+   "post_id": null,
+   "posted_at": null,
+   "next_attempt_at": null,
+   "preview": {
+    "og:title": "Briefly: Diesel prices continue to inch down; forecast calls for $4.66 in 2027 | HaulTimes",
+    "og:description": "Reported by Truckers News. Read the original article and more US and Canada trucking news on HaulTimes.",
+    "og:image": "https://haultimes.com/og/4d1510c54d.png",
+    "og:url": "https://haultimes.com/story/briefly-diesel-prices-continue-to-inch-down-forecast-calls-for-4-66-in-45100ef5c4/"
+   },
+   "reason": "importance 68 (threshold 55), Fuel, established outlet",
+   "breaking": null,
+   "edited": false,
+   "wait_summary": false
   }
  },
  "paused": null,
  "account": {
   "name": "HaulTimes",
-  "checked_at": "2026-12-31T02:54:44.526274+00:00",
+  "checked_at": "2027-01-01T03:48:36.937465+00:00",
   "checked_fp": "45e47322b1f3"
  },
  "log": [
-  {
-   "at": "2026-11-16T21:31:54.478821+00:00",
-   "msg": "posted fc0b58075a"
-  },
-  {
-   "at": "2026-11-23T14:33:31.304265+00:00",
-   "msg": "temporary Facebook posting block (368) is over 24 hours old, resuming"
-  },
   {
    "at": "2026-11-23T14:33:31.304265+00:00",
    "msg": "credentials OK: connected to HaulTimes"
@@ -17570,6 +17656,14 @@
   {
    "at": "2026-12-31T23:06:41.094316+00:00",
    "msg": "posted 32a1f0f998"
+  },
+  {
+   "at": "2027-01-01T03:48:36.937465+00:00",
+   "msg": "credentials OK: connected to HaulTimes"
+  },
+  {
+   "at": "2027-01-01T03:48:36.937465+00:00",
+   "msg": "posted ad5e187f1d"
   }
  ],
  "decided": {
@@ -19664,9 +19758,9 @@
   "32a1f0f998": "posted|importance 67 (threshold 55), Regulations, trade publication; waited 312 min in queue",
   "c3a42a647b": "queued|importance 62 (threshold 55), Regulations, established outlet",
   "025286ee2e": "queued|importance 62 (threshold 55), Regulations, established outlet",
-  "3a12a6e087": "queued|importance 55 (threshold 55), Industry, trade publication",
-  "d96b0971f2": "queued|importance 55 (threshold 55), Industry, trade publication",
-  "b134f9cc36": "queued|importance 55 (threshold 55), Industry, trade publication",
+  "3a12a6e087": "expired|stale before a slot opened (published 13h ago)",
+  "d96b0971f2": "expired|stale before a slot opened (published 13h ago)",
+  "b134f9cc36": "expired|stale before a slot opened (published 16h ago)",
   "44534debfd": "expired|stale before a slot opened (published 13h ago)",
   "4f1851a434": "skipped|importance 50 is below this platform's threshold (55)",
   "1b8f81bdfa": "skipped|importance 50 is below this platform's threshold (55)",
@@ -19676,87 +19770,22 @@
   "b102b544bd": "skipped|minor item (feature) or low-quality source",
   "b059976b91": "skipped|minor item (incident) or low-quality source",
   "dad9d3658d": "skipped|minor item (incident) or low-quality source",
-  "ad5e187f1d": "queued|importance 72 (threshold 55), Industry, trade publication",
+  "ad5e187f1d": "posted|importance 72 (threshold 55), Industry, trade publication; waited 281 min in queue",
   "fe5739c6a1": "queued|importance 67 (threshold 55), Regulations, trade publication",
   "967efe3e48": "queued|importance 55 (threshold 55), Industry, trade publication",
   "cf87840d5e": "skipped|importance 50 is below this platform's threshold (55)",
   "423211adf7": "skipped|minor item (news) or low-quality source",
   "044484801e": "skipped|minor item (crime) or low-quality source",
   "185da4ba4b": "skipped|minor item (incident) or low-quality source",
-  "border-champlain-north-2026123118": "queued|HaulTimes update",
-  "promo-20261231": "queued|HaulTimes update"
+  "border-champlain-north-2026123118": "expired|no slot opened in time",
+  "promo-20261231": "queued|HaulTimes update",
+  "9eed90c2f5": "queued|importance 78 (threshold 55), Cross-Border, trade publication",
+  "df24343965": "queued|importance 68 (threshold 55), Industry, local/other outlet",
+  "45100ef5c4": "queued|importance 68 (threshold 55), Fuel, established outlet",
+  "687a2af060": "skipped|importance 45 is below this platform's threshold (55)",
+  "3c8a95e892": "skipped|minor item (incident) or low-quality source"
  },
  "decisions": [
-  {
-   "at": "2026-12-05T05:21:31.370361+00:00",
-   "story_id": "1e9a65e950",
-   "title": "Saskatchewan proposes stiff penalties for illegal highway blockades",
-   "action": "expired",
-   "reason": "stale before a slot opened (published 12h ago)"
-  },
-  {
-   "at": "2026-12-05T05:51:35.511290+00:00",
-   "story_id": "d39b1be02e",
-   "title": "FMCSA Probes Trucking Firms Over Illegal Alien CDLs",
-   "action": "posted",
-   "reason": "importance 57 (threshold 55), Regulations, local/other outlet; waited 79 min in queue"
-  },
-  {
-   "at": "2026-12-05T06:21:33.159298+00:00",
-   "story_id": "386960712f",
-   "title": "Class 8 Net Orders (35)",
-   "action": "merged",
-   "reason": "same event already posted: FTR: Preliminary North American Class 8 net orders surge in November"
-  },
-  {
-   "at": "2026-12-05T06:41:56.498572+00:00",
-   "story_id": "7402fc4c26",
-   "title": "US Bars 35k Truck Drivers from Operating in US Over English Test Failure, Arrests 5k",
-   "action": "skipped",
-   "reason": "importance 50 is below this platform's threshold (55)"
-  },
-  {
-   "at": "2026-12-05T06:41:56.498572+00:00",
-   "story_id": "aba1422710",
-   "title": "Used Class 8 truck retail prices climb 13% year over year",
-   "action": "posted",
-   "reason": "importance 61 (threshold 55), Industry, trade publication; waited 690 min in queue"
-  },
-  {
-   "at": "2026-12-05T07:01:30.394133+00:00",
-   "story_id": "f36d1b1f57",
-   "title": "Trucking's common enemy: Inflated insurance, fuel unite owner-ops and fleets",
-   "action": "expired",
-   "reason": "stale before a slot opened (published 12h ago)"
-  },
-  {
-   "at": "2026-12-05T07:11:54.406983+00:00",
-   "story_id": "1914a4ed6c",
-   "title": "Truckers Groups Challenge PAMT Driver Permit Exemption",
-   "action": "skipped",
-   "reason": "importance 45 is below this platform's threshold (55)"
-  },
-  {
-   "at": "2026-12-05T11:11:34.027858+00:00",
-   "story_id": "f5e28c8fff",
-   "title": "A ‘chameleon carrier’ of trucking slips through Canada’s broken system",
-   "action": "queued",
-   "reason": "importance 55 (threshold 55), Industry, established outlet"
-  },
-  {
-   "at": "2026-12-05T11:41:41.175516+00:00",
-   "story_id": "192c6a983a",
-   "title": "Disgruntled truck drivers block R42 in Vereeniging over salary disputes",
-   "action": "skipped",
-   "reason": "importance 45 is below this platform's threshold (55)"
-  },
-  {
-   "at": "2026-12-05T12:11:38.088628+00:00",
-   "story_id": "cd3a6ad586",
-   "title": "A fresh look at natural gas in trucking",
-   "action": "queued",
-   "reason": "importance 55 (threshold 55), Industry, trade publication"
-  },
   {
    "at": "2026-12-05T12:11:38.088628+00:00",
    "story_id": "6a9c9c3b73",
@@ -30186,16 +30215,86 @@
    "title": "FMCSA loses key figure in fight against trucking fraud",
    "action": "posted",
    "reason": "importance 67 (threshold 55), Regulations, trade publication; waited 312 min in queue"
+  },
+  {
+   "at": "2027-01-01T03:48:36.937465+00:00",
+   "story_id": "3a12a6e087",
+   "title": "Brampton, Ont., truck driver acquitted in 233-kg cocaine smuggling case",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 13h ago)"
+  },
+  {
+   "at": "2027-01-01T03:48:36.937465+00:00",
+   "story_id": "d96b0971f2",
+   "title": "She wouldn't let her dad's 1972 Kenworth W900 be abandoned",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 13h ago)"
+  },
+  {
+   "at": "2027-01-01T03:48:36.937465+00:00",
+   "story_id": "b134f9cc36",
+   "title": "Bridging the gap between truck driver licensing and job readiness",
+   "action": "expired",
+   "reason": "stale before a slot opened (published 16h ago)"
+  },
+  {
+   "at": "2027-01-01T03:48:36.937465+00:00",
+   "story_id": "border-champlain-north-2026123118",
+   "title": "Long truck wait at the Champlain–Lacolle (Champlain, NY - Lacolle, QC): about 1 hr 30 min ",
+   "action": "expired",
+   "reason": "no slot opened in time"
+  },
+  {
+   "at": "2027-01-01T03:48:36.937465+00:00",
+   "story_id": "9eed90c2f5",
+   "title": "Trump to hit Canada with 35% tariff on passenger vehicles, auto parts",
+   "action": "queued",
+   "reason": "importance 78 (threshold 55), Cross-Border, trade publication"
+  },
+  {
+   "at": "2027-01-01T03:48:36.937465+00:00",
+   "story_id": "df24343965",
+   "title": "Merger proposed to help compete with trucking industry",
+   "action": "queued",
+   "reason": "importance 68 (threshold 55), Industry, local/other outlet"
+  },
+  {
+   "at": "2027-01-01T03:48:36.937465+00:00",
+   "story_id": "45100ef5c4",
+   "title": "Briefly: Diesel prices continue to inch down; forecast calls for $4.66 in 2027",
+   "action": "queued",
+   "reason": "importance 68 (threshold 55), Fuel, established outlet"
+  },
+  {
+   "at": "2027-01-01T03:48:36.937465+00:00",
+   "story_id": "687a2af060",
+   "title": "Border Patrol Takes Nearly 120 Illegal Migrant Commercial Truckers off Roads in December",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2027-01-01T03:48:36.937465+00:00",
+   "story_id": "3c8a95e892",
+   "title": "1 dead, 2 injured after Jeep hits garbage trucks in St. Croix County",
+   "action": "skipped",
+   "reason": "minor item (incident) or low-quality source"
+  },
+  {
+   "at": "2027-01-01T03:48:36.937465+00:00",
+   "story_id": "ad5e187f1d",
+   "title": "Auto sector braces for impact as US tariff deadline approaches",
+   "action": "posted",
+   "reason": "importance 72 (threshold 55), Industry, trade publication; waited 281 min in queue"
   }
  ],
  "visibility": {
-  "post": "1476615495528085_122124934701544428",
+  "post": "1476615495528085_122124977121544428",
   "is_published": true,
   "is_hidden": false,
   "privacy": "EVERYONE",
-  "permalink": "https://www.facebook.com/122100287007544428/posts/122124934701544428",
-  "created": "2026-12-31T17:53:44+0000",
-  "at": "2026-12-31T23:06:41.094316+00:00"
+  "permalink": "https://www.facebook.com/122100287007544428/posts/122124977121544428",
+  "created": "2026-12-31T23:06:42+0000",
+  "at": "2027-01-01T03:48:36.937465+00:00"
  },
  "promo_i": 1
 }
