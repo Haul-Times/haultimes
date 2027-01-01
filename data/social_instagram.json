@@ -1,19 +1,14 @@
 {
  "pending": [
   {
-   "key": "reel-2027-01-01",
-   "kind": "reel",
-   "media": "ig/reel-2027-01-01.mp4",
-   "caption": "Daily Freight Briefing, Jan 1: the key developments for carriers, brokers and shippers.\n\n1. Trump to hit Canada with 35% tariff on passenger vehicles, auto parts (Truck News)\n2. Auto sector braces for impact as US tariff deadline approaches (Truck News)\n3. Merger proposed to help compete with trucking industry (Agri News)\n\nFull stories and the original reporting: haultimes.com (link in bio)\n\n#Trucking #TruckingNews #FreightNews #HaulTimes",
-   "queued_at": "2027-01-01T12:07:28.586632+00:00"
-  },
-  {
    "key": "s-df24343965",
    "kind": "photo",
    "media": "ig/s-df24343965.jpg",
    "caption": "Merger proposed to help compete with trucking industry.\n\nUnion Pacific has proposed a merger with Norfolk Southern, senior director of public affairs Tom Evenson said at a meeting of The Chicago Farmers. The railroad says a combined network would create a coast-to-coast line that could better compete with trucks.\n\nReported by Agri News. Full story on haultimes.com (link in bio).\n\n#Trucking #SupplyChain #TruckingBusiness #Logistics #HaulTimes",
    "story_id": "df24343965",
-   "queued_at": "2027-01-01T12:07:28.519253+00:00"
+   "queued_at": "2027-01-01T12:07:28.519253+00:00",
+   "container": "18127836992286964",
+   "container_at": "2027-01-01T19:50:49.499226+00:00"
   }
  ],
  "done": {
@@ -423,8 +418,7 @@
   },
   "s-b2e56002fa": {
    "kind": "photo",
-   "expired_at": "2026-12-29T12:30:01.545732+00:00",
-   "media": "ig/s-b2e56002fa.jpg"
+   "expired_at": "2026-12-29T12:30:01.545732+00:00"
   },
   "reel-2026-12-29": {
    "kind": "reel",
@@ -466,15 +460,17 @@
    "posted_at": "2027-01-01T03:48:43.971072+00:00",
    "media_id": "18044600060675124",
    "media": "ig/s-32a1f0f998.jpg"
+  },
+  "reel-2027-01-01": {
+   "kind": "reel",
+   "posted_at": "2027-01-01T19:50:49.499226+00:00",
+   "media_id": "17918964954591660",
+   "media": "ig/reel-2027-01-01.mp4"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
  "account": "haultimesnews",
  "log": [
-  {
-   "at": "2026-12-15T16:16:59.100550+00:00",
-   "msg": "queued s-d6add3b55b (posts once the picture is live)"
-  },
   {
    "at": "2026-12-15T16:16:59.169934+00:00",
    "msg": "queued today's Reel"
@@ -790,6 +786,10 @@
   {
    "at": "2027-01-01T12:07:28.586632+00:00",
    "msg": "queued today's Reel"
+  },
+  {
+   "at": "2027-01-01T19:50:49.499226+00:00",
+   "msg": "posted reel-2027-01-01"
   }
  ],
  "last_posted_at": "2027-01-01T03:48:43.971072+00:00"
