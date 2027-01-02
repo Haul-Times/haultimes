@@ -16489,7 +16489,15 @@
    "wait_summary": false,
    "format": "photo",
    "last_attempt_at": "2027-01-02T01:03:56.913353+00:00",
-   "post_url": "https://www.facebook.com/1476615495528085_122125203399544428"
+   "post_url": "https://www.facebook.com/1476615495528085_122125203399544428",
+   "fb_check": {
+    "is_published": true,
+    "is_hidden": false,
+    "privacy": "EVERYONE",
+    "permalink": "https://www.facebook.com/122100287007544428/posts/122125203399544428",
+    "created": "2027-01-02T01:03:58+0000",
+    "at": "2027-01-02T07:43:58.528322+00:00"
+   }
   },
   "84f32dc752": {
    "story_id": "84f32dc752",
@@ -16498,15 +16506,15 @@
    "category": "fuel",
    "source": "WTXL ABC 27 Tallahassee News",
    "dest": "https://haultimes.com/story/georgia-gas-tax-suspension-ends-raising-diesel-prices-for-truck-driver-84f32dc752/?utm_source=facebook&utm_medium=organic_social&utm_campaign=story&utm_content=84f32dc752",
-   "caption": "Georgia gas tax suspension ends, raising diesel prices for truck drivers and the communities they serve.\n\nGeorgia's gas tax suspension has ended, and the state's diesel tax is back at 38.5 cents per gallon, according to WTXL ABC 27. The change followed the suspension's end on Thursday.\n\nReported by WTXL ABC 27 Tallahassee News. The link has the details and the original article.\n\n#Trucking #Diesel #OwnerOperator #TruckDrivers #HaulTimes",
-   "status": "queued",
+   "caption": "Georgia gas tax suspension ends, raising diesel prices for truck drivers and the communities they serve.\n\nGeorgia's gas tax suspension has ended, and the state's diesel tax is back at 38.5 cents per gallon, according to WTXL ABC 27. The change followed the suspension's end on Thursday.\n\nReported by WTXL ABC 27 Tallahassee News. Full story and the original article: https://haultimes.com/story/georgia-gas-tax-suspension-ends-raising-diesel-prices-for-truck-driver-84f32dc752/\n\n#Trucking #Diesel #OwnerOperator #TruckDrivers #HaulTimes",
+   "status": "posted",
    "created_at": "2027-01-02T01:03:56.913353+00:00",
    "published": "2027-01-01T23:01:23+00:00",
    "score": 57,
-   "attempts": 0,
+   "attempts": 1,
    "errors": [],
-   "post_id": null,
-   "posted_at": null,
+   "post_id": "1476615495528085_122125252005544428",
+   "posted_at": "2027-01-02T07:43:58.528322+00:00",
    "next_attempt_at": null,
    "preview": {
     "og:title": "Georgia gas tax suspension ends, raising diesel prices for truck drivers and the communities they serve | HaulTimes",
@@ -16517,24 +16525,19 @@
    "reason": "importance 57 (threshold 55), Fuel, local/other outlet",
    "breaking": null,
    "edited": false,
-   "wait_summary": false
+   "wait_summary": false,
+   "format": "photo",
+   "last_attempt_at": "2027-01-02T07:43:58.528322+00:00",
+   "post_url": "https://www.facebook.com/1476615495528085_122125252005544428"
   }
  },
  "paused": null,
  "account": {
   "name": "HaulTimes",
-  "checked_at": "2027-01-01T03:48:36.937465+00:00",
+  "checked_at": "2027-01-02T07:43:58.528322+00:00",
   "checked_fp": "45e47322b1f3"
  },
  "log": [
-  {
-   "at": "2026-11-23T18:51:49.266746+00:00",
-   "msg": "posted baad5f3dc7"
-  },
-  {
-   "at": "2026-11-23T19:41:39.723485+00:00",
-   "msg": "posted 4bc269dd28"
-  },
   {
    "at": "2026-11-23T20:31:38.148866+00:00",
    "msg": "posted f219319f35"
@@ -17326,6 +17329,14 @@
   {
    "at": "2027-01-02T01:03:56.913353+00:00",
    "msg": "posted 31ed63b6a2"
+  },
+  {
+   "at": "2027-01-02T07:43:58.528322+00:00",
+   "msg": "credentials OK: connected to HaulTimes"
+  },
+  {
+   "at": "2027-01-02T07:43:58.528322+00:00",
+   "msg": "posted 84f32dc752"
   }
  ],
  "decided": {
@@ -19457,25 +19468,12 @@
   "e919155cf5": "skipped|importance 45 is below this platform's threshold (55)",
   "8def10b04b": "skipped|importance 45 is below this platform's threshold (55)",
   "13996da84b": "skipped|minor item (incident) or low-quality source",
-  "84f32dc752": "queued|importance 57 (threshold 55), Fuel, local/other outlet",
+  "84f32dc752": "posted|importance 57 (threshold 55), Fuel, local/other outlet; waited 400 min in queue",
   "c28bf70296": "skipped|importance 50 is below this platform's threshold (55)",
-  "46aa4c3582": "skipped|minor item (incident) or low-quality source"
+  "46aa4c3582": "skipped|minor item (incident) or low-quality source",
+  "0d6255c103": "skipped|importance 45 is below this platform's threshold (55)"
  },
  "decisions": [
-  {
-   "at": "2026-12-07T06:51:22.153213+00:00",
-   "story_id": "107cf71336",
-   "title": "More trucks needed for Wreaths Across America deliveries",
-   "action": "skipped",
-   "reason": "minor item (feature) or low-quality source"
-  },
-  {
-   "at": "2026-12-07T07:51:23.767587+00:00",
-   "story_id": "eeed58e1d5",
-   "title": "US takes over 5,000 truck drivers off the road in crackdown on improperly issued licenses",
-   "action": "queued",
-   "reason": "importance 62 (threshold 55), Regulations, local/other outlet"
-  },
   {
    "at": "2026-12-07T07:51:23.767587+00:00",
    "story_id": "9c4c513654",
@@ -29961,16 +29959,30 @@
    "title": "Feds arrest 4 for using illegitimate warehouse to push millions in stolen merchandise",
    "action": "posted",
    "reason": "importance 56 (threshold 55), Industry, established outlet; waited 313 min in queue"
+  },
+  {
+   "at": "2027-01-02T07:43:58.528322+00:00",
+   "story_id": "0d6255c103",
+   "title": "Flagstaff tow truck drivers prepare for winter weather coming over the weekend",
+   "action": "skipped",
+   "reason": "importance 45 is below this platform's threshold (55)"
+  },
+  {
+   "at": "2027-01-02T07:43:58.528322+00:00",
+   "story_id": "84f32dc752",
+   "title": "Georgia gas tax suspension ends, raising diesel prices for truck drivers and the communities they serve",
+   "action": "posted",
+   "reason": "importance 57 (threshold 55), Fuel, local/other outlet; waited 400 min in queue"
   }
  ],
  "visibility": {
-  "post": "1476615495528085_122125167147544428",
+  "post": "1476615495528085_122125203399544428",
   "is_published": true,
   "is_hidden": false,
   "privacy": "EVERYONE",
-  "permalink": "https://www.facebook.com/122100287007544428/posts/122125167147544428",
-  "created": "2027-01-01T19:50:45+0000",
-  "at": "2027-01-02T01:03:56.913353+00:00"
+  "permalink": "https://www.facebook.com/122100287007544428/posts/122125203399544428",
+  "created": "2027-01-02T01:03:58+0000",
+  "at": "2027-01-02T07:43:58.528322+00:00"
  },
  "promo_i": 1
 }
