@@ -1993,8 +1993,8 @@
    "Southern Average/Moyenne du sud de l'Ontario": 197.6,
    "Northern Average/Moyenne du nord de l'Ontario": 207.9
   },
-  "retrieved_at": "2027-01-01T12:07:17.667187+00:00",
-  "last_attempt_at": "2027-01-01T12:07:17.667187+00:00",
+  "retrieved_at": "2027-01-02T01:03:48.591235+00:00",
+  "last_attempt_at": "2027-01-02T01:03:48.591235+00:00",
   "last_error": null,
   "source_url": "https://data.ontario.ca/dataset/fuels-price-survey-information"
  },
@@ -2030,7 +2030,7 @@
   },
   "units": "US$ per gallon",
   "retrieved_at": "2026-12-18T13:57:06.013200+00:00",
-  "last_attempt_at": "2027-01-01T19:50:39.038243+00:00",
+  "last_attempt_at": "2027-01-02T01:03:48.591235+00:00",
   "last_error": "EIA: HTTPError: HTTP Error 403: Forbidden",
   "source_url": "https://www.eia.gov/petroleum/gasdiesel/",
   "parser": 3,
@@ -2133,8 +2133,8 @@
   "period": "2026-11",
   "value": 220.932,
   "prev": 220.672,
-  "retrieved_at": "2027-01-01T12:07:17.667187+00:00",
-  "last_attempt_at": "2027-01-01T12:07:17.667187+00:00",
+  "retrieved_at": "2027-01-02T01:03:48.591235+00:00",
+  "last_attempt_at": "2027-01-02T01:03:48.591235+00:00",
   "last_error": null,
   "source_url": "https://fred.stlouisfed.org/series/PCU484121484121"
  },
@@ -2196,8 +2196,8 @@
   "period": "2026-11",
   "value": 181.311,
   "prev": 182.035,
-  "retrieved_at": "2027-01-01T12:07:17.667187+00:00",
-  "last_attempt_at": "2027-01-01T12:07:17.667187+00:00",
+  "retrieved_at": "2027-01-02T01:03:48.591235+00:00",
+  "last_attempt_at": "2027-01-02T01:03:48.591235+00:00",
   "last_error": null,
   "source_url": "https://fred.stlouisfed.org/series/PCU484230484230"
  },
@@ -2259,8 +2259,8 @@
   "period": "2026-09",
   "value": 138.8,
   "prev": 135.7,
-  "retrieved_at": "2027-01-01T12:07:17.667187+00:00",
-  "last_attempt_at": "2027-01-01T12:07:17.667187+00:00",
+  "retrieved_at": "2027-01-02T01:03:48.591235+00:00",
+  "last_attempt_at": "2027-01-02T01:03:48.591235+00:00",
   "last_error": null,
   "source_url": "https://doi.org/10.25318/1810028101-eng",
   "label": "Truck transportation [484]"
@@ -2323,8 +2323,8 @@
   "period": "2026-11",
   "value": 429130.0,
   "prev": 447781.0,
-  "retrieved_at": "2027-01-01T12:07:17.667187+00:00",
-  "last_attempt_at": "2027-01-01T12:07:17.667187+00:00",
+  "retrieved_at": "2027-01-02T01:03:48.591235+00:00",
+  "last_attempt_at": "2027-01-02T01:03:48.591235+00:00",
   "last_error": null,
   "source_url": "https://www.bts.gov/browse-statistical-products-and-data/border-crossing-data/border-crossingentry-data"
  },
@@ -2489,8 +2489,8 @@
     }
    }
   },
-  "retrieved_at": "2027-01-01T12:07:17.667187+00:00",
-  "last_attempt_at": "2027-01-01T12:07:17.667187+00:00",
+  "retrieved_at": "2027-01-02T01:03:48.591235+00:00",
+  "last_attempt_at": "2027-01-02T01:03:48.591235+00:00",
   "last_error": null,
   "source_url": "https://doi.org/10.25318/1810000101-eng"
  }

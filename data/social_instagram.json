@@ -1,14 +1,12 @@
 {
  "pending": [
   {
-   "key": "s-df24343965",
+   "key": "s-31ed63b6a2",
    "kind": "photo",
-   "media": "ig/s-df24343965.jpg",
-   "caption": "Merger proposed to help compete with trucking industry.\n\nUnion Pacific has proposed a merger with Norfolk Southern, senior director of public affairs Tom Evenson said at a meeting of The Chicago Farmers. The railroad says a combined network would create a coast-to-coast line that could better compete with trucks.\n\nReported by Agri News. Full story on haultimes.com (link in bio).\n\n#Trucking #SupplyChain #TruckingBusiness #Logistics #HaulTimes",
-   "story_id": "df24343965",
-   "queued_at": "2027-01-01T12:07:28.519253+00:00",
-   "container": "18127836992286964",
-   "container_at": "2027-01-01T19:50:49.499226+00:00"
+   "media": "ig/s-31ed63b6a2.jpg",
+   "caption": "Feds arrest 4 for using illegitimate warehouse to push millions in stolen merchandise.\n\nFour people were arrested last month on a federal indictment alleging they used San Fernando Valley warehouses to receive and dispose of stolen merchandise. The goods allegedly included vapes, solar panels, cosmetics and television sets, which were sold or taken away in personal vehicles.\n\nReported by TheTrucker. Full story on haultimes.com (link in bio).\n\n#Trucking #Freight #FreightBrokers #Logistics #HaulTimes",
+   "story_id": "31ed63b6a2",
+   "queued_at": "2027-01-02T01:04:02.010210+00:00"
   }
  ],
  "done": {
@@ -423,8 +421,7 @@
   "reel-2026-12-29": {
    "kind": "reel",
    "posted_at": "2026-12-29T20:23:05.024293+00:00",
-   "media_id": "17905015020681617",
-   "media": "ig/reel-2026-12-29.mp4"
+   "media_id": "17905015020681617"
   },
   "s-34cf766755": {
    "kind": "photo",
@@ -466,19 +463,16 @@
    "posted_at": "2027-01-01T19:50:49.499226+00:00",
    "media_id": "17918964954591660",
    "media": "ig/reel-2027-01-01.mp4"
+  },
+  "s-df24343965": {
+   "kind": "photo",
+   "expired_at": "2027-01-02T01:04:02.010210+00:00",
+   "media": "ig/s-df24343965.jpg"
   }
  },
  "host": "https://graph.facebook.com/v25.0",
  "account": "haultimesnews",
  "log": [
-  {
-   "at": "2026-12-15T16:16:59.169934+00:00",
-   "msg": "queued today's Reel"
-  },
-  {
-   "at": "2026-12-16T07:43:44.246179+00:00",
-   "msg": "gave up on reel-2026-12-15 (not published within 12 hours)"
-  },
   {
    "at": "2026-12-16T07:43:44.246179+00:00",
    "msg": "gave up on s-d6add3b55b (not published within 12 hours)"
@@ -790,6 +784,14 @@
   {
    "at": "2027-01-01T19:50:49.499226+00:00",
    "msg": "posted reel-2027-01-01"
+  },
+  {
+   "at": "2027-01-02T01:04:02.010210+00:00",
+   "msg": "gave up on s-df24343965 (not published within 12 hours)"
+  },
+  {
+   "at": "2027-01-02T01:04:02.010210+00:00",
+   "msg": "queued s-31ed63b6a2 (posts once the picture is live)"
   }
  ],
  "last_posted_at": "2027-01-01T03:48:43.971072+00:00"
